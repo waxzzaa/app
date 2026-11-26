@@ -1252,11 +1252,7 @@ def render_altstore() -> dict[str, Any]:
         "iconURL": icon_url("source.png"),
         "website": REPO_URL,
         "tintColor": SOURCE_TINT,
-        "featuredApps": [
-            "com.local.STV",
-            "com.pxx917144686.App",
-            "me.rrmm.douduo",
-        ],
+        "featuredApps": [app["bundleIdentifier"] for app in APPS[:3]],
         "apps": apps,
         "news": [],
     }

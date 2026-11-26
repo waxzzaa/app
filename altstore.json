@@ -7,9 +7,9 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.local.STV",
+    "me.rrmm.douduo",
     "com.pxx917144686.App",
-    "me.rrmm.douduo"
+    "com.local.STV"
   ],
   "apps": [
     {
