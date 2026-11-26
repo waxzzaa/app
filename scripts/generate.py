@@ -39,7 +39,6 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-ICON_DIR = ROOT / "icons"
 
 REPO_SLUG = os.environ.get("SVIPM_REPO_SLUG", "waxzzaa/app").strip().strip("/")
 if "/" not in REPO_SLUG:
@@ -228,27 +227,10 @@ def accelerated(url: str) -> str:
 
 
 def icon_url(filename: str) -> str:
-    """Return a PUBLIC upstream icon URL.
-
-    The repository is private, so icon files inside it cannot be fetched by
-    ESign/SideStore without a token. App icons are already public upstream;
-    use those instead. ``source.png`` reuses the APP icon.
-    """
+    """Return a public upstream icon URL; the repository stores no image files."""
     if filename == "source.png":
         return accelerated(ICON_PLAN["app.png"])
     return accelerated(ICON_PLAN.get(filename, ICON_PLAN["app.png"]))
-
-
-def ensure_icon(filename: str, url: str) -> None:
-    ICON_DIR.mkdir(parents=True, exist_ok=True)
-    path = ICON_DIR / filename
-    if path.exists() and path.stat().st_size > 1024:
-        return
-    data = http_get(url)
-    if len(data) < 1024:
-        raise RuntimeError(f"icon too small: {url}")
-    path.write_bytes(data)
-    log(f"  icon {filename}: {len(data):,} bytes")
 
 
 def download_file(
@@ -1265,14 +1247,6 @@ def write_json(path: Path, payload: dict[str, Any]) -> None:
 
 
 def main() -> int:
-    log("== icons ==")
-    for filename, url in ICON_PLAN.items():
-        ensure_icon(filename, url)
-    source_icon = ICON_DIR / "source.png"
-    if not source_icon.exists():
-        log("  warning: icons/source.png missing; falling back to icons/app.png")
-        ensure_icon("source.png", ICON_PLAN["app.png"])
-
     log("== GitHub releases ==")
     build_github_apps()
 
