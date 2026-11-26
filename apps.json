@@ -1,7 +1,7 @@
 {
   "name": "iOS 个人收藏",
   "identifier": "com.waxzzaa.app.collection",
-  "sourceURL": "https://raw.githubusercontent.com/waxzzaa/app/main/apps.json",
+  "sourceURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/main/apps.json",
   "sourceicon": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
   "message": "⚠️ 仅限个人使用，请勿分发、镜像或公开分享本源。\n聚合 12 款 iOS 应用：签名工具、代理、短剧、短视频与实用工具。\n全部安装包均未签名（部分为 patched 版），需要自备证书签名后再安装。\n版权归各上游作者，本仓库只做个人索引，不托管 IPA。",
   "payURL": "",

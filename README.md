@@ -2,4 +2,6 @@
 
 仅个人收藏自用，请勿分发，也不对外提供软件源服务。
 
-本仓库不保存任何 IPA 或安装包文件，只保存索引；下载链接均指向上游作者发布页。感谢所有上游作者。
+本仓库不保存任何 IPA 或安装包文件，只保存索引；下载链接均指向上游作者发布页。
+
+感谢上游项目：[Kianuni/Camlo](https://github.com/Kianuni/Camlo)、[pxx917144686/APP](https://github.com/pxx917144686/APP)、[pxx917144686/Surge_iOS](https://github.com/pxx917144686/Surge_iOS)、[pxx917144686/iDevice_ZH](https://github.com/pxx917144686/iDevice_ZH)、[pxx917144686/Stay](https://github.com/pxx917144686/Stay)、[my-name-is-alan/iDuanJu](https://github.com/my-name-is-alan/iDuanJu)、[DouDuo](https://dl.oneduo.app/douduo/douduo.json)、[mengangs/ipadn](https://github.com/mengangs/ipadn)、[Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN)。

@@ -1149,7 +1149,7 @@ def render_esign() -> dict[str, Any]:
     return {
         "name": SOURCE_NAME,
         "identifier": SOURCE_IDENTIFIER,
-        "sourceURL": f"{RAW_BASE}/apps.json",
+        "sourceURL": accelerated(f"{RAW_BASE}/apps.json"),
         "sourceicon": icon_url("source.png"),
         "message": (
             "⚠️ 仅限个人使用，请勿分发、镜像或公开分享本源。\n"
