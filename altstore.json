@@ -1,0 +1,710 @@
+{
+  "name": "iOS 个人收藏",
+  "identifier": "com.waxzzaa.app.collection",
+  "subtitle": "签名工具 · 代理 · 短剧 · 短视频 · 实用工具",
+  "description": "⚠️ 仅限个人使用（Personal use only），请勿分发、镜像或公开分享本源。\n\nSVIPM 聚合软件源：聚合 12 款 iOS 应用的未签名 / patched 安装包，数据来自各上游 GitHub Release 与官方源，自动同步。\n\n所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather 或签名工具安装。版权归各上游作者，本仓库只做个人索引，不托管 IPA。",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+  "website": "https://github.com/waxzzaa/app",
+  "tintColor": "#5B8DEF",
+  "featuredApps": [
+    "com.local.STV",
+    "com.pxx917144686.App",
+    "me.rrmm.douduo"
+  ],
+  "apps": [
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📦 最近更新：v1.7.5 · 2026-11-27 04:01\n\nDouDuo 1.7.5 · 长视频开头、快进不卡 · 好友消息加载得出来\n\n包为未签名 IPA，需要自行签名安装。\n\n长视频：开头不卡、快进不卡\n- 刚划到长视频不再卡在开头：以前有时缓冲已经有好几秒，画面还停在第一帧不动，要等十几二十秒。现在内容够了就直接开播。\n- 快进拖完马上接着播：以前拖到远处，画面会停住不动，要再拖一下才走。现在松手 2 秒内就开始播。\n\n信息：好友消息加载得出来了\n- 粉丝私信多的账号，好友的会话以前被挤在后面，一直显示「加载更多会话」却加载不出来。现在点一下会一直往下翻，直到翻出好友会话；翻到底会显示「没有更多会话了」。好友会话太少时，进信息页会自动翻一次。\n- 顶部朋友头像排有时是空的，现在先用最近联系人补上。\n\n修复\n- 推荐里刷到直播时偶尔闪退（工单 B48）。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。\n\n验证与仍需确认的边界\n- 长视频开头卡、快进卡：根据作者 iPhone Duo 真机日志修的；快进在模拟器上限速复现过，修前修后对比过，作者真机试过，确认好了很多。\n- 信息页好友会话：作者真机确认能加载出来了。\n- 直播闪退：根据真机崩溃报告修的，没有专门长时间复测。\n\n────────────────────\n📖 应用介绍\n\nDouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-11-26T20:01:55Z",
+          "localizedDescription": "DouDuo 1.7.5 · 长视频开头、快进不卡 · 好友消息加载得出来\n\n包为未签名 IPA，需要自行签名安装。\n\n长视频：开头不卡、快进不卡\n- 刚划到长视频不再卡在开头：以前有时缓冲已经有好几秒，画面还停在第一帧不动，要等十几二十秒。现在内容够了就直接开播。\n- 快进拖完马上接着播：以前拖到远处，画面会停住不动，要再拖一下才走。现在松手 2 秒内就开始播。\n\n信息：好友消息加载得出来了\n- 粉丝私信多的账号，好友的会话以前被挤在后面，一直显示「加载更多会话」却加载不出来。现在点一下会一直往下翻，直到翻出好友会话；翻到底会显示「没有更多会话了」。好友会话太少时，进信息页会自动翻一次。\n- 顶部朋友头像排有时是空的，现在先用最近联系人补上。\n\n修复\n- 推荐里刷到直播时偶尔闪退（工单 B48）。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。\n\n验证与仍需确认的边界\n- 长视频开头卡、快进卡：根据作者 iPhone Duo 真机日志修的；快进在模拟器上限速复现过，修前修后对比过，作者真机试过，确认好了很多。\n- 信息页好友会话：作者真机确认能加载出来了。\n- 直播闪退：根据真机崩溃报告修的，没有专门长时间复测。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v1.7.5/DouDuo-1.7.5-unsigned.ipa",
+          "size": 23627752
+        },
+        {
+          "version": "1.7.4",
+          "date": "2026-11-26T08:46:44Z",
+          "localizedDescription": "DouDuo 1.7.4 · 长视频不卡了，直播也有环境光\n\n包为未签名 IPA，需要自行签名安装。\n\n长视频：退出回来、快进，都不卡了\n- 退出 App 再回来接着播：以前长视频切到后台再回来，常常卡十几秒、有画面没声音，等一会儿又从头开始。现在回来就从原来的位置接着播，声音也一起回来。\n- 快进拖远了不再卡死：拖进度条到很远的地方，画面不会停住不动，松手就开始播；拖动时预览小图也不再抢松手后要播的那段。\n- 不再动不动停下来缓冲：已经缓存够了还在「等一下防卡顿」的情况去掉了，内容够了就接着播。\n- 拖动后退出再回来：不会先卡一段、黑屏、没声音。\n\n倍速戴耳机声音不变小\n- 戴耳机开 2 倍速，以前声音会明显变小，现在会自动补回音量，听起来跟 1 倍速一样大，也不会破音。\n\n刷到直播也有环境光\n- 推荐里刷到直播间，画面两边和视频一样铺上环境光，跟设置里的环境光档位一致；铺满屏幕、手机发热或不在当前这条时不做，省电。\n\n修复\n- 大屏横屏打开再关掉评论，视频不再往回跳几秒（工单 B13）。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。\n\n验证与仍需确认的边界\n- 长视频回前台、快进、缓冲、倍速音量：作者 iPhone Duo 真机测试过，这一版是根据真机日志逐条修的。\n- 直播环境光：已上作者真机，未在发热、低电量下长时间观察。\n- 关评论不跳秒：有自动化回归测试；大屏横屏真机未单独复测。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v1.7.4/DouDuo-1.7.4-unsigned.ipa",
+          "size": 23598616
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-11-24T06:51:42Z",
+          "localizedDescription": "DouDuo 1.7.3 · 丝滑到底：划到即播，比官方更顺\n\n包为未签名 IPA，需要自行签名安装。\n\n纵向丝滑，一划到底\n这一版只做一件事：让每一次上划都丝般顺滑。\n\n- 划到就播，零等待：以前划到长视频，偶尔会停在第一帧两三秒才动——播放器明明已经备好了十几秒的内容，还在「担心会卡」不肯开播。现在内容够了就立刻开播，告别停顿。\n- 连刷十条都不卡：「预缓存数量」设几条，就真的提前备好几条（最多 10 条）。手指刷多快，视频就跟多快。\n- 长视频一样秒开：几十分钟的长视频，划到就开播，不用再等。\n- 流量你说了算：设置里分成「Wi-Fi 省流量」和「蜂窝数据省流量」两个开关。Wi-Fi 下默认把预缓存的几条整条备好，划到即播；打开省流量就只下开头几秒，不播不继续下。用流量时默认只下开头、不浪费流量；关掉省流量就高清并整条备好 2 条。\n\n一句话：刷起来比官方 App 还丝滑。 不信连划二十条试试。\n\n折叠屏半折：下半屏变触控板\n- iPhone Duo 竖着半折叠时，下半屏直接是一块触控板：黑底上投着上方画面的倒影，弹幕挪到触控板上飘，画面干干净净。\n- 单击出评论，评论 4 秒没碰又回到触控板；上下滑切视频，左右拖快进快退，长按 2 倍速。\n- 触控板右侧是液态玻璃按钮栏，点赞、评论、收藏随手可点。\n- 刷到直播间也能直接上下滑切走，单击进直播间。\n\n设置重新整理\n- 每个设置后面加了 ⓘ，点开看开和关分别会怎样。\n- 不常调的收进「高级设置」。\n- 「横屏时只放横屏内容」「竖屏时固定 70% 竖屏视频」默认关闭，横竖都按抖音推荐原顺序播放。\n\n直播切换更干净\n- 划走直播，声音立刻消失：手一松就静音，不再拖着直播声音进下一个视频，戴蓝牙耳机也一样干脆。划到一半弹回来，声音自动恢复。\n- 离开直播时不再和下一个视频抢资源，直播后面那条视频也能秒开。\n…完整说明见发行版页面",
+          "downloadURL": "https://dl.oneduo.app/douduo/v1.7.3/DouDuo-1.7.3-unsigned.ipa",
+          "size": 23555736
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-11-23T08:22:55Z",
+          "localizedDescription": "DouDuo 1.7.2 · 关键词屏蔽 · 不再推荐看过的 · 私密作品 · 卡死修复\n\n包为未签名 IPA，需要自行签名安装。\n\n推荐\n- 按关键词屏蔽视频（原「按标签过滤」）：标题或话题标签里只要含有这个词就不推。屏蔽「美食」时，#美食推荐、美食探店 也会被屏蔽；英文不分大小写。以前存的屏蔽标签自动沿用为关键词。入口在「设置 → 推荐与内容」和视频菜单里。\n- 不再推荐看过的视频：推荐页划到过的就算看过，抖音再推时自动跳过（按账号分开记，保留最近 5000 条）。设置里可以关掉，也能清空看过记录。\n- 竖屏时固定 70% 竖屏视频：开关加回来了（默认开）。关掉后按抖音推荐的原顺序播放。\n- 打开时默认静音播放（粉丝许愿）：开了之后每次打开 DouDuo 都先静音，并提示「已静音播放」，可以边听自己的音乐边刷，不会打断音乐。在播放页菜单里取消静音即可。\n\n我的\n- 新增「私密作品」栏，私密作品不再混在「作品」里；也支持批量改可见范围和删除。\n- 点头像进主页作品列表是空的：修复（抖音接口规则变了）。\n\n分享\n- 朋友那一排只放最近联系的 10 个，末尾有「更多」，点开可以搜索朋友、进「我的群聊」，每个人后面直接「发送」。\n- 「更多」里的搜索框点了不出键盘：修复。\n\n消息\n- 点「@我」的评论常提示「已删除」：修复（被 @ 的是楼中楼回复时没找到）。\n- 互动消息里的「展开」「回复」点按区域加大，不容易点歪。\n- 网络慢时被误判成「未登录」、自动弹登录页：修复。\n\n直播\n- 直播间顶部加了「关注」按钮，点主播头像或昵称能进主播主页。\n\n界面\n- 简洁模式下点标题文字本身也能展开，「展开」也更容易点到。\n- 分屏时 DouDuo 在左半屏，信息 / 我的页左边有一条黑边：修复。\n\n稳定性\n…完整说明见发行版页面",
+          "downloadURL": "https://dl.oneduo.app/douduo/v1.7.2/DouDuo-1.7.2-unsigned.ipa",
+          "size": 23421992
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-11-22T09:04:08Z",
+          "localizedDescription": "DouDuo 1.7.1 · 发布作品 · 收藏夹与批量管理 · 原生看大图\n\n包为未签名 IPA，需要自行签名安装。\n\n发布作品\n- 「我的」页新增「发布作品」：直接打开抖音官方创作者中心的上传页，用同一个登录，能发视频、发图文、管理作品。选封面、写标题、加话题、定时发布都在抖音自己的页面里完成。\n\n收藏\n- 点五角星收藏后，底部会出现「收藏成功　加入收藏夹 >」，点一下就能选收藏夹（和官方 App 一样），也能当场新建收藏夹。\n- 「我的 · 收藏」改成官方那样的分类：我的收藏夹 / 视频 / 音乐 / 合集 / 短剧。收藏夹可以新建、改名、设为私密、删除；合集和短剧可以批量取消收藏。\n\n我的 · 批量管理\n- 作品、喜欢、收藏三栏右侧多了「管理」，可以多选：作品能批量删除或改可见范围（公开 / 好友可见 / 私密）；喜欢能批量取消；收藏能批量取消或放进收藏夹。\n\n消息\n- 互动消息的筛选和网页版一致：全部消息 / 粉丝 / @我的 / 评论 / 赞 / 推荐。「@我的」会显示谁在哪里提到了你，点开直接跳到那条评论。\n- 长按通知可以删除；「某某等 N 人赞了你」可以点开看全部点赞的人。\n- 私密账号收到关注请求时，可以直接「通过 / 拒绝」。\n- 大屏展开竖屏时，互动消息顶部「全部互动」点不了：修复。\n\n看大图\n- 私信和评论里的图片改用原生看大图，手感和系统「照片」一样：双指缩放、双击放大、下滑关闭，多张可以左右切换。\n- 横屏时点开私信图片后退不出来：修复。\n\n其他\n- 长按评论可以翻译、复制。\n- 转发面板里新增「复制短链」（v.douyin.com 短链接）。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。\n\n验证与仍需确认的边界\n…完整说明见发行版页面",
+          "downloadURL": "https://dl.oneduo.app/douduo/v1.7.1/DouDuo-1.7.1-unsigned.ipa",
+          "size": 23321448
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.7.5",
+      "versionDate": "2026-11-26T20:01:55Z",
+      "versionDescription": "DouDuo 1.7.5 · 长视频开头、快进不卡 · 好友消息加载得出来\n\n包为未签名 IPA，需要自行签名安装。\n\n长视频：开头不卡、快进不卡\n- 刚划到长视频不再卡在开头：以前有时缓冲已经有好几秒，画面还停在第一帧不动，要等十几二十秒。现在内容够了就直接开播。\n- 快进拖完马上接着播：以前拖到远处，画面会停住不动，要再拖一下才走。现在松手 2 秒内就开始播。\n\n信息：好友消息加载得出来了\n- 粉丝私信多的账号，好友的会话以前被挤在后面，一直显示「加载更多会话」却加载不出来。现在点一下会一直往下翻，直到翻出好友会话；翻到底会显示「没有更多会话了」。好友会话太少时，进信息页会自动翻一次。\n- 顶部朋友头像排有时是空的，现在先用最近联系人补上。\n\n修复\n- 推荐里刷到直播时偶尔闪退（工单 B48）。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。\n\n验证与仍需确认的边界\n- 长视频开头卡、快进卡：根据作者 iPhone Duo 真机日志修的；快进在模拟器上限速复现过，修前修后对比过，作者真机试过，确认好了很多。\n- 信息页好友会话：作者真机确认能加载出来了。\n- 直播闪退：根据真机崩溃报告修的，没有专门长时间复测。",
+      "downloadURL": "https://dl.oneduo.app/douduo/v1.7.5/DouDuo-1.7.5-unsigned.ipa",
+      "size": 23627752
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📦 最近更新：v2.8.8 · 2026-11-27 00:16\n\n#修改\n\n1.改进：整体UI的细节\n\n────────────────────\n📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.8.8",
+          "date": "2026-11-26T16:16:41Z",
+          "localizedDescription": "#修改\n\n1.改进：整体UI的细节",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.8/APP_2.8.8.ipa",
+          "size": 54462701,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.7",
+          "date": "2026-11-26T11:44:18Z",
+          "localizedDescription": "#修改\n\n1.改进：下载页面-多线程\n2.设置-“多线程下载”选项改进\n3.恢复灵动岛功能。APP在灵动岛。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.7/APP_2.8.7.ipa",
+          "size": 54337380,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.6",
+          "date": "2026-11-26T10:59:36Z",
+          "localizedDescription": "#修改\n\n1.改进：下载页面-任务数据\n2.设置-“多线程下载”选项",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.6/APP_2.8.6.ipa",
+          "size": 54047706,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.5",
+          "date": "2026-11-26T10:11:15Z",
+          "localizedDescription": "#修改\n\n1.改进：下载页面-进度显示“股票K线”",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.5/APP_2.8.5.ipa",
+          "size": 53996372,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.4",
+          "date": "2026-11-26T09:16:01Z",
+          "localizedDescription": "#修改\n\n1.改进：下载页面-悬浮脱壳图标",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.4/APP_2.8.4.ipa",
+          "size": 53990244,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.3",
+          "date": "2026-11-26T09:01:37Z",
+          "localizedDescription": "#修改\n\n1.新增：TF页面功能-地区选择",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.3/APP_2.8.3.ipa",
+          "size": 53966258,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.8",
+      "versionDate": "2026-11-26T16:16:41Z",
+      "versionDescription": "#修改\n\n1.改进：整体UI的细节",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.8.8/APP_2.8.8.ipa",
+      "size": 54462701,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📦 最近更新：v1.6 (Build 41) · 2026-11-26 22:44\n\ni短剧 iOS 1.6b41 (v1.6b41)\n\n包内版本为 1.6 build 41。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：2fe0b4969274cca1eccd8697af1a6f4fe82ddb4f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/45838169992\n\n────────────────────\n📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-11-26T14:44:53Z",
+          "localizedDescription": "i短剧 iOS 1.6b41 (v1.6b41)\n\n包内版本为 1.6 build 41。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：2fe0b4969274cca1eccd8697af1a6f4fe82ddb4f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/45838169992",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b41/STV-1.6b41-unsigned.ipa",
+          "size": 54330260,
+          "buildVersion": "41",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.6",
+          "date": "2026-11-26T14:29:44Z",
+          "localizedDescription": "i短剧 iOS 1.6b40 (v1.6b40)\n\n包内版本为 1.6 build 40。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：5bba7920d258e77aaea1e02bdd81fbbb3d2b376a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/45835344844",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b40/STV-1.6b40-unsigned.ipa",
+          "size": 54300569,
+          "buildVersion": "40",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.6",
+          "date": "2026-11-26T10:29:46Z",
+          "localizedDescription": "i短剧 iOS 1.6b39 (v1.6b39)\n\n包内版本为 1.6 build 39。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：c60bc5bf7f0db1fea0691cfc42ec0196536f4cd5\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/45798464346",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b39/STV-1.6b39-unsigned.ipa",
+          "size": 54299493,
+          "buildVersion": "39",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.6",
+      "versionDate": "2026-11-26T14:44:53Z",
+      "versionDescription": "i短剧 iOS 1.6b41 (v1.6b41)\n\n包内版本为 1.6 build 41。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：2fe0b4969274cca1eccd8697af1a6f4fe82ddb4f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/45838169992",
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b41/STV-1.6b41-unsigned.ipa",
+      "size": 54330260,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Surge 6",
+      "bundleIdentifier": "com.nssurge.inc.surge-ios",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "网络调试代理 · patched 版，需自签",
+      "localizedDescription": "📦 最近更新：v6.100.0 (Build 4042) · 2026-11-25 13:51\n\nSurge 6.100.0 · TestFlight Build 4042 · patched 版\n\n────────────────────\n📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.100.0",
+          "date": "2026-11-25T05:51:46Z",
+          "localizedDescription": "Surge 6.100.0 · TestFlight Build 4042 · patched 版",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Surge6_TF%EF%BC%884042%EF%BC%89_%E8%AF%81%E4%B9%A6%E7%AD%BE%E5%90%8D%E6%B5%8B%E8%AF%95/Surge6_TF.4042._._.ipa",
+          "size": 53122525,
+          "buildVersion": "4042",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.0.1",
+          "date": "2026-11-23T16:00:37Z",
+          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Surge_ios_6.0.1/Surge_6.0.1._.ipa",
+          "size": 52824731,
+          "buildVersion": "4037",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-22T14:33:01Z",
+          "localizedDescription": "Surge 6.100.0 · TestFlight Build 4041 · patched 版",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Surge_iOS_TF%284041%29/Surge_iOS_TF.4041._.ipa",
+          "size": 53203374,
+          "buildVersion": "4041",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-14T08:05:22Z",
+          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Surge_6.100.0_4026/Surge_6.100.0_4026_._.iOS27.ipa",
+          "size": 44435617,
+          "buildVersion": "4026",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "5.22.1",
+          "date": "2026-09-14T17:00:00Z",
+          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/surge_5.22.1_%E6%99%AE%E9%80%9A%E8%AF%81%E4%B9%A6%E7%AD%BE%E5%90%8D%E5%AE%89%E8%A3%85/com.nssurge.inc.surge-ios-5.22.1_patched.ipa",
+          "size": 53203069,
+          "buildVersion": "3838",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.100.0",
+      "versionDate": "2026-11-25T05:51:46Z",
+      "versionDescription": "Surge 6.100.0 · TestFlight Build 4042 · patched 版",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Surge6_TF%EF%BC%884042%EF%BC%89_%E8%AF%81%E4%B9%A6%E7%AD%BE%E5%90%8D%E6%B5%8B%E8%AF%95/Surge6_TF.4042._._.ipa",
+      "size": 53122525,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Erosion-CN",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "subtitle": "iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语）",
+      "localizedDescription": "📦 最近更新：v1.0.7 (Build 32) · 2026-11-25 11:13\n\n## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.com/Kianuni/Erosion-CN/issues/58) / 感谢 [@oooasis](https://github.com/oooasis) 与 [@itmubai](https://github.com/itmubai) 在 [#58](https://github.com/Kianuni/Erosion-CN/issues/58) 实测分享)*\n   - Added curated per-app splash/ad cache paths strictly scoped to 7 popular app containers (excluding generic WebView/networking caches, with full one-tap restore and whitelist support):\n     - **Taobao (`com.taobao.taobao4iphone`) / 淘宝**：Added `Documents/TBDocuments/bootImagesDoc` alongside `bootImageDoc` and `bootImagebiz`.\n     - **JD (`com.360buy.jdmobile`) / 京东**：Fixed the official iOS App Store Bundle ID mapping and added `Library/Caches/startADImage`.\n     - **Dianping (`com.dianping.dpscope`) / 大众点评**：Added `Documents/splashes_new`.\n     - **China Mobile (`cn.10086.app`) / 中国移动**：Added `Library/DownloadCenter`.\n     - **Tencent Video (`com.tencent.live4iphone`) / 腾讯视频**：Added `Library/Caches/QAD/PreloadImageAdOrderCache`, `QADWatchHistoryAdCache`, `maxViewAdCacheFolderName`, `Library/Caches/TAD/PushAdPendantCache`, and `TADCache`.\n     - **Fanqie Novel (`com.dragon.read`) / 番茄小说**：Added `Documents/TTAdSplashSimpleCache`.\n     - **Trip.com / Ctrip (`ctrip.com` / `ctrip.wireless`) / 携程旅行**：Added `Library/Caches/LoadingImages`.\n\n2. **Localized Official iOS Bundle ID Display Names (`CSStoreEngine` & `AppDataBackupView`) / 补全官方 iOS Bundle ID 中英文应用名映射**\n   - Added Simplified Chinese and English display-name mappings for the corrected/new official iOS Bundle IDs above across Splash Ad Blocker, App Saves Manager, and Container Scanner.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.7_Bilingual.ipa` (`6,948,364` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`053796a918eb48b12d8f857ad0b666c9fe584296e9934367751837974cc44e19`\n\n────────────────────\n📖 应用介绍\n\nErosion-CN 是面向 iOS / iPadOS 27.0–27.2.1 & 27.3 beta 1（及 26.x 部分功能）的中英双语系统配置与 MobileGestalt 研究工具箱（防白苹果安全加固版）。\n\n• 原位覆盖写入（pwrite + F_FULLFSYNC）与写后全量读回校验，杜绝重启反弹与 0 字节白苹果\n• 无损 CoreFoundation 类型直通，根治相机取景黑屏\n• 运行时动态解析 libMobileGestalt.dylib 槽位 + 双金库 SHA-256 备份一键恢复原厂\n• 支持国行 Apple 智能解锁、海外 eSIM 与 FaceTime 音频开启、应用存档备份、缓存清理与电池/崩溃诊断\n\n⚠️ 签名要求：安装时请务必保留 App Group 权限（SideStore / AltStore / Feather 默认支持）。\n\nBilingual (English + Simplified Chinese) bootloop-hardened MobileGestalt & cross-container research toolkit for iOS/iPadOS 27.x. Requires at least one App Group entitlement when signing.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+      "tintColor": "#CF7D46",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-11-25T03:13:04Z",
+          "localizedDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.com/Kianuni/Erosion-CN/issues/58) / 感谢 [@oooasis](https://github.com/oooasis) 与 [@itmubai](https://github.com/itmubai) 在 [#58](https://github.com/Kianuni/Erosion-CN/issues/58) 实测分享)*\n   - Added curated per-app splash/ad cache paths strictly scoped to 7 popular app containers (excluding generic WebView/networking caches, with full one-tap restore and whitelist support):\n     - **Taobao (`com.taobao.taobao4iphone`) / 淘宝**：Added `Documents/TBDocuments/bootImagesDoc` alongside `bootImageDoc` and `bootImagebiz`.\n     - **JD (`com.360buy.jdmobile`) / 京东**：Fixed the official iOS App Store Bundle ID mapping and added `Library/Caches/startADImage`.\n     - **Dianping (`com.dianping.dpscope`) / 大众点评**：Added `Documents/splashes_new`.\n     - **China Mobile (`cn.10086.app`) / 中国移动**：Added `Library/DownloadCenter`.\n     - **Tencent Video (`com.tencent.live4iphone`) / 腾讯视频**：Added `Library/Caches/QAD/PreloadImageAdOrderCache`, `QADWatchHistoryAdCache`, `maxViewAdCacheFolderName`, `Library/Caches/TAD/PushAdPendantCache`, and `TADCache`.\n     - **Fanqie Novel (`com.dragon.read`) / 番茄小说**：Added `Documents/TTAdSplashSimpleCache`.\n     - **Trip.com / Ctrip (`ctrip.com` / `ctrip.wireless`) / 携程旅行**：Added `Library/Caches/LoadingImages`.\n\n2. **Localized Official iOS Bundle ID Display Names (`CSStoreEngine` & `AppDataBackupView`) / 补全官方 iOS Bundle ID 中英文应用名映射**\n   - Added Simplified Chinese and English display-name mappings for the corrected/new official iOS Bundle IDs above across Splash Ad Blocker, App Saves Manager, and Container Scanner.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.7_Bilingual.ipa` (`6,948,364` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`053796a918eb48b12d8f857ad0b666c9fe584296e9934367751837974cc44e19`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+          "size": 6948364,
+          "buildVersion": "32",
+          "minOSVersion": "26.0",
+          "sha256": "053796a918eb48b12d8f857ad0b666c9fe584296e9934367751837974cc44e19"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-11-19T13:48:12Z",
+          "localizedDescription": "## Erosion-CN v1.0.6 (Build 31)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **General Splash Ad Blocker Whitelist & Manual Manager (`AdWhitelistStore` / `AdWhitelistManagerSheet`) / 去广告应用与路径通用白名单及手动管理面板** *(Thanks to [@appleoner](https://github.com/appleoner) for suggesting [#56](https://github.com/Kianuni/Erosion-CN/issues/56) / 感谢 [@appleoner](https://github.com/appleoner) 在 [#56](https://github.com/Kianuni/Erosion-CN/issues/56) 提出建议)*\n   - **Dedicated Whitelist Manager (`白名单`)**：Added top-bar & Overview card entry points supporting **manual `Bundle ID` / `AppGroup ID` entry**, **quick-picking from installed third-party containers**, **manual container subpath entry**, and one-tap deletion of rules.\n   - **Per-App, Per-Path & File Browser Controls**：Whitelist an entire app + its matching `group.<bundleID>` AppGroups from the container `⋯` menu, exempt a specific folder/config via the row **Ignore (`加白`)** button, or long-press any file/folder in **File Browser** → **Add to Ad Whitelist**.\n   - **Auto-Skip & Auto-Restore**：Whitelisted apps and paths automatically skip global **Lock All** (`一键全锁`) and immediately restore `0755`/`0644` writable permissions (cleaning `.erosion_adlock`) when added. Includes a removable default crash-guard entry for **SMZDM (`什么值得买` · `com.smzdm.client.ios`)**.\n\n2. **Built-In Taobao Splash Boot Paths / 内置手机淘宝开屏启动图与配置路径识别** *(Thanks to [@guestwrt](https://github.com/guestwrt) for sharing in [#56](https://github.com/Kianuni/Erosion-CN/issues/56) / 感谢 [@guestwrt](https://github.com/guestwrt) 在 [#56](https://github.com/Kianuni/Erosion-CN/issues/56) 实测反馈)*\n   - Added `Documents/TBDocuments/bootImagebiz` and `Documents/TBDocuments/bootImageDoc` for **Taobao (`com.taobao.taobao4iphone`)**, enabling automatic detection and one-tap anti-recreate `0555`/`0444` locking alongside `TanxAd`, `TanxSDK`, and `SplashAd`.\n\n3. **Native Battery Cycle & Manufacture Date Guard on iPhone 15+ & Modern iPads / iPhone 15 系列及以上电池循环原生支持提示** *(Thanks to [@guestwrt](https://github.com/guestwrt) for reporting [#55](https://github.com/Kianuni/Erosion-CN/issues/55) / 感谢 [@guestwrt](https://github.com/guestwrt) 在 [#55](https://github.com/Kianuni/Erosion-CN/issues/55) 反馈)*\n   -\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.6/Erosion_v1.0.6_Bilingual.ipa",
+          "size": 6948787,
+          "buildVersion": "31",
+          "minOSVersion": "26.0",
+          "sha256": "72165f09450c9477dcd980b7f0858b8d93f881a825fb76ee2c3d62698d7d7e55"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-11-17T23:33:43Z",
+          "localizedDescription": "## Erosion-CN v1.0.5 (Build 30)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Unresponsive \"Clean Selected\" in Container Cache Cleaner (`CacheCleanerView`) / 修复容器缓存「一键清理已选」不生效** *(Thanks to [@KindLin99](https://github.com/KindLin99) for reporting [#53](https://github.com/Kianuni/Erosion-CN/issues/53) / 感谢 [@KindLin99](https://github.com/KindLin99) 反馈 [#53](https://github.com/Kianuni/Erosion-CN/issues/53))*\n   - **Separated Button Styles in Overview Card**：Assigned `.borderless` to **Rescan** (`重新扫描`) and promoted **Clean Selected** (`一键清理已选`) to a full-width `.borderedProminent` button snapshotting targets prior to confirmation, eliminating SwiftUI `List` multi-button tap hijacking.\n   - **Prevented Row Hit-Box Hijacking**：Replaced inline `NavigationLink` on **Inspect** (`查看`) with a `.borderless` button + `.navigationDestination(item:)` so tapping row checkboxes or **Clean** (`清理`) never triggers accidental navigation.\n   - **Ad-Sentinel Protection & Re-Sized Refresh**：Unified scan/purge traversal depth (`Library/Caches` depth `7`, `tmp` depth `6`), skipped `.erosion_adlock` anti-recreate ad folders during cleanup, and updated remaining bytes / auth failure reporting accurately after purge.\n\n2. **Explicit Read-Only & Sentinel State in `InfoViewer` / 文件详情页只读与防重建状态提示**\n   - When a directory or file is already at `0555` / `0444`, the **Set Read-Only** preset button now automatically disables and displays `Already Read-Only` (`当前已是只读锁死状态`) or `Read-Only & Sentinel Active` (`当前已是只读防重建锁死状态`) alongside an `Anti-Recreate Lock` row (`Active (.erosion_adlock)`).\n   - **Restore Read-Write** and **Apply** buttons disable when permissions already match, and restoring write permission on a sentinel directory from `InfoViewer` cleanly unlinks `.erosion_adlock`.\n\n3. **Target Highlighting & Auto-Scroll on Ad Locator (`FileBrowserView` / `AdCacheBlockerView`) / 去广告「定位」自动高亮与居中定位**\n   - Tapping **Locate** (`定位`) in Splash Ad Blocker now highlights the target ad folder/config inside its parent directory and scrolls smoothly to center it, with read-only sandbox grants for locator browsing and container grants ordered prior to `lstat` attribute checks.\n\n> 📜 Full changelog / 完整更新日志：**[CHAN\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.5/Erosion_v1.0.5_Bilingual.ipa",
+          "size": 6875541,
+          "buildVersion": "30",
+          "minOSVersion": "26.0",
+          "sha256": "408c50a9bbb2a84ece90393875bab5d7240f02e784e7a34aaa4d61d7a44a41c3"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-17T14:37:22Z",
+          "localizedDescription": "## Erosion-CN v1.0.4 (Build 29)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Non-Blocking Cold Start in Custom Lock Screen Wallpapers + `Camlo · 开幕` Guide (`PosterBoardView`) / 「自定义锁屏壁纸」零阻塞秒开与 Camlo 动态壁纸引导** *(Special thanks to [@iiichika](https://github.com/iiichika) for the thorough root-cause report in [#51](https://github.com/Kianuni/Erosion-CN/issues/51) / 特别感谢 [@iiichika](https://github.com/iiichika) 在 [#51](https://github.com/Kianuni/Erosion-CN/issues/51) 的详细根因排查)*\n   - **Instant UI & Import Ready**：Removed the full-screen `isReady` gate so the `.tendies` list, bottom import button, and top-right menu load immediately without blocking on cold `PosterBoard` container discovery (fixing the ~39s+ blank screen on iPad / fresh installs).\n   - **Background Lookup & Actionable Retry**：`com.apple.PosterBoard` container resolution now runs asynchronously in the background with an inline status/retry banner, and tapping **Apply** (`应用`) when unready shows an actionable **Retry Lookup** (`重新定位`) alert instead of silently staying disabled.\n   - **Built-In `Camlo · 开幕` Companion Card**：Added a bilingual card at the top of `Custom Lock Screen Wallpapers` introducing our companion on-device dynamic wallpaper studio **[Camlo](https://github.com/Kianuni/Camlo)** (~9 MB, swipe-reveal transitions, Live Photo/video & 3D depth lock screens, 385+ free cloud & museum wallpapers, `.tendies` export) with direct GitHub access and a one-tap **Add Repo Source** menu for SideStore / AltStore / Feather.\n\n2. **Fixed Horizontal Card Clipping in Splash Ad Blocker (`AdCacheBlockerView`) / 修复「开屏广告缓存精准锁死」概览卡片排版溢出** *(Thanks to [@wvcq6xxvkj-star](https://github.com/wvcq6xxvkj-star) for reporting [#52](https://github.com/Kianuni/Erosion-CN/issues/52) / 感谢 [@wvcq6xxvkj-star](https://github.com/Kianuni/Erosion-CN/issues/52) 反馈)*\n   - Removed intrinsic `.fixedSize()` constraints on multi-button `HStack` rows inside inset-grouped cards and moved **Lock All Pending** (`一键全锁`) to a full-width prominent row button so both left and right edges stay cleanly inside card margins on Display Zoom, smaller iPhones, and Larger Text.\n   - Wrapped per-item action rows (`Locate`, `Preview`, `Trash`, `Lock/Unlock`) in `V\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.4/Erosion_v1.0.4_Bilingual.ipa",
+          "size": 6857330,
+          "buildVersion": "29",
+          "minOSVersion": "26.0",
+          "sha256": "3ce536e48138644d673e43387eb2f21a8fbd9bdc975da635d6626a6177c858fc"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-11-17T12:58:20Z",
+          "localizedDescription": "## Erosion-CN v1.0.3 (Build 28)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**: Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Anti-Recreate Sentinel Lock (`0555` + `0444` `.erosion_adlock`) / 防重建占位锁加固**\n   - Locking an ad directory now wipes existing ad files, places a 0-byte `0444` read-only sentinel file (`.erosion_adlock`) inside, and sets `0555` on the directory so ad SDKs cannot remove an empty `0555` folder and recreate a fresh `0755` folder under writable parent directories.\n   - Unlocking (`0755`) removes `.erosion_adlock` automatically, and legacy weak `0555` locks show a one-tap **Harden** (`加固防重建`) action.\n\n2. **`AppGroup` Shared Container Scan & Standalone Ad Config File Lock + Preview / 共享组扫描与单文件配置锁死预览**\n   - Extends scanning to `/var/mobile/Containers/Shared/AppGroup` (automatically skipping system & proxy client groups).\n   - Recognizes standalone splash/ad config files (`splash_ad.json`, `splash_ad.plist`, `launch_ad.*`, etc.) with inline **Preview** (`PlistViewer` / `TextViewer`) and safe in-place empty JSON/Plist overwrite + `0444` locking.\n\n3. **Custom Watch List (`+` & File Browser Long-Press) / 自定义广告路径收藏**\n   - Add custom ad folders or config files via the top-right **`+`** button or by long-pressing any eligible item in File Browser → **Add to Ad Blocker** (`加入广告锁死列表`), strictly enforcing safety guards against system directories, container roots, `Downloads`, symlinks, and core app preference plists.\n\n4. **Boundary & Network Pairing Guidance / 生效边界与搭配建议**\n   - Added a dedicated notice card inside `Splash Ad Blocker` reminding users that local directory/config locking stops disk caching while live ad network requests still fire — pairing with proxy ad-blocking rules (Surge / Quantumult X / Loon / Stash / Shadowrocket, etc.) gives complete coverage.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.3/Erosion_v1.0.3_Bilingual.ipa",
+          "size": 6832062,
+          "buildVersion": "28",
+          "minOSVersion": "26.0",
+          "sha256": "515cb8a128c2f61e1bb517822208b2927a87ee31c7400807d1675aef4df329e6"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-11-17T09:44:48Z",
+          "localizedDescription": "## Erosion-CN v1.0.2 (Build 27)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**: Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Per-App Splash Ad Cache Blocker (`chmod`) / 开屏广告缓存精准锁死 (`AdCacheBlockerView`)**\n   - Added **「开屏广告缓存精准锁死 / Splash Ad Cache Blocker」** quick entries under **Tweaks → App Saves & Cleanup** (`功能修改 → 应用存档与空间清理`) and **File Browser → Quick Access** (`文件浏览 → 快捷访问`).\n   - Combines curated per-app splash-ad paths (Weibo, Zhihu, NetEase Cloud Music, QQ Music, Bilibili, Xiaohongshu, Taobao/Idlefish, JD, Meituan/Dianping, Amap, Baidu/Tieba/Netdisk, Ximalaya, Hupu, Douban) with shallow POSIX SDK detection (`KSAdSDK`, `BUAdSDK`/`Pangle`, `GDTMobSDK`/`TADCache`, `BaiduMobAd`, `SplashAd`, `LaunchAd`, etc.) — strictly excluding `SplashBoard`, WebKit, Cookies, `Downloads`, container roots, and symlinks.\n   - Supports one-tap **Locate** in File Browser (`定位目录`), wipe + **`0555` Read-Only Lock** (`一键锁死`), **`0755` Restore** (`恢复读写`), per-app/global batch controls, and a manual inspection toggle for unmatched apps. *(Note: disk `chmod` only blocks cached splash ad files; server-streamed/in-memory ads are unaffected.)*\n\n2. **Wi-Fi HTTP File Sharing Auth, Browser Tips & Layout Fix / Wi-Fi 无线互传认证兼容、浏览器说明与按钮优化**\n   - **Flexible Basic Auth (`WiFiShareServer`)**: Accepts case-insensitive `'erosion'` or a blank username when the 6-digit session PIN matches in constant time, eliminating repetitive password prompt loops.\n   - **Browser & Connection Tips (`WiFiShareSheet`)**: Added an in-sheet troubleshooting card recommending **Safari** first, detailing macOS **System Settings → Privacy & Security → Local Network** steps for Chrome/Edge/Arc, reminding `http://` + PIN usage, and clarifying foreground keep-awake behavior.\n   - **Compact Pill Buttons**: Fixed oversized `Copy` / `Copy PIN` buttons in the credentials card and added a compact `Copy` button for the username row.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianun\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.2/Erosion_v1.0.2_Bilingual.ipa",
+          "size": 6791366,
+          "buildVersion": "27",
+          "minOSVersion": "26.0",
+          "sha256": "4c0d91744209094d4a2e3e6babb8df0287c0f7fe2882d1711e011b689508eaf1"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-11-17T05:26:32Z",
+          "localizedDescription": "## Erosion-CN v1.0.1 (Build 26)\n\n### What's New / 更新内容\n1. **Built-in Interactive APFS Swap & Multi-App Migration Guide / 内置 APFS 换包与多开搬家分步教程 (`APFSVaultGuideSheet`)**\n   - Added a bilingual **Usage Guide (`使用说明`)** button right in the **App & Game Save Manager** toolbar, APFS Swap Vault card, and inside **APFS Swap Vault**.\n   - Clearly explains:\n     - **APFS Zero-Space Stage vs `.zip` Save Backup** (when to use each);\n     - **Same-App Re-sign / Reinstall (6 Steps)**: swipe-close → stage → reinstall → launch once to create fresh container & close → restore → re-login once (Keychain) & release vault;\n     - **Official ↔ Clone Migration** (e.g. `com.tencent.xin` → `com.tencent.wx` with automatic `.plist` renaming);\n     - **3 Critical Safety Rules** (never uninstall Erosion before releasing vault, always close target app first, Keychain re-login behavior).\n2. **UI Layout Polish / 存档列表卡片排版优化**\n   - Fixed the 3-line wrapping on container card link buttons (`Documents` / `Preferences` / `Full Container` | `文档目录` / `偏好配置` / `完整目录`).\n3. **Updated Usage Guide & Bilingual Changelog / 文档同步完善**\n   - Updated [USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md) with all `v1.0.0 – v1.0.1` features & `iOS 27.3 beta 2` compatibility notes; see [CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md) for full bilingual history.\n\n### Install / 下载安装\n- **SideStore / AltStore / Feather Official Source**: `https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json`\n- **IPA Asset**: `Erosion_v1.0.1_Bilingual.ipa` below (bilingual EN/ZH; preserve App Group entitlements when signing).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.1/Erosion_v1.0.1_Bilingual.ipa",
+          "size": 6696463,
+          "buildVersion": "26",
+          "minOSVersion": "26.0",
+          "sha256": "d69764c865e9a137b3c63cc9acb0f2c164d85e298619577e084804833309ede3"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-17T03:49:19Z",
+          "localizedDescription": "## Erosion-CN v1.0.0 (Build 25) — Milestone Release\n\n> [!IMPORTANT]\n> **System Compatibility Notice / 系统兼容性提示**\n> - **Full MobileGestalt & Container Support**: `iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`). (**`iOS 27.2.1` is recommended** for full generative Apple Intelligence features on CH/A hardware.)\n> - **Patched in `iOS 27.3 beta 2+` (`24C5049d+`)**: Apple patched `worse_query` starting in `27.3 beta 2`. Version `v1.0.0` detects patched builds automatically and displays clear diagnostics instead of failing silently.\n\n---\n\n### What's New / 更新内容\n\n1. **APFS `clonefile()` Zero-Space App Swap Vault (5-Layer Foolproofing) / APFS 零空间换包暂存舱（五重防呆）**\n   - Stage & restore tens of GBs of app data (`Documents`, `Library/Application Support`, `Library/Preferences`) via kernel Copy-on-Write (`clonefile`) in seconds with near-zero extra disk usage (`AppDataBackupView` / `APFSStagingVault`).\n   - **5 Safety Layers**:\n     1. `embedded.mobileprovision` remaining signing validity gate (< 24h warning before staging/uninstalling).\n     2. Active 10-second SQLite WAL lock check (`*-wal`) prompting to close the target app first.\n     3. Copy-never-move `clonefile()` staging + WeChat `<32-hex>` MD5 account folder detection.\n     4. `manifest.json` file-count & byte-size integrity verification.\n     5. Atomic `.erosion_pre_restore_bak` swap with auto-rollback, cross-Bundle-ID `.plist` adaptation, Staging Vault retention until verified, screen-awake lock, and a persistent Home banner warning against uninstalling while data is staged.\n\n2. **Wi-Fi HTTP File Sharing / Wi-Fi 局域网网页互传**\n   - Browse folders, download individual files or `.zip` folder archives (up to 2 GB), and drag-and-drop multi-file uploads (`PUT /api/upload` streaming in 64 KB chunks to `.part` files) from any browser on the same Wi-Fi (`WiFiShareServer`).\n   - Protected by per-session random 6-digit PIN HTTP Basic Auth (`erosion`), strict non-destructive collision auto-renaming (`name 2.ext`, never overwrites/deletes), and auto-stop on dismiss or background.\n\n3. **Deep Folder Search, Top 100 Largest Files, Recent & Go to Path / 深度搜索、百大文件雷达与路径直达**\n   - Async cancellable recursive subfolder search (capped at 500 matches) + fast `fstatat` Top 100 largest files analyzer (`FolderAnalysisSheet`).\n   - Records up to 15 recently opened folders (`Recent`) and adds clipboard-aware `Go to Path…` (`/var/` / `/private/var/`) in File Browser (`FMRootView`).\n\n4. **POSIX File/Folder Permission Editor (`chmod`) / 文件\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.0/Erosion_v1.0.0_Bilingual.ipa",
+          "size": 6671386,
+          "buildVersion": "25",
+          "minOSVersion": "26.0",
+          "sha256": "5679fbe1b3aac2847ea7cb3560e7d171c8161345113e5b9b1d2ff1449ab5e8d2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "version": "1.0.7",
+      "versionDate": "2026-11-25T03:13:04Z",
+      "versionDescription": "## Erosion-CN v1.0.7 (Build 32)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**\n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).\n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Expanded Built-In Splash Ad Blocker Paths (`AdCacheBlockerView`) / 扩充主流应用内置开屏广告路径识别** *(Thanks to [@oooasis](https://github.com/oooasis) and [@itmubai](https://github.com/itmubai) for testing and sharing in [#58](https://github.com/Kianuni/Erosion-CN/issues/58) / 感谢 [@oooasis](https://github.com/oooasis) 与 [@itmubai](https://github.com/itmubai) 在 [#58](https://github.com/Kianuni/Erosion-CN/issues/58) 实测分享)*\n   - Added curated per-app splash/ad cache paths strictly scoped to 7 popular app containers (excluding generic WebView/networking caches, with full one-tap restore and whitelist support):\n     - **Taobao (`com.taobao.taobao4iphone`) / 淘宝**：Added `Documents/TBDocuments/bootImagesDoc` alongside `bootImageDoc` and `bootImagebiz`.\n     - **JD (`com.360buy.jdmobile`) / 京东**：Fixed the official iOS App Store Bundle ID mapping and added `Library/Caches/startADImage`.\n     - **Dianping (`com.dianping.dpscope`) / 大众点评**：Added `Documents/splashes_new`.\n     - **China Mobile (`cn.10086.app`) / 中国移动**：Added `Library/DownloadCenter`.\n     - **Tencent Video (`com.tencent.live4iphone`) / 腾讯视频**：Added `Library/Caches/QAD/PreloadImageAdOrderCache`, `QADWatchHistoryAdCache`, `maxViewAdCacheFolderName`, `Library/Caches/TAD/PushAdPendantCache`, and `TADCache`.\n     - **Fanqie Novel (`com.dragon.read`) / 番茄小说**：Added `Documents/TTAdSplashSimpleCache`.\n     - **Trip.com / Ctrip (`ctrip.com` / `ctrip.wireless`) / 携程旅行**：Added `Library/Caches/LoadingImages`.\n\n2. **Localized Official iOS Bundle ID Display Names (`CSStoreEngine` & `AppDataBackupView`) / 补全官方 iOS Bundle ID 中英文应用名映射**\n   - Added Simplified Chinese and English display-name mappings for the corrected/new official iOS Bundle IDs above across Splash Ad Blocker, App Saves Manager, and Container Scanner.\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.7_Bilingual.ipa` (`6,948,364` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`053796a918eb48b12d8f857ad0b666c9fe584296e9934367751837974cc44e19`",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.7/Erosion_v1.0.7_Bilingual.ipa",
+      "size": 6948364,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "Search, download and install the apps you own",
+      "localizedDescription": "📦 最近更新：v2.3.5 (Build 41) · 2026-11-23 23:22\n\n## iPadn 2.3.5\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\n\n#### Fixes & Improvements Since v2.3.4\n\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of backward-compatible paths and geometry observers, resolving launch and view crashes on iOS 16.0 / 16.0.2 / 16.2.\n  - Fixes a crash on iOS 27.2 beta 2 when loading version history on App Detail by stabilizing row layout priorities and shimmer geometry change thresholds.\n  - Fixes missing titles, broken navigation, and leaked cross-tab toolbars in iPadOS full-screen & Pro mode by isolating a single active `NavigationStack` per tab.\n- **TestFlight Apple TV Support, Validation & Hero Blur Fix**\n  - Adds platform switching (`iOS` / `Apple TV`, etc.) on TestFlight detail pages to download Apple TV (tvOS) beta IPAs alongside iOS builds, indexed cleanly per `(bundle, platform)`.\n  - Places monochrome platform icons beside the monochrome TestFlight icon across **Downloads**, **Packages**, **Storage**, **Package Info**, and **Decryption Detail**; displays source, client platform, and accurate minimum OS (e.g., `tvOS`) in task & package details; hides the Install button and skips Auto-Install for Apple TV IPAs just like regular App Store Apple TV downloads.\n  - Fixes false \"validation failed, cleaned up\" errors on large or multi-variant TestFlight games via streaming Mach-O header prefix reads, FAT 32/64-bit `cryptid` inspection, accurate SINF replacement counting, and `packages.full`-first variant selection.\n  - Eliminates the light top-edge blur band on TestFlight detail pages using opaque hero blur and native navigation bar appearance syncing.\n- **Customizable 177 Storefront Regions with Search & Reorder**\n  - Adds **Settings › Appearance & icon › Storefront Regions** covering all **177** Apple App Store regions (including `AF` and `LI`).\n  - Supports instant search by localized name, English name, or ISO‑2 code (with exact ISO‑2 matches ranked first), tap-to-toggle, drag-to-reorder, flag + code display, and one-tap **Reset to Defaults**.\n- **FairPlay, Login/License Retry & Batch Import Fixes**\n  - Fixes on-device FairPlay decryption falsely rejecting legitimate high-entropy plugin binaries (such as `_codecs_cn`) by accepting verified decrypted instruction streams.\n  - Improves App Store sign-in `5020` / 2FA messaging and adds staged `SAPSigner` failure diagnostics.\n  - Automatically invalidates stale version caches and performs short backoff retries after acquiring a free app license so first-time older-version fetches no longer fail on transient `9610` delays.\n  - Fixes multi-IPA batch import in **Packages** prematurely opening a detail sheet mid-batch, adding live `(done/total)` progress, batch completion toast, and a dismissible error banner.\n\n#### Official Telegram Channel & GitHub Issues Archive\n- **Official Telegram Channel**: [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (new builds & source archives land here first).\n- **GitHub Issues Read-Only**: Please post support questions, TestFlight diagnostics, and bug reports under the matching release post in our Telegram channel.\n\n#### TestFlight Experimental Notice & Disclaimer\n- TestFlight download and native installation in `v2.3.x` are **experimental** and depend on Apple server behavior, active per-account invitations, proxy/DNS setup, and device pairing state. Testing with a secondary Apple Account first is recommended, and never share pairing files, tokens, or unencrypted backups (see [README_EN — TestFlight Experimental](README_EN.md#testflight-experimental)).\n- Released under [GPL-2.0-or-later](LICENSE) for authorized personal testing, backups, and research; unaffiliated with Apple Inc., with all account or data risks assumed by the user.\n\n#### Packages\n- `iPadn-2.3.5-unsigned.ipa`: Standard build with Live Activities & Widgets (requires 2 App IDs).\n- `iPadn-2.3.5-lite-unsigned.ipa`: Lite build without extensions (requires 1 App ID; identical core features).\n- AltStore / SideStore / Feather repo: `https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`.\n\n更早版本的更新内容见 [Releases](https://github.com/mengangs/ipadn/releases)。\n\n────────────────────\n📖 应用介绍\n\nSearch, download and install the apps you own on iPhone and iPad: older versions, apps removed from sale, regional price comparison, TestFlight download and native install. Free, open source, ad-free, 11 languages.\n\n在 iPhone 和 iPad 上搜索、下载、安装你拥有的 App：历史版本、已下架应用、多地区比价、TestFlight 下载与原生安装。免费开源，没有广告。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+      "tintColor": "#111111",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/01-search.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/02-detail.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/03-versions.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/04-prices.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/05-downloads.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/06-purchased.jpg",
+        "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/en/07-native-install.jpg"
+      ],
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "## iPadn 2.3.5\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\n\n#### Fixes & Improvements Since v2.3.4\n\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of backward-compatible paths and geometry observers, resolving launch and view crashes on iOS 16.0 / 16.0.2 / 16.2.\n  - Fixes a crash on iOS 27.2 beta 2 when loading version history on App Detail by stabilizing row layout priorities and shimmer geometry change thresholds.\n  - Fixes missing titles, broken navigation, and leaked cross-tab toolbars in iPadOS full-screen & Pro mode by isolating a single active `NavigationStack` per tab.\n- **TestFlight Apple TV Support, Validation & Hero Blur Fix**\n  - Adds platform switching (`iOS` / `Apple TV`, etc.) on TestFlight detail pages to download Apple TV (tvOS) beta IPAs alongside iOS builds, indexed cleanly per `(bundle, platform)`.\n  - Places monochrome platform icons beside the monochrome TestFlight icon across **Downloads**, **Packages**, **Storage**, **Package Info**, and **Decryption Detail**; displays source, client platform, and accurate minimum OS (e.g., `tvOS`) in task & package details; hides the Install button and skips Auto-Install for Apple TV IPAs just like regular App Store Apple TV downloads.\n  - Fixes false \"validation failed, cleaned up\" errors on large or multi-variant TestFlight games via streaming Mach-O header prefix reads, FAT 32/64-bit `cryptid` inspection, accurate SINF replacement counting, and `packages.full`-first variant selection.\n  - Eliminates the light top-edge blur band on TestFlight detail pages using opaque hero blur and native navigation bar appearance syncing.\n- **Customizable 177 Storefront Regions with Search & Reorder**\n  - Adds **Settings › Appearance & icon › Storefront Regions** covering all **177** Apple App Store regions (including `AF` and `LI`).\n  - Supports instant search by localized name, English name, or ISO‑2 code (with exact ISO‑2 matches ranked first), tap-to-toggle, drag-to-reorder, flag + code display, and one-tap **Reset to Defaults**.\n- **FairPlay, Login/License Retry & Batch Import Fixes**\n  - Fixes on-device FairPlay decryption falsely rejecting legitimate high-entropy plugin binaries (such as `_codecs_cn`) by accepting verified decrypted instruction streams.\n  - Improves App Store sign-in `5020` / 2FA messaging and adds staged `SAPSigner` failure diagnostics.\n  - Automatically invalidates stale version caches and performs short backoff retries after acquiring a free app license so first-time older-version fetches no longer fail on transient `9610` delays.\n  - Fixes multi-IPA batch import in **Packages** prematurely opening a detail sheet mid-batch, adding live `(done/total)` progress, batch completion toast, and a dismissible error banner.\n\n#### Official Telegram Channel & GitHub Issues Archive\n- **Official Telegram Channel**: [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (new builds & source archives land here first).\n- **GitHub Issues Read-Only**: Please post support questions, TestFlight diagnostics, and bug reports under the matching release post in our Telegram channel.\n\n#### TestFlight Experimental Notice & Disclaimer\n- TestFlight download and native installation in `v2.3.x` are **experimental** and depend on Apple server behavior, active per-account invitations, proxy/DNS setup, and device pairing state. Testing with a secondary Apple Account first is recommended, and never share pairing files, tokens, or unencrypted backups (see [README_EN — TestFlight Experimental](README_EN.md#testflight-experimental)).\n- Released under [GPL-2.0-or-later](LICENSE) for authorized personal testing, backups, and research; unaffiliated with Apple Inc., with all account or data risks assumed by the user.\n\n#### Packages\n- `iPadn-2.3.5-unsigned.ipa`: Standard build with Live Activities & Widgets (requires 2 App IDs).\n- `iPadn-2.3.5-lite-unsigned.ipa`: Lite build without extensions (requires 1 App ID; identical core features).\n- AltStore / SideStore / Feather repo: `https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`.\n\n更早版本的更新内容见 [Releases](https://github.com/mengangs/ipadn/releases)。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "buildVersion": "41",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22T05:56:54Z",
+          "localizedDescription": "## iPadn 2.3.4\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.4** 体验与稳定性全面升级版：全面打通 **TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步**；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **TestFlight 同步下载、后台续传、自动安装与灵动岛同步**\n  - TestFlight 任务在元数据就绪并实际开始下载后，实时同步显示在「下载」页顶部（准备阶段不提前占位）并联动底部「下载」标签角标，下载过程进度环与常规 App Store 下载体验保持一致。\n  - 接入后台传输与前台回退保活，支持真暂停/断点续传（`resumeData` 保存、续传不消耗重试次数、CDN 签名过期自动刷新链接）、实时网速/ETA 估算，并联动「全部暂停 / 全部继续」。\n  - TestFlight 同步接入「下载完成后自动安装」与统一安装弹窗，移除会话级「已安装」标签与按钮变色残留，安装行为与常规 IPA 完全一致。\n  - TestFlight 与普通下载统一接入**灵动岛与锁屏实时活动**，启用高频实时活动更新与后台保活同步，彻底修复退回后台后灵动岛百分比停滞不同步的问题（完成或暂停自动收起）。\n- **全应用统一列表/单色 TestFlight 图标与状态切换动效**\n  - 「下载」页与「应用包 › 原始 IPA」取消单独的 TestFlight 分组，与普通 IPA 合并排序展示；全应用统一在版本信息行前置极简单色 TestFlight 图标，移除旧蓝色 `TF` 胶囊。\n  - 补齐所有关联页面的统一展示与数据联动：**「应用包 › 已解密」**、解密详情、处理记录、正在处理卡片、原始 IPA 详情、安装页、**「Wi‑Fi 传输」**以及**「设置 › 备份与维护 › 存储空间」**（计入总容量、按大小排序并支持侧滑删除）；`DecryptRecord` 持久记录来源标识，删除原始 TF 包后解密产物与记录仍保留 TestFlight 图标。\n  - 修复 `AppStoreActionButton` 外层形变动画并统一重构下载页（常规 + TestFlight）、TestFlight 列表与详情页为单一持久操作组件：获取 → 加载旋转弧 → 下载进度环 → 暂停/继续胶囊 → 完成打钩 → 安装全程原地弹性形变，状态文字纵滑切换，进度条颜色在主题色与暂停灰之间柔和过渡。\n- **根治切号反复弹验证码、多手机号 2FA 与 0 应用账号**\n  - 后台静默已购同步不再反复触发无验证码登录刷新；TestFlight 启动与切换账号优先静默恢复本地会话与 10-cookie 快照，避免误触发系统验证码推送。\n  - 完善多受信任手机号 2FA 选择器（单号码自动发送、多号码弹窗选择），修复 2FA 弹窗关闭竞态与验证后瞬时 `503` 重试。\n  - 优化 0 应用账号本地缓存加载（0ms 展示空态并遵守刷新冷却），并将 `TFDoh` 探测收紧为 2 秒并发，消除切号和启动时的长阻塞。\n- **应用包侧滑撤销、居中弹窗、配对优化与 iOS 17.4+ 防护**\n  - 专业模式「应用包」全部 5 类列表项（TestFlight、原始包、独立包、解密产物、孤立产物）左滑删除统一接入 **5 秒原子撤销倒计时**（可完整恢复文件与解密记录）；长按菜单删除与批量删除弹出居中确认弹窗并直删，不再重复倒计时。\n  - 全应用所有二次确认弹窗（含退出登录、清除最近搜索、清除历史版本缓存等）统一升级为原生居中 `.alert`，并精简「账号」页移除与底部 Tab 重复的入口。\n  - 优化 iOS 27 本机配对引导：将「取消配对」移至导航栏左上角与「打开设置」对称，修正 6 位配对码推送提醒与提示文字换行截断。\n  - 扩展 App Store `buyProductFailure` 识别（新增 `3038` 新版条款及 `5111 / 2022 / 3002 / 5062 / 5304` 账单/付款/首次商店设置引导）；为原生安装新增 **iOS 17.4+ 系统版本前置校验与说明**，修复 `RemotePairingPort` 在同局域网多设备时误采对方 `_remotepairing._tcp` 端口的问题，并补齐 `lookup` / `installedApps` 失败阶段诊断日志。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+          "size": 49929497,
+          "buildVersion": "40",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21T14:14:24Z",
+          "localizedDescription": "## iPadn 2.3.3\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.3** 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 `1008` 会话过期刷新、`-128` 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区**\n  - 补齐 `1008`（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（`Your password has changed.`）与账号停用（`Your account is disabled.`）的明确引导。\n  - 新增 `-128`（`MZCommerce.CountryMismatch`）自动纠偏：安全校验 Apple 返回的 `resetAndRedirect?dsf=` 商店代码，自动更新账号真实地区并重试，避免 `+86` 手机号或转区账号卡在地区错配。\n  - 新增 `buyProductFailure` 新版 App Store 条款（`termsPage`）检测与严格 `purchaseSuccess` 判定，并补全 `buyProduct` 请求参数与 `pod` 路由。\n  - 消除诊断盲区：Apple HTTP 200 plist 业务失败现自动写入严格脱敏的 `RequestFailureLog`（仅记录错误码、文档与弹窗标识，零隐私泄露），未知数字错误码亦会附带在提示末尾便于一眼定位。\n- **「下载」页多选体验升级与统一撤销删除**\n  - 「下载」页多选改为与「应用包」一致的就地勾选交互，同时纳入 **TestFlight** 任务支持全选与批量删除。\n  - 常规下载与 TestFlight 删除（单条左滑或批量多选）统一接入 5 秒撤销倒计时栈，点击撤销可一次性恢复全部已删任务与文件。\n- **安装包构建 SDK / Xcode 版本速查与交互修复**\n  - 下载详情、应用包与 TestFlight 详情新增构建 **SDK 与 Xcode 版本**快捷查看（自动结合 `Info.plist` 与 Mach-O `LC_BUILD_VERSION` 解析）。\n  - 修复专业模式「应用包」与「解密记录」列表左滑操作时整行变灰/出现半透明遮罩的问题。\n- **安全、性能与多语言体验全面加固**\n  - **安全性与稳定性**：加固诊断脱敏与 TestFlight 多账号 Cookie 隔离、强化 `TFSINF` `cryptid` 校验，提升已购历史同步容错并消除页面生命周期竞态。\n  - **滚动流畅度**：移除主线程同步磁盘 I/O 与文件扫描，补充图标与元数据缓存，显著提升「下载」「应用包」「已购」「TestFlight」长列表帧率与响应速度。\n  - **UI / 无障碍 / 11 语言**：补全 11 种语言本地化与阿拉伯语 RTL 适配，优化深浅色对比度、账号头像自适应灰阶与 TestFlight 统一占位图标。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.3-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.3-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.3** is a compre\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+          "size": 49810722,
+          "buildVersion": "39",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.3.2",
+          "date": "2026-11-21T07:16:08Z",
+          "localizedDescription": "## iPadn 2.3.2\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.2** 修复与体验优化版：全面补全**「已购项目」历史与已下架应用**并大幅提升同步速度，解决切换账号后已购应用图标卡在灰色占位的问题，修复 **TestFlight** 登录误报「暂不支持多个受信任号码」与设备身份缓存失效，并修正深色模式下设置页「可更新」标签看不清的对比度问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **完整同步「已购项目」历史记录与已下架应用**\n  - 在原有 DMAP 活跃目录同步的基础上，接入 Apple 完整购买历史接口（`/commerce/account/purchases`，自动处理 pod/cookie 握手、401/403 会话静默刷新与多语言购买日期解析），并与 DMAP 结果智能合并，找回大量历史与已下架应用（含俄区等地区已下架应用）。\n  - 首次全量历史同步改用 **6 路并发** 拉取（并在列表顶部实时显示 `已完成/总年份` 进度），大幅缩短多年账号等待时间；同步完成后自动记录进度，日常刷新仅增量扫描当年记录，几秒即可完成；右上角菜单亦支持随时手动触发「同步完整购买历史」。\n- **修复切换账号后已购列表图标一直加载不出来**\n  - 修复切换 Apple 账号后，后台防抖更新商店地区时误中止 `loadOwnedArtwork()` 拉取任务的竞态问题；改为按账号自身地区与 `地区|AppID` 维度去重、单批拉取量由 20 提升至 50，切号进入「已购」页可稳定补齐全部上架应用图标，并保留已有缓存不闪烁。\n- **修复 TestFlight 登录误报「暂时无法完成验证」与设备槽失效**\n  - 修复过期本地 `iphone` 设备槽缓存触发 `rinfo=67437824` 导致 `no usable iphone identity` 无法继续验证的问题：检测到异常后自动清空过期设备槽并重新向 Apple 申请，仍异常时回退使用新配设备尝试 GSA 登录。\n  - 修复前端错误分类将 `\"no usable iphone identity\"` 中的 `\"iphone\"` 误匹配为 `\"phone\"` 而提示「暂不支持选择多个受信任号码」的 Bug。\n- **修复深色模式下「可更新」标签白底白字看不清**\n  - 修正「账号 › 设置」行右侧更新提示胶囊在深色模式下的前景色（由硬编码白色改为自适应 `UX.onAccent` 配合 `UX.tint`），浅色与深色模式下文字对比度均清晰可辨。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.2-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.2-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.2** is a targeted fix and quality-of-life update: it recovers missing historical & delisted apps in **Purchased** with fast concurrent syncing, fixes purchased app icons getting stuck on gray placeholders after switching accounts, resolves a false **TestFlight** \"multiple trusted phone numbers\" verification error & stale device slot deadlock, and fixes Dark Mode contr\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.2/iPadn-2.3.2-unsigned.ipa",
+          "size": 46607676,
+          "buildVersion": "38",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-11-21T05:47:39Z",
+          "localizedDescription": "## iPadn 2.3.1\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.0** 的首个快速修复与性能优化版：全面恢复 **iOS / iPadOS 16** 兼容运行，彻底解决快速滑动已缓存及未缓存「历史版本」长列表时的掉帧卡顿，新增跨区下载失败（`2059` / `1010`）后的智能原因提示与一键切换账号重试，并补齐 Xcode / TestFlight CI 编译与初始化稳定性。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **恢复 iOS / iPadOS 16 完整兼容（感谢 [@tageniu](https://github.com/tageniu) 在 PR #108 的贡献）**\n  - 修复 `v2.3.0` 构建时将部署目标升至 iOS 17 导致 iOS 16 设备冷启动即因 `dyld` 缺失 `Symbols.framework` 闪退的问题：统一把 SwiftPM、`xtool` 与 Xcode 的最低部署目标恢复为 **iOS 16.0**，并对 `Symbols`、`Translation`、`ActivityKit` 保持弱链接（`LC_LOAD_WEAK_DYLIB`）与完整运行时可用性防护。\n  - 修复 iOS 16 设备本地生成安装 PKCS#12 证书时 `SecItemImport` 因默认 AES 算法不兼容导致的失败：iOS 16 上自动回退为兼容的 HMAC-SHA1 PKCS#12 MAC。\n  - 补齐 Xcode 工程文件缺失的 `SigningCapability.swift` 引用，并修复 `iPadnLiveActivity` 扩展在 iOS 16 与双构建链（Xcode / `xtool`）下的可用性标注与编译通过。\n- **显著优化「历史版本」快速滚动流畅度（已缓存与未缓存长列表均实测通过）**\n  - 引入独立无锁内存缩略图缓存 `VersionIconCache`（`NSCache` 24 MiB 配额、去重并发与后台预解码）：已缓存版本图标在回滑时首帧同步直出，无闪烁占位。\n  - 将远程 IPA Range 请求由逐字节 async 迭代改写为分块 `URLSessionDataDelegate` 传输、修复快速取消时的 `CheckedContinuation` 竞争死锁，并在 `RemoteZip` 中按条目字节前缀过滤，避免大型游戏数万条中央目录反复分配；元数据获取与磁盘落盘彻底移出主线程。\n  - 消除详情页垂直嵌套 `LazyVStack` 与滚动期状态重算（改为单层扁平 `LazyVStack` 并隔离标题栏滚动观察与 `NoticeCenter` 通知中心），解决高速滑动概率性白屏、卡死；同时修复 Range/ZIP 临时失败误将版本图标缓存标为永久缺失的问题并自动自愈旧缓存。\n  - 优化账号切换体验：隔离「账号」页列表重绘、防抖后台同步并消除点按头像闪烁；顶部「已切换到…」浮动提示改用独立 `NoticeCenter` 与硬件解析圆角阴影，在连续切号时保持 120Hz 顺滑过渡。\n- **跨区下载失败智能诊断与一键切换账号（错误码 `2059` / `1010`）**\n  - 仅在 Apple 实际返回「暂时无法下载」（`2059` / `1010`）错误后触发地区核验，**绝不预先拦截仍可跨区下载的应用**；当当前 Apple 账号商店区与搜索地区不一致或应用在账号地区不可用时，给出精简明确的地区差异提示。\n  - 若本地已登录与目标搜索地区匹配的账号，弹窗直接提供 **「切换并重试」** 按钮；否则提供 **「切换账号」** 一键直达账号页。\n- **TestFlight / CI 初始化稳定性加固**\n  - 适当放宽首次冷启动 `SAPSigner`（WebKit）初始化超时上限（45s–90s 可自适应），提升低速环境中 TestFlight 会话签名与 CI 测试稳定性。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.1-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.1/iPadn-2.3.1-unsigned.ipa",
+          "size": 46562021,
+          "buildVersion": "37",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-11-20T12:50:39Z",
+          "localizedDescription": "## iPadn 2.3.0\n\n**目录 / Contents**：[简体中文](#-官方频道与反馈迁移公告) · [TestFlight 安全与免责](#-testflight-实验性说明安全提示与免责声明) · [English](#english) · [TestFlight Disclaimer](#testflight-experimental-notice-security--disclaimer)\n\n> **版本跨度说明**：自上一版 GitHub Release（**v2.2.1**）以来，项目在本地完成了 **20+ 次连续功能与稳定性迭代**，现统一合并发布为 **v2.3.0**。本次最大的变化是从零构建并集成了全新的 **TestFlight 模块（实验性）**，同时完善了应用内更新版本选择、本地化名称显示与官方 Telegram 社区体系。\n\n安装包均未签名，请使用自用签名工具签名后安装。\n\n### 📢 官方频道与反馈迁移公告\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)（点击加入获取首发布与讨论）\n- **发布节奏说明**：iPadn 继续保持**免费开源**，GitHub 仍会同步更新与发布源码；自 **v2.3.0** 起，新版本安装包与源码归档会**优先在官方 Telegram 频道发布**（GitHub 发布略慢一步）。\n- **GitHub Issues 停止受理（历史 Issues 保留只读归档）**：由于个人维护精力有限，为提升排查与沟通效率，**GitHub Issues 已停止接受新反馈，原有历史 Issues 仅作只读归档保留**。所有新版本使用交流、TestFlight 问题排查与 BUG 反馈，请统一前往官方 Telegram 频道**对应版本贴文评论区**提交。\n\n---\n\n### 🆚 相比 v2.2.1 的核心新增与累积改进\n\n#### 1. 全新 TestFlight 商店与安装体系（实验性新功能）\n- **独立 TestFlight 主页（「账号 › TestFlight」）**：采用原生 Store 风格与动态环境背景，按「测试中 / 平台不兼容 / 以往测试」三栏分类展示，支持搜索、本地化中文名及多账号切换。\n- **高速下载、SINF 注入与统一安装协调（`InstallCoordinator`）**：支持实时下载速度与 ETA 进度卡片；自带与账号绑定的 SINF，通过 **原生安装** 可免解密免重签直接运行（亦支持 OTA 或导出保存，安装前自动检测 App Group 权限）。\n- **与「下载」「应用包」及本机解密打通**：TestFlight 已下载项目支持自动投影到「下载」列表与专业模式「应用包」页，支持按单个构建区分目录并接入 `FairPlayCore` 解密定位与产物标记。\n- **TestFlight 专属网络与诊断（`TFNet`）**：内置「跟随系统 / 强制直连 / 强制代理」三种模式；系统代理异常时自动尝试一次直连旁路；提供 DoH 路径检测、Fake-IP 命中判定、脱敏日志自动轮转与一键复制诊断功能。\n- **架构隔离与稳定性加固**：TestFlight（Mac/akd 作用域）与主站 iOS 解密会话严格按 DSID 分离存储，互不串号；全链路通过 `TFInvariants` 与 `StoreContextBuilder` 强校验请求不变量与同源 Cookie。\n\n#### 2. 应用内更新与全局体验优化\n- **应用更新弹窗新增版本选择（`AppUpdateView`）**：发现新版本时可直接切换选择 **标准版 / 精简版**、查看对应体积与变更日志并及时弹窗提醒。\n- **中文名称显示与界面细节打磨**：商店列表、TestFlight 详情页、下载管理与专业模式「应用包」列表全面接入本地化名称优先显示，补充包体元数据展示与快捷复制 `Bundle ID` 等细节优化。\n- **官方频道直达入口（11 种语言同步）**：在「账号 › 设置 › 支持 iPadn」下方及支持详情页新增官方 Telegram 频道入口（`https://t.me/ipadn_official`），同步更新全部 11 种界面语言说明。\n\n---\n\n### ⚠️ TestFlight 实验性说明、安全提示与免责声明\n\n- **实验性与不稳定性提示**：TestFlight 为本次大跨度重构后推出的**全新实验性功能**。其高度依赖 Apple 服务端接口策略、账号当前测试资格、本地代理/DNS 规则以及设备原生安装配对状态，可能存在登录过期、风控二次验证、个别应用详情解析异常或下载中断等不稳定情况。\n- **可见范围与历史构建限制**：受 Apple TestFlight 服务端策略限制，目前仅可下载当前账号拥有测试资格且尚未过期/未移除的活跃 iOS/iPadOS 构建；已过期/已下架的「以往测试」或仅限其他平台（Mac / tvOS / visionOS 等）的构建仅作列表展示，不支持回溯历史 TF 旧版本。\n- **安全性与账号使用建议**：\n  - 建议优先使用**备用 / 测试 Apple 账号**体验 TestFlight 与第三方接口功能，勿在公共网络分享账号令牌、设备配对文件或未加密备份；\n  - 所有账号凭证、Cookie 快照与安装包均**仅保存在用户本地设备**，App 内诊断日志已对密码、Cookie、会话 ID 与代理凭据做严格脱敏处理。\n- **免责声明**：iPadn 以 [GPL-2.0-or-later](LICENSE) 开源，仅用于个人技术研究、合法自购应用备份及个人名下获批测试版管理，与 Apple Inc. 无任何关联。用户须自行遵守所在地区法规与 Appl\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.0/iPadn-2.3.0-unsigned.ipa",
+          "size": 46432455,
+          "buildVersion": "36",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.2.1",
+          "date": "2026-11-18T10:04:29Z",
+          "localizedDescription": "## iPadn 2.2.1\n\n本次版本重点修复开启「专业模式」时白屏与无法重进设置页、搜索结果偶现重复条目、「Wi‑Fi 传输」大包 30 秒断流等体验问题，并同步完成全仓导航栈、外部链接确认、磁盘空间清理与 `FairPlayCore` 流式解密边界安全加固。安装包未签名，请用自己的工具签名后安装。\n\n### 修复与稳定性提升\n\n- **修复专业模式白屏与子页面导航**：将底部标签切换统一绑定到语义化 `TabID`，修复开启或关闭「专业模式」时标签数组变化引发的白屏、设置页失联及退出专业模式时的导航监听循环；将「账号」与「应用包」导航栈升级为异构 `NavigationPath`，确保「本机应用 › 应用详情」、「历史版本来源」编辑页、「安装包信息」与「浏览安装包内容」深层进退稳定可靠。\n- **修复搜索偶现重复应用与下架状态串染**：对单区/多区商店搜索、本地索引与「更多结果」执行 `trackId` 及 `bundleID` 双重保序去重，合并最完整图标与体积元数据；防止本地旧缓存的已下架标记覆盖实时重新上架结果，并兼容 Apple Arcade 与 tvOS 实体核验。\n- **修复「Wi‑Fi 传输」满 30 秒断连**：将 30 秒连接超时严格限制在 HTTP 请求头读取阶段，进入安装包流式传输后立即解除计时，避免大体积 IPA 局域网下载中途断流。\n- **修复弹窗吞没、空间残留与边界崩溃**：修复「下载 › + › 通过链接下载」及备份/证书选择器收起动画期间吞没后续弹窗的问题；删除下载任务与启动时自动清理 `tmp/Share` 硬链接及残留临时导出文件，释放磁盘空间；修复灵动岛倒计时跨零崩溃、「应用包」页文件变动强制解包、备份导入覆盖商店地区竞态、无锁屏密码设备导入备份锁死、冷启动误触发自动解密、Mac `.pkg` 过期签名链接重试及根页面顶栏标题过渡。\n\n### 安全与本机解密加固\n\n- **`FairPlayCore` 流式解密与 64 位边界校验**：将加密段解密升级为 4 MB 页对齐流式窗口，超大二进制解密堆内存峰值降至固定 8 MB；补齐 Mach-O 加载命令 64 位无溢出边界、4 字节对齐、`O_NOFOLLOW`、`FAT_64`/`ZIP64` 偏移及截断压缩流防护，并将文件日志写入改为可捕获 Swift `FileHandle` 接口以防空间不足时异常闪退。\n- **归档路径包含与外部链接确认**：严格拦截畸形归档多斜杠（`///..`）路径穿越、越界相对符号链接及 `Manifest.plist` `SinfPaths` 越界复制；外部 `ipadn://` 下载链接新增来源域名与完整地址确认弹窗、应用锁状态暂存及本机回环地址拦截，且外部直链安装包下载完成后不静默触发自动安装；开启应用锁时执行「恢复默认设置」需先验证身份。\n- **诊断文案免误杀与 11 语言同步**：优化解密失败映射与脱敏规则，识别 `EACCES`/`EPERM` 授权错误并完整保留中文排障指引，同步更新全部 11 种界面语言。\n- 继续支持 iOS / iPadOS 16 及更新版本（各功能保留各自系统版本要求）。\n\n### 两个安装包\n\n- `iPadn-2.2.1-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.2.1-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n### English\n\nThis release fixes a Pro mode white-screen / Settings navigation regression, intermittent duplicate search results, and a 30-second Wi‑Fi transfer cutoff on large IPAs, alongside comprehensive navigation, storage, external URL, and `FairPlayCore` streaming security hardening.\n\n- **Pro mode & deep navigation fixes**: Binds root tab selection to semantic `TabID` values and upgrades the Account and Packages stacks to heterogeneous `NavigationPath`, resolving white screens when toggling Pro mode, preserving Settings re-entry without `onChange` loops, and keeping Installed Apps › App Detail, Version Source Editor, Package Info, and Package Contents sub-routes working reliably.\n- **Search deduplication & delisted accuracy**: Deduplicates single-region, multi-region, local-index, and More Results entries by both `trackId` and normalized `bundleID` while m\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.2.1/iPadn-2.2.1-unsigned.ipa",
+          "size": 50742804,
+          "buildVersion": "35",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-11-18T02:18:30Z",
+          "localizedDescription": "## iPadn 2.2.0\n\n本次版本引入本机 FairPlay IPA 解密工作流、基于 AES-256-GCM 的完整账号与配置加密备份恢复，以及详情页预览/评论按需开关，同时强化 C 解密核心与加密内存安全。安装包未签名，请用自己的工具签名后安装。\n\n### 新增功能\n\n- **本机 FairPlay IPA 解密（`FairPlayCore`）**：将零外部依赖纯 C `FairPlayCore` 模块完整集成至工程与专业模式「应用包」页，支持对已合法获取安装包的加密 Mach-O（含嵌套 `PlugIns/*.appex` 与 `Frameworks/` 以及 64 位 Universal/FAT 二进制）执行 SINF 解密、封装与逐架构解密校验，并提供严格脱敏的可导出解密日志。\n- **完整加密备份与恢复（AES-256-GCM + PBKDF2-HMAC-SHA256）**：「账号 › 设置 › 备份与维护」支持明文或设置密码加密导出，涵盖设置、版本来源、关注列表、最近搜索，以及 Apple 账号会话 Cookie、令牌与设备/StoreProof 凭据。导入前先本地验证解密并展示可勾选恢复预览，错误密码给出明确提示而不影响现有数据。\n- **详情页内容按需开关**：「账号 › 设置 › 外观与图标」支持独立开关「显示应用预览图」与「显示应用评论」，关闭后详情页隐藏对应板块并停止请求额外媒体和评论资源（与「发现」及「显示历史版本图标」开关协同）。\n\n### 修复与安全加固\n\n- **修复嵌套应用扩展 FairPlay 扫描与统计**：改为相对路径递归枚举包内文件，确保扩展与内置框架的 `.sinf` 安放路径与校验计数准确无误。\n- **加强加密、C 边界与并发安全**：完善 `FairPlayCore` Mach-O/LC 边界与整型溢出校验及失败临时文件清理；使用独立上下文传递日志回调与活跃任务互斥锁；备份解密/加密派生密钥使用后立即清零，`StoreProof` 恢复时严格过滤不安全文件名；修复导入导出弹窗关闭后的临时文件释放与密码输入框焦点被系统自动填充打断的问题。\n- **日志与诊断脱敏及 11 语言同步**：避免短敏感标记误替换正常版本号或文件名同时守住 `sinf`/Cookie/令牌脱敏边界；同步更新全部 11 种界面语言文本、IPA 验证与随包许可证声明。\n- 继续支持 iOS / iPadOS 16 及更新版本（各功能保留各自系统版本要求）。\n\n### 两个安装包\n\n- `iPadn-2.2.0-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.2.0-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n### English\n\nThis release introduces an on-device FairPlay IPA decryption workflow, full AES-256-GCM encrypted backup & restore, per-section App Detail visibility toggles, and targeted security and reliability hardening across C Mach-O parsing, key zeroization, and log redaction.\n\n- **On-device FairPlay IPA decryption (`FairPlayCore`)**: Integrates the zero-dependency C `FairPlayCore` module into both the Xcode project and Pro mode’s Packages tab. Decrypts encrypted Mach-O binaries (including nested `PlugIns/*.appex`, `Frameworks/`, and 64-bit FAT slices), repacks verified IPAs, and exposes strictly redacted decryption logs.\n- **Encrypted full backup & restore (AES-256-GCM + PBKDF2-HMAC-SHA256)**: Under Account › Settings › Backup & Maintenance, export or restore settings, version sources, followed apps, recent searches, and Apple session credentials / StoreProof state either in plaintext or encrypted with a password. Imports show a selective unlock preview before modifying any local data.\n- **On-demand App Detail toggles**: Toggle App Screenshots and Customer Reviews independently under Account › Settings › Appearance & Icon to hide those\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.2.0/iPadn-2.2.0-unsigned.ipa",
+          "size": 50642919,
+          "buildVersion": "34",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.1.3",
+          "date": "2026-11-15T14:54:47Z",
+          "localizedDescription": "## iPadn 2.1.3\n\n本次为修复与体验优化更新，解决关键词搜索时的并发闪退问题，隔离顶部提示动画重绘，并改进 iOS 27 本机配对引导与灵动岛交接体验。安装包未签名，请用自己的工具签名后安装。\n\n### 修复与优化\n\n- **修复关键词搜索闪退与并发竞争**：移除搜索前并发嵌套任务组与超时竞争探测，改为在搜索结果返回后按商店地区顺序核验候选已下架应用（最多 15 项），并在新搜索、取消搜索或关闭开关时显式取消旧核验任务。\n- **隔离全局提示动画并优化切换账号响应**：将顶部提示与撤销横幅拆分为独立视图，避免横幅弹簧动画触发整个标签页层级重绘；切换账号时先让提示横幅开始渲染，再触发地区同步、重新搜索与已购刷新。\n- **优化 iOS 27 本机配对引导与灵动岛提醒**：点按「打开设置」跳转到系统设置时主动释放后台音频并推送第 1 步灵动岛横幅指引，补充锁屏密码验证提示与 11 种语言文案，后台等待状态更新支持按代数及时取消，避免旧状态阻塞新提醒。\n- 继续支持 iOS / iPadOS 16 及更新版本，各功能保留各自系统版本要求。\n\n### 两个安装包\n\n- `iPadn-2.1.3-unsigned.ipa`：标准版，含实时活动和小组件，签名需要 2 个 App ID。\n- `iPadn-2.1.3-lite-unsigned.ipa`：精简版，不含扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能相同。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n### English\n\nThis maintenance release fixes a concurrency crash during keyword search, isolates top notice banner animations, and polishes iOS 27 on-device pairing guidance and Live Activity handoff.\n\n- **Fix keyword-search crash & concurrency race**: Remove nested concurrent task-group pre-probes during keyword search; verify up to 15 candidate delisted apps sequentially after search results arrive and cancel stale verification tasks on new searches, cancellation or setting toggles.\n- **Isolate notice overlay & smooth account switching**: Extract the top notice/undo banner into its own view so notice spring animations do not re-evaluate the entire tab hierarchy, and let the switched-account banner begin rendering before triggering region sync, search and purchase refresh.\n- **Polish iOS 27 on-device pairing & Live Activity handoff**: Pause background keep-alive and push a Step 1 Dynamic Island guidance banner when opening Settings, clarify `< Settings` navigation and passcode-prompt instructions across all 11 languages, and cancel superseded Live Activity background waits promptly.\n- iOS / iPadOS 16 and later remain supported, subject to each feature's requirements.\n\nBoth packages are unsigned: the standard package includes Live Activities/widgets and needs two App IDs; lite has no extension and needs one. Sign with your own tool before installing.\n\n更早版本的更新内容见 [Releases](https://github.com/mengangs/ipadn/releases)。\n\n两个安装包：`iPadn-2.1.3-unsigned.ipa` 是标准版（含实时活动和桌面小组件，需要 2 个 App ID）；`iPadn-2.1.3-lite-unsigned.ipa` 是精简版（不含扩展，只需 1 个 App ID），适合 App ID 数量受限的签名方式。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.1.3/iPadn-2.1.3-unsigned.ipa",
+          "size": 49450949,
+          "buildVersion": "33",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.1.2",
+          "date": "2026-11-15T12:17:53Z",
+          "localizedDescription": "## iPadn 2.1.2\n\n本次更新优化了下载与按钮交互动画、侧滑反馈、历史版本校准及原生配对灵动岛提醒，新增直接替换翻译与已下架应用关键词优先搜索，并提升原生安装稳定性。安装包未签名，请用自己的工具签名后安装。\n\n### 新增与优化\n\n- **搜索优先显示已下架应用**：关键词搜索结合内置应用别名目录及本机已购、收藏、下载记录做相关度分级匹配，并核验候选应用的下架状态，将已确认下架且匹配关键词的应用优先排在结果前排；可在「账号 › 设置 › 下载 › 搜索时优先显示已下架应用」随时关闭恢复原排序（默认开启）。\n- **下载操作与按钮形变动效**：下载、已购、搜索与详情页的操作按钮、云朵按钮与黑白进度环统一居中对齐，点按后以按钮中心平滑形变为加载/下载环；进度环底轨与前景进度弧统一为相同线宽，状态过渡更连贯。\n- **侧滑动画与 5 秒撤销**：下载卡片侧滑垃圾桶与分享图标显露后由原生 Core Animation 播放完整动画（开启「减少动态效果」时显示静态完整图标）；下载卡片侧滑删除不再弹确认窗，改为 5 秒倒计时与撤销（连续删除可合并撤销），长按「删除任务及文件」与批量删除仍保留确认，搜索记录删除不再显示倒计时或撤销。\n- **底部标签栏与同步骨架屏微光**：底部标签栏改为自适应动态矢量图标并统一描边粗细，优化搜索图标视觉重量与账号页切换动画；加载骨架屏改为全屏同相位的单色扫光（shimmer），并统一列表轻按触感与轻量化确认弹窗。\n- **直接替换翻译（iOS 18+）**：简介和更新说明默认保留系统翻译面板；iOS 18 及以上可在「账号 › 设置 › 外观与图标 › 翻译」开启「直接替换翻译」，选择原文语言并准备语言包后直接替换为界面语言译文，支持「显示原文」。\n- **下载列表、内联更新说明与图标开关**：精简下载任务展示与状态文案，任务信息区分商店版本、包内版本、构建号与商店版本 ID，支持在应用详情内联展开更新说明；可在「设置 › 下载 › 显示历史版本图标」按需关闭历史图标读取以节省流量和加载时间（已缓存图标仍保留）。\n\n### 修复与稳定性\n\n- **修复本机配对灵动岛提醒**：本机配对期间按序更新灵动岛状态，后台优先通过灵动岛实时展示配对进度与验证码，仅在灵动岛未激活时回退系统通知，并优化深色模式下配对步骤徽章对比度。\n- **历史版本校准与缓存清理**：明确区分数字版本 ID（`external_identifier`）与真实营销版本号，结合商店更新记录与时间戳校准旧缓存或无点版本号，对齐各版本实际 IPA 检测，并同步清理相关版本缓存。\n- **原生安装与取消稳定性**：为原生安装/查询隧道 FFI 分配 4 MiB 独立栈线程以避免栈溢出，支持取消进行中的原生安装与探测，并减少下载与自动安装期间的灵动岛状态延迟与重复入队。\n- **界面布局调整**：统一对齐发现页与搜索页的最近搜索标题和芯片外边距，避免圆角被容器裁切。\n- 继续支持 iOS / iPadOS 16 及更新版本，各功能保留各自系统版本要求（直接替换翻译需 iOS 18+）。\n\n### 两个安装包\n\n- `iPadn-2.1.2-unsigned.ipa`：标准版，含实时活动和小组件，签名需要 2 个 App ID。\n- `iPadn-2.1.2-lite-unsigned.ipa`：精简版，不含扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能相同。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n### English\n\nThis release improves delisted-app keyword search priority, action-button morph animations, swipe feedback, historical version matching and pairing Live Activity alerts, adds opt-in in-place translation on iOS 18+, and strengthens native install stability.\n\n- **Prioritize delisted apps in search**: Keyword search combines the app alias directory with local purchased, favorite and download records for tiered relevance matching, verifies candidate delisted status, and places confirmed matching delisted apps first. Enabled by default and toggleable under Account › Settings › Downloads › Prioritize Delisted Apps in Search.\n- **Centered action morph & equalized progress rings**: Align action pills, cloud buttons and progress rings on one centered column, morph pill buttons around their center into the loading/download spinner, and match the progress track and progress arc stroke width.\n- **Swipe animat\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.1.2/iPadn-2.1.2-unsigned.ipa",
+          "size": 49466076,
+          "buildVersion": "32",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Loads signing resources and serves installation packages over this device's loopback address, and finds this device's installation service."
+        }
+      },
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "## iPadn 2.3.5\n\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\n\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n\n### 🔧 核心修复与优化\n\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\n\n---\n\n### 📢 官方频道与反馈说明\n\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\n\n### ⚠️ TestFlight 实验性说明与免责声明\n\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\n\n### 📦 安装包与签名源\n\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\n\n---\n\n### English\n\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\n\n#### Fixes & Improvements Since v2.3.4\n\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of backward-compatible paths and geometry observers, resolving launch and view crashes on iOS 16.0 / 16.0.2 / 16.2.\n  - Fixes a crash on iOS 27.2 beta 2 when loading version history on App Detail by stabilizing row layout priorities and shimmer geometry change thresholds.\n  - Fixes missing titles, broken navigation, and leaked cross-tab toolbars in iPadOS full-screen & Pro mode by isolating a single active `NavigationStack` per tab.\n- **TestFlight Apple TV Support, Validation & Hero Blur Fix**\n  - Adds platform switching (`iOS` / `Apple TV`, etc.) on TestFlight detail pages to download Apple TV (tvOS) beta IPAs alongside iOS builds, indexed cleanly per `(bundle, platform)`.\n  - Places monochrome platform icons beside the monochrome TestFlight icon across **Downloads**, **Packages**, **Storage**, **Package Info**, and **Decryption Detail**; displays source, client platform, and accurate minimum OS (e.g., `tvOS`) in task & package details; hides the Install button and skips Auto-Install for Apple TV IPAs just like regular App Store Apple TV downloads.\n  - Fixes false \"validation failed, cleaned up\" errors on large or multi-variant TestFlight games via streaming Mach-O header prefix reads, FAT 32/64-bit `cryptid` inspection, accurate SINF replacement counting, and `packages.full`-first variant selection.\n  - Eliminates the light top-edge blur band on TestFlight detail pages using opaque hero blur and native navigation bar appearance syncing.\n- **Customizable 177 Storefront Regions with Search & Reorder**\n  - Adds **Settings › Appearance & icon › Storefront Regions** covering all **177** Apple App Store regions (including `AF` and `LI`).\n  - Supports instant search by localized name, English name, or ISO‑2 code (with exact ISO‑2 matches ranked first), tap-to-toggle, drag-to-reorder, flag + code display, and one-tap **Reset to Defaults**.\n- **FairPlay, Login/License Retry & Batch Import Fixes**\n  - Fixes on-device FairPlay decryption falsely rejecting legitimate high-entropy plugin binaries (such as `_codecs_cn`) by accepting verified decrypted instruction streams.\n  - Improves App Store sign-in `5020` / 2FA messaging and adds staged `SAPSigner` failure diagnostics.\n  - Automatically invalidates stale version caches and performs short backoff retries after acquiring a free app license so first-time older-version fetches no longer fail on transient `9610` delays.\n  - Fixes multi-IPA batch import in **Packages** prematurely opening a detail sheet mid-batch, adding live `(done/total)` progress, batch completion toast, and a dismissible error banner.\n\n#### Official Telegram Channel & GitHub Issues Archive\n- **Official Telegram Channel**: [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (new builds & source archives land here first).\n- **GitHub Issues Read-Only**: Please post support questions, TestFlight diagnostics, and bug reports under the matching release post in our Telegram channel.\n\n#### TestFlight Experimental Notice & Disclaimer\n- TestFlight download and native installation in `v2.3.x` are **experimental** and depend on Apple server behavior, active per-account invitations, proxy/DNS setup, and device pairing state. Testing with a secondary Apple Account first is recommended, and never share pairing files, tokens, or unencrypted backups (see [README_EN — TestFlight Experimental](README_EN.md#testflight-experimental)).\n- Released under [GPL-2.0-or-later](LICENSE) for authorized personal testing, backups, and research; unaffiliated with Apple Inc., with all account or data risks assumed by the user.\n\n#### Packages\n- `iPadn-2.3.5-unsigned.ipa`: Standard build with Live Activities & Widgets (requires 2 App IDs).\n- `iPadn-2.3.5-lite-unsigned.ipa`: Lite build without extensions (requires 1 App ID; identical core features).\n- AltStore / SideStore / Feather repo: `https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`.\n\n更早版本的更新内容见 [Releases](https://github.com/mengangs/ipadn/releases)。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Egern",
+      "bundleIdentifier": "com.bytecrossing.Egern",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
+      "localizedDescription": "📦 最近更新：v2.22.0 (Build 800) · 2026-11-20 22:13\n\nEgern 2.22.0 · TestFlight Build 800 · patched\n\n────────────────────\n📖 应用介绍\n\nEgern 是 iOS 上的规则化多协议代理客户端，支持订阅、策略组、规则分流、MitM 与脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。2.22.0 需要 iOS 18+。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/12/5d/42125db1-6a4f-de58-cf03-72bf8e2e4354/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "tintColor": "#34C759",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.22.0",
+          "date": "2026-11-20T14:13:54Z",
+          "localizedDescription": "Egern 2.22.0 · TestFlight Build 800 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Egern-2.22.0_TF_800/Egern-2.22.0_TF_800.ipa",
+          "size": 31915569,
+          "buildVersion": "800",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.21.0",
+          "date": "2026-11-10T20:18:20Z",
+          "localizedDescription": "Egern 2.21.0 · Build 798 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Egern/com.bytecrossing.Egern-2.21.0_798_patched.ipa",
+          "size": 32870640,
+          "buildVersion": "798",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.22.0",
+      "versionDate": "2026-11-20T14:13:54Z",
+      "versionDescription": "Egern 2.22.0 · TestFlight Build 800 · patched",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Egern-2.22.0_TF_800/Egern-2.22.0_TF_800.ipa",
+      "size": 31915569,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Stash",
+      "bundleIdentifier": "ws.stash.app",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
+      "localizedDescription": "📦 最近更新：v3.6.0 (Build 1324) · 2026-10-11 15:05\n\nStash 3.6.0 · Build 1324 · iOS 27 版 · patched\n\n────────────────────\n📖 应用介绍\n\nStash 是 iOS / iPadOS 上的规则化多协议代理客户端，支持订阅、策略组、规则分流、MitM 与脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#7C3AED",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.6.0",
+          "date": "2026-10-11T07:05:38Z",
+          "localizedDescription": "Stash 3.6.0 · Build 1324 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Stash/Stash_3.6.0_._iOS27.ipa",
+          "size": 65087089,
+          "buildVersion": "1324",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.0",
+          "date": "2026-09-29T10:10:00Z",
+          "localizedDescription": "Stash 3.6.0 · TestFlight Build 1315 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Stash/Stash_3.6.0TF1315._._iOS27.ipa",
+          "size": 77461418,
+          "buildVersion": "1315",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.6.0",
+      "versionDate": "2026-10-11T07:05:38Z",
+      "versionDescription": "Stash 3.6.0 · Build 1324 · iOS 27 版 · patched",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Stash/Stash_3.6.0_._iOS27.ipa",
+      "size": 65087089,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Loon",
+      "bundleIdentifier": "com.ruikq.decar",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "规则化代理客户端 · patched 版，需自签",
+      "localizedDescription": "📦 最近更新：v3.5.2 (Build 1005) · 2026-10-03 00:46\n\nLoon 3.5.2 · TestFlight Build 1005 · patched 版\n\n────────────────────\n📖 应用介绍\n\nLoon 是 iOS 上的规则化网络代理客户端，支持策略组、规则分流、MitM、脚本与节点订阅。\n\n⚠️ 本源收录的是 3.5.2 TestFlight patched 版本，未签名，需要自备证书签名。仅供个人学习研究，请支持正版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/4e/35/924e359d-e682-7b80-372b-920fdb8c6d6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#3B82F6",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.5.2",
+          "date": "2026-10-02T16:46:03Z",
+          "localizedDescription": "Loon 3.5.2 · TestFlight Build 1005 · patched 版",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/loon/Loon_3.5.2_TF1005_patched.ipa",
+          "size": 27327872,
+          "buildVersion": "1005",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.5.2",
+      "versionDate": "2026-10-02T16:46:03Z",
+      "versionDescription": "Loon 3.5.2 · TestFlight Build 1005 · patched 版",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/loon/Loon_3.5.2_TF1005_patched.ipa",
+      "size": 27327872,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Quantumult X",
+      "bundleIdentifier": "com.crossutility.quantumult-x",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "规则化代理与网络工具 · patched 版，需自签",
+      "localizedDescription": "📦 最近更新：v1.8.1 (Build 950) · 2026-09-29 18:10\n\nQuantumult X 1.8.1 · TestFlight Build 950 · iOS 27 版 · patched\n\n────────────────────\n📖 应用介绍\n\nQuantumult X 是 iOS 上的规则化代理与网络工具，支持 HTTP / SOCKS5 / Shadowsocks / VMess / Trojan、MitM、Rewrite 与 Task 脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/ae/50/84ae5055-dc8c-2f6e-cea6-8b543f72ae98/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#2F80ED",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-09-29T10:10:35Z",
+          "localizedDescription": "Quantumult X 1.8.1 · TestFlight Build 950 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Qx/quantumult-x_1.8.1_TF950_._iOS27.ipa",
+          "size": 43083365,
+          "buildVersion": "950",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-09-28T07:02:28Z",
+          "localizedDescription": "Quantumult X 1.8.1 · Build 949 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Qx/Quantumult.X_1.8.1-949_.iOS27.ipa",
+          "size": 43184798,
+          "buildVersion": "949",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.1",
+      "versionDate": "2026-09-29T10:10:35Z",
+      "versionDescription": "Quantumult X 1.8.1 · TestFlight Build 950 · iOS 27 版 · patched",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Surge_iOS/releases/download/Qx/quantumult-x_1.8.1_TF950_._iOS27.ipa",
+      "size": 43083365,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "iDevice_ZH",
+      "bundleIdentifier": "com.pxx917144686.toolkit",
+      "developerName": "pxx917144686",
+      "subtitle": "CVE-2025-24203 免越狱系统工具",
+      "localizedDescription": "📦 最近更新：v1.5.0 (Build 6) · 2025-05-25 22:40\n\niDevice_ZH自动构建版本\n\n构建时间: 20250525-1440\n未签名IPA文件，需要自行签名后安装。\n\n────────────────────\n📖 应用介绍\n\niDevice_ZH 是基于 Google Project Zero CVE-2025-24203 的 iOS 系统工具：iOS 16.0 – 18.3.2 可进行免越狱系统级调整，iOS 16.0 – 18.5 支持文件管理器与 IPA 调整注入器。\n\n安装包为未签名 IPA，需要自备证书签名后使用。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/iDevice_ZH/main/iDevice_ZH/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#2E7DFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2025-05-25T14:40:47Z",
+          "localizedDescription": "iDevice_ZH自动构建版本\n\n构建时间: 20250525-1440\n未签名IPA文件，需要自行签名后安装。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/iDevice_ZH/releases/download/build-20250525-1440/iDevice_ZH.ipa",
+          "size": 1479975,
+          "buildVersion": "6",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.0",
+      "versionDate": "2025-05-25T14:40:47Z",
+      "versionDescription": "iDevice_ZH自动构建版本\n\n构建时间: 20250525-1440\n未签名IPA文件，需要自行签名后安装。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/iDevice_ZH/releases/download/build-20250525-1440/iDevice_ZH.ipa",
+      "size": 1479975,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Stay",
+      "bundleIdentifier": "com.dajiu.stay.pro",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "Stay for Safari · patched 激活版",
+      "localizedDescription": "📦 最近更新：v2.8.4 (Build 324) · 2025-01-08 01:23\n\nStay 2.8.4 (Build 324) · patched 激活版\n\n## 娱乐一下、好玩的  //  pxx\n\n────────────────────\n📖 应用介绍\n\nStay for Safari 是一款 Safari 内容拦截与浏览器增强应用。\n\n⚠️ 本源收录的是 patched 激活版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/ff/9a/12ff9a7a-ee53-1850-81e8-8d2d3869cbba/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "tintColor": "#1F2937",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.8.4",
+          "date": "2025-01-07T17:23:18Z",
+          "localizedDescription": "Stay 2.8.4 (Build 324) · patched 激活版\n\n## 娱乐一下、好玩的  //  pxx",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Stay/releases/download/0.0.1/Stay_2.8.4.ipa",
+          "size": 32930357,
+          "buildVersion": "324",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.4",
+      "versionDate": "2025-01-07T17:23:18Z",
+      "versionDescription": "Stay 2.8.4 (Build 324) · patched 激活版\n\n## 娱乐一下、好玩的  //  pxx",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Stay/releases/download/0.0.1/Stay_2.8.4.ipa",
+      "size": 32930357,
+      "minOSVersion": "15.0"
+    }
+  ],
+  "news": []
+}

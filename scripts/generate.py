@@ -1,0 +1,1310 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Build the SVIPM aggregated iOS software source.
+
+Outputs two files from the same data set:
+
+  apps.json      ESign / GBox / 全能签 style source (flat app records)
+  altstore.json  AltStore / SideStore / Feather style source (versions array)
+
+Data comes from:
+  * GitHub Releases of pxx917144686/APP, pxx917144686/Surge_iOS,
+    my-name-is-alan/iDuanJu
+  * the upstream JSON sources for DouDuo, iPadn and Erosion-CN
+
+Only the Python standard library is used. Set GITHUB_TOKEN (or GH_TOKEN) to
+raise the GitHub API rate limit; locally the script falls back to
+`gh auth token`.
+
+Run:
+    python scripts/generate.py
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import plistlib
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.request
+import zipfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+ICON_DIR = ROOT / "icons"
+
+REPO_SLUG = os.environ.get("SVIPM_REPO_SLUG", "waxzzaa/app").strip().strip("/")
+if "/" not in REPO_SLUG:
+    REPO_SLUG = "svipm/app"
+RAW_BASE = f"https://raw.githubusercontent.com/{REPO_SLUG}/main"
+REPO_URL = f"https://github.com/{REPO_SLUG}"
+
+_proxy = os.environ.get("SVIPM_PROXY", "https://gh-proxy.com/").strip()
+PROXY_BASE = "" if _proxy.lower() in {"", "none", "off", "0"} else _proxy
+if PROXY_BASE and not PROXY_BASE.endswith("/"):
+    PROXY_BASE += "/"
+
+SOURCE_NAME = "iOS 个人收藏"
+SOURCE_IDENTIFIER = "com.waxzzaa.app.collection"
+SOURCE_TINT = "#5B8DEF"
+
+CST = timezone(timedelta(hours=8))
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/131.0 Safari/537.36 svipm-source/1.0"
+)
+
+# ---------------------------------------------------------------------------
+# network helpers
+# ---------------------------------------------------------------------------
+
+
+def log(*args: Any) -> None:
+    print(*args, flush=True)
+
+
+def http_get(url: str, timeout: int = 60, retries: int = 3) -> bytes:
+    last: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except Exception as exc:  # noqa: BLE001 - retry on anything transient
+            last = exc
+            if attempt < retries:
+                log(f"  retry {attempt}/{retries - 1}: {url} ({exc})")
+                time.sleep(1.5 * attempt)
+    raise RuntimeError(f"GET failed: {url}: {last}")
+
+
+def fetch_json(url: str) -> Any:
+    return json.loads(http_get(url).decode("utf-8"))
+
+
+_token: str | None = None
+
+
+def github_token() -> str | None:
+    global _token
+    if _token is not None:
+        return _token or None
+    for key in ("GITHUB_TOKEN", "GH_TOKEN"):
+        value = os.environ.get(key, "").strip()
+        if value:
+            _token = value
+            return value
+    try:
+        out = subprocess.run(
+            ["gh", "auth", "token"],
+            capture_output=True,
+            text=True,
+            timeout=15,
+            check=False,
+        )
+        _token = out.stdout.strip() if out.returncode == 0 else ""
+    except Exception:  # noqa: BLE001 - gh is optional
+        _token = ""
+    return _token or None
+
+
+def github(path: str) -> Any:
+    url = "https://api.github.com/" + path
+    headers = {
+        "User-Agent": UA,
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    token = github_token()
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    last: Exception | None = None
+    for attempt in range(1, 4):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:400]
+            last = RuntimeError(f"GitHub API {exc.code} for {path}: {body}")
+            if exc.code in (403, 429) and attempt < 3:
+                time.sleep(3 * attempt)
+                continue
+            raise last
+        except Exception as exc:  # noqa: BLE001
+            last = exc
+            if attempt < 3:
+                time.sleep(1.5 * attempt)
+    raise RuntimeError(f"GitHub API failed: {path}: {last}")
+
+
+# ---------------------------------------------------------------------------
+# small utilities
+# ---------------------------------------------------------------------------
+
+
+def parse_date(value: str | None) -> datetime:
+    if not value:
+        return datetime.now(timezone.utc)
+    text = value.strip().replace("Z", "+00:00")
+    try:
+        dt = datetime.fromisoformat(text)
+    except ValueError:
+        for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+            try:
+                dt = datetime.strptime(text, fmt)
+                break
+            except ValueError:
+                continue
+        else:
+            return datetime.now(timezone.utc)
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
+
+
+def iso(dt: datetime) -> str:
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def esign_date(dt: datetime) -> str:
+    return dt.astimezone(CST).strftime("%Y-%m-%d %H:%M:%S")
+
+
+def hex_color(value: str, *, hash_prefix: bool) -> str:
+    color = (value or "").strip().lstrip("#").upper()
+    if len(color) == 3:
+        color = "".join(ch * 2 for ch in color)
+    if len(color) not in (6, 8):
+        color = SOURCE_TINT.lstrip("#")
+    return ("#" + color) if hash_prefix else color
+
+
+def clean_notes(text: str, limit: int = 8000) -> str:
+    """Turn GitHub release markdown/HTML into readable source notes."""
+    if not text:
+        return ""
+    text = re.sub(r"<img[^>]*>", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"<br\s*/?>", "\n", text, flags=re.IGNORECASE)
+    text = re.sub(r"</(p|div|h[1-6]|li|tr|blockquote)>", "\n", text, flags=re.IGNORECASE)
+    text = re.sub(
+        r"</?(?:a|b|i|strong|em|code|pre|span|blockquote|ul|ol|table|tr|td|th|"
+        r"details|summary|sub|sup|hr|p|div|h[1-6]|li)(?:\s[^>]*)?/?>",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = text.replace("\r\n", "\n")
+    text = re.sub(r"^\s*```[a-zA-Z0-9_-]*\s*$", "", text, flags=re.MULTILINE)
+    text = text.replace("```", "")
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"[ \t]+\n", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    if text.lower() in {"nil", "nil ~", "none", "null", "n/a"}:
+        return ""
+    if limit and len(text) > limit:
+        text = text[:limit].rstrip() + "\n\n…（完整说明见上游 Release 页面）"
+    return text
+
+
+def accelerated(url: str) -> str:
+    """Prefix GitHub URLs with the configured mirror (gh-proxy.com by default)."""
+    if not PROXY_BASE or not url:
+        return url
+    if url.startswith("https://github.com/") or url.startswith(
+        "https://raw.githubusercontent.com/"
+    ):
+        return PROXY_BASE + url
+    return url
+
+
+def icon_url(filename: str) -> str:
+    """Return a PUBLIC upstream icon URL.
+
+    The repository is private, so icon files inside it cannot be fetched by
+    ESign/SideStore without a token. App icons are already public upstream;
+    use those instead. ``source.png`` reuses the APP icon.
+    """
+    if filename == "source.png":
+        return accelerated(ICON_PLAN["app.png"])
+    return accelerated(ICON_PLAN.get(filename, ICON_PLAN["app.png"]))
+
+
+def ensure_icon(filename: str, url: str) -> None:
+    ICON_DIR.mkdir(parents=True, exist_ok=True)
+    path = ICON_DIR / filename
+    if path.exists() and path.stat().st_size > 1024:
+        return
+    data = http_get(url)
+    if len(data) < 1024:
+        raise RuntimeError(f"icon too small: {url}")
+    path.write_bytes(data)
+    log(f"  icon {filename}: {len(data):,} bytes")
+
+
+def download_file(
+    url: str,
+    dest: Path,
+    *,
+    max_bytes: int = 300 * 1024 * 1024,
+    timeout: int = 300,
+) -> int:
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    total = 0
+    with urllib.request.urlopen(req, timeout=timeout) as resp, dest.open("wb") as fh:
+        length = resp.headers.get("Content-Length")
+        if length:
+            try:
+                if int(length) > max_bytes:
+                    raise RuntimeError(f"file too large: {length} bytes")
+            except ValueError:
+                pass
+        while True:
+            chunk = resp.read(1024 * 1024)
+            if not chunk:
+                break
+            total += len(chunk)
+            if total > max_bytes:
+                raise RuntimeError("file exceeds size limit")
+            fh.write(chunk)
+    return total
+
+
+def ipa_metadata(url: str) -> dict[str, Any]:
+    """Download an IPA and read the main app's Info.plist."""
+    with tempfile.TemporaryDirectory(prefix="svipm-ipa-") as tmp:
+        path = Path(tmp) / "app.ipa"
+        download_file(url, path)
+        with zipfile.ZipFile(path) as archive:
+            names = archive.namelist()
+            infos = [
+                name
+                for name in names
+                if name.startswith("Payload/")
+                and name.count("/") == 2
+                and name.endswith(".app/Info.plist")
+            ]
+            if not infos:
+                infos = [
+                    name
+                    for name in names
+                    if name.startswith("Payload/") and name.endswith(".app/Info.plist")
+                ]
+            if not infos:
+                raise RuntimeError("Info.plist not found in IPA")
+            infos.sort(key=lambda name: name.count("/"))
+            with archive.open(infos[0]) as fh:
+                plist = plistlib.load(fh)
+    return {
+        "bundleIdentifier": plist.get("CFBundleIdentifier"),
+        "version": plist.get("CFBundleShortVersionString"),
+        "buildVersion": plist.get("CFBundleVersion"),
+        "minOSVersion": plist.get("MinimumOSVersion"),
+    }
+
+
+# ---------------------------------------------------------------------------
+# GitHub release -> versions
+# ---------------------------------------------------------------------------
+
+_release_cache: dict[str, dict[str, dict]] = {}
+
+
+def releases(repo: str) -> dict[str, dict]:
+    if repo not in _release_cache:
+        data = github(f"repos/{repo}/releases?per_page=100")
+        if not isinstance(data, list):
+            raise RuntimeError(f"unexpected releases payload for {repo}")
+        _release_cache[repo] = {item["tag_name"]: item for item in data}
+        log(f"  releases {repo}: {len(data)}")
+    return _release_cache[repo]
+
+
+def release_version(
+    repo: str,
+    tag: str,
+    asset_name: str,
+    version: str,
+    *,
+    build: str | None = None,
+    min_os: str | None = None,
+    notes: str | None = None,
+    label: str | None = None,
+    notes_limit: int = 8000,
+) -> dict[str, Any]:
+    rels = releases(repo)
+    rel = rels.get(tag)
+    if rel is None:
+        raise RuntimeError(f"release tag not found: {repo}@{tag}")
+
+    asset = next((a for a in rel.get("assets", []) if a.get("name") == asset_name), None)
+    if asset is None:
+        asset = next(
+            (a for a in rel.get("assets", []) if a.get("name", "").lower().endswith(".ipa")),
+            None,
+        )
+    if asset is None:
+        raise RuntimeError(f"no IPA asset for {repo}@{tag}")
+
+    body = notes if notes is not None else clean_notes(rel.get("body") or "", notes_limit)
+    if label:
+        body = f"{label}\n\n{body}".strip() if body else label
+    if notes_limit and len(body) > notes_limit:
+        body = body[:notes_limit].rstrip() + "\n\n…（完整说明见上游 Release 页面）"
+
+    return {
+        "version": version,
+        "buildVersion": build,
+        "date": iso(
+            parse_date(
+                asset.get("updated_at")
+                or rel.get("published_at")
+                or rel.get("created_at")
+            )
+        ),
+        "notes": body,
+        "downloadURL": asset["browser_download_url"],
+        "size": int(asset["size"]),
+        "minOSVersion": min_os,
+        "sha256": None,
+    }
+
+
+def discover_releases(
+    repo: str,
+    *,
+    match,
+    parse,
+    limit: int,
+    min_os: str | None = None,
+    notes_limit: int = 4000,
+) -> list[dict[str, Any]]:
+    """Build a version list from the newest IPA releases of a repo."""
+    rels = sorted(
+        releases(repo).values(),
+        key=lambda rel: parse_date(rel.get("published_at") or rel.get("created_at")),
+        reverse=True,
+    )
+    found: list[dict[str, Any]] = []
+    seen: set[tuple[str, str | None]] = set()
+    for rel in rels:
+        for asset in rel.get("assets", []):
+            name = asset.get("name", "")
+            if not match(name):
+                continue
+            parsed = parse(name, rel.get("tag_name", ""))
+            if not parsed:
+                continue
+            version, build = parsed
+            key = (version, build)
+            if key in seen:
+                continue
+            seen.add(key)
+            found.append(
+                {
+                    "version": version,
+                    "buildVersion": build,
+                    "date": iso(
+                        parse_date(
+                            asset.get("updated_at")
+                            or rel.get("published_at")
+                            or rel.get("created_at")
+                        )
+                    ),
+                    "notes": clean_notes(rel.get("body") or "", notes_limit),
+                    "downloadURL": asset["browser_download_url"],
+                    "size": int(asset["size"]),
+                    "minOSVersion": min_os,
+                    "sha256": None,
+                }
+            )
+            break
+        if len(found) >= limit:
+            break
+    if not found:
+        raise RuntimeError(f"no IPA releases for {repo}")
+    return found
+
+
+def parse_stv_asset(name: str, tag: str) -> tuple[str, str] | None:
+    match = re.match(r"STV-(\d+(?:\.\d+)*)b(\d+)-unsigned\.ipa$", name)
+    if not match:
+        return None
+    return match.group(1), match.group(2)
+
+
+# ---------------------------------------------------------------------------
+# application catalog
+# ---------------------------------------------------------------------------
+
+APPS: list[dict[str, Any]] = []
+
+DOUDUO_SOURCE = "https://dl.oneduo.app/douduo/douduo.json"
+IPADN_SOURCE = "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json"
+EROSION_SOURCE = "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json"
+
+ICON_PLAN = {
+    "app.png": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+    "surge.jpg": (
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/"
+        "1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/"
+        "AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
+    ),
+    "loon.jpg": (
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/4e/35/"
+        "924e359d-e682-7b80-372b-920fdb8c6d6c/"
+        "AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    ),
+    "stash.jpg": (
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/"
+        "62888078-b65d-0a25-930e-f5f08080b162/"
+        "StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+    ),
+    "qx.jpg": (
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/ae/50/"
+        "84ae5055-dc8c-2f6e-cea6-8b543f72ae98/"
+        "AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    ),
+    "egern.jpg": (
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/12/5d/"
+        "42125db1-6a4f-de58-cf03-72bf8e2e4354/"
+        "AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    ),
+    "iduanju.png": (
+        "https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/"
+        "STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
+    ),
+    "idevice.png": (
+        "https://raw.githubusercontent.com/pxx917144686/iDevice_ZH/main/"
+        "iDevice_ZH/Assets.xcassets/AppIcon.appiconset/1024.png"
+    ),
+    "stay.jpg": (
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/ff/9a/"
+        "12ff9a7a-ee53-1850-81e8-8d2d3869cbba/"
+        "AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    ),
+    "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+    "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
+    "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
+}
+
+
+def add_app(app: dict[str, Any]) -> None:
+    app["versions"] = sorted(
+        app["versions"],
+        key=lambda v: parse_date(v["date"]),
+        reverse=True,
+    )
+    if not app["versions"]:
+        raise RuntimeError(f"app without versions: {app['name']}")
+    APPS.append(app)
+
+
+def build_github_apps() -> None:
+    # ---------------------------------------------------------------- APP ---
+    add_app(
+        {
+            "name": "APP · 自签工具",
+            "bundleIdentifier": "com.pxx917144686.App",
+            "developerName": "pxx917144686",
+            "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+            "description": (
+                "APP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、"
+                "签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n"
+                "安装包为未签名 IPA，需要自备证书签名后使用。"
+            ),
+            "icon": "app.png",
+            "tint": "#4F7CFF",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/APP",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": discover_releases(
+                "pxx917144686/APP",
+                match=lambda name: name.startswith("APP_") and name.endswith(".ipa"),
+                parse=lambda name, tag: (
+                    (tag.lstrip("v"), None)
+                    if re.match(r"^\d+(?:\.\d+)*$", tag.lstrip("v"))
+                    else None
+                ),
+                limit=6,
+                min_os="16.0",
+                notes_limit=4000,
+            ),
+        }
+    )
+
+    # -------------------------------------------------------------- Surge ---
+    surge_description = (
+        "Surge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、"
+        "HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n"
+        "⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。"
+        "仅供个人学习研究，请支持正版。"
+    )
+    add_app(
+        {
+            "name": "Surge 6",
+            "bundleIdentifier": "com.nssurge.inc.surge-ios",
+            "developerName": "pxx917144686 (patched)",
+            "subtitle": "网络调试代理 · patched 版，需自签",
+            "description": surge_description,
+            "icon": "surge.jpg",
+            "tint": "#F5A623",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/Surge_iOS",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Surge6_TF（4042）_证书签名测试",
+                    "Surge6_TF.4042._._.ipa",
+                    "6.100.0",
+                    build="4042",
+                    min_os="17.0",
+                    label="Surge 6.100.0 · TestFlight Build 4042 · patched 版",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Surge_iOS_TF(4041)",
+                    "Surge_iOS_TF.4041._.ipa",
+                    "6.100.0",
+                    build="4041",
+                    min_os="17.0",
+                    label="Surge 6.100.0 · TestFlight Build 4041 · patched 版",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Surge_ios_6.0.1",
+                    "Surge_6.0.1._.ipa",
+                    "6.0.1",
+                    build="4037",
+                    min_os="17.0",
+                    label="Surge 6.0.1 · Build 4037 · 正式版 · patched",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Surge_6.100.0_4026",
+                    "Surge_6.100.0_4026_._.iOS27.ipa",
+                    "6.100.0",
+                    build="4026",
+                    min_os="18.0",
+                    label="Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "surge_5.22.1_普通证书签名安装",
+                    "com.nssurge.inc.surge-ios-5.22.1_patched.ipa",
+                    "5.22.1",
+                    build="3838",
+                    min_os="17.0",
+                    label="Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+                ),
+            ],
+        }
+    )
+
+    # --------------------------------------------------------------- Loon ---
+    add_app(
+        {
+            "name": "Loon",
+            "bundleIdentifier": "com.ruikq.decar",
+            "developerName": "pxx917144686 (patched)",
+            "subtitle": "规则化代理客户端 · patched 版，需自签",
+            "description": (
+                "Loon 是 iOS 上的规则化网络代理客户端，支持策略组、规则分流、"
+                "MitM、脚本与节点订阅。\n\n"
+                "⚠️ 本源收录的是 3.5.2 TestFlight patched 版本，未签名，"
+                "需要自备证书签名。仅供个人学习研究，请支持正版。"
+            ),
+            "icon": "loon.jpg",
+            "tint": "#3B82F6",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/Surge_iOS",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "loon",
+                    "Loon_3.5.2_TF1005_patched.ipa",
+                    "3.5.2",
+                    build="1005",
+                    min_os="15.0",
+                    label="Loon 3.5.2 · TestFlight Build 1005 · patched 版",
+                )
+            ],
+        }
+    )
+
+    # ------------------------------------------ Stash / Quantumult X / Egern ---
+    add_app(
+        {
+            "name": "Stash",
+            "bundleIdentifier": "ws.stash.app",
+            "developerName": "pxx917144686 (patched)",
+            "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
+            "description": (
+                "Stash 是 iOS / iPadOS 上的规则化多协议代理客户端，支持订阅、"
+                "策略组、规则分流、MitM 与脚本。\n\n"
+                "⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。"
+                "仅供个人学习研究，请支持正版。"
+            ),
+            "icon": "stash.jpg",
+            "tint": "#7C3AED",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/Surge_iOS",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Stash",
+                    "Stash_3.6.0_._iOS27.ipa",
+                    "3.6.0",
+                    build="1324",
+                    min_os="16.0",
+                    label="Stash 3.6.0 · Build 1324 · iOS 27 版 · patched",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Stash",
+                    "Stash_3.6.0TF1315._._iOS27.ipa",
+                    "3.6.0",
+                    build="1315",
+                    min_os="16.0",
+                    label="Stash 3.6.0 · TestFlight Build 1315 · iOS 27 版 · patched",
+                ),
+            ],
+        }
+    )
+
+    add_app(
+        {
+            "name": "Quantumult X",
+            "bundleIdentifier": "com.crossutility.quantumult-x",
+            "developerName": "pxx917144686 (patched)",
+            "subtitle": "规则化代理与网络工具 · patched 版，需自签",
+            "description": (
+                "Quantumult X 是 iOS 上的规则化代理与网络工具，支持 HTTP / SOCKS5 / "
+                "Shadowsocks / VMess / Trojan、MitM、Rewrite 与 Task 脚本。\n\n"
+                "⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。"
+                "仅供个人学习研究，请支持正版。"
+            ),
+            "icon": "qx.jpg",
+            "tint": "#2F80ED",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/Surge_iOS",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Qx",
+                    "quantumult-x_1.8.1_TF950_._iOS27.ipa",
+                    "1.8.1",
+                    build="950",
+                    min_os="15.0",
+                    label="Quantumult X 1.8.1 · TestFlight Build 950 · iOS 27 版 · patched",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Qx",
+                    "Quantumult.X_1.8.1-949_.iOS27.ipa",
+                    "1.8.1",
+                    build="949",
+                    min_os="15.0",
+                    label="Quantumult X 1.8.1 · Build 949 · iOS 27 版 · patched",
+                ),
+            ],
+        }
+    )
+
+    add_app(
+        {
+            "name": "Egern",
+            "bundleIdentifier": "com.bytecrossing.Egern",
+            "developerName": "pxx917144686 (patched)",
+            "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
+            "description": (
+                "Egern 是 iOS 上的规则化多协议代理客户端，支持订阅、策略组、"
+                "规则分流、MitM 与脚本。\n\n"
+                "⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。"
+                "仅供个人学习研究，请支持正版。2.22.0 需要 iOS 18+。"
+            ),
+            "icon": "egern.jpg",
+            "tint": "#34C759",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/Surge_iOS",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Egern-2.22.0_TF_800",
+                    "Egern-2.22.0_TF_800.ipa",
+                    "2.22.0",
+                    build="800",
+                    min_os="18.0",
+                    label="Egern 2.22.0 · TestFlight Build 800 · patched",
+                ),
+                release_version(
+                    "pxx917144686/Surge_iOS",
+                    "Egern",
+                    "com.bytecrossing.Egern-2.21.0_798_patched.ipa",
+                    "2.21.0",
+                    build="798",
+                    min_os="16.0",
+                    label="Egern 2.21.0 · Build 798 · patched",
+                ),
+            ],
+        }
+    )
+
+    # ------------------------------------------------------------ iDuanJu ---
+    add_app(
+        {
+            "name": "i短剧",
+            "bundleIdentifier": "com.local.STV",
+            "developerName": "my-name-is-alan",
+            "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+            "description": (
+                "i短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架："
+                "支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、"
+                "TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。"
+                "项目以 GPL-3.0 开源，禁止付费分发。\n\n"
+                "iOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。"
+            ),
+            "icon": "iduanju.png",
+            "tint": "#E85D75",
+            "category": "entertainment",
+            "repo": "https://github.com/my-name-is-alan/iDuanJu",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": discover_releases(
+                "my-name-is-alan/iDuanJu",
+                match=lambda name: name.startswith("STV-") and name.endswith("-unsigned.ipa"),
+                parse=parse_stv_asset,
+                limit=3,
+                min_os="16.0",
+                notes_limit=6000,
+            ),
+        }
+    )
+
+
+# ----------------------------------------------------------- iDevice ---
+    add_app(
+        {
+            "name": "iDevice_ZH",
+            "bundleIdentifier": "com.pxx917144686.toolkit",
+            "developerName": "pxx917144686",
+            "subtitle": "CVE-2025-24203 免越狱系统工具",
+            "description": (
+                "iDevice_ZH 是基于 Google Project Zero CVE-2025-24203 的 iOS 系统工具："
+                "iOS 16.0 – 18.3.2 可进行免越狱系统级调整，iOS 16.0 – 18.5 支持"
+                "文件管理器与 IPA 调整注入器。\n\n"
+                "安装包为未签名 IPA，需要自备证书签名后使用。"
+            ),
+            "icon": "idevice.png",
+            "tint": "#2E7DFF",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/iDevice_ZH",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/iDevice_ZH",
+                    "build-20250525-1440",
+                    "iDevice_ZH.ipa",
+                    "1.5.0",
+                    build="6",
+                    min_os="16.0",
+                    notes_limit=3000,
+                )
+            ],
+        }
+    )
+
+    # --------------------------------------------------------------- Stay ---
+    add_app(
+        {
+            "name": "Stay",
+            "bundleIdentifier": "com.dajiu.stay.pro",
+            "developerName": "pxx917144686 (patched)",
+            "subtitle": "Stay for Safari · patched 激活版",
+            "description": (
+                "Stay for Safari 是一款 Safari 内容拦截与浏览器增强应用。\n\n"
+                "⚠️ 本源收录的是 patched 激活版本，安装包未签名，需要自备证书签名。"
+                "仅供个人学习研究，请支持正版。"
+            ),
+            "icon": "stay.jpg",
+            "tint": "#1F2937",
+            "category": "utilities",
+            "repo": "https://github.com/pxx917144686/Stay",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "pxx917144686/Stay",
+                    "0.0.1",
+                    "Stay_2.8.4.ipa",
+                    "2.8.4",
+                    build="324",
+                    min_os="15.0",
+                    label="Stay 2.8.4 (Build 324) · patched 激活版",
+                    notes_limit=3000,
+                )
+            ],
+        }
+    )
+
+
+def build_douduo() -> None:
+    data = fetch_json(DOUDUO_SOURCE)
+    entries = data.get("apps") or []
+    if not entries:
+        raise RuntimeError("DouDuo source has no apps")
+    first = entries[0]
+    versions = []
+    for index, item in enumerate(entries):
+        versions.append(
+            {
+                "version": str(item.get("version", "")),
+                "buildVersion": None,
+                "date": iso(parse_date(item.get("versionDate"))),
+                "notes": clean_notes(
+                    item.get("versionDescription") or "", 8000 if index == 0 else 3000
+                ),
+                "downloadURL": item.get("downloadURL"),
+                "size": int(item.get("size") or 0),
+                "minOSVersion": None,
+                "sha256": None,
+            }
+        )
+    add_app(
+        {
+            "name": "DouDuo",
+            "bundleIdentifier": first.get("bundleIdentifier", "me.rrmm.douduo"),
+            "developerName": "81199000",
+            "subtitle": first.get("subtitle") or "原生 SwiftUI 第三方抖音客户端",
+            "description": first.get("localizedDescription")
+            or "开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配折叠屏与 iPad。安装包未签名，需要自备证书签名。",
+            "icon": "douduo.png",
+            "tint": hex_color(first.get("tintColor", "#FE2C55"), hash_prefix=True),
+            "category": "entertainment",
+            "repo": "https://dl.oneduo.app/douduo/douduo.json",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
+def build_ipadn() -> None:
+    data = fetch_json(IPADN_SOURCE)
+    app = (data.get("apps") or [None])[0]
+    if not app:
+        raise RuntimeError("iPadn source has no apps")
+    versions = []
+    raw_versions = app.get("versions") or []
+    for index, item in enumerate(raw_versions):
+        versions.append(
+            {
+                "version": str(item.get("version", "")),
+                "buildVersion": str(item.get("buildVersion")) if item.get("buildVersion") else None,
+                "date": iso(parse_date(item.get("date"))),
+                "notes": clean_notes(
+                    item.get("localizedDescription")
+                    or app.get("versionDescription")
+                    or "",
+                    8000 if index == 0 else 2500,
+                ),
+                "downloadURL": item.get("downloadURL"),
+                "size": int(item.get("size") or 0),
+                "minOSVersion": item.get("minOSVersion"),
+                "sha256": item.get("sha256"),
+            }
+        )
+    permissions = app.get("appPermissions") or {}
+    add_app(
+        {
+            "name": app.get("name", "iPadn"),
+            "bundleIdentifier": app.get("bundleIdentifier", "app.local.iPadn"),
+            "developerName": app.get("developerName", "mengangs"),
+            "subtitle": app.get("subtitle") or "Search and install the apps you own",
+            "description": app.get("localizedDescription") or "",
+            "icon": "ipadn.png",
+            "tint": hex_color(app.get("tintColor", "#111111"), hash_prefix=True),
+            "category": app.get("category", "utilities"),
+            "repo": "https://github.com/mengangs/ipadn",
+            "entitlements": permissions.get("entitlements") or [],
+            "privacy": permissions.get("privacy") or {},
+            "screenshots": app.get("screenshots") or [],
+            "versions": versions,
+        }
+    )
+
+
+def build_erosion() -> None:
+    data = fetch_json(EROSION_SOURCE)
+    app = (data.get("apps") or [None])[0]
+    if not app:
+        raise RuntimeError("Erosion-CN source has no apps")
+    versions = []
+    raw_versions = app.get("versions") or []
+    for index, item in enumerate(raw_versions):
+        versions.append(
+            {
+                "version": str(item.get("version", "")),
+                "buildVersion": str(item.get("buildVersion")) if item.get("buildVersion") else None,
+                "date": iso(parse_date(item.get("date"))),
+                "notes": clean_notes(
+                    item.get("localizedDescription")
+                    or app.get("versionDescription")
+                    or "",
+                    8000 if index == 0 else 2500,
+                ),
+                "downloadURL": item.get("downloadURL"),
+                "size": int(item.get("size") or 0),
+                "minOSVersion": item.get("minOSVersion"),
+                "sha256": item.get("sha256"),
+            }
+        )
+    permissions = app.get("appPermissions") or {}
+    add_app(
+        {
+            "name": app.get("name", "Erosion-CN"),
+            "bundleIdentifier": app.get("bundleIdentifier", "com.jbdotparty.Erosion"),
+            "developerName": app.get("developerName", "Kianuni"),
+            "subtitle": app.get("subtitle") or "MobileGestalt 研究工具箱",
+            "description": app.get("localizedDescription") or "",
+            "icon": "erosion.png",
+            "tint": hex_color(app.get("tintColor", "#CF7D46"), hash_prefix=True),
+            "category": app.get("category", "utilities"),
+            "repo": "https://github.com/Kianuni/Erosion-CN",
+            "entitlements": permissions.get("entitlements") or [],
+            "privacy": permissions.get("privacy") or {},
+            "screenshots": app.get("screenshots") or [],
+            "versions": versions,
+        }
+    )
+
+
+# ---------------------------------------------------------------------------
+# auto-append new app builds (metadata read from the IPA itself)
+# ---------------------------------------------------------------------------
+
+AUTO_MATCHERS = {
+    "com.nssurge.inc.surge-ios": ("surge",),
+    "com.ruikq.decar": ("loon",),
+    "ws.stash.app": ("stash",),
+    "com.crossutility.quantumult-x": ("quantumult",),
+    "com.bytecrossing.Egern": ("egern",),
+    "com.pxx917144686.toolkit": ("idevice",),
+    "com.dajiu.stay.pro": ("stay",),
+}
+
+
+def auto_add_latest_builds() -> None:
+    """Add at most one newly uploaded IPA per app, reading its Info.plist."""
+    for app in APPS:
+        needles = AUTO_MATCHERS.get(app["bundleIdentifier"])
+        if not needles:
+            continue
+        repo = app["repo"].removeprefix("https://github.com/").strip("/")
+        existing = {v["downloadURL"] for v in app["versions"]}
+        latest_date = max(parse_date(v["date"]) for v in app["versions"])
+        candidates: list[tuple[datetime, dict, dict]] = []
+
+        for rel in releases(repo).values():
+            for asset in rel.get("assets", []):
+                name = asset.get("name") or ""
+                lower = name.lower()
+                if not lower.endswith(".ipa"):
+                    continue
+                if not any(needle in lower for needle in needles):
+                    continue
+                url = asset.get("browser_download_url")
+                if not url or url in existing:
+                    continue
+                stamp = parse_date(
+                    asset.get("updated_at")
+                    or rel.get("updated_at")
+                    or rel.get("published_at")
+                )
+                if stamp <= latest_date:
+                    continue
+                candidates.append((stamp, rel, asset))
+
+        if not candidates:
+            log(f"  {app['name']}: no newer IPA")
+            continue
+
+        stamp, rel, asset = max(candidates, key=lambda item: item[0])
+        log(f"  {app['name']}: inspecting {asset['name']} ({stamp:%Y-%m-%d %H:%M})")
+        try:
+            meta = ipa_metadata(asset["browser_download_url"])
+        except Exception as exc:  # noqa: BLE001 - a bad upstream asset must not break the build
+            log(f"  ! {app['name']}: cannot read IPA: {exc}")
+            continue
+
+        if meta.get("bundleIdentifier") != app["bundleIdentifier"]:
+            log(
+                f"  ! {app['name']}: bundle mismatch "
+                f"({meta.get('bundleIdentifier')}), skipped"
+            )
+            continue
+        version = str(meta.get("version") or "").strip()
+        if not version:
+            log(f"  ! {app['name']}: IPA has no CFBundleShortVersionString, skipped")
+            continue
+        build = str(meta.get("buildVersion") or "").strip() or None
+        if any(
+            v["version"] == version and v.get("buildVersion") == build
+            for v in app["versions"]
+        ):
+            log(f"  {app['name']}: {version} ({build}) already listed")
+            continue
+
+        body = clean_notes(rel.get("body") or "", 4000)
+        label = f"自动同步：{app['name']} {version}" + (f" (Build {build})" if build else "")
+        notes = f"{label}\n\n{body}".strip() if body else label
+        app["versions"].append(
+            {
+                "version": version,
+                "buildVersion": build,
+                "date": iso(stamp),
+                "notes": notes,
+                "downloadURL": asset["browser_download_url"],
+                "size": int(asset["size"]),
+                "minOSVersion": meta.get("minOSVersion"),
+                "sha256": None,
+            }
+        )
+        app["versions"].sort(key=lambda v: parse_date(v["date"]), reverse=True)
+        log(f"  + {app['name']} {version}" + (f" ({build})" if build else ""))
+
+
+# ---------------------------------------------------------------------------
+# renderers
+# ---------------------------------------------------------------------------
+
+
+def latest(app: dict[str, Any]) -> dict[str, Any]:
+    return app["versions"][0]
+
+
+def app_intro(app: dict[str, Any]) -> str:
+    """Description shown by the client: latest changelog first, then app intro."""
+    v = latest(app)
+    when = esign_date(parse_date(v["date"]))[:16]
+    build = f" (Build {v['buildVersion']})" if v.get("buildVersion") else ""
+    notes = (v["notes"] or "").strip() or "暂无更新说明。"
+    return (
+        f"📦 最近更新：v{v['version']}{build} · {when}\n\n"
+        f"{notes}\n\n"
+        f"────────────────────\n"
+        f"📖 应用介绍\n\n"
+        f"{app['description'].strip()}"
+    )
+
+
+def validate() -> None:
+    seen: set[str] = set()
+    for app in APPS:
+        bundle = app["bundleIdentifier"]
+        if bundle in seen:
+            raise RuntimeError(f"duplicate bundle identifier: {bundle}")
+        seen.add(bundle)
+        if not app["versions"]:
+            raise RuntimeError(f"no versions: {app['name']}")
+        for version in app["versions"]:
+            if not str(version["downloadURL"]).startswith("https://"):
+                raise RuntimeError(f"bad downloadURL for {app['name']}: {version['downloadURL']}")
+            if not isinstance(version["size"], int) or version["size"] <= 0:
+                raise RuntimeError(f"bad size for {app['name']} {version['version']}")
+
+
+def render_esign() -> dict[str, Any]:
+    apps = []
+    for app in APPS:
+        v = latest(app)
+        apps.append(
+            {
+                "name": app["name"],
+                "bundleIdentifier": app["bundleIdentifier"],
+                "developerName": app["developerName"],
+                "subtitle": app["subtitle"],
+                "localizedDescription": app_intro(app),
+                "iconURL": icon_url(app["icon"]),
+                "tintColor": hex_color(app["tint"], hash_prefix=False),
+                "version": v["version"],
+                "buildVersion": v["buildVersion"] or "",
+                "versionDate": esign_date(parse_date(v["date"])),
+                "versionDescription": v["notes"],
+                "downloadURL": accelerated(v["downloadURL"]),
+                "size": v["size"],
+                "isNeedlock": 0,
+                "appType": 1,
+                "type": "1",
+                "lock": "0",
+                "isLanZouCloud": "0",
+                "minOSVersion": v["minOSVersion"] or "",
+            }
+        )
+
+    newest = max(parse_date(latest(app)["date"]) for app in APPS)
+    return {
+        "name": SOURCE_NAME,
+        "identifier": SOURCE_IDENTIFIER,
+        "sourceURL": f"{RAW_BASE}/apps.json",
+        "sourceicon": icon_url("source.png"),
+        "message": (
+            "⚠️ 仅限个人使用，请勿分发、镜像或公开分享本源。\n"
+            f"聚合 {len(APPS)} 款 iOS 应用：签名工具、代理、短剧、短视频与实用工具。\n"
+            "全部安装包均未签名（部分为 patched 版），需要自备证书签名后再安装。\n"
+            "版权归各上游作者，本仓库只做个人索引，不托管 IPA。"
+        ),
+        "payURL": "",
+        "unlockURL": "",
+        "news": {
+            "title": f"{SOURCE_NAME} · 已同步",
+            "caption": f"{len(APPS)} 款应用 · 最近更新 {esign_date(newest)[:10]}",
+            "date": esign_date(newest),
+            "tintColor": SOURCE_TINT.lstrip("#"),
+            "isUnlock": 0,
+            "key": "",
+            "imageURL": icon_url("source.png"),
+            "url": REPO_URL,
+            "pay": "",
+        },
+        "apps": apps,
+    }
+
+
+def render_altstore() -> dict[str, Any]:
+    apps = []
+    for app in APPS:
+        v = latest(app)
+        versions = []
+        for item in app["versions"]:
+            entry: dict[str, Any] = {
+                "version": item["version"],
+                "date": item["date"],
+                "localizedDescription": item["notes"] or app["subtitle"],
+                "downloadURL": accelerated(item["downloadURL"]),
+                "size": item["size"],
+            }
+            if item.get("buildVersion"):
+                entry["buildVersion"] = item["buildVersion"]
+            if item.get("minOSVersion"):
+                entry["minOSVersion"] = item["minOSVersion"]
+            if item.get("sha256"):
+                entry["sha256"] = item["sha256"]
+            versions.append(entry)
+
+        app_entry: dict[str, Any] = {
+            "name": app["name"],
+            "bundleIdentifier": app["bundleIdentifier"],
+            "developerName": app["developerName"],
+            "subtitle": app["subtitle"],
+            "localizedDescription": app_intro(app),
+            "iconURL": icon_url(app["icon"]),
+            "tintColor": hex_color(app["tint"], hash_prefix=True),
+            "category": app.get("category", "utilities"),
+            "screenshots": app.get("screenshots") or [],
+            "versions": versions,
+            "appPermissions": {
+                "entitlements": app.get("entitlements") or [],
+                "privacy": app.get("privacy") or {},
+            },
+            "version": v["version"],
+            "versionDate": v["date"],
+            "versionDescription": v["notes"] or app["subtitle"],
+            "downloadURL": accelerated(v["downloadURL"]),
+            "size": v["size"],
+        }
+        if v.get("minOSVersion"):
+            app_entry["minOSVersion"] = v["minOSVersion"]
+        apps.append(app_entry)
+
+    return {
+        "name": SOURCE_NAME,
+        "identifier": SOURCE_IDENTIFIER,
+        "subtitle": "签名工具 · 代理 · 短剧 · 短视频 · 实用工具",
+        "description": (
+            "⚠️ 仅限个人使用（Personal use only），请勿分发、镜像或公开分享本源。\n\n"
+            f"SVIPM 聚合软件源：聚合 {len(APPS)} 款 iOS 应用的未签名 / patched 安装包，"
+            "数据来自各上游 GitHub Release 与官方源，自动同步。\n\n"
+            "所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather "
+            "或签名工具安装。版权归各上游作者，本仓库只做个人索引，不托管 IPA。"
+        ),
+        "iconURL": icon_url("source.png"),
+        "website": REPO_URL,
+        "tintColor": SOURCE_TINT,
+        "featuredApps": [
+            "com.local.STV",
+            "com.pxx917144686.App",
+            "me.rrmm.douduo",
+        ],
+        "apps": apps,
+        "news": [],
+    }
+
+
+def write_json(path: Path, payload: dict[str, Any]) -> None:
+    text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    path.write_text(text, encoding="utf-8")
+    log(f"[ok] {path.name}: {len(text.encode('utf-8')):,} bytes")
+
+
+def main() -> int:
+    log("== icons ==")
+    for filename, url in ICON_PLAN.items():
+        ensure_icon(filename, url)
+    source_icon = ICON_DIR / "source.png"
+    if not source_icon.exists():
+        log("  warning: icons/source.png missing; falling back to icons/app.png")
+        ensure_icon("source.png", ICON_PLAN["app.png"])
+
+    log("== GitHub releases ==")
+    build_github_apps()
+
+    log("== upstream sources ==")
+    build_douduo()
+    build_ipadn()
+    build_erosion()
+
+    log("== auto-check apps ==")
+    auto_add_latest_builds()
+
+    # Newest updated app first, in both apps.json and altstore.json.
+    APPS.sort(key=lambda app: parse_date(app["versions"][0]["date"]), reverse=True)
+
+    validate()
+    log(f"== {len(APPS)} apps, {sum(len(a['versions']) for a in APPS)} versions ==")
+
+    write_json(ROOT / "apps.json", render_esign())
+    write_json(ROOT / "altstore.json", render_altstore())
+
+    for app in APPS:
+        v = latest(app)
+        log(f"  - {app['name']:<18} {v['version']:<10} {app['bundleIdentifier']}")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except KeyboardInterrupt:
+        raise SystemExit(130)
