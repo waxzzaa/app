@@ -474,6 +474,7 @@ ICON_PLAN = {
         "12ff9a7a-ee53-1850-81e8-8d2d3869cbba/"
         "AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     ),
+    "reloc.png": "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png",
     "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
@@ -851,6 +852,41 @@ def build_github_apps() -> None:
     )
 
 
+    # -------------------------------------------------------------- Reloc ---
+    add_app(
+        {
+            "name": "Reloc",
+            "bundleIdentifier": "dev.reloc.ios",
+            "developerName": "Reukix",
+            "subtitle": "本机虚拟外设定位模拟工具",
+            "description": (
+                "Reloc 是面向 iPhone（iOS 17+）的本机虚拟外设定位模拟工具："
+                "通过 CoreAccessories 创建虚拟外设，以 iAP2 / MFi-v3 / NMEA "
+                "注入定位，无需电脑、配对文件、代理或 VPN。支持地图选点、"
+                "坐标与海拔输入、后台保活，以及停止后恢复真实定位。\n\n"
+                "安装包为未签名 IPA，需要自备证书签名后使用；仅支持 iPhone。"
+            ),
+            "icon": "reloc.png",
+            "tint": "#0A84FF",
+            "category": "utilities",
+            "repo": "https://github.com/Reukix/Reloc",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "Reukix/Reloc",
+                    "v1.0.3",
+                    "Reloc.ipa",
+                    "1.0.3",
+                    build="4",
+                    min_os="17.0",
+                    notes_limit=6000,
+                )
+            ],
+        }
+    )
+
+
 def build_douduo() -> None:
     data = fetch_json(DOUDUO_SOURCE)
     entries = data.get("apps") or []
@@ -994,6 +1030,7 @@ AUTO_MATCHERS = {
     "com.bytecrossing.Egern": ("egern",),
     "com.pxx917144686.toolkit": ("idevice",),
     "com.dajiu.stay.pro": ("stay",),
+    "dev.reloc.ios": ("reloc",),
 }
 
 
