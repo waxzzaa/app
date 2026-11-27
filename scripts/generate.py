@@ -477,6 +477,8 @@ ICON_PLAN = {
     "reloc.png": "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png",
     "orca.png": "https://raw.githubusercontent.com/huami1314/orca-ios/main/docs/images/icon.png",
     "gestaltx.png": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "zhihu.png": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/main/src/assets/images/icon.png",
+    "tieba.png": "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
     "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
@@ -955,6 +957,71 @@ def build_github_apps() -> None:
     )
 
 
+    # -------------------------------------------------------------- Zhihu ---
+    add_app(
+        {
+            "name": "知乎--",
+            "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+            "developerName": "huamurui",
+            "subtitle": "轻量、无广告的第三方知乎客户端",
+            "description": (
+                "知乎-- 是一款轻量、无广告的第三方知乎客户端，支持推荐、热榜、关注、"
+                "同城、知乎日报、全站与用户搜索、折叠回答卡片和左右切换回答等。\n\n"
+                "iOS 版为未签名 IPA，需要自备证书签名后使用。"
+            ),
+            "icon": "zhihu.png",
+            "tint": "#1772F6",
+            "category": "social",
+            "repo": "https://github.com/huamurui/zhihu-minus-minus",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "huamurui/zhihu-minus-minus",
+                    "v0.10.1",
+                    "zhihu-minus-minus-v0.10.1-unsigned.ipa",
+                    "0.10.1",
+                    build="1",
+                    min_os="16.4",
+                    notes_limit=6000,
+                )
+            ],
+        }
+    )
+
+    # ------------------------------------------------------------ TiebaPure ---
+    add_app(
+        {
+            "name": "TiebaPure",
+            "bundleIdentifier": "dev.infinityf4p.tiebapure",
+            "developerName": "infinityf4p",
+            "subtitle": "轻量、无广告的第三方贴吧客户端",
+            "description": (
+                "TiebaPure 是一款第三方百度贴吧客户端，支持浏览、签到、点赞、"
+                "发帖与回复、关键词 / 用户 / 贴吧屏蔽、浏览历史、iPad 双栏布局等。\n\n"
+                "iOS 版为未签名 IPA，需要自备证书签名后使用。"
+            ),
+            "icon": "tieba.png",
+            "tint": "#3388FF",
+            "category": "social",
+            "repo": "https://github.com/infinityf4p/TiebaPure-iOS",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "infinityf4p/TiebaPure-iOS",
+                    "v1.4.15",
+                    "TiebaPure-v1.4.15-unsigned.ipa",
+                    "1.4.15",
+                    build="59",
+                    min_os="16.4",
+                    notes_limit=6000,
+                )
+            ],
+        }
+    )
+
+
 def build_douduo() -> None:
     data = fetch_json(DOUDUO_SOURCE)
     entries = data.get("apps") or []
@@ -1101,6 +1168,8 @@ AUTO_MATCHERS = {
     "dev.reloc.ios": ("reloc",),
     "com.thm.orcaios": ("orca",),
     "com.huami.gestultx": ("gestaltx",),
+    "com.huamurui.ZhihuMinusMinus": ("zhihu",),
+    "dev.infinityf4p.tiebapure": ("tieba",),
 }
 
 
