@@ -69,6 +69,19 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
     },
     {
+      "name": "FLEX",
+      "package": "com.pxx917144686.flex.dylib",
+      "version": "0.01",
+      "type": "dylib",
+      "architecture": "iphoneos-arm64",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/FLEX/releases/download/0.01/FLEX%2B%2B.dylib",
+      "size": 12486816,
+      "date": "2026-09-23T06:54:15Z",
+      "repo": "https://github.com/pxx917144686/FLEX",
+      "description": "FLEX 越狱插件（dylib），需要 TrollStore / Sileo / Zebra 环境。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
+    },
+    {
       "name": "ActionGesture",
       "package": "com.huami.actiongesture",
       "version": "0.0-3",
@@ -160,6 +173,32 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
     },
     {
+      "name": "WeChat Liquid Glass",
+      "package": "com.wechat.pxx917144686",
+      "version": "1.0.6-1",
+      "type": "deb",
+      "architecture": "iphoneos-arm64",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/WeChat_LiquidGlass/releases/download/1.0.6/com.wechat.pxx917144686_1.0.6-1_iphoneos-arm64.deb",
+      "size": 12010,
+      "date": "2025-10-19T10:06:50Z",
+      "repo": "https://github.com/pxx917144686/WeChat_LiquidGlass",
+      "description": "为微信启用系统级 Liquid Glass 效果",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
+    },
+    {
+      "name": "WeChat_LiquidGlass",
+      "package": "com.pxx917144686.wechat_liquidglass.dylib",
+      "version": "1.0.6",
+      "type": "dylib",
+      "architecture": "iphoneos-arm64",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/WeChat_LiquidGlass/releases/download/1.0.6/WeChat_LiquidGlass.dylib",
+      "size": 91616,
+      "date": "2025-10-19T10:06:48Z",
+      "repo": "https://github.com/pxx917144686/WeChat_LiquidGlass",
+      "description": "WeChat_LiquidGlass 越狱插件（dylib），需要 TrollStore / Sileo / Zebra 环境。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
+    },
+    {
       "name": "WCEnableUndoDel",
       "package": "com.huami.wcenableundodel",
       "version": "1.0.0",
@@ -186,6 +225,32 @@
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
     },
     {
+      "name": "FLEX_ZH",
+      "package": "com.pxx917144686.flex_zh.dylib",
+      "version": "0.0.1",
+      "type": "dylib",
+      "architecture": "iphoneos-arm64",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/FLEX_ZH/releases/download/0.0.1/FLEX_ZH.dylib",
+      "size": 9482944,
+      "date": "2025-05-09T09:44:15Z",
+      "repo": "https://github.com/pxx917144686/FLEX_ZH",
+      "description": "FLEX_ZH 越狱插件（dylib），需要 TrollStore / Sileo / Zebra 环境。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
+    },
+    {
+      "name": "FLEX 调试工具",
+      "package": "com.flex.lib",
+      "version": "1.0-3+debug",
+      "type": "deb",
+      "architecture": "iphoneos-arm",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/FLEX_ZH/releases/download/0.0.1/FLEX_ZH_.deb",
+      "size": 2687954,
+      "date": "2025-05-09T09:43:42Z",
+      "repo": "https://github.com/pxx917144686/FLEX_ZH",
+      "description": "FLEX (中文版) - 支持iOS 9.0及以上设备",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
+    },
+    {
       "name": "DYEnablePanelModernStyle",
       "package": "com.huami.dyenablepanelmodernstyle",
       "version": "1.0.0",
@@ -196,6 +261,19 @@
       "date": "2025-04-06T08:02:42Z",
       "repo": "https://github.com/huami1314/DYEnablePanelModernStyle",
       "description": "强制启用新版抖音长按 UI（现代风）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
+    },
+    {
+      "name": "iridium",
+      "package": "wiki.qaq.iridium",
+      "version": "1.2.15-REL-1642832736",
+      "type": "deb",
+      "architecture": "iphoneos-arm",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/Iridium_iOS/releases/download/1.2.15/iridium.deb",
+      "size": 5425364,
+      "date": "2024-06-27T23:49:26Z",
+      "repo": "https://github.com/pxx917144686/Iridium_iOS",
+      "description": "An iOS application decrypter built ready for use.",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/devrepo/main/CydiaIcon.png"
     }
   ]
