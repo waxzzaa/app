@@ -475,6 +475,8 @@ ICON_PLAN = {
         "AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     ),
     "reloc.png": "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png",
+    "orca.png": "https://raw.githubusercontent.com/huami1314/orca-ios/main/docs/images/icon.png",
+    "gestaltx.png": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
@@ -887,6 +889,72 @@ def build_github_apps() -> None:
     )
 
 
+    # --------------------------------------------------------------- Orca ---
+    add_app(
+        {
+            "name": "Orca",
+            "bundleIdentifier": "com.thm.orcaios",
+            "developerName": "huami1314",
+            "subtitle": "Orca AI Agent 的 iPhone 客户端",
+            "description": (
+                "Orca 是一个用于运行和管理多个 AI Agent（Claude Code、Grok、Agy、"
+                "Codex 等）的工具；这里是社区维护的 iPhone 客户端，支持 Live Activity、"
+                "画中画和远程会话。\n\n"
+                "安装包为未签名 IPA，需要自备证书签名后使用。"
+            ),
+            "icon": "orca.png",
+            "tint": "#4F7CFF",
+            "category": "developer",
+            "repo": "https://github.com/huami1314/orca-ios",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "huami1314/orca-ios",
+                    "v0.1.4",
+                    "Orca-iOS-v0.1.4-unsigned.ipa",
+                    "0.1.4",
+                    build="5",
+                    min_os="26.0",
+                    notes_limit=6000,
+                )
+            ],
+        }
+    )
+
+    # ------------------------------------------------------------ GestaltX ---
+    add_app(
+        {
+            "name": "GestaltX",
+            "bundleIdentifier": "com.huami.gestultx",
+            "developerName": "huami1314",
+            "subtitle": "iOS 27 MobileGestalt 编辑器",
+            "description": (
+                "GestaltX 是面向 iOS 27.x 的 MobileGestalt 编辑器，支持区域代码、"
+                "设备预设、显示 / AOD / 设备参数调整与备份。\n\n"
+                "安装包为未签名 IPA，需要自备证书签名；系统级修改有风险，请先备份。"
+            ),
+            "icon": "gestaltx.png",
+            "tint": "#8B5CF6",
+            "category": "utilities",
+            "repo": "https://github.com/huami1314/GestaltX",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "huami1314/GestaltX",
+                    "v1.1.1",
+                    "GestaltX_1.1.1.ipa",
+                    "1.1.1",
+                    build="11140102",
+                    min_os="26.0",
+                    notes_limit=6000,
+                )
+            ],
+        }
+    )
+
+
 def build_douduo() -> None:
     data = fetch_json(DOUDUO_SOURCE)
     entries = data.get("apps") or []
@@ -1031,6 +1099,8 @@ AUTO_MATCHERS = {
     "com.pxx917144686.toolkit": ("idevice",),
     "com.dajiu.stay.pro": ("stay",),
     "dev.reloc.ios": ("reloc",),
+    "com.thm.orcaios": ("orca",),
+    "com.huami.gestultx": ("gestaltx",),
 }
 
 
