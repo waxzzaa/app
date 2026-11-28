@@ -9,7 +9,7 @@
   "news": {
     "title": "iOS 个人收藏 · 已同步",
     "caption": "19 款应用 · 最近更新 2026-11-28",
-    "date": "2026-11-28 12:36:13",
+    "date": "2026-11-28 18:21:14",
     "tintColor": "5B8DEF",
     "isUnlock": 0,
     "key": "",
@@ -18,6 +18,27 @@
     "pay": ""
   },
   "apps": [
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📦 最近更新：v2.9.2 · 2026-11-28 18:21\n\n#修改\n\n1.改进：iOS26中脱壳失败问题\n\n────────────────────\n📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "4F7CFF",
+      "version": "2.9.2",
+      "buildVersion": "",
+      "versionDate": "2026-11-28 18:21:14",
+      "versionDescription": "#修改\n\n1.改进：iOS26中脱壳失败问题",
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.9.2/APP_2.9.2.ipa",
+      "size": 54730150,
+      "isNeedlock": 0,
+      "appType": 1,
+      "type": "1",
+      "lock": "0",
+      "isLanZouCloud": "0",
+      "minOSVersion": "16.0"
+    },
     {
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
@@ -59,27 +80,6 @@
       "lock": "0",
       "isLanZouCloud": "0",
       "minOSVersion": "26.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📦 最近更新：v2.9.1 · 2026-11-28 03:37\n\n#修改\n\n1.改进：大文件（游戏APP）下载导致崩溃问题\n2.更新：核对多国语言字符串\n3.完善：设置-源代码\n\n────────────────────\n📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
-      "tintColor": "4F7CFF",
-      "version": "2.9.1",
-      "buildVersion": "",
-      "versionDate": "2026-11-28 03:37:42",
-      "versionDescription": "#修改\n\n1.改进：大文件（游戏APP）下载导致崩溃问题\n2.更新：核对多国语言字符串\n3.完善：设置-源代码",
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/2.9.1/APP_2.9.1.ipa",
-      "size": 54732459,
-      "isNeedlock": 0,
-      "appType": 1,
-      "type": "1",
-      "lock": "0",
-      "isLanZouCloud": "0",
-      "minOSVersion": "16.0"
     },
     {
       "name": "DouDuo",
