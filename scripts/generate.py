@@ -1592,7 +1592,6 @@ def main() -> int:
     build_douduo()
     build_ipadn()
     build_erosion()
-    build_zybb()
 
     log("== auto-check apps ==")
     auto_add_latest_builds()
