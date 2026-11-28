@@ -487,6 +487,7 @@ ICON_PLAN = {
     "gestaltx.png": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     "zhihu.png": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/main/src/assets/images/icon.png",
     "tieba.png": "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "3106.png": "https://gitee.com/tangzhanyuan/3106/raw/3106/docs/images/app-icon.png",
     "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
@@ -502,6 +503,42 @@ def add_app(app: dict[str, Any]) -> None:
     if not app["versions"]:
         raise RuntimeError(f"app without versions: {app['name']}")
     APPS.append(app)
+
+
+def build_gitee_apps() -> None:
+    # ---------------------------------------------------------------- 3106 ---
+    add_app(
+        {
+            "name": "3106",
+            "bundleIdentifier": "com.qingtang.3106",
+            "developerName": "青棠",
+            "subtitle": "无越狱 iOS 容器管理工具",
+            "description": (
+                "3106 是一款无需越狱的 iOS 容器管理工具：应用数据替换、补丁、"
+                "缓存清理、壁纸与拨号主题、应用迁移、备份与恢复等。\n\n"
+                "安装包为未签名 IPA，需要自备证书签名后使用；iOS 26.7+ / 27.x "
+                "需要 App Group entitlement。"
+            ),
+            "icon": "3106.png",
+            "tint": "#0A84FF",
+            "category": "utilities",
+            "repo": "https://gitee.com/tangzhanyuan/3106",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                {
+                    "version": "3.2.12",
+                    "buildVersion": "40",
+                    "date": iso(parse_date("2026-11-27T00:00:00+08:00")),
+                    "notes": "v3.2.12（build 40）· 2026-11-27\n\n无越狱 iOS 容器管理工具更新。",
+                    "downloadURL": "https://gitee.com/tangzhanyuan/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
+                    "size": 6282387,
+                    "minOSVersion": "16.0",
+                    "sha256": None,
+                }
+            ],
+        }
+    )
 
 
 def build_zybb() -> None:
@@ -1547,6 +1584,9 @@ def write_json(path: Path, payload: dict[str, Any]) -> None:
 def main() -> int:
     log("== GitHub releases ==")
     build_github_apps()
+
+    log("== Gitee apps ==")
+    build_gitee_apps()
 
     log("== upstream sources ==")
     build_douduo()
