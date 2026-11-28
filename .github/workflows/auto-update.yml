@@ -2,8 +2,8 @@ name: Auto Update Source
 
 on:
   schedule:
-    # 09:00 and 00:00 Beijing time = 01:00 and 16:00 UTC
-    - cron: "0 1,16 * * *"
+    # Every hour at :00 UTC (also :00 Beijing, UTC+8)
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
