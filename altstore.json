@@ -2,7 +2,7 @@
   "name": "iOS 个人收藏",
   "identifier": "com.waxzzaa.app.collection",
   "subtitle": "签名工具 · 代理 · 短剧 · 短视频 · 实用工具",
-  "description": "⚠️ 仅限个人使用（Personal use only），请勿分发、镜像或公开分享本源。\n\nSVIPM 聚合软件源：聚合 477 款 iOS 应用的未签名 / patched 安装包，数据来自各上游 GitHub Release 与官方源，自动同步。\n\n所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather 或签名工具安装。版权归各上游作者，本仓库只做个人索引，不托管 IPA。",
+  "description": "⚠️ 仅限个人使用（Personal use only），请勿分发、镜像或公开分享本源。\n\nSVIPM 聚合软件源：聚合 478 款 iOS 应用的未签名 / patched 安装包，数据来自各上游 GitHub Release 与官方源，自动同步。\n\n所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather 或签名工具安装。版权归各上游作者，本仓库只做个人索引，不托管 IPA。",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
@@ -285,6 +285,38 @@
       "versionDescription": "DouDuo 1.7.5 · 长视频开头、快进不卡 · 好友消息加载得出来\n\n包为未签名 IPA，需要自行签名安装。\n\n长视频：开头不卡、快进不卡\n- 刚划到长视频不再卡在开头：以前有时缓冲已经有好几秒，画面还停在第一帧不动，要等十几二十秒。现在内容够了就直接开播。\n- 快进拖完马上接着播：以前拖到远处，画面会停住不动，要再拖一下才走。现在松手 2 秒内就开始播。\n\n信息：好友消息加载得出来了\n- 粉丝私信多的账号，好友的会话以前被挤在后面，一直显示「加载更多会话」却加载不出来。现在点一下会一直往下翻，直到翻出好友会话；翻到底会显示「没有更多会话了」。好友会话太少时，进信息页会自动翻一次。\n- 顶部朋友头像排有时是空的，现在先用最近联系人补上。\n\n修复\n- 推荐里刷到直播时偶尔闪退（工单 B48）。\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。\n\n验证与仍需确认的边界\n- 长视频开头卡、快进卡：根据作者 iPhone Duo 真机日志修的；快进在模拟器上限速复现过，修前修后对比过，作者真机试过，确认好了很多。\n- 信息页好友会话：作者真机确认能加载出来了。\n- 直播闪退：根据真机崩溃报告修的，没有专门长时间复测。",
       "downloadURL": "https://dl.oneduo.app/douduo/v1.7.5/DouDuo-1.7.5-unsigned.ipa",
       "size": 23627752
+    },
+    {
+      "name": "3106",
+      "bundleIdentifier": "com.qingtang.3106",
+      "developerName": "青棠",
+      "subtitle": "无越狱 iOS 容器管理工具",
+      "localizedDescription": "📦 最近更新：v3.2.12 (Build 40) · 2026-11-27 00:00\n\nv3.2.12（build 40）· 2026-11-27\n\n无越狱 iOS 容器管理工具更新。\n\n────────────────────\n📖 应用介绍\n\n3106 是一款无需越狱的 iOS 容器管理工具：应用数据替换、补丁、缓存清理、壁纸与拨号主题、应用迁移、备份与恢复等。\n\n安装包为未签名 IPA，需要自备证书签名后使用；iOS 26.7+ / 27.x 需要 App Group entitlement。",
+      "iconURL": "https://gitee.com/tangzhanyuan/3106/raw/3106/docs/images/app-icon.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.2.12",
+          "date": "2026-11-26T16:00:00Z",
+          "localizedDescription": "v3.2.12（build 40）· 2026-11-27\n\n无越狱 iOS 容器管理工具更新。",
+          "downloadURL": "https://gitee.com/tangzhanyuan/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
+          "size": 6282387,
+          "buildVersion": "40",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.2.12",
+      "versionDate": "2026-11-26T16:00:00Z",
+      "versionDescription": "v3.2.12（build 40）· 2026-11-27\n\n无越狱 iOS 容器管理工具更新。",
+      "downloadURL": "https://gitee.com/tangzhanyuan/3106/releases/download/v3.2.12/3106-3.2.12-unsigned.ipa",
+      "size": 6282387,
+      "minOSVersion": "16.0"
     },
     {
       "name": "i短剧",
