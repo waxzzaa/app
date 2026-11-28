@@ -488,6 +488,7 @@ ICON_PLAN = {
     "zhihu.png": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/main/src/assets/images/icon.png",
     "tieba.png": "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/main/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
     "3106.png": "https://gitee.com/tangzhanyuan/3106/raw/3106/docs/images/app-icon.png",
+    "wqfiles.png": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
     "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
@@ -503,6 +504,43 @@ def add_app(app: dict[str, Any]) -> None:
     if not app["versions"]:
         raise RuntimeError(f"app without versions: {app['name']}")
     APPS.append(app)
+
+
+def build_wqfiles() -> None:
+    # ------------------------------------------------------------- WQFiles ---
+    add_app(
+        {
+            "name": "WQ Files",
+            "bundleIdentifier": "cz.kolbi.wqfiles",
+            "developerName": "kolbicz",
+            "subtitle": "iOS 26/27 文件管理与缓存清理工具",
+            "description": (
+                "WQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存"
+                "清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和"
+                "系统容器。\n\n"
+                "注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；"
+                "支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，"
+                "需要自备证书签名后使用。"
+            ),
+            "icon": "wqfiles.png",
+            "tint": "#0A84FF",
+            "category": "utilities",
+            "repo": "https://github.com/kolbicz/WQFiles",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": [
+                release_version(
+                    "kolbicz/WQFiles",
+                    "v0.9.30",
+                    "WQFiles.ipa",
+                    "0.9.30",
+                    build="115",
+                    min_os="26.0",
+                    notes_limit=6000,
+                )
+            ],
+        }
+    )
 
 
 def build_gitee_apps() -> None:
@@ -1325,6 +1363,7 @@ AUTO_MATCHERS = {
     "com.pxx917144686.toolkit": ("idevice",),
     "com.dajiu.stay.pro": ("stay",),
     "dev.reloc.ios": ("reloc",),
+    "cz.kolbi.wqfiles": ("wqfiles",),
     "com.thm.orcaios": ("orca",),
     "com.huami.gestultx": ("gestaltx",),
     "com.huamurui.ZhihuMinusMinus": ("zhihu",),
@@ -1584,6 +1623,7 @@ def write_json(path: Path, payload: dict[str, Any]) -> None:
 def main() -> int:
     log("== GitHub releases ==")
     build_github_apps()
+    build_wqfiles()
 
     log("== Gitee apps ==")
     build_gitee_apps()
