@@ -23,6 +23,7 @@ Run:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import plistlib
@@ -32,6 +33,7 @@ import sys
 import tempfile
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 from datetime import datetime, timedelta, timezone
@@ -54,6 +56,8 @@ if PROXY_BASE and not PROXY_BASE.endswith("/"):
 SOURCE_NAME = "iOS 个人收藏"
 SOURCE_IDENTIFIER = "com.waxzzaa.app.collection"
 SOURCE_TINT = "#5B8DEF"
+ZYBB_SOURCE = "https://zybb.zhoumo.store/appstore"
+ZYBB_ICON = "https://yzbb.zhoumo.store/uploads/icons/75b6c5d891ed6fac9169823fb7ff1230.jpeg"
 
 CST = timezone(timedelta(hours=8))
 UA = (
@@ -228,6 +232,10 @@ def accelerated(url: str) -> str:
 
 def icon_url(filename: str) -> str:
     """Return a public upstream icon URL; the repository stores no image files."""
+    if filename.startswith("http://"):
+        filename = "https://" + filename[len("http://") :]
+    if filename.startswith("https://"):
+        return accelerated(filename)
     if filename == "source.png":
         return accelerated(ICON_PLAN["app.png"])
     return accelerated(ICON_PLAN.get(filename, ICON_PLAN["app.png"]))
@@ -494,6 +502,120 @@ def add_app(app: dict[str, Any]) -> None:
     if not app["versions"]:
         raise RuntimeError(f"app without versions: {app['name']}")
     APPS.append(app)
+
+
+def build_zybb() -> None:
+    """Import and group apps from the zybb ESign source."""
+    payload = None
+    last_error: Exception | None = None
+    for attempt in range(1, 4):
+        try:
+            req = urllib.request.Request(
+                ZYBB_SOURCE,
+                headers={
+                    "User-Agent": "ESign/1.0",
+                    "Accept": "application/json, text/plain, */*",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            break
+        except Exception as exc:  # noqa: BLE001
+            last_error = exc
+            if attempt < 3:
+                time.sleep(1.5 * attempt)
+    if payload is None:
+        raise RuntimeError(f"zybb source failed: {last_error}")
+    items = payload.get("apps") or []
+    if not isinstance(items, list):
+        raise RuntimeError("unexpected zybb source payload")
+
+    groups: dict[str, dict[str, Any]] = {}
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        name = str(item.get("name") or "").strip()
+        url = str(item.get("downloadURL") or "").strip()
+        if url:
+            parts = urllib.parse.urlsplit(url)
+            url = urllib.parse.urlunsplit(
+                (
+                    parts.scheme,
+                    parts.netloc,
+                    urllib.parse.quote(parts.path, safe="/%:@"),
+                    parts.query,
+                    parts.fragment,
+                )
+            )
+        version = str(item.get("version") or "").strip()
+        try:
+            size = int(str(item.get("size") or "0"))
+        except ValueError:
+            size = 0
+        if not name or not url.startswith("https://") or not version or size <= 0:
+            continue
+        key = name.casefold()
+        group = groups.setdefault(key, {"name": name, "versions": {}})
+        candidate = {
+            "version": version,
+            "date": iso(parse_date(item.get("versionDate"))),
+            "notes": clean_notes(str(item.get("versionDescription") or ""), 3000),
+            "downloadURL": url,
+            "size": size,
+            "icon": str(item.get("iconURL") or "").strip(),
+            "tint": str(item.get("tintColor") or "").strip(),
+        }
+        previous = group["versions"].get(version)
+        if previous is None or parse_date(candidate["date"]) > parse_date(previous["date"]):
+            group["versions"][version] = candidate
+
+    existing_names = {app["name"].strip().casefold() for app in APPS}
+    added = 0
+    for key, group in groups.items():
+        if key in existing_names:
+            continue
+        versions = sorted(
+            group["versions"].values(),
+            key=lambda v: parse_date(v["date"]),
+            reverse=True,
+        )
+        if not versions:
+            continue
+        latest_version = versions[0]
+        icon = next((v["icon"] for v in versions if v["icon"]), ZYBB_ICON)
+        tint = latest_version["tint"] or "#0A84FF"
+        description = f"{group['name']}（来自一只冰冰的软件源）"
+        add_app(
+            {
+                "name": group["name"],
+                "bundleIdentifier": "com.zybb."
+                + hashlib.md5(key.encode("utf-8")).hexdigest()[:16],
+                "developerName": "一只冰冰的软件源",
+                "subtitle": "精选应用",
+                "description": description,
+                "icon": icon,
+                "tint": tint,
+                "category": "utilities",
+                "repo": ZYBB_SOURCE,
+                "entitlements": [],
+                "screenshots": [],
+                "versions": [
+                    {
+                        "version": v["version"],
+                        "buildVersion": None,
+                        "date": v["date"],
+                        "notes": v["notes"],
+                        "downloadURL": v["downloadURL"],
+                        "size": v["size"],
+                        "minOSVersion": None,
+                        "sha256": None,
+                    }
+                    for v in versions
+                ],
+            }
+        )
+        added += 1
+    log(f"  zybb: {len(items)} records -> {added} apps")
 
 
 def build_github_apps() -> None:
@@ -1430,6 +1552,7 @@ def main() -> int:
     build_douduo()
     build_ipadn()
     build_erosion()
+    build_zybb()
 
     log("== auto-check apps ==")
     auto_add_latest_builds()
