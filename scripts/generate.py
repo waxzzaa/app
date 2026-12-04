@@ -13,6 +13,11 @@ Data comes from:
     my-name-is-alan/iDuanJu
   * the upstream JSON sources for DouDuo, iPadn and Erosion-CN
 
+Every IPA is additionally committed to the `assets` branch of this repository
+so downloads keep working if an upstream deletes its release assets. Set
+SVIPM_MIRROR=off to skip mirroring (URLs then point at the upstreams).
+Mirroring failures never break the build: the upstream URL is used instead.
+
 Only the Python standard library is used. Set GITHUB_TOKEN (or GH_TOKEN) to
 raise the GitHub API rate limit; locally the script falls back to
 `gh auth token`.
@@ -131,22 +136,23 @@ def github(path: str) -> Any:
     if token:
         headers["Authorization"] = f"Bearer {token}"
     last: Exception | None = None
-    for attempt in range(1, 4):
+    for attempt in range(1, 6):
         try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                payload = resp.read()
+            return json.loads(payload.decode("utf-8"))
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", "replace")[:400]
             last = RuntimeError(f"GitHub API {exc.code} for {path}: {body}")
-            if exc.code in (403, 429) and attempt < 3:
+            if exc.code in (403, 429) and attempt < 5:
                 time.sleep(3 * attempt)
                 continue
             raise last
         except Exception as exc:  # noqa: BLE001
             last = exc
-            if attempt < 3:
-                time.sleep(1.5 * attempt)
+            if attempt < 5:
+                time.sleep(2 * attempt)
     raise RuntimeError(f"GitHub API failed: {path}: {last}")
 
 
@@ -267,6 +273,264 @@ def download_file(
                 raise RuntimeError("file exceeds size limit")
             fh.write(chunk)
     return total
+
+# ---------------------------------------------------------------------------
+# asset mirroring: commit every IPA to the `assets` branch of this repository
+# so downloads keep working even if an upstream deletes its release assets.
+# Download URLs point at raw.githubusercontent.com/<repo>/assets/<file>.
+# ---------------------------------------------------------------------------
+
+ASSETS_BRANCH = "assets"
+ASSETS_MAX_BYTES = 95 * 1024 * 1024  # stay under GitHub's 100 MiB file limit
+RAW_ASSETS_BASE = f"https://raw.githubusercontent.com/{REPO_SLUG}/{ASSETS_BRANCH}"
+
+_mirror_enabled = os.environ.get("SVIPM_MIRROR", "on").strip().lower() not in {
+    "off",
+    "0",
+    "false",
+    "no",
+}
+
+_gh_available: bool | None = None
+
+
+def gh_run(args: list[str], *, check: bool = True) -> subprocess.CompletedProcess:
+    proc = subprocess.run(
+        ["gh", *args],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        timeout=900,
+        check=False,
+    )
+    if check and proc.returncode != 0:
+        raise RuntimeError(
+            f"gh {' '.join(args[:4])} failed ({proc.returncode}): "
+            f"{(proc.stderr or proc.stdout).strip()[:300]}"
+        )
+    return proc
+
+
+def git_run(
+    args: list[str], *, cwd: Path | None = None, timeout: int = 1800
+) -> subprocess.CompletedProcess:
+    proc = subprocess.run(
+        ["git", *args],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        timeout=timeout,
+        check=False,
+    )
+    return proc
+
+
+def gh_ok() -> bool:
+    global _gh_available
+    if _gh_available is None:
+        try:
+            _gh_available = (
+                gh_run(["auth", "token"], check=False).returncode == 0
+                and gh_run(["api", f"repos/{REPO_SLUG}"], check=False).returncode == 0
+            )
+        except Exception:  # noqa: BLE001 - gh missing or unusable
+            _gh_available = False
+        if not _gh_available:
+            log("  mirror: gh unavailable, downloads stay on upstream")
+    return _gh_available
+
+
+_MIRROR_STATE: dict[str, Any] = {
+    "ready": False,
+    "files": {},
+    "pending": {},
+    "sources": {},
+    "dir": None,
+}
+
+
+def _slugify(name: str) -> str:
+    slug = re.sub(r"[^A-Za-z0-9._-]+", "-", name).strip("-")
+    return slug or "app"
+
+
+def mirror_begin() -> None:
+    """Prepare a scratch clone of the assets branch (best-effort)."""
+    _MIRROR_STATE.update(
+        {"ready": False, "files": {}, "pending": {}, "sources": {}, "dir": None}
+    )
+    if not _mirror_enabled or not gh_ok():
+        return
+    try:
+        tmp = Path(tempfile.mkdtemp(prefix="svipm-assets-"))
+        clone = tmp / "assets"
+        token = github_token() or ""
+        origin = f"https://x-access-token:{token}@github.com/{REPO_SLUG}.git"
+        proc = git_run(
+            [
+                "clone",
+                "--depth",
+                "1",
+                "--branch",
+                ASSETS_BRANCH,
+                "--filter=blob:limit=1m",
+                "--no-checkout",
+                origin,
+                str(clone),
+            ],
+            timeout=900,
+        )
+        if proc.returncode != 0:
+            # branch does not exist yet: create an empty repo and push it up
+            log("  mirror: assets branch missing, will create it")
+            clone.mkdir()
+            init = git_run(["init", "--initial-branch", ASSETS_BRANCH], cwd=clone)
+            if init.returncode != 0:
+                log(f"  mirror: git init failed: {init.stderr.strip()[:200]}")
+                return
+            remote = git_run(["remote", "add", "origin", origin], cwd=clone)
+            if remote.returncode != 0:
+                log(f"  mirror: git remote failed: {remote.stderr.strip()[:200]}")
+                return
+        else:
+            # sparse checkout of the branch tips without downloading IPA blobs:
+            # file sizes are read from the index, existing files are re-fetched
+            # only when a new sibling file must be committed (partial clone).
+            checkout = git_run(
+                ["sparse-checkout", "set", "--no-cone", "/README.md"], cwd=clone
+            )
+            if checkout.returncode != 0:
+                log(
+                    f"  mirror: sparse checkout failed: "
+                    f"{checkout.stderr.strip()[:200]}"
+                )
+        proc = git_run(["checkout", ASSETS_BRANCH], cwd=clone, timeout=600)
+        if proc.returncode != 0:
+            log(f"  mirror: checkout failed: {proc.stderr.strip()[:200]}")
+        readme = clone / "README.md"
+        if not readme.exists():
+            readme.write_text(
+                "# IPA 镜像\n\n"
+                "本分支存放聚合源引用的安装包镜像，由 scripts/generate.py 自动维护，"
+                "请勿手动修改。\n\n"
+                "⚠️ 仅供个人学习与研究使用，下载内容请在 24 小时内自行删除；"
+                "所有应用版权归原作者所有。若你是一位开发者且不希望自己的作品被镜像，"
+                "请在本仓库提 issue，会尽快移除。\n",
+                encoding="utf-8",
+            )
+        # File sizes come from the git index (no blob download needed with a
+        # partial clone); --no-checkout keeps existing IPAs off disk.
+        ls_proc = git_run(
+            ["ls-files", "-z", "--", "*.ipa"], cwd=clone, timeout=300
+        )
+        index_files: dict[str, int] = {}
+        if ls_proc.returncode == 0 and ls_proc.stdout:
+            names = [n for n in ls_proc.stdout.split("\0") if n]
+            for name in names:
+                size_proc = git_run(
+                    ["cat-file", "-s", f"HEAD:{name}"], cwd=clone, timeout=60
+                )
+                if size_proc.returncode == 0 and size_proc.stdout.strip().isdigit():
+                    index_files[Path(name).name] = int(size_proc.stdout.strip())
+        _MIRROR_STATE["dir"] = clone
+        _MIRROR_STATE["files"] = index_files
+        _MIRROR_STATE["ready"] = True
+        log(f"  mirror: {len(index_files)} files already mirrored")
+    except Exception as exc:  # noqa: BLE001
+        log(f"  mirror: init failed: {exc}")
+
+
+def mirror_ipa(app_name: str, url: str, size: int) -> str:
+    """Ensure one IPA lands on the assets branch; return the final URL.
+
+    Falls back to the upstream URL on any failure so the build never breaks.
+    """
+    if not _mirror_enabled or not _MIRROR_STATE["ready"]:
+        return url
+    filename = (
+        f"{_slugify(app_name)}-"
+        f"{hashlib.sha256(url.encode('utf-8')).hexdigest()[:8]}.ipa"
+    )
+    known: dict[str, int] = _MIRROR_STATE["files"]
+    if filename in known and (not size or abs(known[filename] - size) <= max(size // 10, 1)):
+        return f"{RAW_ASSETS_BASE}/{filename}"
+    if size > ASSETS_MAX_BYTES:
+        log(f"  mirror: {app_name} asset too large ({size:,} bytes), keeping upstream")
+        return url
+    clone = _MIRROR_STATE["dir"]
+    assert clone is not None
+    try:
+        target = clone / filename
+        download_file(url, target, max_bytes=ASSETS_MAX_BYTES)
+        actual = target.stat().st_size
+        if size and abs(actual - size) > max(1024 * 1024, size // 100):
+            log(
+                f"  mirror: {filename} size mismatch (upstream {size}, got {actual}),"
+                " keeping upstream"
+            )
+            target.unlink(missing_ok=True)
+            return url
+        _MIRROR_STATE["pending"][filename] = target
+        _MIRROR_STATE["sources"][filename] = url
+        known[filename] = actual
+        log(f"  mirror: fetched {filename} ({actual:,} bytes)")
+        return f"{RAW_ASSETS_BASE}/{filename}"
+    except Exception as exc:  # noqa: BLE001 - mirroring is best-effort
+        log(f"  mirror: {app_name}: {exc}")
+        return url
+
+
+def mirror_commit() -> None:
+    """Commit and push everything fetched during this run; revert on failure."""
+    clone = _MIRROR_STATE.get("dir")
+    pending: dict[str, Path] = _MIRROR_STATE.get("pending") or {}
+    sources: dict[str, str] = _MIRROR_STATE.get("sources") or {}
+    if not _MIRROR_STATE.get("ready") or clone is None:
+        if pending:
+            log("  mirror: state not ready, upstream URLs were kept")
+        return
+    if not pending:
+        log("  mirror: nothing new to commit")
+        return
+    try:
+        proc = git_run(["add", "-A", "."], cwd=clone)
+        if proc.returncode != 0:
+            raise RuntimeError(f"git add failed: {proc.stderr.strip()[:200]}")
+        proc = git_run(
+            [
+                "-c",
+                "user.name=svipm-mirror",
+                "-c",
+                "user.email=noreply@users.noreply.github.com",
+                "commit",
+                "-m",
+                f"mirror: add {len(pending)} IPA file(s)",
+            ],
+            cwd=clone,
+        )
+        if proc.returncode != 0 and "nothing to commit" not in (proc.stdout or ""):
+            raise RuntimeError(f"git commit failed: {proc.stderr.strip()[:200]}")
+        proc = git_run(
+            ["push", "origin", f"HEAD:{ASSETS_BRANCH}"], cwd=clone, timeout=1800
+        )
+        if proc.returncode != 0:
+            raise RuntimeError(f"git push failed: {proc.stderr.strip()[:300]}")
+        log(f"  mirror: pushed {len(pending)} file(s) to '{ASSETS_BRANCH}'")
+    except Exception as exc:  # noqa: BLE001 - mirroring is best-effort
+        log(f"  mirror: push failed ({exc}); reverting to upstream URLs")
+        for filename in pending:
+            mirrored_url = f"{RAW_ASSETS_BASE}/{filename}"
+            original = sources.get(filename)
+            if not original:
+                continue
+            for app in APPS:
+                for version in app["versions"]:
+                    if version.get("downloadURL") == mirrored_url:
+                        version["downloadURL"] = original
+        _MIRROR_STATE["ready"] = False
 
 
 def ipa_metadata(url: str) -> dict[str, Any]:
@@ -1770,10 +2034,11 @@ def render_esign() -> dict[str, Any]:
         "sourceURL": accelerated(f"{RAW_BASE}/apps.json"),
         "sourceicon": icon_url("source.png"),
         "message": (
-            "⚠️ 仅限个人使用，请勿分发、镜像或公开分享本源。\n"
+            "⚠️ 仅供个人学习与研究使用，请勿用于任何商业用途。\n"
             f"聚合 {len(APPS)} 款 iOS 应用：签名工具、代理、短剧、短视频与实用工具。\n"
             "全部安装包均未签名（部分为 patched 版），需要自备证书签名后再安装。\n"
-            "版权归各上游作者，本仓库只做个人索引，不托管 IPA。"
+            "版权归各上游作者所有。本仓库为防上游失效保存了安装包镜像，"
+            "如有侵权请联系移除；下载内容请在 24 小时内自行删除。"
         ),
         "payURL": "",
         "unlockURL": "",
@@ -1843,11 +2108,14 @@ def render_altstore() -> dict[str, Any]:
         "identifier": SOURCE_IDENTIFIER,
         "subtitle": "签名工具 · 代理 · 短剧 · 短视频 · 实用工具",
         "description": (
-            "⚠️ 仅限个人使用（Personal use only），请勿分发、镜像或公开分享本源。\n\n"
+            "⚠️ 仅供个人学习与研究使用（Personal study & research only），"
+            "请勿用于任何商业用途，下载内容请在 24 小时内自行删除。\n\n"
             f"SVIPM 聚合软件源：聚合 {len(APPS)} 款 iOS 应用的未签名 / patched 安装包，"
             "数据来自各上游 GitHub Release 与官方源，自动同步。\n\n"
             "所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather "
-            "或签名工具安装。版权归各上游作者，本仓库只做个人索引，不托管 IPA。"
+            "或签名工具安装。版权归各上游作者所有。为防止上游删除发布资产导致下载失效，"
+            "本仓库保存了安装包镜像副本；若你是上游作者且不希望自己的作品被镜像，"
+            "请提 issue，我们会尽快移除对应文件。"
         ),
         "iconURL": icon_url("source.png"),
         "website": REPO_URL,
@@ -1886,6 +2154,24 @@ def main() -> int:
 
     # Newest updated app first, in both apps.json and altstore.json.
     APPS.sort(key=lambda app: parse_date(app["versions"][0]["date"]), reverse=True)
+
+    log("== mirror assets ==")
+    if _mirror_enabled:
+        mirror_begin()
+        mirrored = 0
+        for app in APPS:
+            for version in app["versions"]:
+                original = version.get("downloadURL") or ""
+                if not original:
+                    continue
+                final = mirror_ipa(app["name"], original, int(version.get("size") or 0))
+                if final != original:
+                    version["downloadURL"] = final
+                    mirrored += 1
+        log(f"  {mirrored} URLs point at the assets branch")
+        mirror_commit()
+    else:
+        log("  disabled (SVIPM_MIRROR=off)")
 
     validate()
     log(f"== {len(APPS)} apps, {sum(len(a['versions']) for a in APPS)} versions ==")
