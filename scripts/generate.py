@@ -439,8 +439,12 @@ def parse_stv_asset(name: str, tag: str) -> tuple[str, str] | None:
 APPS: list[dict[str, Any]] = []
 
 DOUDUO_SOURCE = "https://dl.oneduo.app/douduo/douduo.json"
+GUODUO_SOURCE = "https://dl.oneduo.app/guoduo/guoduo.json"
 IPADN_SOURCE = "https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json"
 EROSION_SOURCE = "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json"
+LILITE_REPO = "liuliuya2333/LiLite"
+ANTUNES_REPO = "Anyu1014/Antunes"
+C001APK_REPO = "AsrielXuwu/swift-c001apk"
 
 ICON_PLAN = {
     "app.png": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
@@ -490,6 +494,10 @@ ICON_PLAN = {
     "3106.png": "https://gitee.com/tangzhanyuan/3106/raw/3106/docs/images/app-icon.png",
     "wqfiles.png": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
     "douduo.png": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+    "guoduo.png": "https://dl.oneduo.app/guoduo/app-icon.png",
+    "lilite.png": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+    "antunes.png": "https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+    "c001apk.png": "https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/C001APK/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
 }
@@ -1054,39 +1062,8 @@ def build_github_apps() -> None:
 
 
     # -------------------------------------------------------------- Reloc ---
-    add_app(
-        {
-            "name": "Reloc",
-            "bundleIdentifier": "dev.reloc.ios",
-            "developerName": "Reukix",
-            "subtitle": "本机虚拟外设定位模拟工具",
-            "description": (
-                "Reloc 是面向 iPhone（iOS 17+）的本机虚拟外设定位模拟工具："
-                "通过 CoreAccessories 创建虚拟外设，以 iAP2 / MFi-v3 / NMEA "
-                "注入定位，无需电脑、配对文件、代理或 VPN。支持地图选点、"
-                "坐标与海拔输入、后台保活，以及停止后恢复真实定位。\n\n"
-                "安装包为未签名 IPA，需要自备证书签名后使用；仅支持 iPhone。"
-            ),
-            "icon": "reloc.png",
-            "tint": "#0A84FF",
-            "category": "utilities",
-            "repo": "https://github.com/Reukix/Reloc",
-            "entitlements": [],
-            "screenshots": [],
-            "versions": [
-                release_version(
-                    "Reukix/Reloc",
-                    "v1.0.3",
-                    "Reloc.ipa",
-                    "1.0.3",
-                    build="4",
-                    min_os="17.0",
-                    notes_limit=6000,
-                )
-            ],
-        }
-    )
-
+    # 已移除：上游 Reukix/Reloc 的所有 Release 资产于 2026-11 底被清空，
+    # 无 IPA 可下载，保留会导致构建失败。若上游恢复发布可加回。
 
     # --------------------------------------------------------------- Orca ---
     add_app(
@@ -1260,6 +1237,272 @@ def build_douduo() -> None:
     )
 
 
+def build_guoduo() -> None:
+    data = fetch_json(GUODUO_SOURCE)
+    entries = [item for item in (data.get("apps") or []) if item.get("downloadURL")]
+    if not entries:
+        raise RuntimeError("GuoDuo source has no downloadable apps")
+    first = entries[0]
+    versions = []
+    seen: set[str] = set()
+    for index, item in enumerate(entries):
+        version = str(item.get("version", ""))
+        if not version or version in seen:
+            continue
+        seen.add(version)
+        versions.append(
+            {
+                "version": version,
+                "buildVersion": None,
+                "date": iso(parse_date(item.get("versionDate"))),
+                "notes": clean_notes(
+                    item.get("versionDescription") or "", 8000 if index == 0 else 3000
+                ),
+                "downloadURL": item.get("downloadURL"),
+                "size": int(item.get("size") or 0),
+                "minOSVersion": None,
+                "sha256": None,
+            }
+        )
+    add_app(
+        {
+            "name": "GuoDuo",
+            "bundleIdentifier": first.get("bundleIdentifier", "me.rrmm.hongguo"),
+            "developerName": "81199000",
+            "subtitle": first.get("subtitle") or "原生 SwiftUI 第三方酒廊客户端",
+            "description": first.get("localizedDescription")
+            or "GuoDuo（红果短剧）官方精选的第三方客户端，原生 SwiftUI，适配折叠屏与 iPad。安装包未签名，需要自备证书签名。",
+            "icon": "guoduo.png",
+            "tint": hex_color(first.get("tintColor", "EE3B45"), hash_prefix=True),
+            "category": "entertainment",
+            "repo": "https://dl.oneduo.app/guoduo/guoduo.json",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
+def build_lilite() -> None:
+    # 最新 5 个版本：同一 tag 的资产命名固定为 LiLite-<版本>-unsigned.ipa
+    rels = releases(LILITE_REPO)
+    tags = sorted(
+        rels.values(),
+        key=lambda rel: parse_date(
+            rel.get("published_at") or rel.get("created_at")
+        ),
+        reverse=True,
+    )[:5]
+    versions = []
+    for index, rel in enumerate(tags):
+        tag = rel["tag_name"]
+        version = tag.removeprefix("v")
+        asset = next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name") == f"LiLite-{version}-unsigned.ipa"
+            ),
+            None,
+        ) or next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name", "").lower().endswith(".ipa")
+            ),
+            None,
+        )
+        if asset is None:
+            continue
+        versions.append(
+            {
+                "version": version,
+                "buildVersion": None,
+                "date": iso(
+                    parse_date(
+                        asset.get("updated_at")
+                        or rel.get("published_at")
+                        or rel.get("created_at")
+                    )
+                ),
+                "notes": clean_notes(rel.get("body") or "", 8000 if index == 0 else 3000),
+                "downloadURL": asset["browser_download_url"],
+                "size": int(asset["size"]),
+                "minOSVersion": "17.0",
+                "sha256": None,
+            }
+        )
+    if not versions:
+        raise RuntimeError("LiLite has no IPA releases")
+    add_app(
+        {
+            "name": "轻哩 LiLite",
+            "bundleIdentifier": "com.liuliuya.PiliNative",
+            "developerName": "liuliuya2333",
+            "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
+            "description": (
+                "轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。"
+                "SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n"
+                "安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。"
+            ),
+            "icon": "lilite.png",
+            "tint": hex_color("#3F8DF5", hash_prefix=True),
+            "category": "entertainment",
+            "repo": "https://github.com/liuliuya2333/LiLite",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
+def build_antunes() -> None:
+    # 聚合音乐客户端，tag 即版本号（如 2.7），资产命名 Antunes-<版本>.ipa
+    rels = releases(ANTUNES_REPO)
+    tags = sorted(
+        rels.values(),
+        key=lambda rel: parse_date(
+            rel.get("published_at") or rel.get("created_at")
+        ),
+        reverse=True,
+    )[:5]
+    versions = []
+    for index, rel in enumerate(tags):
+        version = rel["tag_name"].strip()
+        asset = next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name") == f"Antunes-{version}.ipa"
+            ),
+            None,
+        ) or next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name", "").lower().endswith(".ipa")
+            ),
+            None,
+        )
+        if asset is None:
+            continue
+        versions.append(
+            {
+                "version": version,
+                "buildVersion": None,
+                "date": iso(
+                    parse_date(
+                        asset.get("updated_at")
+                        or rel.get("published_at")
+                        or rel.get("created_at")
+                    )
+                ),
+                "notes": clean_notes(rel.get("body") or "", 8000 if index == 0 else 3000),
+                "downloadURL": asset["browser_download_url"],
+                "size": int(asset["size"]),
+                "minOSVersion": "17.0",
+                "sha256": None,
+            }
+        )
+    if not versions:
+        raise RuntimeError("Antunes has no IPA releases")
+    add_app(
+        {
+            "name": "Antunes",
+            "bundleIdentifier": "app.antunes.ios",
+            "developerName": "Anyu1014",
+            "subtitle": "聚合音乐客户端 · 一处听五家",
+            "description": (
+                "Antunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、"
+                "汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 "
+                "Android 与 iOS 两端。\n\n"
+                "五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / "
+                "加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n"
+                "安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 "
+                "missuo/kumone 的 iOS 客户端改造。"
+            ),
+            "icon": "antunes.png",
+            "tint": hex_color("#E8524F", hash_prefix=True),
+            "category": "music",
+            "repo": "https://github.com/Anyu1014/Antunes",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
+def build_c001apk() -> None:
+    rels = releases(C001APK_REPO)
+    tags = sorted(
+        rels.values(),
+        key=lambda rel: parse_date(
+            rel.get("published_at") or rel.get("created_at")
+        ),
+        reverse=True,
+    )[:5]
+    versions = []
+    for index, rel in enumerate(tags):
+        version = rel["tag_name"].removeprefix("v")
+        asset = next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name") == f"Swift-C001APK-v{version}-unsigned.ipa"
+            ),
+            None,
+        ) or next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name", "").lower().endswith(".ipa")
+            ),
+            None,
+        )
+        if asset is None:
+            continue
+        versions.append(
+            {
+                "version": version,
+                "buildVersion": None,
+                "date": iso(
+                    parse_date(
+                        asset.get("updated_at")
+                        or rel.get("published_at")
+                        or rel.get("created_at")
+                    )
+                ),
+                "notes": clean_notes(rel.get("body") or "", 8000 if index == 0 else 3000),
+                "downloadURL": asset["browser_download_url"],
+                "size": int(asset["size"]),
+                "minOSVersion": "26.0",
+                "sha256": None,
+            }
+        )
+    if not versions:
+        raise RuntimeError("Swift C001APK has no IPA releases")
+    add_app(
+        {
+            "name": "Swift C001APK",
+            "bundleIdentifier": "app.asxw.s001.ios",
+            "developerName": "AsrielXuwu",
+            "subtitle": "原生 iOS SwiftUI 酷安客户端",
+            "description": (
+                "Swift C001APK（S001）是原生 SwiftUI 实现的酷安第三方客户端。\n\n"
+                "安装包为未签名 IPA，需要自行签名安装。支持 TrollStore、"
+                "AltStore / SideStore / Sideloadly / 轻松签等方式安装。"
+            ),
+            "icon": "c001apk.png",
+            "tint": hex_color("#0FC060", hash_prefix=True),
+            "category": "social",
+            "repo": "https://github.com/AsrielXuwu/swift-c001apk",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
 def build_ipadn() -> None:
     data = fetch_json(IPADN_SOURCE)
     app = (data.get("apps") or [None])[0]
@@ -1362,12 +1605,13 @@ AUTO_MATCHERS = {
     "com.bytecrossing.Egern": ("egern",),
     "com.pxx917144686.toolkit": ("idevice",),
     "com.dajiu.stay.pro": ("stay",),
-    "dev.reloc.ios": ("reloc",),
     "cz.kolbi.wqfiles": ("wqfiles",),
     "com.thm.orcaios": ("orca",),
     "com.huami.gestultx": ("gestaltx",),
     "com.huamurui.ZhihuMinusMinus": ("zhihu",),
     "dev.infinityf4p.tiebapure": ("tieba",),
+    "com.liuliuya.PiliNative": ("lilite",),
+    "app.asxw.s001.ios": ("c001apk", "swift-c001apk"),
 }
 
 
@@ -1630,6 +1874,10 @@ def main() -> int:
 
     log("== upstream sources ==")
     build_douduo()
+    build_guoduo()
+    build_lilite()
+    build_antunes()
+    build_c001apk()
     build_ipadn()
     build_erosion()
 
