@@ -709,6 +709,7 @@ EROSION_SOURCE = "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps
 LILITE_REPO = "liuliuya2333/LiLite"
 ANTUNES_REPO = "Anyu1014/Antunes"
 C001APK_REPO = "AsrielXuwu/swift-c001apk"
+IAP2LOC_REPO = "D1ngtalk/iap2loc"
 
 ICON_PLAN = {
     "app.png": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
@@ -762,6 +763,7 @@ ICON_PLAN = {
     "lilite.png": "https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
     "antunes.png": "https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
     "c001apk.png": "https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/C001APK/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+    "iap2loc.png": "https://raw.githubusercontent.com/D1ngtalk/iap2loc/main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
 }
@@ -1767,6 +1769,77 @@ def build_c001apk() -> None:
     )
 
 
+def build_iap2loc() -> None:
+    # 跨平台 iOS 虚拟定位客户端，iOS 16+。只收录 bundled 变体（内置 MFi 密钥），
+    # 普通版需要用户自备 identity.pk8 / certificate.p7b。
+    rels = releases(IAP2LOC_REPO)
+    tags = sorted(
+        rels.values(),
+        key=lambda rel: parse_date(rel.get("published_at") or rel.get("created_at")),
+        reverse=True,
+    )
+    versions = []
+    for index, rel in enumerate(tags):
+        version = rel["tag_name"].removeprefix("v")
+        asset = next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name") == "iap2loc-ios-bundled.ipa"
+            ),
+            None,
+        )
+        if asset is None:
+            continue
+        versions.append(
+            {
+                "version": version,
+                "buildVersion": None,
+                "date": iso(
+                    parse_date(
+                        asset.get("updated_at")
+                        or rel.get("published_at")
+                        or rel.get("created_at")
+                    )
+                ),
+                "notes": clean_notes(rel.get("body") or "", 8000 if index == 0 else 3000),
+                "downloadURL": asset["browser_download_url"],
+                "size": int(asset["size"]),
+                "minOSVersion": "16.0",
+                "sha256": None,
+            }
+        )
+    if not versions:
+        raise RuntimeError("iap2loc has no bundled IPA releases")
+    add_app(
+        {
+            "name": "iap2loc",
+            "bundleIdentifier": "io.github.d1ngtalk.iap2loc",
+            "developerName": "D1ngtalk",
+            "subtitle": "跨平台 iOS 虚拟定位客户端 · 进程内虚拟 MFi 配件",
+            "description": (
+                "iap2loc 是跨平台 iOS 定位客户端：通过 iAP2 协议向 iOS 设备下发"
+                "定位（NMEA），并提供本地 Web 控制台用于选点和调参。\n\n"
+                "iOS 版让 iPhone 自己扮演 MFi 认证的 GPS 配件：App 在进程内用 "
+                "CoreAccessories 注册虚拟配件端点，不经过蓝牙、不需要另一台电脑。"
+                "支持单点 / 路径模式、GPX 导入、随机偏移、收藏、配件身份轮换等，"
+                "支持 iOS 12.X - 27.X（官方测试覆盖 iOS 12.5 / 26.6 / 27.0）。\n\n"
+                "收录的是 bundled 版（内置 MFi 密钥，开箱即用）。安装包为未签名 IPA，"
+                "需要自备证书签名安装；iOS 26+ 需按上游说明刷新定位缓存。"
+                "依赖 CoreAccessories 私有接口，可能随系统更新失效。"
+                "仅供个人学习研究，请遵守当地法律法规。"
+            ),
+            "icon": "iap2loc.png",
+            "tint": hex_color("#0A84FF", hash_prefix=True),
+            "category": "utilities",
+            "repo": "https://github.com/D1ngtalk/iap2loc",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
 def build_ipadn() -> None:
     data = fetch_json(IPADN_SOURCE)
     app = (data.get("apps") or [None])[0]
@@ -2146,6 +2219,7 @@ def main() -> int:
     build_lilite()
     build_antunes()
     build_c001apk()
+    build_iap2loc()
     build_ipadn()
     build_erosion()
 
