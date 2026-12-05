@@ -770,6 +770,7 @@ ICON_PLAN = {
     "antunes.png": "https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
     "c001apk.png": "https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/C001APK/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
     "iap2loc.png": "https://raw.githubusercontent.com/D1ngtalk/iap2loc/main/ios/iap2loc/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "poki.png": f"{RAW_BASE}/scripts/icons/poki.png",
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
 }
@@ -1775,6 +1776,92 @@ def build_c001apk() -> None:
     )
 
 
+def build_poki() -> None:
+    # iOS 端 Agent 应用（读屏、代操作）。只收录 app-* 正式/beta tag 中的
+    # Poki-external-*.ipa，忽略 prealpha/alpha/latest 滚动 tag。
+    rels = releases(POKI_REPO)
+    tags = sorted(
+        (
+            rel
+            for rel in rels.values()
+            if rel["tag_name"].startswith("app-")
+            and not any(
+                marker in rel["tag_name"] for marker in ("prealpha", "alpha", "latest")
+            )
+        ),
+        key=lambda rel: parse_date(rel.get("published_at") or rel.get("created_at")),
+        reverse=True,
+    )[:5]
+    versions = []
+    seen: set[str] = set()
+    for index, rel in enumerate(tags):
+        asset = next(
+            (
+                a
+                for a in rel.get("assets", [])
+                if a.get("name", "").startswith("Poki-external-")
+                and a.get("name", "").endswith(".ipa")
+            ),
+            None,
+        )
+        if asset is None:
+            continue
+        # 版本号从资产名取（tag 可能带 -beta.1 后缀但资产同一版本）
+        match = re.match(r"Poki-external-(\d+\.\d+\.\d+)-(\d+)\.ipa", asset["name"])
+        if not match:
+            continue
+        version = match.group(1)
+        build = match.group(2)
+        if version in seen:
+            continue
+        seen.add(version)
+        versions.append(
+            {
+                "version": version,
+                "buildVersion": build,
+                "date": iso(
+                    parse_date(
+                        asset.get("updated_at")
+                        or rel.get("published_at")
+                        or rel.get("created_at")
+                    )
+                ),
+                "notes": clean_notes(rel.get("body") or "", 8000 if index == 0 else 3000),
+                "downloadURL": asset["browser_download_url"],
+                "size": int(asset["size"]),
+                "minOSVersion": "18.0",
+                "sha256": None,
+            }
+        )
+    if not versions:
+        raise RuntimeError("Poki has no external IPA releases")
+    add_app(
+        {
+            "name": "Poki",
+            "bundleIdentifier": "nz.zheha.poki",
+            "developerName": "JosssphZhou",
+            "subtitle": "开源 iPhone Agent · 读屏代操作，接自己的模型账号",
+            "description": (
+                "Poki 是一个运行在 iPhone 上的开源 Agent 应用：像你一样使用你的 "
+                "iPhone——读取屏幕内容，在真实应用里实时点击、输入和滑动，"
+                "使用你自己的模型账号（OpenAI Realtime API / ChatGPT 账号语音等）。\n\n"
+                "主要功能：Live Voice 多音色实时语音、聊天内交互式问题卡片、"
+                "屏幕历史隐私管控、本地 loopback 自动恢复、Cloudflare 中继远程接入、"
+                "支付/删除等敏感操作专用审批卡。\n\n"
+                "安装包为未签名 IPA（external 变体），iOS 18+，需要自备证书签名安装。"
+                "AGPL-3.0 开源。"
+            ),
+            "icon": "poki.png",
+            "tint": hex_color("#5B8DEF", hash_prefix=True),
+            "category": "utilities",
+            "repo": "https://github.com/JosssphZhou/poki",
+            "entitlements": [],
+            "screenshots": [],
+            "versions": versions,
+        }
+    )
+
+
 def build_iap2loc() -> None:
     # 跨平台 iOS 虚拟定位客户端，iOS 16+。只收录 bundled 变体（内置 MFi 密钥），
     # 普通版需要用户自备 identity.pk8 / certificate.p7b。
@@ -2226,6 +2313,7 @@ def main() -> int:
     build_antunes()
     build_c001apk()
     build_iap2loc()
+    build_poki()
     build_ipadn()
     build_erosion()
 
