@@ -66,7 +66,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
       "localizedDescription": "📦 最近更新：v3.0.7 · 2026-12-05 01:17\n\n#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误\n\n────────────────────\n📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
       "tintColor": "4F7CFF",
       "version": "3.0.7",
       "buildVersion": "",
