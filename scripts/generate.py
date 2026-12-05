@@ -496,7 +496,12 @@ def mirror_commit() -> None:
         log("  mirror: nothing new to commit")
         return
     try:
-        proc = git_run(["add", "-A", "."], cwd=clone)
+        # Only add the files downloaded this run. `git add -A` would also try
+        # to stage tracked-but-sparse-skipped files and fail on a partial
+        # clone, so new files must be added by name.
+        proc = git_run(["add", "--", *pending.keys()], cwd=clone)
+        if proc.returncode != 0:
+            proc = git_run(["add", "-A", "."], cwd=clone)
         if proc.returncode != 0:
             raise RuntimeError(f"git add failed: {proc.stderr.strip()[:200]}")
         proc = git_run(
@@ -710,6 +715,7 @@ LILITE_REPO = "liuliuya2333/LiLite"
 ANTUNES_REPO = "Anyu1014/Antunes"
 C001APK_REPO = "AsrielXuwu/swift-c001apk"
 IAP2LOC_REPO = "D1ngtalk/iap2loc"
+POKI_REPO = "JosssphZhou/poki"
 
 ICON_PLAN = {
     "app.png": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
