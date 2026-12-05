@@ -7,11 +7,338 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "io.nekohasekai.swipt",
-    "com.cupo.x",
-    "app.swiftgram.ios"
+    "com.leo.tonari.native",
+    "com.apex.apexduanju",
+    "com.cupo.x"
   ],
   "apps": [
+    {
+      "name": "Tonari",
+      "bundleIdentifier": "com.leo.tonari.native",
+      "developerName": "leorxx11",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nTonari 是 iOS 上的 ASMR / 同人音声播放器，按 DLsite 作品 RJ 编号整理内容，支持 115、WebDAV 与字幕。\n\nTonari 来自 GitHub 开源项目 leorxx11/Tonari，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.2.0 (Build 1) · 2026-12-05 20:56\n\n## 更新\n\n- **FANZA 番号作品**：导入文件夹时选「DLsite 作品」或「FANZA 作品」，FANZA 按番号识别，经你自己部署的 Tonari 服务器（源码在 `server/`）补全封套、样图、女优、片商、评分和用户评价，能看预览；同一番号对应多部时可以重新匹配。资料库分成 DLsite、FANZA 两面作品墙，分类里加了「女优」。服务器地址和 token 在「设置 → 服务器」里填。\n- **FANZA 发现**：发现页顶部切换 DLsite / FANZA，看日 / 周 / 月排行、新作、特价，搜索作品，打开女优页。心愿单两边共用，按加入时间挂在中轴两侧。\n- **新的云端来源**：Google 云端硬盘、百度网盘。设置里的网盘集中到「网盘」一页，浏览页显示各家图标。发布的安装包不带百度网盘开放平台密钥，要用百度网盘需按 README 配好密钥自行构建。\n- **视频播放页重做**：控制栏、手势与旋转都重新做了；横向滑动调进度（上滑取消），长按倍速并可左右滑动调速。作品里的视频用作品页的封面。\n- **导入统一为长按**：「浏览」里长按文件夹选按 DLsite / FANZA 作品导入，长按单个视频加入视频库；资料库 ＋ 里的本地导入合成一个菜单。\n- **媒体来源**：每个来源可「检查新增」，或「重扫全部作品文件」（可暂停、续扫）；网盘里音频改名后，播放进度和字幕偏移会保留。\n- **资料更新**：补全资料、更新到新版解析、批量更新统计数据、按 DLsite / FANZA 全部刷新，集中在「设置 → 媒体库 → 资料更新」，可随时暂停、之后续传。\n- **跳转与播放**：长按播放栏或在播放页 ⋯ 里可以「查看作品」，从「浏览」打开的文件可以「查看所在文件夹」；在作品墙等处长按作品可直接播放，视频作品也行。\n- 界面做了减法：去掉说明小字和多余颜色。\n- 去掉了 DLsite 网页登录和账号愿望单，心愿单只记在本机。\n- 修复：视频打开失败时偶尔闪退；全屏页面上弹窗不出现等问题。\n\n## What's new\n\n- **FANZA works by product code**: when importing a folder, choose DLsite works or FANZA works. FANZA folders are recognized by product code and filled in through a Tonari server you host yourself (source in `server/`): jacket, sample images, actresses, studio, rating and user reviews, plus the preview clip. When one code matches several releases you can rematch. The library now has separate DLsite and FANZA walls, and an Actresses category. Set the server address and token in Settings → Server.\n- **FANZA in Discover**: switch between DLsite and FANZA at the top of Discover for daily / weekly / monthly rankings, new releases, sales, search and actress pages. The wishlist is shared by both, laid out along a timeline.\n- **New cloud sources**: Google Drive and Baidu Netdisk. Cloud drives are gathered on one settings page, and the Browse tab shows each service's icon. The released IPA carries no Baidu Netdisk Open Platform key; to use Baidu Netdisk, set up a key as the README describes and build it yourself.\n- **Redesigned video player**: new controls, gestures and rotation; slide sideways to seek (slide up to cancel), long-press for faster playback and slide to adjust the speed. Videos inside a work use the work page's cover.\n- **Import by long-press**: in Browse, long-press a folder to import it as DLsite or FANZA works, or a single video to add it to the video library. Local imports under ＋ in the library share one menu.\n- **Media sources**: check a source for new works, or rescan all its work files (pausable and resumable). Renamed audio on cloud drives keeps its playback position and subtitle offset.\n- **Metadata updates**: filling in metadata, upgrading to newer parsing, refreshing stats in bulk and refreshing everything per catalog now live together in Settings → Library → Metadata Updates, and can be paused and resumed later.\n- **Jump and play**: long-press the mini player or use ⋯ in the player to open the work, or the folder a file was opened from in Browse. Long-press a work on the walls and elsewhere to play it, video works included.\n- A calmer interface, with fewer captions and colors.\n- DLsite web login and the account wishlist are gone; the wishlist is kept on the device only.\n- Fixes: an occasional crash when a video failed to open; alerts not showing over full-screen pages, and more.\n\n## 安装\n\n- 需要 iOS 26.1 或更高。\n- 下载 `Tonari-0.2.0-unsigned.ipa`，用侧载工具（例如 Sideloadly、AltStore / SideStore）或自己的证书签名后安装。\n- 用同一个 Apple ID / 证书签名覆盖安装，数据会保留。换证书或 Bundle ID 相当于换了一个 App，数据要靠备份恢复，见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md#备份与换签名)。\n\n功能介绍见 [README](https://github.com/leorxx11/Tonari#readme)，导入规则与字幕关联见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md)。\n\n## Install\n\n- Requires iOS 26.1 or later.\n- Download `Tonari-0.2.0-unsigned.ipa` and sign it with a sideloading tool (for example Sideloadly or AltStore / SideStore) or your own certificate.\n- Sign with the same Apple ID or certificate and install over the previous version to keep your data. A different certificate or Bundle ID makes a different app, so restore your data from a\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Tonari.png",
+      "tintColor": "#TONARI",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-05T12:56:04Z",
+          "localizedDescription": "## 更新\n\n- **FANZA 番号作品**：导入文件夹时选「DLsite 作品」或「FANZA 作品」，FANZA 按番号识别，经你自己部署的 Tonari 服务器（源码在 `server/`）补全封套、样图、女优、片商、评分和用户评价，能看预览；同一番号对应多部时可以重新匹配。资料库分成 DLsite、FANZA 两面作品墙，分类里加了「女优」。服务器地址和 token 在「设置 → 服务器」里填。\n- **FANZA 发现**：发现页顶部切换 DLsite / FANZA，看日 / 周 / 月排行、新作、特价，搜索作品，打开女优页。心愿单两边共用，按加入时间挂在中轴两侧。\n- **新的云端来源**：Google 云端硬盘、百度网盘。设置里的网盘集中到「网盘」一页，浏览页显示各家图标。发布的安装包不带百度网盘开放平台密钥，要用百度网盘需按 README 配好密钥自行构建。\n- **视频播放页重做**：控制栏、手势与旋转都重新做了；横向滑动调进度（上滑取消），长按倍速并可左右滑动调速。作品里的视频用作品页的封面。\n- **导入统一为长按**：「浏览」里长按文件夹选按 DLsite / FANZA 作品导入，长按单个视频加入视频库；资料库 ＋ 里的本地导入合成一个菜单。\n- **媒体来源**：每个来源可「检查新增」，或「重扫全部作品文件」（可暂停、续扫）；网盘里音频改名后，播放进度和字幕偏移会保留。\n- **资料更新**：补全资料、更新到新版解析、批量更新统计数据、按 DLsite / FANZA 全部刷新，集中在「设置 → 媒体库 → 资料更新」，可随时暂停、之后续传。\n- **跳转与播放**：长按播放栏或在播放页 ⋯ 里可以「查看作品」，从「浏览」打开的文件可以「查看所在文件夹」；在作品墙等处长按作品可直接播放，视频作品也行。\n- 界面做了减法：去掉说明小字和多余颜色。\n- 去掉了 DLsite 网页登录和账号愿望单，心愿单只记在本机。\n- 修复：视频打开失败时偶尔闪退；全屏页面上弹窗不出现等问题。\n\n## What's new\n\n- **FANZA works by product code**: when importing a folder, choose DLsite works or FANZA works. FANZA folders are recognized by product code and filled in through a Tonari server you host yourself (source in `server/`): jacket, sample images, actresses, studio, rating and user reviews, plus the preview clip. When one code matches several releases you can rematch. The library now has separate DLsite and FANZA walls, and an Actresses category. Set the server address and token in Settings → Server.\n- **FANZA in Discover**: switch between DLsite and FANZA at the top of Discover for daily / weekly / monthly rankings, new releases, sales, search and actress pages. The wishlist is shared by both, laid out along a timeline.\n- **New cloud sources**: Google Drive and Baidu Netdisk. Cloud drives are gathered on one settings page, and the Browse tab shows each service's icon. The released IPA carries no Baidu Netdisk Open Platform key; to use Baidu Netdisk, set up a key as the README describes and build it yourself.\n- **Redesigned video player**: new controls, gestures and rotation; slide sideways to seek (slide up to cancel), long-press for faster playback and slide to adjust the speed. Videos inside a work use the work page's cover.\n- **Import by long-press**: in Browse, long-press a folder to import it as DLsite or FANZA works, or a single video to add it to the video library. Local imports under ＋ in the library share one menu.\n- **Media sources**: check a source for new works, or rescan all its work files (pausable and resumable). Renamed audio on cloud drives keeps its playback position and subtitle offset.\n- **Metadata updates**: filling in metadata, upgrading to newer parsing, refreshing stats in bulk and refreshing everything per catalog now live together in Settings → Library → Metadata Updates, and can be paused and resumed later.\n- **Jump and play**: long-press the mini player or use ⋯ in the player to open the work, or the folder a file was opened from in Browse. Long-press a work on the walls and elsewhere to play it, video works included.\n- A calmer interface, with fewer captions and colors.\n- DLsite web login and the account wishlist are gone; the wishlist is kept on the device only.\n- Fixes: an occasional crash when a video failed to open; alerts not showing over full-screen pages, and more.\n\n## 安装\n\n- 需要 iOS 26.1 或更高。\n- 下载 `Tonari-0.2.0-unsigned.ipa`，用侧载工具（例如 Sideloadly、AltStore / SideStore）或自己的证书签名后安装。\n- 用同一个 Apple ID / 证书签名覆盖安装，数据会保留。换证书或 Bundle ID 相当于换了一个 App，数据要靠备份恢复，见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md#备份与换签名)。\n\n功能介绍见 [README](https://github.com/leorxx11/Tonari#readme)，导入规则与字幕关联见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md)。\n\n## Install\n\n- Requires iOS 26.1 or later.\n- Download `Tonari-0.2.0-unsigned.ipa` and sign it with a sideloading tool (for example Sideloadly or AltStore / SideStore) or your own certificate.\n- Sign with the same Apple ID or certificate and install over the previous version to keep your data. A different certificate or Bundle ID makes a different app, so restore your data from a\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tonari-d9cf85d8.ipa",
+          "size": 17802468,
+          "buildVersion": "1",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.0",
+      "versionDate": "2026-12-05T12:56:04Z",
+      "versionDescription": "## 更新\n\n- **FANZA 番号作品**：导入文件夹时选「DLsite 作品」或「FANZA 作品」，FANZA 按番号识别，经你自己部署的 Tonari 服务器（源码在 `server/`）补全封套、样图、女优、片商、评分和用户评价，能看预览；同一番号对应多部时可以重新匹配。资料库分成 DLsite、FANZA 两面作品墙，分类里加了「女优」。服务器地址和 token 在「设置 → 服务器」里填。\n- **FANZA 发现**：发现页顶部切换 DLsite / FANZA，看日 / 周 / 月排行、新作、特价，搜索作品，打开女优页。心愿单两边共用，按加入时间挂在中轴两侧。\n- **新的云端来源**：Google 云端硬盘、百度网盘。设置里的网盘集中到「网盘」一页，浏览页显示各家图标。发布的安装包不带百度网盘开放平台密钥，要用百度网盘需按 README 配好密钥自行构建。\n- **视频播放页重做**：控制栏、手势与旋转都重新做了；横向滑动调进度（上滑取消），长按倍速并可左右滑动调速。作品里的视频用作品页的封面。\n- **导入统一为长按**：「浏览」里长按文件夹选按 DLsite / FANZA 作品导入，长按单个视频加入视频库；资料库 ＋ 里的本地导入合成一个菜单。\n- **媒体来源**：每个来源可「检查新增」，或「重扫全部作品文件」（可暂停、续扫）；网盘里音频改名后，播放进度和字幕偏移会保留。\n- **资料更新**：补全资料、更新到新版解析、批量更新统计数据、按 DLsite / FANZA 全部刷新，集中在「设置 → 媒体库 → 资料更新」，可随时暂停、之后续传。\n- **跳转与播放**：长按播放栏或在播放页 ⋯ 里可以「查看作品」，从「浏览」打开的文件可以「查看所在文件夹」；在作品墙等处长按作品可直接播放，视频作品也行。\n- 界面做了减法：去掉说明小字和多余颜色。\n- 去掉了 DLsite 网页登录和账号愿望单，心愿单只记在本机。\n- 修复：视频打开失败时偶尔闪退；全屏页面上弹窗不出现等问题。\n\n## What's new\n\n- **FANZA works by product code**: when importing a folder, choose DLsite works or FANZA works. FANZA folders are recognized by product code and filled in through a Tonari server you host yourself (source in `server/`): jacket, sample images, actresses, studio, rating and user reviews, plus the preview clip. When one code matches several releases you can rematch. The library now has separate DLsite and FANZA walls, and an Actresses category. Set the server address and token in Settings → Server.\n- **FANZA in Discover**: switch between DLsite and FANZA at the top of Discover for daily / weekly / monthly rankings, new releases, sales, search and actress pages. The wishlist is shared by both, laid out along a timeline.\n- **New cloud sources**: Google Drive and Baidu Netdisk. Cloud drives are gathered on one settings page, and the Browse tab shows each service's icon. The released IPA carries no Baidu Netdisk Open Platform key; to use Baidu Netdisk, set up a key as the README describes and build it yourself.\n- **Redesigned video player**: new controls, gestures and rotation; slide sideways to seek (slide up to cancel), long-press for faster playback and slide to adjust the speed. Videos inside a work use the work page's cover.\n- **Import by long-press**: in Browse, long-press a folder to import it as DLsite or FANZA works, or a single video to add it to the video library. Local imports under ＋ in the library share one menu.\n- **Media sources**: check a source for new works, or rescan all its work files (pausable and resumable). Renamed audio on cloud drives keeps its playback position and subtitle offset.\n- **Metadata updates**: filling in metadata, upgrading to newer parsing, refreshing stats in bulk and refreshing everything per catalog now live together in Settings → Library → Metadata Updates, and can be paused and resumed later.\n- **Jump and play**: long-press the mini player or use ⋯ in the player to open the work, or the folder a file was opened from in Browse. Long-press a work on the walls and elsewhere to play it, video works included.\n- A calmer interface, with fewer captions and colors.\n- DLsite web login and the account wishlist are gone; the wishlist is kept on the device only.\n- Fixes: an occasional crash when a video failed to open; alerts not showing over full-screen pages, and more.\n\n## 安装\n\n- 需要 iOS 26.1 或更高。\n- 下载 `Tonari-0.2.0-unsigned.ipa`，用侧载工具（例如 Sideloadly、AltStore / SideStore）或自己的证书签名后安装。\n- 用同一个 Apple ID / 证书签名覆盖安装，数据会保留。换证书或 Bundle ID 相当于换了一个 App，数据要靠备份恢复，见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md#备份与换签名)。\n\n功能介绍见 [README](https://github.com/leorxx11/Tonari#readme)，导入规则与字幕关联见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md)。\n\n## Install\n\n- Requires iOS 26.1 or later.\n- Download `Tonari-0.2.0-unsigned.ipa` and sign it with a sideloading tool (for example Sideloadly or AltStore / SideStore) or your own certificate.\n- Sign with the same Apple ID or certificate and install over the previous version to keep your data. A different certificate or Bundle ID makes a different app, so restore your data from a\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tonari-d9cf85d8.ipa",
+      "size": 17802468,
+      "minOSVersion": "26.1"
+    },
+    {
+      "name": "Apex-Drama",
+      "bundleIdentifier": "com.apex.apexduanju",
+      "developerName": "Sxuan-Coder",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nApex-Drama 是免登录、无广告的红果短剧第三方客户端，支持真人剧、漫剧、AI 短剧、弹幕与倍速播放，覆盖 Windows、macOS、Android 和 iOS。\n\nApex-Drama 来自 GitHub 开源项目 Sxuan-Coder/open-apex-drama，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.8.0 (Build 180) · 2026-12-05 20:25\n\n## 本次更新\n\n**投屏到电视**\n\n- 播放页顶栏新增投屏入口，可投到局域网内的 DLNA 电视 / 盒子\n- 投屏时可拖进度、切上下集、暂停继续、换设备；播完自动连播，进度同步写入观看历史\n- 结束投屏时，电视停在的集数与进度会自动接回本地，接着往下看\n- 加密剧也能投：由手机 / 电脑边解密边转发，电视当普通视频直接播\n- iOS 为实验性：在「设置 → 投屏到电视」开启后，手动填电视 IP 添加设备\n\n**看剧更顺手**\n\n- 详情页点集号直接进播放器，不用再「先选集、再点立即播放」\n- 多季剧的选集区提示点击季名可切换不同季\n\n**搜索认季了**\n\n- 搜索结果封面左上角显示「第N季」角标，「第二季」「Season 2」「S2」等写法都能认出\n- 左下角集数角标合并为「共X季N集」，不再重复展示\n- 「猜你喜欢」里标题带季标记的剧同样正确标注\n\n**其他修复**\n\n- 修复切清晰度、投屏接回后跳转位置偶尔被丢掉的问题\n- 修复开着代理软件时搜索电视设备失败的问题\n\n**说明**\n\n- 支持直接覆盖安装，收藏与观看记录不受影响\n- Windows 首次投屏会弹出系统防火墙授权框，点允许即可\n- iOS 包仍为未签名，首次打开需按包内说明操作\n\n## iOS\n\n`ApexDrama-1.8.0_ios_unsigned.ipa` 是未签名包，需使用 AltStore /\nSideStore / Sideloadly 自签安装。\n\n## macOS\n\n`ApexDrama-1.8.0-macos-universal.zip` 为 Apple Silicon + Intel 通用包，\n要求 macOS 13 或更高。本项目没有付费开发者证书，未做 Apple 公证，\n**首次打开会被 Gatekeeper 拦下**（提示「无法验证开发者」或「已损坏」）。\n把 ApexDrama.app 拖进「应用程序」后，在终端执行一次：\n\nxattr -dr com.apple.quarantine /Applications/ApexDrama.app\n\n之后即可正常双击打开。详见 zip 内的使用说明。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Apex-Drama.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-05T12:25:30Z",
+          "localizedDescription": "## 本次更新\n\n**投屏到电视**\n\n- 播放页顶栏新增投屏入口，可投到局域网内的 DLNA 电视 / 盒子\n- 投屏时可拖进度、切上下集、暂停继续、换设备；播完自动连播，进度同步写入观看历史\n- 结束投屏时，电视停在的集数与进度会自动接回本地，接着往下看\n- 加密剧也能投：由手机 / 电脑边解密边转发，电视当普通视频直接播\n- iOS 为实验性：在「设置 → 投屏到电视」开启后，手动填电视 IP 添加设备\n\n**看剧更顺手**\n\n- 详情页点集号直接进播放器，不用再「先选集、再点立即播放」\n- 多季剧的选集区提示点击季名可切换不同季\n\n**搜索认季了**\n\n- 搜索结果封面左上角显示「第N季」角标，「第二季」「Season 2」「S2」等写法都能认出\n- 左下角集数角标合并为「共X季N集」，不再重复展示\n- 「猜你喜欢」里标题带季标记的剧同样正确标注\n\n**其他修复**\n\n- 修复切清晰度、投屏接回后跳转位置偶尔被丢掉的问题\n- 修复开着代理软件时搜索电视设备失败的问题\n\n**说明**\n\n- 支持直接覆盖安装，收藏与观看记录不受影响\n- Windows 首次投屏会弹出系统防火墙授权框，点允许即可\n- iOS 包仍为未签名，首次打开需按包内说明操作\n\n## iOS\n\n`ApexDrama-1.8.0_ios_unsigned.ipa` 是未签名包，需使用 AltStore /\nSideStore / Sideloadly 自签安装。\n\n## macOS\n\n`ApexDrama-1.8.0-macos-universal.zip` 为 Apple Silicon + Intel 通用包，\n要求 macOS 13 或更高。本项目没有付费开发者证书，未做 Apple 公证，\n**首次打开会被 Gatekeeper 拦下**（提示「无法验证开发者」或「已损坏」）。\n把 ApexDrama.app 拖进「应用程序」后，在终端执行一次：\n\nxattr -dr com.apple.quarantine /Applications/ApexDrama.app\n\n之后即可正常双击打开。详见 zip 内的使用说明。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-eb9f55b9.ipa",
+          "size": 20687358,
+          "buildVersion": "180",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.0",
+      "versionDate": "2026-12-05T12:25:30Z",
+      "versionDescription": "## 本次更新\n\n**投屏到电视**\n\n- 播放页顶栏新增投屏入口，可投到局域网内的 DLNA 电视 / 盒子\n- 投屏时可拖进度、切上下集、暂停继续、换设备；播完自动连播，进度同步写入观看历史\n- 结束投屏时，电视停在的集数与进度会自动接回本地，接着往下看\n- 加密剧也能投：由手机 / 电脑边解密边转发，电视当普通视频直接播\n- iOS 为实验性：在「设置 → 投屏到电视」开启后，手动填电视 IP 添加设备\n\n**看剧更顺手**\n\n- 详情页点集号直接进播放器，不用再「先选集、再点立即播放」\n- 多季剧的选集区提示点击季名可切换不同季\n\n**搜索认季了**\n\n- 搜索结果封面左上角显示「第N季」角标，「第二季」「Season 2」「S2」等写法都能认出\n- 左下角集数角标合并为「共X季N集」，不再重复展示\n- 「猜你喜欢」里标题带季标记的剧同样正确标注\n\n**其他修复**\n\n- 修复切清晰度、投屏接回后跳转位置偶尔被丢掉的问题\n- 修复开着代理软件时搜索电视设备失败的问题\n\n**说明**\n\n- 支持直接覆盖安装，收藏与观看记录不受影响\n- Windows 首次投屏会弹出系统防火墙授权框，点允许即可\n- iOS 包仍为未签名，首次打开需按包内说明操作\n\n## iOS\n\n`ApexDrama-1.8.0_ios_unsigned.ipa` 是未签名包，需使用 AltStore /\nSideStore / Sideloadly 自签安装。\n\n## macOS\n\n`ApexDrama-1.8.0-macos-universal.zip` 为 Apple Silicon + Intel 通用包，\n要求 macOS 13 或更高。本项目没有付费开发者证书，未做 Apple 公证，\n**首次打开会被 Gatekeeper 拦下**（提示「无法验证开发者」或「已损坏」）。\n把 ApexDrama.app 拖进「应用程序」后，在终端执行一次：\n\nxattr -dr com.apple.quarantine /Applications/ApexDrama.app\n\n之后即可正常双击打开。详见 zip 内的使用说明。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-eb9f55b9.ipa",
+      "size": 20687358,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.17 (Build 18) · 2026-12-05 20:19\n\n## CupO-X v1.0.17\n\n### 核心修复与网络升级\n\n1. **搜索结果空白封面根治 & 海报自愈体系** (`362a22d`)\n   - **懒加载占位图与脏 URL 清洗**：新增 `PosterUrlSanitizer`，优先提取 `data-original` / `data-src` / `data-lazy-src` / `data-echo` 等真实封面属性，彻底拦截 `data:image/`、`blank.gif`、`lazy.svg`、`loading.png`、`nopic`、`default.*`、`1x1` 及裸 `/` 等占位图，同步剥离 TVBox 内联 `@Referer`/`@User-Agent` 后缀并解包 `/db.php?url=`。\n   - **微图 / 透明 GIF 运行时防护**：`PosterCard` 解码阶段检测 `<= 16px` 微图（拦截返回 `HTTP 200` 的 `1×1` / `4×8` 透明占位 GIF），绝不再覆盖占位图标显示纯黑空框，并回调上层触发自愈。\n   - **同名封面自动借用 + 豆瓣静默兜底**：搜索流按清洗后片名自动跨站/同站借用高清封面（优先 `doubanio.com` 等高可靠直链），无图条目限流去重异步拉取豆瓣封面回填。\n   - **失活站单次快速熔断**：`PanSiteEngine` 遇到主机级 TLS/DNS/连接错误立即中止余下路由探测，`DohResolver` 在 DoH `NODATA` 时跳过重复轮询，搜索转圈不再被死站拖满 10s 超时。\n\n2. **5G 蜂窝直连 & 全真 HTTPS TLS SNI / `IP_BOUND_IF` TLS 1.3 架构** (`24dcccd`)\n   - **保留 5G/4G 蜂窝 `pdp_ip0` (`100.64.0.0/10`) CGNAT 真 IP**：修复 `discoverPhysicalIpv4Interfaces` 误杀三大运营商蜂窝 CGNAT 地址的问题，物理网卡直连与 Layer 3 兜底（`en0` / `pdp_ip0`）在纯 5G 移动流量下全面生效。\n   - **Layer 2 全真 `https://` TLS SNI 直连**：通过 `HttpClient.connectionFactory` 直拨 DoH IP 并以 `SecureSocket.secure(..., host: uri.host)` 完整保留原域名 SNI 与系统证书校验，彻底告别将 `https://` 降级为 `http://$ip:80`。\n   - **Layer 3 Darwin `IP_BOUND_IF = 25` 原生支持 HTTPS（TLS 1.3 + SNI）**：通过 `DarwinBoundHttp.fetchTls` 在 iOS / macOS 上内核级锁卡穿出 `utun` 隧道并经原生 BoringSSL 完成 TLS 1.3 握手。\n   - **梯子快试 + 物理网卡直连双向容灾**：Fake-IP / VPN 模式下对 HTTPS 站点先快试系统/梯子通道（兼容需代理访问的站点），失败或超时即刻切换 DoH + `pdp_ip0`/`en0` TLS SNI / `IP_BOUND_IF`；7 路 CMS 直连引擎同步接入双向容灾。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码绑定个人网盘。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.17-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.17-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.17-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.17-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.17-android-armeabi_v7a.apk`\n- 校验清单：`SHA256SUMS.txt`",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.17",
+          "date": "2026-12-05T12:19:24Z",
+          "localizedDescription": "## CupO-X v1.0.17\n\n### 核心修复与网络升级\n\n1. **搜索结果空白封面根治 & 海报自愈体系** (`362a22d`)\n   - **懒加载占位图与脏 URL 清洗**：新增 `PosterUrlSanitizer`，优先提取 `data-original` / `data-src` / `data-lazy-src` / `data-echo` 等真实封面属性，彻底拦截 `data:image/`、`blank.gif`、`lazy.svg`、`loading.png`、`nopic`、`default.*`、`1x1` 及裸 `/` 等占位图，同步剥离 TVBox 内联 `@Referer`/`@User-Agent` 后缀并解包 `/db.php?url=`。\n   - **微图 / 透明 GIF 运行时防护**：`PosterCard` 解码阶段检测 `<= 16px` 微图（拦截返回 `HTTP 200` 的 `1×1` / `4×8` 透明占位 GIF），绝不再覆盖占位图标显示纯黑空框，并回调上层触发自愈。\n   - **同名封面自动借用 + 豆瓣静默兜底**：搜索流按清洗后片名自动跨站/同站借用高清封面（优先 `doubanio.com` 等高可靠直链），无图条目限流去重异步拉取豆瓣封面回填。\n   - **失活站单次快速熔断**：`PanSiteEngine` 遇到主机级 TLS/DNS/连接错误立即中止余下路由探测，`DohResolver` 在 DoH `NODATA` 时跳过重复轮询，搜索转圈不再被死站拖满 10s 超时。\n\n2. **5G 蜂窝直连 & 全真 HTTPS TLS SNI / `IP_BOUND_IF` TLS 1.3 架构** (`24dcccd`)\n   - **保留 5G/4G 蜂窝 `pdp_ip0` (`100.64.0.0/10`) CGNAT 真 IP**：修复 `discoverPhysicalIpv4Interfaces` 误杀三大运营商蜂窝 CGNAT 地址的问题，物理网卡直连与 Layer 3 兜底（`en0` / `pdp_ip0`）在纯 5G 移动流量下全面生效。\n   - **Layer 2 全真 `https://` TLS SNI 直连**：通过 `HttpClient.connectionFactory` 直拨 DoH IP 并以 `SecureSocket.secure(..., host: uri.host)` 完整保留原域名 SNI 与系统证书校验，彻底告别将 `https://` 降级为 `http://$ip:80`。\n   - **Layer 3 Darwin `IP_BOUND_IF = 25` 原生支持 HTTPS（TLS 1.3 + SNI）**：通过 `DarwinBoundHttp.fetchTls` 在 iOS / macOS 上内核级锁卡穿出 `utun` 隧道并经原生 BoringSSL 完成 TLS 1.3 握手。\n   - **梯子快试 + 物理网卡直连双向容灾**：Fake-IP / VPN 模式下对 HTTPS 站点先快试系统/梯子通道（兼容需代理访问的站点），失败或超时即刻切换 DoH + `pdp_ip0`/`en0` TLS SNI / `IP_BOUND_IF`；7 路 CMS 直连引擎同步接入双向容灾。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码绑定个人网盘。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.17-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.17-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.17-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.17-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.17-android-armeabi_v7a.apk`\n- 校验清单：`SHA256SUMS.txt`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-35809464.ipa",
+          "size": 16333540,
+          "buildVersion": "18",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.17",
+      "versionDate": "2026-12-05T12:19:24Z",
+      "versionDescription": "## CupO-X v1.0.17\n\n### 核心修复与网络升级\n\n1. **搜索结果空白封面根治 & 海报自愈体系** (`362a22d`)\n   - **懒加载占位图与脏 URL 清洗**：新增 `PosterUrlSanitizer`，优先提取 `data-original` / `data-src` / `data-lazy-src` / `data-echo` 等真实封面属性，彻底拦截 `data:image/`、`blank.gif`、`lazy.svg`、`loading.png`、`nopic`、`default.*`、`1x1` 及裸 `/` 等占位图，同步剥离 TVBox 内联 `@Referer`/`@User-Agent` 后缀并解包 `/db.php?url=`。\n   - **微图 / 透明 GIF 运行时防护**：`PosterCard` 解码阶段检测 `<= 16px` 微图（拦截返回 `HTTP 200` 的 `1×1` / `4×8` 透明占位 GIF），绝不再覆盖占位图标显示纯黑空框，并回调上层触发自愈。\n   - **同名封面自动借用 + 豆瓣静默兜底**：搜索流按清洗后片名自动跨站/同站借用高清封面（优先 `doubanio.com` 等高可靠直链），无图条目限流去重异步拉取豆瓣封面回填。\n   - **失活站单次快速熔断**：`PanSiteEngine` 遇到主机级 TLS/DNS/连接错误立即中止余下路由探测，`DohResolver` 在 DoH `NODATA` 时跳过重复轮询，搜索转圈不再被死站拖满 10s 超时。\n\n2. **5G 蜂窝直连 & 全真 HTTPS TLS SNI / `IP_BOUND_IF` TLS 1.3 架构** (`24dcccd`)\n   - **保留 5G/4G 蜂窝 `pdp_ip0` (`100.64.0.0/10`) CGNAT 真 IP**：修复 `discoverPhysicalIpv4Interfaces` 误杀三大运营商蜂窝 CGNAT 地址的问题，物理网卡直连与 Layer 3 兜底（`en0` / `pdp_ip0`）在纯 5G 移动流量下全面生效。\n   - **Layer 2 全真 `https://` TLS SNI 直连**：通过 `HttpClient.connectionFactory` 直拨 DoH IP 并以 `SecureSocket.secure(..., host: uri.host)` 完整保留原域名 SNI 与系统证书校验，彻底告别将 `https://` 降级为 `http://$ip:80`。\n   - **Layer 3 Darwin `IP_BOUND_IF = 25` 原生支持 HTTPS（TLS 1.3 + SNI）**：通过 `DarwinBoundHttp.fetchTls` 在 iOS / macOS 上内核级锁卡穿出 `utun` 隧道并经原生 BoringSSL 完成 TLS 1.3 握手。\n   - **梯子快试 + 物理网卡直连双向容灾**：Fake-IP / VPN 模式下对 HTTPS 站点先快试系统/梯子通道（兼容需代理访问的站点），失败或超时即刻切换 DoH + `pdp_ip0`/`en0` TLS SNI / `IP_BOUND_IF`；7 路 CMS 直连引擎同步接入双向容灾。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码绑定个人网盘。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.17-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.17-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.17-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.17-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.17-android-armeabi_v7a.apk`\n- 校验清单：`SHA256SUMS.txt`",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-35809464.ipa",
+      "size": 16333540,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
+      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.63 · 2026-12-05 19:58\n\n### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.63",
+          "date": "2026-12-05T11:58:50Z",
+          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d6121b92.ipa",
+          "size": 35833118,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.62",
+          "date": "2026-12-05T09:50:24Z",
+          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳过，跳过后可以「回看」。需要自己填写模型服务的 API Key（默认 DeepSeek，也支持 OpenAI 兼容接口），Key 只存在钥匙串里、不进备份，用量由你自己的账号计费。和普通空降助手二选一；没有字幕的视频不会分析。\n\n### 空降助手\n\n- 服务器改为 bsb.prts.cc，连不上时自动换到备用的 bsb.mugendaimewtype.com。也可以在 设置 › 播放器 › 空降助手 › 服务器 里填自定义地址（仅限 HTTPS）并检查连接。原来的 www.bsbsb.top 已停用，旧设置会自动改用默认服务器。\n\n### 播放\n\n- 横屏和全屏的长按加速改成按住 0.25 秒就触发（原来要约 1 秒）。\n- 滑动调音量改成每格 5%，显示的数字就是系统实际音量；直播间同样。\n- mpv 内核拖动进度条预览时不再关掉再打开音频，后台音乐不会在拖动途中冒出来又被打断。\n\n### 界面\n\n- iPad 等宽屏上，首页频道不超过 4 个时，频道胶囊按标题宽度居中，不再拉成一整条。\n- 动态页第一次左右滑动时，不再在手指下停顿一下再跳过去。\n- 底栏藏在二级页下面时不再跟着那一页的列表缩小；从观看记录等二级页返回后，首页往下滚时底栏能正常缩小。\n- UP 主空间：可以充电的 UP 主都会显示「为 TA 充电」，人数为 0 时不再写「0 人」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-b02d9372.ipa",
+          "size": 35824375,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.61",
+          "date": "2026-12-04T18:25:31Z",
+          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-2273362b.ipa",
+          "size": 35316205,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.60",
+          "date": "2026-12-04T01:13:53Z",
+          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-247f08e2.ipa",
+          "size": 35311561,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.59",
+          "date": "2026-12-03T18:09:04Z",
+          "localizedDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n- iPad 和 iPhone Duo 展开时，评论区显示在右侧栏，楼中楼在栏内展开。右侧评论栏不再被竖向标签栏挡住，右边不再空出一条。\n- iPhone Duo 外屏打开评论后展开，评论转到右侧栏，视频停在原来那一页；外屏进入竖屏视频再展开，不再出现空白侧栏和底栏。\n- 从推荐页进入竖屏视频时，已关注的 UP 主不再显示「+关注」。\n- 上下滑动切换视频时不再有触感反馈。\n\n### 首页、动态和播放\n\n- iPad 启动时，首页顶栏不再在顶部标签栏旁边和下一行之间来回跳动。\n- 优化 iPad 动态瀑布流的上下滚动性能。动态页顶栏不再随滚动自动收起，修复顶栏高度来回抽动。\n- 锁屏或切到后台一会儿再回来，系统播放器不再黑屏一直加载。\n- 应用内小窗可以用双指缩放大小，松手后记住。\n- 投币成功、已投过币和已完成三连改为轻提示，不再弹出需要关闭的对话框。\n- iOS 26 起，「点我发弹幕」和关注按钮使用液态玻璃。直播页分区改为胶囊标签。\n\n### 设备和系统\n\n- iOS 27 进入设置、关注列表等带搜索框的页面时，搜索框不再先丢失玻璃样式再恢复。\n- 选择缓存和图片保存文件夹改由系统直接弹出文件选择器，自签安装点「打开」也能选中文件夹。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-9c6b78a5.ipa",
+          "size": 35289116,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.63",
+      "versionDate": "2026-12-05T11:58:50Z",
+      "versionDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d6121b92.ipa",
+      "size": 35833118,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "iOS 26/27 文件管理与缓存清理工具",
+      "localizedDescription": "📖 应用介绍\n\nWQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和系统容器。\n\n注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.9.40 (Build 123) · 2026-12-05 19:53\n\n自动同步：WQ Files 0.9.40 (Build 123)\n\n> **Test build.** This is 0.9.40 with one extra fix, for testing only. It is not offered by the in-app update check or the AltStore/SideStore source. If you are not testing this fix, stay on [0.9.40](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40).\n\n## What's different from 0.9.40 (build 122)\n\n- **App sizes:** in 0.9.40 some apps showed **size unavailable** in **Apps** although earlier versions measured them (reported for Alipay). 0.9.40 reads a folder's sizes with one fast bulk call, and any error from that call made the whole app's size unavailable. Now an entry the bulk call can't answer is read the way 0.9.32 did, and a folder it fails on is read again completely, so the size is known again.\n\nThis fix is unconfirmed on a device. After installing, open **Apps** and pull to refresh: the app that showed **size unavailable** should show its size again.\n\n## If it still says \"size unavailable\"\n\nPlease send the **Log** from WQ Files. The lines starting with `measure:` name the file or folder that couldn't be read and the error.\n\nThe version line in the app shows **0.9.40 (123)**.\n\nSHA-256 of WQFiles.ipa: `ef7d42657a10e5c608cd68837879fb6d7f7ce532cdeb5031c9f62bd328f1bd6d`",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.40",
+          "date": "2026-12-05T11:53:13Z",
+          "localizedDescription": "自动同步：WQ Files 0.9.40 (Build 123)\n\n> **Test build.** This is 0.9.40 with one extra fix, for testing only. It is not offered by the in-app update check or the AltStore/SideStore source. If you are not testing this fix, stay on [0.9.40](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40).\n\n## What's different from 0.9.40 (build 122)\n\n- **App sizes:** in 0.9.40 some apps showed **size unavailable** in **Apps** although earlier versions measured them (reported for Alipay). 0.9.40 reads a folder's sizes with one fast bulk call, and any error from that call made the whole app's size unavailable. Now an entry the bulk call can't answer is read the way 0.9.32 did, and a folder it fails on is read again completely, so the size is known again.\n\nThis fix is unconfirmed on a device. After installing, open **Apps** and pull to refresh: the app that showed **size unavailable** should show its size again.\n\n## If it still says \"size unavailable\"\n\nPlease send the **Log** from WQ Files. The lines starting with `measure:` name the file or folder that couldn't be read and the error.\n\nThe version line in the app shows **0.9.40 (123)**.\n\nSHA-256 of WQFiles.ipa: `ef7d42657a10e5c608cd68837879fb6d7f7ce532cdeb5031c9f62bd328f1bd6d`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-015e16e1.ipa",
+          "size": 2412140,
+          "buildVersion": "123",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.9.30",
+          "date": "2026-11-26T11:23:06Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and faster lists.\n\n## New\n\n- **Shortcuts actions:** WQ Files now adds actions to the Shortcuts app, for shortcuts and automations.\n  - **Files:** List Folder, Get File, Save File, Copy, Move, Rename, New Folder and Delete. They take full paths and work in any app's container, like the file browser.\n  - **Apps:** Clean App Caches and Back Up App Data, by bundle identifier. Clean App Caches also takes the identifier of an app extension, as the Cache Cleaner lists them.\n  - List Folder and Get File always work. Everything that changes files needs **Settings → Allow Shortcuts to Change Files**, which is off until you turn it on. Deleting and cleaning also need **Allow Deleting**.\n  - The actions follow the app's rules: deleted files go to Recently Deleted, a replaced file is kept in Backups, and nothing is replaced by accident: Copy and Save File give \"Name 2\" for a name that is taken, and Move, Rename and New Folder refuse it.\n  - An action that had to wait more than 20 seconds because WQ Files was busy is not run, so nothing is changed after Shortcuts has reported a failure.\n  - Most action names and descriptions in the Shortcuts app are in English for now.\n  - See [Shortcuts](https://github.com/kolbicz/WQFiles#shortcuts) in the README.\n- **Cache Cleaner:** the long-press menu of an app has **Copy Bundle ID**, handy for the Shortcuts actions.\n\n## Fixed\n\n### Files and folders\n\n- **Sort by Size:** when folder sizes finished measuring, the list was put in the new order but the rows on screen weren't. A tap, a swipe to delete or the long-press menu could then act on a different item than the row showed. The rows follow the order now.\n- **Folder sizes after an error:** after pulling down on a folder that first couldn't be listed, sizes were not measured until you left and came back.\n- **Folders with é, ü, Korean or similar characters in their path** could leave the access cache stuck, so every folder was refused until **Settings → Reset Access Cache**. They open normally now, and a cache that is already stuck is repaired on its own.\n- **Folders WQ Files couldn't open** were sometimes reported as cleaned or deleted, with nothing removed. They are reported as not accessible.\n- **Pictures over 4 MB** showed cut off, or as a hex dump. They are read whole and scaled down for viewing.\n- **Alphabet index** with Folders on Top listed its letters out of order in folders that hold both folders and files.\n- **Container roots and WQ Files' own backup folders** could be moved or renamed in the file browser. They are refused, as deleting them already was.\n- **Renaming, moving or uploading a file to a `-wal` or `-journal` name** next to a database another app has open is refused, as creating one already was.\n- **Importing several files with Keep Both:** when a database got a new name (\"db 2.sqlite\"), its `-wal` and `-shm` files kept their old names and landed next to the database that was already there, which could damage it. They now get the same new name.\n\n### Apps and backups\n\n- **Import as Backup:** on some devices nothing could be selected in the Files sheet ([#72](https://github.com/kolbicz/WQFiles/issues/72)). It now asks first whether you want to pick a file or a folder, and writes to the Log what the Files sheet returned.\n- **An interrupted restore that can't be undone** (the app was removed or reinstalled since, or its safety backup was deleted) blocked every restore of every app, with the same message at each launch. It is closed with a note that says where the data from before is.\n- **Imported backups with only Documents or only Library:** restoring one emptied the other folder of the app. It is left as it is now, and the import says when a folder is missing.\n- **Import as Backup** says how many symbolic links in the ZIP were left out, instead of calling the result verified without a word.\n- **A restore that was refused before it started** left a full \"Before restore\" copy of the app behind while saying nothing was changed.\n- **Selecting backups to delete:** a checked backup couldn't be unchecked.\n- **Cache Cleaner:** rows you unchecked were checked again by the rescan that starts on its own after 10 minutes or after cleaning. They stay unchecked; pull down to start over.\n- **Recently Deleted:** a database is restored together with its `-wal` and `-shm` files or not at all. Before, a failed restore could still leave the database in place. A `-wal` that was deleted together with its database now comes back with it; before, the database was restored without its latest changes.\n- **Apps reinstalled or updated since the app database was written:** the app's icon, its installed/offloaded state and **Open App Bundle** could point at the bundle of an earlier install. The bundle that exists is used.\n- **Your own Cache Cleaner entries** were offered as \"Add to Cache Cleaner\" again in the file browser after the app was reinstalled. They are recognised by app.\n- **An interrupted restore** could be closed at launch as \"app removed\" when the app's folder only couldn't be seen yet. Access is asked for before that is decided.\n\n### Viewers and editors\n\n- **Custom inspectors:** a faulty script could close WQ Files, or keep every later inspector waiting behind it. Scripts are stopped after about twice the time limit in total, and a replacement that doesn't load puts the inspector from before back. Where iOS offers no time limit for\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-188325b2.ipa",
+          "size": 2268148,
+          "buildVersion": "115",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.40",
+      "versionDate": "2026-12-05T11:53:13Z",
+      "versionDescription": "自动同步：WQ Files 0.9.40 (Build 123)\n\n> **Test build.** This is 0.9.40 with one extra fix, for testing only. It is not offered by the in-app update check or the AltStore/SideStore source. If you are not testing this fix, stay on [0.9.40](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40).\n\n## What's different from 0.9.40 (build 122)\n\n- **App sizes:** in 0.9.40 some apps showed **size unavailable** in **Apps** although earlier versions measured them (reported for Alipay). 0.9.40 reads a folder's sizes with one fast bulk call, and any error from that call made the whole app's size unavailable. Now an entry the bulk call can't answer is read the way 0.9.32 did, and a folder it fails on is read again completely, so the size is known again.\n\nThis fix is unconfirmed on a device. After installing, open **Apps** and pull to refresh: the app that showed **size unavailable** should show its size again.\n\n## If it still says \"size unavailable\"\n\nPlease send the **Log** from WQ Files. The lines starting with `measure:` name the file or folder that couldn't be read and the error.\n\nThe version line in the app shows **0.9.40 (123)**.\n\nSHA-256 of WQFiles.ipa: `ef7d42657a10e5c608cd68837879fb6d7f7ce532cdeb5031c9f62bd328f1bd6d`",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-015e16e1.ipa",
+      "size": 2412140,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv2.8 · 2026-12-05 17:52\n\n汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.8",
+          "date": "2026-12-05T09:52:45Z",
+          "localizedDescription": "汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-565e0332.ipa",
+          "size": 6483740,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.7",
+          "date": "2026-12-03T13:05:20Z",
+          "localizedDescription": "多平台账号、批量操作，双端同步。\n\n- 五个平台各自登录，多账号随时切换\n- 任意列表多选：批量下载 / 收藏 / 加入歌单\n- 歌单跨平台编辑：改名、封面、简介\n- 下载完整性校验，行内标注实际档位\n- 无损及以上继续按帧播放，拖动进度不错位",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-02940c61.ipa",
+          "size": 6322460,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.6",
+          "date": "2026-12-01T15:43:06Z",
+          "localizedDescription": "Antunes 2.6（2.6 20）\n\n- 音源：网易云 + QQ 音乐双源，设置里可管理\n- 播放：无损及以上按帧播放；本地下载优先\n- 界面：播放页音质胶囊、下载页排序、队列定位等修正\n\n安装包：Antunes-2.6.ipa（iOS）、Antunes-2.6.apk（Android）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e1a5910b.ipa",
+          "size": 6159189,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.5",
+          "date": "2026-12-01T04:59:30Z",
+          "localizedDescription": "Antunes 2.5（2.5 19）\n\n- 音频：缓存与下载路径调整、FLAC 本地整曲播放修正\n- 播放器：状态与进度同步、播放列表定位\n- 界面：若干页面细节修正；关于页版本号同步 2.5\n\n安装包：Antunes-2.5.ipa（iOS）、Antunes-2.5.apk（Android）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-3e2a2910.ipa",
+          "size": 5207134,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.4",
+          "date": "2026-11-29T15:13:25Z",
+          "localizedDescription": "Antunes 2.4（2.4 18）\n\n- 音源：接入 QQ 音乐音源与歌单详情（QQMusicAuth），可在设置里管理\n- 播放：音频源选择与缓存路径调整\n- 界面：设置页、每日推荐、听歌排行、播放列表（当前曲居中）、迷你播放条等一批修正\n- 音频：无损及以上按帧播放（跳过 AVFoundation 对 FLAC 的 seek 误差），安卓 flac 整曲落盘后再播\n\n安装包：Antunes-2.4.ipa（iOS）、Antunes-2.4.apk（Android）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-cc8ed24c.ipa",
+          "size": 7547548,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8",
+      "versionDate": "2026-12-05T09:52:45Z",
+      "versionDescription": "汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-565e0332.ipa",
+      "size": 6483740,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Yuyue",
+      "bundleIdentifier": "app.yuyue.Yuyue",
+      "developerName": "inokoru",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n语阅（Yuyue）是本地读书、听书阅读器，支持 Mac、Windows、Android、iPhone 与 iPad；免登录，书籍与笔记保存在本机。\n\nYuyue 来自 GitHub 开源项目 inokoru/yuyue，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.2.3 (Build 16) · 2026-12-05 17:41\n\n- 开书更快，且不再打断后台音频：全端缩短开书白屏等待时间（iOS 复用预热阅读页，首屏随字体就绪立即落版），耗时较长时展示轻巧的翻页准备动效；从书架打开书不再意外停止正在听的声音或自动起播有声书，书页内嵌音视频也改为需手动点击才播放。\n- Android 跨设备进度同步升级：EPUB / TXT、PDF 与有声书阅读页新增跨设备进度提示，收到其他设备新进度时实时提示跳转；同步页设备列表现展示各设备最近在读的书、进度百分比与时间；切回前台自动同步、离开书籍或退回后台立即推送进度，并加固 WebDAV 与 Google Drive 同步稳定性。\n- Android 脚注原位查看、冷启动续读与翻页加固：点击 EPUB 脚注改为原位弹出卡片，无需整页刷新即可看注；修复冷启动或后台回收重建后未能回到上次阅读书籍的问题；加固分页 WebView 渲染与跨章跳转，减少白屏卡顿。\n- Windows 界面缩放、划线取消撤销与笔记崩溃修复：修复界面字体缩放与大字号下划词浮卡按钮截断问题；修复打开笔记面板时波浪线/下划线/点线高亮可能引起的布局崩溃；EPUB 与 PDF 阅读器补齐划线取消按钮、再点当前样式取消、右键/重选编辑、撤销提示与 `Ctrl+Z` / `Delete` 快捷键；统一双色书伴图标与工具栏对齐，并补齐广播剧实验性标注的英文与繁体词条。\n\n- Faster book opening & uninterrupted background audio: shortened blank opening waits across platforms (reusing the warmed reader on iOS and settling first layout as soon as fonts are ready), with a compact page-turn indicator during longer loads; opening a book from the shelf no longer interrupts background playback or auto-starts audiobooks, and embedded page media now requires a manual tap to play.\n- Android cross-device progress sync upgrades: added live cross-device progress prompts in EPUB/TXT, PDF, and audiobook readers; updated Android's sync device list to show each device's last-read book, progress percentage, and timestamp; synced automatically on foreground return, pushed pending progress on book close or backgrounding, and hardened WebDAV and Google Drive sync reliability.\n- Android in-place footnotes, cold-launch restore & WebView hardening: tapping EPUB footnotes on Android now opens an in-place card without reloading the whole section; fixed restoring the last-read book on cold launch or process recreation; hardened paginated WebView rendering and cross-chapter navigation against blank-paint stalls.\n- Windows UI typography scaling, highlight cancel/undo & Notes crash fix: fixed UI text scaling across dynamic reader panes and auto-sized selection cards at larger scales; fixed a layout cycle crash when opening Notes with wavy, underline, or dotted highlights; added a cancel button, active-style toggle-off, right-click/re-selection editing, undo banner, and `Ctrl+Z` / `Delete` shortcuts across EPUB and PDF readers; aligned reader toolbar icons with two-tone Companion icons and completed English & Traditional Chinese labels for experimental Audio Drama badges.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Yuyue.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-05T09:41:19Z",
+          "localizedDescription": "- 开书更快，且不再打断后台音频：全端缩短开书白屏等待时间（iOS 复用预热阅读页，首屏随字体就绪立即落版），耗时较长时展示轻巧的翻页准备动效；从书架打开书不再意外停止正在听的声音或自动起播有声书，书页内嵌音视频也改为需手动点击才播放。\n- Android 跨设备进度同步升级：EPUB / TXT、PDF 与有声书阅读页新增跨设备进度提示，收到其他设备新进度时实时提示跳转；同步页设备列表现展示各设备最近在读的书、进度百分比与时间；切回前台自动同步、离开书籍或退回后台立即推送进度，并加固 WebDAV 与 Google Drive 同步稳定性。\n- Android 脚注原位查看、冷启动续读与翻页加固：点击 EPUB 脚注改为原位弹出卡片，无需整页刷新即可看注；修复冷启动或后台回收重建后未能回到上次阅读书籍的问题；加固分页 WebView 渲染与跨章跳转，减少白屏卡顿。\n- Windows 界面缩放、划线取消撤销与笔记崩溃修复：修复界面字体缩放与大字号下划词浮卡按钮截断问题；修复打开笔记面板时波浪线/下划线/点线高亮可能引起的布局崩溃；EPUB 与 PDF 阅读器补齐划线取消按钮、再点当前样式取消、右键/重选编辑、撤销提示与 `Ctrl+Z` / `Delete` 快捷键；统一双色书伴图标与工具栏对齐，并补齐广播剧实验性标注的英文与繁体词条。\n\n- Faster book opening & uninterrupted background audio: shortened blank opening waits across platforms (reusing the warmed reader on iOS and settling first layout as soon as fonts are ready), with a compact page-turn indicator during longer loads; opening a book from the shelf no longer interrupts background playback or auto-starts audiobooks, and embedded page media now requires a manual tap to play.\n- Android cross-device progress sync upgrades: added live cross-device progress prompts in EPUB/TXT, PDF, and audiobook readers; updated Android's sync device list to show each device's last-read book, progress percentage, and timestamp; synced automatically on foreground return, pushed pending progress on book close or backgrounding, and hardened WebDAV and Google Drive sync reliability.\n- Android in-place footnotes, cold-launch restore & WebView hardening: tapping EPUB footnotes on Android now opens an in-place card without reloading the whole section; fixed restoring the last-read book on cold launch or process recreation; hardened paginated WebView rendering and cross-chapter navigation against blank-paint stalls.\n- Windows UI typography scaling, highlight cancel/undo & Notes crash fix: fixed UI text scaling across dynamic reader panes and auto-sized selection cards at larger scales; fixed a layout cycle crash when opening Notes with wavy, underline, or dotted highlights; added a cancel button, active-style toggle-off, right-click/re-selection editing, undo banner, and `Ctrl+Z` / `Delete` shortcuts across EPUB and PDF readers; aligned reader toolbar icons with two-tone Companion icons and completed English & Traditional Chinese labels for experimental Audio Drama badges.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Yuyue-6d756042.ipa",
+          "size": 71914285,
+          "buildVersion": "16",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.3",
+      "versionDate": "2026-12-05T09:41:19Z",
+      "versionDescription": "- 开书更快，且不再打断后台音频：全端缩短开书白屏等待时间（iOS 复用预热阅读页，首屏随字体就绪立即落版），耗时较长时展示轻巧的翻页准备动效；从书架打开书不再意外停止正在听的声音或自动起播有声书，书页内嵌音视频也改为需手动点击才播放。\n- Android 跨设备进度同步升级：EPUB / TXT、PDF 与有声书阅读页新增跨设备进度提示，收到其他设备新进度时实时提示跳转；同步页设备列表现展示各设备最近在读的书、进度百分比与时间；切回前台自动同步、离开书籍或退回后台立即推送进度，并加固 WebDAV 与 Google Drive 同步稳定性。\n- Android 脚注原位查看、冷启动续读与翻页加固：点击 EPUB 脚注改为原位弹出卡片，无需整页刷新即可看注；修复冷启动或后台回收重建后未能回到上次阅读书籍的问题；加固分页 WebView 渲染与跨章跳转，减少白屏卡顿。\n- Windows 界面缩放、划线取消撤销与笔记崩溃修复：修复界面字体缩放与大字号下划词浮卡按钮截断问题；修复打开笔记面板时波浪线/下划线/点线高亮可能引起的布局崩溃；EPUB 与 PDF 阅读器补齐划线取消按钮、再点当前样式取消、右键/重选编辑、撤销提示与 `Ctrl+Z` / `Delete` 快捷键；统一双色书伴图标与工具栏对齐，并补齐广播剧实验性标注的英文与繁体词条。\n\n- Faster book opening & uninterrupted background audio: shortened blank opening waits across platforms (reusing the warmed reader on iOS and settling first layout as soon as fonts are ready), with a compact page-turn indicator during longer loads; opening a book from the shelf no longer interrupts background playback or auto-starts audiobooks, and embedded page media now requires a manual tap to play.\n- Android cross-device progress sync upgrades: added live cross-device progress prompts in EPUB/TXT, PDF, and audiobook readers; updated Android's sync device list to show each device's last-read book, progress percentage, and timestamp; synced automatically on foreground return, pushed pending progress on book close or backgrounding, and hardened WebDAV and Google Drive sync reliability.\n- Android in-place footnotes, cold-launch restore & WebView hardening: tapping EPUB footnotes on Android now opens an in-place card without reloading the whole section; fixed restoring the last-read book on cold launch or process recreation; hardened paginated WebView rendering and cross-chapter navigation against blank-paint stalls.\n- Windows UI typography scaling, highlight cancel/undo & Notes crash fix: fixed UI text scaling across dynamic reader panes and auto-sized selection cards at larger scales; fixed a layout cycle crash when opening Notes with wavy, underline, or dotted highlights; added a cancel button, active-style toggle-off, right-click/re-selection editing, undo banner, and `Ctrl+Z` / `Delete` shortcuts across EPUB and PDF readers; aligned reader toolbar icons with two-tone Companion icons and completed English & Traditional Chinese labels for experimental Audio Drama badges.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Yuyue-6d756042.ipa",
+      "size": 71914285,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.2 (Build 564) · 2026-12-05 17:07\n\n## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-12-05T09:07:30Z",
+          "localizedDescription": "## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-3da3fa41.ipa",
+          "size": 13931802,
+          "buildVersion": "564",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.2",
+      "versionDate": "2026-12-05T09:07:30Z",
+      "versionDescription": "## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-3da3fa41.ipa",
+      "size": 13931802,
+      "minOSVersion": "27.0"
+    },
     {
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
@@ -43,38 +370,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
       "size": 65547249,
       "minOSVersion": "16.4"
-    },
-    {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.16 (Build 17) · 2026-12-05 12:20\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.15...v1.0.16\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.15...v1.0.16",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.16",
-          "date": "2026-12-05T04:20:50Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.15...v1.0.16\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.15...v1.0.16",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-8e9469a8.ipa",
-          "size": 16300613,
-          "buildVersion": "17",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.16",
-      "versionDate": "2026-12-05T04:20:50Z",
-      "versionDescription": "**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.15...v1.0.16\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.15...v1.0.16",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-8e9469a8.ipa",
-      "size": 16300613,
-      "minOSVersion": "15.0"
     },
     {
       "name": "Regram",
@@ -141,47 +436,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "subtitle": "iOS 26/27 文件管理与缓存清理工具",
-      "localizedDescription": "📖 应用介绍\n\nWQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和系统容器。\n\n注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.9.40 (Build 122) · 2026-12-05 03:39\n\n自动同步：WQ Files 0.9.40 (Build 122)\n\n> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - Nothing is changed by comparing. **Restore…** on that screen leads back to the restore question.\n  - The screen shows the first 300 items of each list; the Log gets all of them.\n  - A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first.\n- **Share any backup:** with more than one backup of an app or App Group, **Share a Backup… (n)** asks which one to share. Before, only the latest could be shared.\n- **Import as Backup for App Groups:** a group's menu (**Apps** → tap an app → **App Groups… (n)** → the group) now has **Import as Backup…**. It takes a group backup shared from WQ Files, as its ZIP or as the unpacked folder, so App Group data can move to another device like app data.\n- **Three more Shortcuts actions** (thirteen in total):\n  - **Back Up App Group** takes a group identifier and gives the backup folder.\n  - **List App Backups** takes an app's bundle ID or a group identifier and gives its backup folders, newest first. It only reads, so it works without **Allow Shortcuts to Change Files**.\n  - **Restore App Backup** takes a backup folder and restores it into its app or App Group. It does not ask, so use it with care: the current data is backed up first and put back if anything fails, as in the app. A backup that is unverified or was changed after it was made is refused; restore those in WQ Files.\n- **Crash report in the Log:** if WQ Files crashes, the next start says so and puts a report into the Log: the exception or signal, the stack, and for an exception the last Log lines before it. Nothing is sent anywhere. If you report a crash, please share the Log.\n\n## Fixed\n\n- **Restore failed when the app kept writing:** before a restore, WQ Files copies the app's current data so it can be put back. If a file changed during that copy, the restore stopped with \"The source changed while it was being copied\". This happened most right after an app was installed or opened (reported for TikTok after a reinstall).\n  - The copy is now tried up to three times, a few seconds apart.\n  - If the data still changes, nothing is touched and WQ Files asks: **Try Again** after closing the app, or **Restore Anyway**. With **Restore Anyway** the copy of the current data is taken as it is; a file being written at that moment may be incomplete in it. Such a copy is labelled \"taken while the app was writing\".\n  - **Back Up Data** stays strict: a backup you make yourself is only saved when nothing changed while it was copied. It also retries three times, and then says to close the app.\n- **Crash in Apps with Show → Backed Up:** pulling down to refresh could crash the app. The Backed Up list also emptied and filled again after every rescan; it now keeps its rows. Not yet confirmed by the reporter: if it still crashes, the new crash report in the Log will say where.\n- **iPad: text hidden under the tab bar:** on an iPad the tab bar floats at the top and covered the line \"Last scanned … · Pull to refresh\" on **Apps** and **Cache\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.40",
-          "date": "2026-12-04T19:39:33Z",
-          "localizedDescription": "自动同步：WQ Files 0.9.40 (Build 122)\n\n> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - Nothing is changed by comparing. **Restore…** on that screen leads back to the restore question.\n  - The screen shows the first 300 items of each list; the Log gets all of them.\n  - A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first.\n- **Share any backup:** with more than one backup of an app or App Group, **Share a Backup… (n)** asks which one to share. Before, only the latest could be shared.\n- **Import as Backup for App Groups:** a group's menu (**Apps** → tap an app → **App Groups… (n)** → the group) now has **Import as Backup…**. It takes a group backup shared from WQ Files, as its ZIP or as the unpacked folder, so App Group data can move to another device like app data.\n- **Three more Shortcuts actions** (thirteen in total):\n  - **Back Up App Group** takes a group identifier and gives the backup folder.\n  - **List App Backups** takes an app's bundle ID or a group identifier and gives its backup folders, newest first. It only reads, so it works without **Allow Shortcuts to Change Files**.\n  - **Restore App Backup** takes a backup folder and restores it into its app or App Group. It does not ask, so use it with care: the current data is backed up first and put back if anything fails, as in the app. A backup that is unverified or was changed after it was made is refused; restore those in WQ Files.\n- **Crash report in the Log:** if WQ Files crashes, the next start says so and puts a report into the Log: the exception or signal, the stack, and for an exception the last Log lines before it. Nothing is sent anywhere. If you report a crash, please share the Log.\n\n## Fixed\n\n- **Restore failed when the app kept writing:** before a restore, WQ Files copies the app's current data so it can be put back. If a file changed during that copy, the restore stopped with \"The source changed while it was being copied\". This happened most right after an app was installed or opened (reported for TikTok after a reinstall).\n  - The copy is now tried up to three times, a few seconds apart.\n  - If the data still changes, nothing is touched and WQ Files asks: **Try Again** after closing the app, or **Restore Anyway**. With **Restore Anyway** the copy of the current data is taken as it is; a file being written at that moment may be incomplete in it. Such a copy is labelled \"taken while the app was writing\".\n  - **Back Up Data** stays strict: a backup you make yourself is only saved when nothing changed while it was copied. It also retries three times, and then says to close the app.\n- **Crash in Apps with Show → Backed Up:** pulling down to refresh could crash the app. The Backed Up list also emptied and filled again after every rescan; it now keeps its rows. Not yet confirmed by the reporter: if it still crashes, the new crash report in the Log will say where.\n- **iPad: text hidden under the tab bar:** on an iPad the tab bar floats at the top and covered the line \"Last scanned … · Pull to refresh\" on **Apps** and **Cache\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-3bef4bb0.ipa",
-          "size": 2411848,
-          "buildVersion": "122",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.9.30",
-          "date": "2026-11-26T11:23:06Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and faster lists.\n\n## New\n\n- **Shortcuts actions:** WQ Files now adds actions to the Shortcuts app, for shortcuts and automations.\n  - **Files:** List Folder, Get File, Save File, Copy, Move, Rename, New Folder and Delete. They take full paths and work in any app's container, like the file browser.\n  - **Apps:** Clean App Caches and Back Up App Data, by bundle identifier. Clean App Caches also takes the identifier of an app extension, as the Cache Cleaner lists them.\n  - List Folder and Get File always work. Everything that changes files needs **Settings → Allow Shortcuts to Change Files**, which is off until you turn it on. Deleting and cleaning also need **Allow Deleting**.\n  - The actions follow the app's rules: deleted files go to Recently Deleted, a replaced file is kept in Backups, and nothing is replaced by accident: Copy and Save File give \"Name 2\" for a name that is taken, and Move, Rename and New Folder refuse it.\n  - An action that had to wait more than 20 seconds because WQ Files was busy is not run, so nothing is changed after Shortcuts has reported a failure.\n  - Most action names and descriptions in the Shortcuts app are in English for now.\n  - See [Shortcuts](https://github.com/kolbicz/WQFiles#shortcuts) in the README.\n- **Cache Cleaner:** the long-press menu of an app has **Copy Bundle ID**, handy for the Shortcuts actions.\n\n## Fixed\n\n### Files and folders\n\n- **Sort by Size:** when folder sizes finished measuring, the list was put in the new order but the rows on screen weren't. A tap, a swipe to delete or the long-press menu could then act on a different item than the row showed. The rows follow the order now.\n- **Folder sizes after an error:** after pulling down on a folder that first couldn't be listed, sizes were not measured until you left and came back.\n- **Folders with é, ü, Korean or similar characters in their path** could leave the access cache stuck, so every folder was refused until **Settings → Reset Access Cache**. They open normally now, and a cache that is already stuck is repaired on its own.\n- **Folders WQ Files couldn't open** were sometimes reported as cleaned or deleted, with nothing removed. They are reported as not accessible.\n- **Pictures over 4 MB** showed cut off, or as a hex dump. They are read whole and scaled down for viewing.\n- **Alphabet index** with Folders on Top listed its letters out of order in folders that hold both folders and files.\n- **Container roots and WQ Files' own backup folders** could be moved or renamed in the file browser. They are refused, as deleting them already was.\n- **Renaming, moving or uploading a file to a `-wal` or `-journal` name** next to a database another app has open is refused, as creating one already was.\n- **Importing several files with Keep Both:** when a database got a new name (\"db 2.sqlite\"), its `-wal` and `-shm` files kept their old names and landed next to the database that was already there, which could damage it. They now get the same new name.\n\n### Apps and backups\n\n- **Import as Backup:** on some devices nothing could be selected in the Files sheet ([#72](https://github.com/kolbicz/WQFiles/issues/72)). It now asks first whether you want to pick a file or a folder, and writes to the Log what the Files sheet returned.\n- **An interrupted restore that can't be undone** (the app was removed or reinstalled since, or its safety backup was deleted) blocked every restore of every app, with the same message at each launch. It is closed with a note that says where the data from before is.\n- **Imported backups with only Documents or only Library:** restoring one emptied the other folder of the app. It is left as it is now, and the import says when a folder is missing.\n- **Import as Backup** says how many symbolic links in the ZIP were left out, instead of calling the result verified without a word.\n- **A restore that was refused before it started** left a full \"Before restore\" copy of the app behind while saying nothing was changed.\n- **Selecting backups to delete:** a checked backup couldn't be unchecked.\n- **Cache Cleaner:** rows you unchecked were checked again by the rescan that starts on its own after 10 minutes or after cleaning. They stay unchecked; pull down to start over.\n- **Recently Deleted:** a database is restored together with its `-wal` and `-shm` files or not at all. Before, a failed restore could still leave the database in place. A `-wal` that was deleted together with its database now comes back with it; before, the database was restored without its latest changes.\n- **Apps reinstalled or updated since the app database was written:** the app's icon, its installed/offloaded state and **Open App Bundle** could point at the bundle of an earlier install. The bundle that exists is used.\n- **Your own Cache Cleaner entries** were offered as \"Add to Cache Cleaner\" again in the file browser after the app was reinstalled. They are recognised by app.\n- **An interrupted restore** could be closed at launch as \"app removed\" when the app's folder only couldn't be seen yet. Access is asked for before that is decided.\n\n### Viewers and editors\n\n- **Custom inspectors:** a faulty script could close WQ Files, or keep every later inspector waiting behind it. Scripts are stopped after about twice the time limit in total, and a replacement that doesn't load puts the inspector from before back. Where iOS offers no time limit for\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-188325b2.ipa",
-          "size": 2268148,
-          "buildVersion": "115",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.40",
-      "versionDate": "2026-12-04T19:39:33Z",
-      "versionDescription": "自动同步：WQ Files 0.9.40 (Build 122)\n\n> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - Nothing is changed by comparing. **Restore…** on that screen leads back to the restore question.\n  - The screen shows the first 300 items of each list; the Log gets all of them.\n  - A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first.\n- **Share any backup:** with more than one backup of an app or App Group, **Share a Backup… (n)** asks which one to share. Before, only the latest could be shared.\n- **Import as Backup for App Groups:** a group's menu (**Apps** → tap an app → **App Groups… (n)** → the group) now has **Import as Backup…**. It takes a group backup shared from WQ Files, as its ZIP or as the unpacked folder, so App Group data can move to another device like app data.\n- **Three more Shortcuts actions** (thirteen in total):\n  - **Back Up App Group** takes a group identifier and gives the backup folder.\n  - **List App Backups** takes an app's bundle ID or a group identifier and gives its backup folders, newest first. It only reads, so it works without **Allow Shortcuts to Change Files**.\n  - **Restore App Backup** takes a backup folder and restores it into its app or App Group. It does not ask, so use it with care: the current data is backed up first and put back if anything fails, as in the app. A backup that is unverified or was changed after it was made is refused; restore those in WQ Files.\n- **Crash report in the Log:** if WQ Files crashes, the next start says so and puts a report into the Log: the exception or signal, the stack, and for an exception the last Log lines before it. Nothing is sent anywhere. If you report a crash, please share the Log.\n\n## Fixed\n\n- **Restore failed when the app kept writing:** before a restore, WQ Files copies the app's current data so it can be put back. If a file changed during that copy, the restore stopped with \"The source changed while it was being copied\". This happened most right after an app was installed or opened (reported for TikTok after a reinstall).\n  - The copy is now tried up to three times, a few seconds apart.\n  - If the data still changes, nothing is touched and WQ Files asks: **Try Again** after closing the app, or **Restore Anyway**. With **Restore Anyway** the copy of the current data is taken as it is; a file being written at that moment may be incomplete in it. Such a copy is labelled \"taken while the app was writing\".\n  - **Back Up Data** stays strict: a backup you make yourself is only saved when nothing changed while it was copied. It also retries three times, and then says to close the app.\n- **Crash in Apps with Show → Backed Up:** pulling down to refresh could crash the app. The Backed Up list also emptied and filled again after every rescan; it now keeps its rows. Not yet confirmed by the reporter: if it still crashes, the new crash report in the Log will say where.\n- **iPad: text hidden under the tab bar:** on an iPad the tab bar floats at the top and covered the line \"Last scanned … · Pull to refresh\" on **Apps** and **Cache\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-3bef4bb0.ipa",
-      "size": 2411848,
-      "minOSVersion": "26.0"
-    },
-    {
       "name": "Legado",
       "bundleIdentifier": "com.epiboly.legado",
       "developerName": "Aminark",
@@ -212,101 +466,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-9c1a5036.ipa",
       "size": 30442486,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
-      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.61 · 2026-12-05 02:25\n\n### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.61",
-          "date": "2026-12-04T18:25:31Z",
-          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-2273362b.ipa",
-          "size": 35316205,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.60",
-          "date": "2026-12-04T01:13:53Z",
-          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-247f08e2.ipa",
-          "size": 35311561,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.59",
-          "date": "2026-12-03T18:09:04Z",
-          "localizedDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n- iPad 和 iPhone Duo 展开时，评论区显示在右侧栏，楼中楼在栏内展开。右侧评论栏不再被竖向标签栏挡住，右边不再空出一条。\n- iPhone Duo 外屏打开评论后展开，评论转到右侧栏，视频停在原来那一页；外屏进入竖屏视频再展开，不再出现空白侧栏和底栏。\n- 从推荐页进入竖屏视频时，已关注的 UP 主不再显示「+关注」。\n- 上下滑动切换视频时不再有触感反馈。\n\n### 首页、动态和播放\n\n- iPad 启动时，首页顶栏不再在顶部标签栏旁边和下一行之间来回跳动。\n- 优化 iPad 动态瀑布流的上下滚动性能。动态页顶栏不再随滚动自动收起，修复顶栏高度来回抽动。\n- 锁屏或切到后台一会儿再回来，系统播放器不再黑屏一直加载。\n- 应用内小窗可以用双指缩放大小，松手后记住。\n- 投币成功、已投过币和已完成三连改为轻提示，不再弹出需要关闭的对话框。\n- iOS 26 起，「点我发弹幕」和关注按钮使用液态玻璃。直播页分区改为胶囊标签。\n\n### 设备和系统\n\n- iOS 27 进入设置、关注列表等带搜索框的页面时，搜索框不再先丢失玻璃样式再恢复。\n- 选择缓存和图片保存文件夹改由系统直接弹出文件选择器，自签安装点「打开」也能选中文件夹。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-9c6b78a5.ipa",
-          "size": 35289116,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.58",
-          "date": "2026-12-03T05:33:45Z",
-          "localizedDescription": "### 评论\n\n- 发表评论时显示平台返回的审核提示。平台要求验证且尚未签发评论编号时，编辑器会保留草稿。\n- 检查主评论时先在游客最新评论首页核对评论编号，再查直达入口。现在能区分游客在列表找到、仅能直达、作者能读到和查询受限。楼中楼按页核对回复编号。\n- 部分评论仍可能出现作者可见、游客未找到。本版改进了状态判断和提示，该现象的原因仍在排查。\n\n### 推荐、动态和播放\n\n- 首页刷新后，第二批新推荐加载完成才会在旧推荐前显示「换一批」。可在「推荐设置」关闭「显示换一批按钮」。\n- 动态页顶栏在滑动中收起或展开时，卡片保持跟手，减少反向跳动。\n- 横屏播放时切到其他应用，再回到轻哩会等一秒后读取当前设备方向，减少意外退出全屏。\n\n快速从桌面返回横屏播放时，真机复测中偶尔出现短暂的横屏占位画面，随后视频恢复。另有锁屏约一分钟后持续黑屏的反馈，仍在排查。\n\n附件为未签名 IPA，需自行签名安装。AltStore Classic 和 SideStore 可使用同一 Release 的 LiLite-source.json 订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-ed4f72ca.ipa",
-          "size": 35253874,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.57",
-          "date": "2026-12-02T23:56:49Z",
-          "localizedDescription": "### MPV 播放 HDR 和杜比视界\n\n- 在 iPhone 或 iPad 上选择 MPV 后，支持硬解的 HDR 和杜比视界视频可直接由 MPV 播放。画面保留 10 位色深和逐帧杜比视界元数据，系统根据屏幕能力显示。\n- 切换画质时保留播放进度、倍速和静音状态。遇到不兼容的视频输出时，自动尝试 AVPlayer。\n- 修复杜比视界截图偏紫，改善 4K HDR 录制 GIF 的流畅度。截图和 GIF 以 SDR 色彩保存。\n\n已在 iPhone 15 Pro Max 上用 HDR10、杜比视界 Profile 5 和 4K Profile 8.4 样片验证播放，检查了画中画、跳转和截图。B 站测试账号此次最高获得 1080p，在线会员 HDR 片源仍待验证。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-b6acc2e8.ipa",
-          "size": 35248305,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.61",
-      "versionDate": "2026-12-04T18:25:31Z",
-      "versionDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-2273362b.ipa",
-      "size": 35316205,
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.0 (Build 563) · 2026-12-05 02:23\n\n## 轻小说阅读器全面升级\n\n- **5 种全屏无边翻页动效**：支持 **仿真（3D 卷页）、覆盖、平移、淡入、无** 五种翻页方式，安全区与页眉页脚内置于每张独立书页，翻页动画完整覆满全屏与设置预览区。\n- **CoreText 同源零截断排版**：分页测算与正文绘制统一采用 CoreText 引擎，覆盖原文（含注音）、译文、双语及窄视口预览，彻底消除省略号截断与上下半行裁剪；新增段距三档调节、两端对齐与可开关的沉浸底部状态栏（章节名、进度、时间与电量）。\n- **文内全文搜索与返回原位置**：阅读器顶栏新增文内全文搜索（覆盖原文与译文），跳转后弹出「返回原位置」悬浮胶囊一键回跳。\n- **本地多书签与系列连载无缝切话**：新增 SQLite 本地多书签（摘录预览、直达跳转、左滑删除）；连载分页末页可无缝切入下一话/回上一话，滚动模式两话之间新增连载分隔卡片。\n- **偏好设置实时预览**：偏好设置新增「小说阅读设置」实时预览视口（《爱丽丝梦游仙境》样本），与阅读器内样式完全双向同步。\n\n## 搜索与 AI 三态筛选升级\n\n- **精简两行搜索头部**：搜索框右侧内嵌主题色「插画 / 漫画 / 小说 / 画师」领域下拉切换；顶部筛选胶囊支持顺滑横滑，筛选面板移除与顶部胶囊重复的选项，iPad 弹窗底色清晰可读；上滑浏览自然收起头部，下滑超半页右上角浮现圆形液态玻璃回顶部按钮。\n- **AI 三态精准筛选**：顶部筛选栏提供紧凑液态玻璃「含 AI / 只看手绘 / 只看 AI」三态切换，修正服务端 `search_ai_type` 映射并结合官方 AI 元数据、创作工具与低误杀标签多维判定。\n\n## 速览、画师主页与作品详情体验优化\n\n- **画师个人主页重构**：主分段升级为单层液态玻璃四栏「插画 / 漫画 / 小说 / 收藏」，新增作者详情原生弹窗（含简介 AI 翻译、统计与外链）与底部悬浮收藏筛选条，空栏目统一提示「这里什么也没有喵」。\n- **速览「公开 / 非公开」智能显隐**：iPhone 端收藏、动态与关注分页上滑浏览自动隐藏筛选条、轻微下滑或回顶重新浮现（iPad / Mac 保持常显）。\n- **多图详情下翻聚光引导与手势修复**：首次单列打开大于 3 张图的多图作品时展示右上角「下翻直达简介」聚光引导；修复 `.zoom` 转场下页面未在顶部时下滑误触发关闭的问题。\n\n## 更新检查、账号体验与关于页完善\n\n- **智能更新卡片与防限流降级**：偏好设置支持自定义更新检查频率（默认 6 小时），发现新版本时在「更多」页展示更新长卡片与 Markdown 详情弹窗；更新检测内置 `ETag` 缓存与 `releases.atom` / `releases/latest` 多级降级通道，彻底解决共享代理出口下频繁提示检查失败的问题。\n- **账号头像持久化缓存与开源许可页**：已登录账号头像独立持久化缓存并与个人主页同步；关于页新增离线原生「开放源代码许可」页与十连击隐藏调试菜单（1 秒防误关）；首次启动引导（OOBE）支持语言切换实时刷新。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-04T18:23:43Z",
-          "localizedDescription": "## 轻小说阅读器全面升级\n\n- **5 种全屏无边翻页动效**：支持 **仿真（3D 卷页）、覆盖、平移、淡入、无** 五种翻页方式，安全区与页眉页脚内置于每张独立书页，翻页动画完整覆满全屏与设置预览区。\n- **CoreText 同源零截断排版**：分页测算与正文绘制统一采用 CoreText 引擎，覆盖原文（含注音）、译文、双语及窄视口预览，彻底消除省略号截断与上下半行裁剪；新增段距三档调节、两端对齐与可开关的沉浸底部状态栏（章节名、进度、时间与电量）。\n- **文内全文搜索与返回原位置**：阅读器顶栏新增文内全文搜索（覆盖原文与译文），跳转后弹出「返回原位置」悬浮胶囊一键回跳。\n- **本地多书签与系列连载无缝切话**：新增 SQLite 本地多书签（摘录预览、直达跳转、左滑删除）；连载分页末页可无缝切入下一话/回上一话，滚动模式两话之间新增连载分隔卡片。\n- **偏好设置实时预览**：偏好设置新增「小说阅读设置」实时预览视口（《爱丽丝梦游仙境》样本），与阅读器内样式完全双向同步。\n\n## 搜索与 AI 三态筛选升级\n\n- **精简两行搜索头部**：搜索框右侧内嵌主题色「插画 / 漫画 / 小说 / 画师」领域下拉切换；顶部筛选胶囊支持顺滑横滑，筛选面板移除与顶部胶囊重复的选项，iPad 弹窗底色清晰可读；上滑浏览自然收起头部，下滑超半页右上角浮现圆形液态玻璃回顶部按钮。\n- **AI 三态精准筛选**：顶部筛选栏提供紧凑液态玻璃「含 AI / 只看手绘 / 只看 AI」三态切换，修正服务端 `search_ai_type` 映射并结合官方 AI 元数据、创作工具与低误杀标签多维判定。\n\n## 速览、画师主页与作品详情体验优化\n\n- **画师个人主页重构**：主分段升级为单层液态玻璃四栏「插画 / 漫画 / 小说 / 收藏」，新增作者详情原生弹窗（含简介 AI 翻译、统计与外链）与底部悬浮收藏筛选条，空栏目统一提示「这里什么也没有喵」。\n- **速览「公开 / 非公开」智能显隐**：iPhone 端收藏、动态与关注分页上滑浏览自动隐藏筛选条、轻微下滑或回顶重新浮现（iPad / Mac 保持常显）。\n- **多图详情下翻聚光引导与手势修复**：首次单列打开大于 3 张图的多图作品时展示右上角「下翻直达简介」聚光引导；修复 `.zoom` 转场下页面未在顶部时下滑误触发关闭的问题。\n\n## 更新检查、账号体验与关于页完善\n\n- **智能更新卡片与防限流降级**：偏好设置支持自定义更新检查频率（默认 6 小时），发现新版本时在「更多」页展示更新长卡片与 Markdown 详情弹窗；更新检测内置 `ETag` 缓存与 `releases.atom` / `releases/latest` 多级降级通道，彻底解决共享代理出口下频繁提示检查失败的问题。\n- **账号头像持久化缓存与开源许可页**：已登录账号头像独立持久化缓存并与个人主页同步；关于页新增离线原生「开放源代码许可」页与十连击隐藏调试菜单（1 秒防误关）；首次启动引导（OOBE）支持语言切换实时刷新。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-343b1f24.ipa",
-          "size": 12938114,
-          "buildVersion": "563",
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.0",
-      "versionDate": "2026-12-04T18:23:43Z",
-      "versionDescription": "## 轻小说阅读器全面升级\n\n- **5 种全屏无边翻页动效**：支持 **仿真（3D 卷页）、覆盖、平移、淡入、无** 五种翻页方式，安全区与页眉页脚内置于每张独立书页，翻页动画完整覆满全屏与设置预览区。\n- **CoreText 同源零截断排版**：分页测算与正文绘制统一采用 CoreText 引擎，覆盖原文（含注音）、译文、双语及窄视口预览，彻底消除省略号截断与上下半行裁剪；新增段距三档调节、两端对齐与可开关的沉浸底部状态栏（章节名、进度、时间与电量）。\n- **文内全文搜索与返回原位置**：阅读器顶栏新增文内全文搜索（覆盖原文与译文），跳转后弹出「返回原位置」悬浮胶囊一键回跳。\n- **本地多书签与系列连载无缝切话**：新增 SQLite 本地多书签（摘录预览、直达跳转、左滑删除）；连载分页末页可无缝切入下一话/回上一话，滚动模式两话之间新增连载分隔卡片。\n- **偏好设置实时预览**：偏好设置新增「小说阅读设置」实时预览视口（《爱丽丝梦游仙境》样本），与阅读器内样式完全双向同步。\n\n## 搜索与 AI 三态筛选升级\n\n- **精简两行搜索头部**：搜索框右侧内嵌主题色「插画 / 漫画 / 小说 / 画师」领域下拉切换；顶部筛选胶囊支持顺滑横滑，筛选面板移除与顶部胶囊重复的选项，iPad 弹窗底色清晰可读；上滑浏览自然收起头部，下滑超半页右上角浮现圆形液态玻璃回顶部按钮。\n- **AI 三态精准筛选**：顶部筛选栏提供紧凑液态玻璃「含 AI / 只看手绘 / 只看 AI」三态切换，修正服务端 `search_ai_type` 映射并结合官方 AI 元数据、创作工具与低误杀标签多维判定。\n\n## 速览、画师主页与作品详情体验优化\n\n- **画师个人主页重构**：主分段升级为单层液态玻璃四栏「插画 / 漫画 / 小说 / 收藏」，新增作者详情原生弹窗（含简介 AI 翻译、统计与外链）与底部悬浮收藏筛选条，空栏目统一提示「这里什么也没有喵」。\n- **速览「公开 / 非公开」智能显隐**：iPhone 端收藏、动态与关注分页上滑浏览自动隐藏筛选条、轻微下滑或回顶重新浮现（iPad / Mac 保持常显）。\n- **多图详情下翻聚光引导与手势修复**：首次单列打开大于 3 张图的多图作品时展示右上角「下翻直达简介」聚光引导；修复 `.zoom` 转场下页面未在顶部时下滑误触发关闭的问题。\n\n## 更新检查、账号体验与关于页完善\n\n- **智能更新卡片与防限流降级**：偏好设置支持自定义更新检查频率（默认 6 小时），发现新版本时在「更多」页展示更新长卡片与 Markdown 详情弹窗；更新检测内置 `ETag` 缓存与 `releases.atom` / `releases/latest` 多级降级通道，彻底解决共享代理出口下频繁提示检查失败的问题。\n- **账号头像持久化缓存与开源许可页**：已登录账号头像独立持久化缓存并与个人主页同步；关于页新增离线原生「开放源代码许可」页与十连击隐藏调试菜单（1 秒防误关）；首次启动引导（OOBE）支持语言切换实时刷新。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-343b1f24.ipa",
-      "size": 12938114,
-      "minOSVersion": "27.0"
     },
     {
       "name": "APP · 自签工具",
@@ -378,70 +537,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
       "size": 73472086,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Apex-Drama",
-      "bundleIdentifier": "com.apex.apexduanju",
-      "developerName": "Sxuan-Coder",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nApex-Drama 是免登录、无广告的红果短剧第三方客户端，支持真人剧、漫剧、AI 短剧、弹幕与倍速播放，覆盖 Windows、macOS、Android 和 iOS。\n\nApex-Drama 来自 GitHub 开源项目 Sxuan-Coder/open-apex-drama，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.7.5 (Build 175) · 2026-12-05 00:32\n\n## 本次更新\n\n**电脑端大幅升级**\n\n- 详情页在宽屏下改为左右双栏：左侧剧信息，右侧分段选集，超宽屏自动限制内容宽度；季数太多时选集自动收成可展开网格\n- 设置中心升级为左侧分类菜单 + 右侧面板的双栏布局\n- 搜索页与分类页适配宽屏：左筛选、右内容，断点统一为 840px\n\n**隐私与反馈**\n\n- 新增「设置 → 隐私」：可关闭匿名遥测、管理隐私相关选项\n- 新增意见反馈入口，问题反馈更方便\n\n**封面修复**\n\n- Windows 未安装 HEIF 扩展时，改用随包解码器显示 HEIC 封面，部分剧封面不显示的问题得到修复\n\n**其他**\n\n- 签名服务默认只签播放取址，签名调用量减少约七成，取址更快\n\n**说明**\n\n- 支持直接覆盖安装，收藏与观看记录不受影响\n- iOS 包仍为未签名，首次打开需按包内说明操作\n\n## iOS\n\n`ApexDrama-1.7.5_ios_unsigned.ipa` 是未签名包，需使用 AltStore /\nSideStore / Sideloadly 自签安装。\n\n## macOS\n\n`ApexDrama-1.7.5-macos-universal.zip` 为 Apple Silicon + Intel 通用包，\n要求 macOS 13 或更高。本项目没有付费开发者证书，未做 Apple 公证，\n**首次打开会被 Gatekeeper 拦下**（提示「无法验证开发者」或「已损坏」）。\n把 ApexDrama.app 拖进「应用程序」后，在终端执行一次：\n\nxattr -dr com.apple.quarantine /Applications/ApexDrama.app\n\n之后即可正常双击打开。详见 zip 内的使用说明。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Apex-Drama.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.7.5",
-          "date": "2026-12-04T16:32:45Z",
-          "localizedDescription": "## 本次更新\n\n**电脑端大幅升级**\n\n- 详情页在宽屏下改为左右双栏：左侧剧信息，右侧分段选集，超宽屏自动限制内容宽度；季数太多时选集自动收成可展开网格\n- 设置中心升级为左侧分类菜单 + 右侧面板的双栏布局\n- 搜索页与分类页适配宽屏：左筛选、右内容，断点统一为 840px\n\n**隐私与反馈**\n\n- 新增「设置 → 隐私」：可关闭匿名遥测、管理隐私相关选项\n- 新增意见反馈入口，问题反馈更方便\n\n**封面修复**\n\n- Windows 未安装 HEIF 扩展时，改用随包解码器显示 HEIC 封面，部分剧封面不显示的问题得到修复\n\n**其他**\n\n- 签名服务默认只签播放取址，签名调用量减少约七成，取址更快\n\n**说明**\n\n- 支持直接覆盖安装，收藏与观看记录不受影响\n- iOS 包仍为未签名，首次打开需按包内说明操作\n\n## iOS\n\n`ApexDrama-1.7.5_ios_unsigned.ipa` 是未签名包，需使用 AltStore /\nSideStore / Sideloadly 自签安装。\n\n## macOS\n\n`ApexDrama-1.7.5-macos-universal.zip` 为 Apple Silicon + Intel 通用包，\n要求 macOS 13 或更高。本项目没有付费开发者证书，未做 Apple 公证，\n**首次打开会被 Gatekeeper 拦下**（提示「无法验证开发者」或「已损坏」）。\n把 ApexDrama.app 拖进「应用程序」后，在终端执行一次：\n\nxattr -dr com.apple.quarantine /Applications/ApexDrama.app\n\n之后即可正常双击打开。详见 zip 内的使用说明。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-a436235c.ipa",
-          "size": 20569916,
-          "buildVersion": "175",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.5",
-      "versionDate": "2026-12-04T16:32:45Z",
-      "versionDescription": "## 本次更新\n\n**电脑端大幅升级**\n\n- 详情页在宽屏下改为左右双栏：左侧剧信息，右侧分段选集，超宽屏自动限制内容宽度；季数太多时选集自动收成可展开网格\n- 设置中心升级为左侧分类菜单 + 右侧面板的双栏布局\n- 搜索页与分类页适配宽屏：左筛选、右内容，断点统一为 840px\n\n**隐私与反馈**\n\n- 新增「设置 → 隐私」：可关闭匿名遥测、管理隐私相关选项\n- 新增意见反馈入口，问题反馈更方便\n\n**封面修复**\n\n- Windows 未安装 HEIF 扩展时，改用随包解码器显示 HEIC 封面，部分剧封面不显示的问题得到修复\n\n**其他**\n\n- 签名服务默认只签播放取址，签名调用量减少约七成，取址更快\n\n**说明**\n\n- 支持直接覆盖安装，收藏与观看记录不受影响\n- iOS 包仍为未签名，首次打开需按包内说明操作\n\n## iOS\n\n`ApexDrama-1.7.5_ios_unsigned.ipa` 是未签名包，需使用 AltStore /\nSideStore / Sideloadly 自签安装。\n\n## macOS\n\n`ApexDrama-1.7.5-macos-universal.zip` 为 Apple Silicon + Intel 通用包，\n要求 macOS 13 或更高。本项目没有付费开发者证书，未做 Apple 公证，\n**首次打开会被 Gatekeeper 拦下**（提示「无法验证开发者」或「已损坏」）。\n把 ApexDrama.app 拖进「应用程序」后，在终端执行一次：\n\nxattr -dr com.apple.quarantine /Applications/ApexDrama.app\n\n之后即可正常双击打开。详见 zip 内的使用说明。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-a436235c.ipa",
-      "size": 20569916,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "Yuyue",
-      "bundleIdentifier": "app.yuyue.Yuyue",
-      "developerName": "inokoru",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n语阅（Yuyue）是本地读书、听书阅读器，支持 Mac、Windows、Android、iPhone 与 iPad；免登录，书籍与笔记保存在本机。\n\nYuyue 来自 GitHub 开源项目 inokoru/yuyue，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.2.2 (Build 15) · 2026-12-04 22:03\n\n- 原生支持 Markdown 阅读：全端（iOS / Android / macOS / Windows）可直接导入与阅读 `.md` / `.markdown` 文档，支持按标题生成目录、代码块、表格、任务列表、脚注与本地相对路径图片，朗读时自动跳过代码块与表格。\n- AI 书伴防剧透升级与移动端多书 `@` 提及：书伴按实际已读范围严格隔离未读内容，支持原文证据精确高亮与按章总结；iOS 与 Android 补齐 `@` 提及多书问答、范围选择菜单与发送栏样式统一。\n- 移动端自定义阅读工具栏、点击翻页与无缝连续滚动：iOS 与 Android 新增阅读器顶部工具栏自定义与单手悬浮快捷圆钮；分页阅读新增「点击翻页（左右 / 上下 / 上下左右）」设置，切换后自动展示点击区域引导；全端滚动模式支持跨多个短章连续预览与丝滑衔接，跨章不再意外弹出底栏；优化移动端排版面板单行字体栏完整展开与 Android 想法编辑体验。\n- Android 系统朗读修复、Edge 粤语语音与 Fish Audio 升级：修复 Android 11+（含小米等机型）调用系统默认 TTS 引擎发音异常的问题；在中文微软 Edge 语音列表中展示粤语「雲龍」「曉曼」；全端 Fish Audio 支持最新 `s3-pro` 等模型自动发现、自定义模型与个人音色，兼容 `/v1/tts` 接口；广播剧模式标注实验性并统一离线语音说明。\n- Windows 界面打磨与多端稳定性修复：Windows 统一顶部标签栏、左侧边栏与工具栏，换上彩色蓝鱼托盘图标（含朗读动画），补齐繁体提示并修复下载字体时图标闪烁；优化 macOS 远程书库头部与筛选条；修复含中文路径的 EPUB 资源与 S3 地址可能崩溃的问题。\n\n- Native Markdown reading: import and read `.md` / `.markdown` files natively across iOS, Android, macOS, and Windows with heading-based TOC, code blocks, GFM tables, task lists, footnotes, local relative images, and automatic TTS skipping of code and tables.\n- Spoiler-safe Book Companion & mobile `@` book mentions: strictly isolate unread text using verified read coverage with exact quote-evidence highlights and per-chapter summaries; brought `@` multi-book mentions, scope selector, and unified composer styling to iOS and Android.\n- Customizable mobile toolbar, tap-to-turn zones & continuous scrolling: customize top reader toolbar actions and an optional one-handed thumb shortcut orb on iOS and Android; added Horizontal / Vertical / Both tap-to-turn zone settings for paginated reading with automatic tap-zone guide previews after switching; chained scrolled-mode continuous previews across short divider chapters across all platforms without popping reading bars open on seamless seams; refined the mobile typography sheet and Android thought editor.\n- Android system TTS fixes, Edge Cantonese voices & Fish Audio upgrades: fixed Android 11+ (including Xiaomi) system default TTS engine binding and voice selection; surfaced Cantonese voices (WanLung and HiuMaan) in the Chinese Microsoft Edge list; upgraded Fish Audio across all platforms to support `/v1/tts`, latest model discovery (`s3-pro`, etc.), custom model IDs, and personal voices; marked Audio Drama as experimental with neutral offline voice labels.\n- Windows shell polish & cross-platform reliability: unified Windows top tabs, sidebar shell, and toolbars with a full-color animated Blue Fish tray icon, completed Traditional Chinese tooltips, and stopped icon flicker during font downloads; refined the macOS remote library header and filter chips; fixed UTF-8 boundary panics on non-ASCII EPUB resource paths and S3 endpoints.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Yuyue.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.2.2",
-          "date": "2026-12-04T14:03:16Z",
-          "localizedDescription": "- 原生支持 Markdown 阅读：全端（iOS / Android / macOS / Windows）可直接导入与阅读 `.md` / `.markdown` 文档，支持按标题生成目录、代码块、表格、任务列表、脚注与本地相对路径图片，朗读时自动跳过代码块与表格。\n- AI 书伴防剧透升级与移动端多书 `@` 提及：书伴按实际已读范围严格隔离未读内容，支持原文证据精确高亮与按章总结；iOS 与 Android 补齐 `@` 提及多书问答、范围选择菜单与发送栏样式统一。\n- 移动端自定义阅读工具栏、点击翻页与无缝连续滚动：iOS 与 Android 新增阅读器顶部工具栏自定义与单手悬浮快捷圆钮；分页阅读新增「点击翻页（左右 / 上下 / 上下左右）」设置，切换后自动展示点击区域引导；全端滚动模式支持跨多个短章连续预览与丝滑衔接，跨章不再意外弹出底栏；优化移动端排版面板单行字体栏完整展开与 Android 想法编辑体验。\n- Android 系统朗读修复、Edge 粤语语音与 Fish Audio 升级：修复 Android 11+（含小米等机型）调用系统默认 TTS 引擎发音异常的问题；在中文微软 Edge 语音列表中展示粤语「雲龍」「曉曼」；全端 Fish Audio 支持最新 `s3-pro` 等模型自动发现、自定义模型与个人音色，兼容 `/v1/tts` 接口；广播剧模式标注实验性并统一离线语音说明。\n- Windows 界面打磨与多端稳定性修复：Windows 统一顶部标签栏、左侧边栏与工具栏，换上彩色蓝鱼托盘图标（含朗读动画），补齐繁体提示并修复下载字体时图标闪烁；优化 macOS 远程书库头部与筛选条；修复含中文路径的 EPUB 资源与 S3 地址可能崩溃的问题。\n\n- Native Markdown reading: import and read `.md` / `.markdown` files natively across iOS, Android, macOS, and Windows with heading-based TOC, code blocks, GFM tables, task lists, footnotes, local relative images, and automatic TTS skipping of code and tables.\n- Spoiler-safe Book Companion & mobile `@` book mentions: strictly isolate unread text using verified read coverage with exact quote-evidence highlights and per-chapter summaries; brought `@` multi-book mentions, scope selector, and unified composer styling to iOS and Android.\n- Customizable mobile toolbar, tap-to-turn zones & continuous scrolling: customize top reader toolbar actions and an optional one-handed thumb shortcut orb on iOS and Android; added Horizontal / Vertical / Both tap-to-turn zone settings for paginated reading with automatic tap-zone guide previews after switching; chained scrolled-mode continuous previews across short divider chapters across all platforms without popping reading bars open on seamless seams; refined the mobile typography sheet and Android thought editor.\n- Android system TTS fixes, Edge Cantonese voices & Fish Audio upgrades: fixed Android 11+ (including Xiaomi) system default TTS engine binding and voice selection; surfaced Cantonese voices (WanLung and HiuMaan) in the Chinese Microsoft Edge list; upgraded Fish Audio across all platforms to support `/v1/tts`, latest model discovery (`s3-pro`, etc.), custom model IDs, and personal voices; marked Audio Drama as experimental with neutral offline voice labels.\n- Windows shell polish & cross-platform reliability: unified Windows top tabs, sidebar shell, and toolbars with a full-color animated Blue Fish tray icon, completed Traditional Chinese tooltips, and stopped icon flicker during font downloads; refined the macOS remote library header and filter chips; fixed UTF-8 boundary panics on non-ASCII EPUB resource paths and S3 endpoints.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Yuyue-555ce048.ipa",
-          "size": 71689603,
-          "buildVersion": "15",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.2.2",
-      "versionDate": "2026-12-04T14:03:16Z",
-      "versionDescription": "- 原生支持 Markdown 阅读：全端（iOS / Android / macOS / Windows）可直接导入与阅读 `.md` / `.markdown` 文档，支持按标题生成目录、代码块、表格、任务列表、脚注与本地相对路径图片，朗读时自动跳过代码块与表格。\n- AI 书伴防剧透升级与移动端多书 `@` 提及：书伴按实际已读范围严格隔离未读内容，支持原文证据精确高亮与按章总结；iOS 与 Android 补齐 `@` 提及多书问答、范围选择菜单与发送栏样式统一。\n- 移动端自定义阅读工具栏、点击翻页与无缝连续滚动：iOS 与 Android 新增阅读器顶部工具栏自定义与单手悬浮快捷圆钮；分页阅读新增「点击翻页（左右 / 上下 / 上下左右）」设置，切换后自动展示点击区域引导；全端滚动模式支持跨多个短章连续预览与丝滑衔接，跨章不再意外弹出底栏；优化移动端排版面板单行字体栏完整展开与 Android 想法编辑体验。\n- Android 系统朗读修复、Edge 粤语语音与 Fish Audio 升级：修复 Android 11+（含小米等机型）调用系统默认 TTS 引擎发音异常的问题；在中文微软 Edge 语音列表中展示粤语「雲龍」「曉曼」；全端 Fish Audio 支持最新 `s3-pro` 等模型自动发现、自定义模型与个人音色，兼容 `/v1/tts` 接口；广播剧模式标注实验性并统一离线语音说明。\n- Windows 界面打磨与多端稳定性修复：Windows 统一顶部标签栏、左侧边栏与工具栏，换上彩色蓝鱼托盘图标（含朗读动画），补齐繁体提示并修复下载字体时图标闪烁；优化 macOS 远程书库头部与筛选条；修复含中文路径的 EPUB 资源与 S3 地址可能崩溃的问题。\n\n- Native Markdown reading: import and read `.md` / `.markdown` files natively across iOS, Android, macOS, and Windows with heading-based TOC, code blocks, GFM tables, task lists, footnotes, local relative images, and automatic TTS skipping of code and tables.\n- Spoiler-safe Book Companion & mobile `@` book mentions: strictly isolate unread text using verified read coverage with exact quote-evidence highlights and per-chapter summaries; brought `@` multi-book mentions, scope selector, and unified composer styling to iOS and Android.\n- Customizable mobile toolbar, tap-to-turn zones & continuous scrolling: customize top reader toolbar actions and an optional one-handed thumb shortcut orb on iOS and Android; added Horizontal / Vertical / Both tap-to-turn zone settings for paginated reading with automatic tap-zone guide previews after switching; chained scrolled-mode continuous previews across short divider chapters across all platforms without popping reading bars open on seamless seams; refined the mobile typography sheet and Android thought editor.\n- Android system TTS fixes, Edge Cantonese voices & Fish Audio upgrades: fixed Android 11+ (including Xiaomi) system default TTS engine binding and voice selection; surfaced Cantonese voices (WanLung and HiuMaan) in the Chinese Microsoft Edge list; upgraded Fish Audio across all platforms to support `/v1/tts`, latest model discovery (`s3-pro`, etc.), custom model IDs, and personal voices; marked Audio Drama as experimental with neutral offline voice labels.\n- Windows shell polish & cross-platform reliability: unified Windows top tabs, sidebar shell, and toolbars with a full-color animated Blue Fish tray icon, completed Traditional Chinese tooltips, and stopped icon flicker during font downloads; refined the macOS remote library header and filter chips; fixed UTF-8 boundary panics on non-ASCII EPUB resource paths and S3 endpoints.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Yuyue-555ce048.ipa",
-      "size": 71689603,
-      "minOSVersion": "17.0"
     },
     {
       "name": "i短剧",
@@ -942,69 +1037,6 @@
       "minOSVersion": "16.2"
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv2.7 · 2026-12-03 21:05\n\n多平台账号、批量操作，双端同步。\n\n- 五个平台各自登录，多账号随时切换\n- 任意列表多选：批量下载 / 收藏 / 加入歌单\n- 歌单跨平台编辑：改名、封面、简介\n- 下载完整性校验，行内标注实际档位\n- 无损及以上继续按帧播放，拖动进度不错位",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.7",
-          "date": "2026-12-03T13:05:20Z",
-          "localizedDescription": "多平台账号、批量操作，双端同步。\n\n- 五个平台各自登录，多账号随时切换\n- 任意列表多选：批量下载 / 收藏 / 加入歌单\n- 歌单跨平台编辑：改名、封面、简介\n- 下载完整性校验，行内标注实际档位\n- 无损及以上继续按帧播放，拖动进度不错位",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-02940c61.ipa",
-          "size": 6322460,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.6",
-          "date": "2026-12-01T15:43:06Z",
-          "localizedDescription": "Antunes 2.6（2.6 20）\n\n- 音源：网易云 + QQ 音乐双源，设置里可管理\n- 播放：无损及以上按帧播放；本地下载优先\n- 界面：播放页音质胶囊、下载页排序、队列定位等修正\n\n安装包：Antunes-2.6.ipa（iOS）、Antunes-2.6.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e1a5910b.ipa",
-          "size": 6159189,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.5",
-          "date": "2026-12-01T04:59:30Z",
-          "localizedDescription": "Antunes 2.5（2.5 19）\n\n- 音频：缓存与下载路径调整、FLAC 本地整曲播放修正\n- 播放器：状态与进度同步、播放列表定位\n- 界面：若干页面细节修正；关于页版本号同步 2.5\n\n安装包：Antunes-2.5.ipa（iOS）、Antunes-2.5.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-3e2a2910.ipa",
-          "size": 5207134,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.4",
-          "date": "2026-11-29T15:13:25Z",
-          "localizedDescription": "Antunes 2.4（2.4 18）\n\n- 音源：接入 QQ 音乐音源与歌单详情（QQMusicAuth），可在设置里管理\n- 播放：音频源选择与缓存路径调整\n- 界面：设置页、每日推荐、听歌排行、播放列表（当前曲居中）、迷你播放条等一批修正\n- 音频：无损及以上按帧播放（跳过 AVFoundation 对 FLAC 的 seek 误差），安卓 flac 整曲落盘后再播\n\n安装包：Antunes-2.4.ipa（iOS）、Antunes-2.4.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-cc8ed24c.ipa",
-          "size": 7547548,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.3",
-          "date": "2026-11-28T11:28:42Z",
-          "localizedDescription": "Antunes 2.3（2.3 17）\n\n- 音频：无损及以上改用按帧解码播放，跨过 AVFoundation 对 FLAC 的 seek 误差；安卓 flac 整曲落盘后再播\n- iOS：播放列表打开时当前曲居中（横屏右侧队列 / 竖屏队列）；「上一首」直接切上一首；系统播放器小字改成「歌名 — 作者」；队列行距统一\n- 安卓：播放页进度条下方音质胶囊（显示实际在播档位，可切换）；「我的下载」排序按钮居中、行尾显示下载档位；修复喜欢/取消喜欢（/radio/like 未在白名单）\n\n安装包：Antunes-2.3.ipa（iOS）、Antunes-2.3.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-4cbab545.ipa",
-          "size": 6764461,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.7",
-      "versionDate": "2026-12-03T13:05:20Z",
-      "versionDescription": "多平台账号、批量操作，双端同步。\n\n- 五个平台各自登录，多账号随时切换\n- 任意列表多选：批量下载 / 收藏 / 加入歌单\n- 歌单跨平台编辑：改名、封面、简介\n- 下载完整性校验，行内标注实际档位\n- 无损及以上继续按帧播放，拖动进度不错位",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-02940c61.ipa",
-      "size": 6322460,
-      "minOSVersion": "17.0"
-    },
-    {
       "name": "PiPixiv",
       "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
       "developerName": "darriousliu",
@@ -1444,38 +1476,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CatLoc-a40d340d.ipa",
       "size": 3606183,
       "minOSVersion": "18.0"
-    },
-    {
-      "name": "Tonari",
-      "bundleIdentifier": "com.leo.tonari.native",
-      "developerName": "leorxx11",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nTonari 是 iOS 上的 ASMR / 同人音声播放器，按 DLsite 作品 RJ 编号整理内容，支持 115、WebDAV 与字幕。\n\nTonari 来自 GitHub 开源项目 leorxx11/Tonari，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.3 (Build 1) · 2026-12-02 10:29\n\n## 更新\n\n- 连上耳机时，锁屏和控制中心的播放建议里会出现最近播放的作品，点一下就从上次停下的地方接着播。第一次开播作品时会申请 Siri 权限，需要允许；自己签名安装的话，证书要带 Siri 能力。\n\n## What's new\n\n- Recently played works now appear in the playback suggestions on the Lock Screen and in Control Center when headphones connect; tap one to pick up where you left off. Tonari asks for Siri access the first time you start a work, so allow it. If you sign the IPA yourself, your certificate needs the Siri capability.\n\n## 安装\n\n- 需要 iOS 26.1 或更高。\n- 下载 `Tonari-0.1.3-unsigned.ipa`，用侧载工具（例如 Sideloadly、AltStore / SideStore）或自己的证书签名后安装。\n- 用同一个 Apple ID / 证书签名覆盖安装，数据会保留。换证书或 Bundle ID 相当于换了一个 App，数据要靠备份恢复，见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md#备份与换签名)。\n\n功能介绍见 [README](https://github.com/leorxx11/Tonari#readme)，导入规则与字幕关联见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md)。\n\n## Install\n\n- Requires iOS 26.1 or later.\n- Download `Tonari-0.1.3-unsigned.ipa` and sign it with a sideloading tool (for example Sideloadly or AltStore / SideStore) or your own certificate.\n- Sign with the same Apple ID or certificate and install over the previous version to keep your data. A different certificate or Bundle ID makes a different app, so restore your data from a backup, see the [usage guide](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.en.md#backups-and-re-signing).\n\nSHA-256 (`Tonari-0.1.3-unsigned.ipa`): `a21b35162b4c8965eaf78539624a7b32fa3d6d3b3456a30559d7964b6462d24d`",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Tonari.png",
-      "tintColor": "#TONARI",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.3",
-          "date": "2026-12-02T02:29:10Z",
-          "localizedDescription": "## 更新\n\n- 连上耳机时，锁屏和控制中心的播放建议里会出现最近播放的作品，点一下就从上次停下的地方接着播。第一次开播作品时会申请 Siri 权限，需要允许；自己签名安装的话，证书要带 Siri 能力。\n\n## What's new\n\n- Recently played works now appear in the playback suggestions on the Lock Screen and in Control Center when headphones connect; tap one to pick up where you left off. Tonari asks for Siri access the first time you start a work, so allow it. If you sign the IPA yourself, your certificate needs the Siri capability.\n\n## 安装\n\n- 需要 iOS 26.1 或更高。\n- 下载 `Tonari-0.1.3-unsigned.ipa`，用侧载工具（例如 Sideloadly、AltStore / SideStore）或自己的证书签名后安装。\n- 用同一个 Apple ID / 证书签名覆盖安装，数据会保留。换证书或 Bundle ID 相当于换了一个 App，数据要靠备份恢复，见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md#备份与换签名)。\n\n功能介绍见 [README](https://github.com/leorxx11/Tonari#readme)，导入规则与字幕关联见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md)。\n\n## Install\n\n- Requires iOS 26.1 or later.\n- Download `Tonari-0.1.3-unsigned.ipa` and sign it with a sideloading tool (for example Sideloadly or AltStore / SideStore) or your own certificate.\n- Sign with the same Apple ID or certificate and install over the previous version to keep your data. A different certificate or Bundle ID makes a different app, so restore your data from a backup, see the [usage guide](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.en.md#backups-and-re-signing).\n\nSHA-256 (`Tonari-0.1.3-unsigned.ipa`): `a21b35162b4c8965eaf78539624a7b32fa3d6d3b3456a30559d7964b6462d24d`",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tonari-2ef4d51c.ipa",
-          "size": 16839010,
-          "buildVersion": "1",
-          "minOSVersion": "26.1"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.3",
-      "versionDate": "2026-12-02T02:29:10Z",
-      "versionDescription": "## 更新\n\n- 连上耳机时，锁屏和控制中心的播放建议里会出现最近播放的作品，点一下就从上次停下的地方接着播。第一次开播作品时会申请 Siri 权限，需要允许；自己签名安装的话，证书要带 Siri 能力。\n\n## What's new\n\n- Recently played works now appear in the playback suggestions on the Lock Screen and in Control Center when headphones connect; tap one to pick up where you left off. Tonari asks for Siri access the first time you start a work, so allow it. If you sign the IPA yourself, your certificate needs the Siri capability.\n\n## 安装\n\n- 需要 iOS 26.1 或更高。\n- 下载 `Tonari-0.1.3-unsigned.ipa`，用侧载工具（例如 Sideloadly、AltStore / SideStore）或自己的证书签名后安装。\n- 用同一个 Apple ID / 证书签名覆盖安装，数据会保留。换证书或 Bundle ID 相当于换了一个 App，数据要靠备份恢复，见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md#备份与换签名)。\n\n功能介绍见 [README](https://github.com/leorxx11/Tonari#readme)，导入规则与字幕关联见[使用说明](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.md)。\n\n## Install\n\n- Requires iOS 26.1 or later.\n- Download `Tonari-0.1.3-unsigned.ipa` and sign it with a sideloading tool (for example Sideloadly or AltStore / SideStore) or your own certificate.\n- Sign with the same Apple ID or certificate and install over the previous version to keep your data. A different certificate or Bundle ID makes a different app, so restore your data from a backup, see the [usage guide](https://github.com/leorxx11/Tonari/blob/main/docs/USAGE.en.md#backups-and-re-signing).\n\nSHA-256 (`Tonari-0.1.3-unsigned.ipa`): `a21b35162b4c8965eaf78539624a7b32fa3d6d3b3456a30559d7964b6462d24d`",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tonari-2ef4d51c.ipa",
-      "size": 16839010,
-      "minOSVersion": "26.1"
     },
     {
       "name": "Crate",
