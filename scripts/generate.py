@@ -238,6 +238,13 @@ def accelerated(url: str) -> str:
     return url
 
 
+def is_generic_icon(icon: str | None) -> bool:
+    """True when the app still shows the shared placeholder icon."""
+    generic = ICON_PLAN["app.png"]
+    value = (icon or "").strip()
+    return value in {"", "app.png", generic, accelerated(generic)}
+
+
 def icon_url(filename: str) -> str:
     """Return a public upstream icon URL; the repository stores no image files."""
     if filename.startswith("http://"):
@@ -570,9 +577,11 @@ def mirror_commit() -> None:
         for filename in pending:
             mirrored_url = f"{RAW_ASSETS_BASE}/{filename}"
             original = sources.get(filename)
-            if not original:
-                continue
             for app in APPS:
+                if app.get("icon") == mirrored_url:
+                    app["icon"] = "app.png"
+                if not original:
+                    continue
                 for version in app["versions"]:
                     if version.get("downloadURL") == mirrored_url:
                         version["downloadURL"] = original
@@ -923,6 +932,11 @@ ICON_PLAN = {
     "ipadn.png": "https://raw.githubusercontent.com/mengangs/ipadn/main/docs/images/icon.png",
     "erosion.png": "https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/PreviewIcon.png",
 }
+
+GENERIC_ICON_URL = ICON_PLAN["app.png"]
+# Marker stored in altstore.json after a failed icon extraction so the IPA is
+# not downloaded again every hour; the fragment never reaches the server.
+NO_ICON_SENTINEL = GENERIC_ICON_URL + "#noicon"
 
 
 def add_app(app: dict[str, Any]) -> None:
@@ -2783,7 +2797,7 @@ def main() -> int:
                     version["downloadURL"] = final
                     mirrored += 1
             # Apps still on the generic icon get a real one pulled from the IPA.
-            if app.get("icon") == "app.png":
+            if is_generic_icon(app.get("icon")):
                 top = app["versions"][0]
                 status, icon = mirror_icon(
                     app["name"],
@@ -2794,7 +2808,7 @@ def main() -> int:
                     app["icon"] = icon
                 elif status in {"no-icon", "too-big"}:
                     # Remember the miss so the IPA is not re-downloaded hourly.
-                    app["icon"] = ICON_PLAN["app.png"]
+                    app["icon"] = NO_ICON_SENTINEL
         log(f"  {mirrored} URLs point at the assets branch")
         mirror_commit()
     else:
