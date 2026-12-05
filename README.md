@@ -15,7 +15,7 @@
 - `altstore.json` — AltStore / SideStore / Feather 风格源
 - `packages.json` — deb / dylib 插件索引
 
-由 `scripts/generate.py` 每小时自动生成，安装包自动镜像到本仓库 `assets` 分支。
+由 `scripts/generate.py` 每小时自动生成，安装包自动镜像到本仓库 `assets` 分支；应用图标在镜像时从 IPA 内自动提取（Apple CgBI 格式会转成标准 PNG），同样保存在 `assets` 分支的 `icons/` 目录。
 
 微信公众号「iOS科研实验室」两份在线文档（《公众号软件获取地址》《iOS科研实验室》）中收录的 GitHub 项目也已接入；条目会与上一次生成的 `altstore.json` 合并，即使上游删除 Release，索引与镜像仍会保留。
 

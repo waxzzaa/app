@@ -33,10 +33,12 @@ import json
 import os
 import plistlib
 import re
+import struct
 import subprocess
 import sys
 import tempfile
 import time
+import zlib
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -485,6 +487,46 @@ def mirror_ipa(app_name: str, url: str, size: int) -> str:
         return url
 
 
+ICON_MAX_SOURCE_BYTES = 300 * 1024 * 1024
+
+
+def mirror_icon(app_name: str, ipa_url: str, size: int) -> tuple[str, str | None]:
+    """Ensure an app icon lands on the assets branch.
+
+    Returns (status, url): status is "ok", "no-icon", "too-big" or "error".
+    """
+    if not _mirror_enabled or not _MIRROR_STATE["ready"]:
+        return "error", None
+    filename = f"icons/{_slugify(app_name)}.png"
+    known: dict[str, int] = _MIRROR_STATE["files"]
+    if filename in known:
+        return "ok", f"{RAW_ASSETS_BASE}/{filename}"
+    if size > ICON_MAX_SOURCE_BYTES:
+        log(f"  icon: {app_name}: IPA too large ({size:,} bytes), skipped")
+        return "too-big", None
+    clone = _MIRROR_STATE["dir"]
+    assert clone is not None
+    try:
+        with tempfile.TemporaryDirectory(prefix="svipm-icon-") as tmp:
+            path = Path(tmp) / "app.ipa"
+            download_file(ipa_url, path, max_bytes=ICON_MAX_SOURCE_BYTES)
+            data = _extract_icon_bytes(path)
+        if not data:
+            log(f"  icon: {app_name}: no loose AppIcon in IPA")
+            return "no-icon", None
+        target = clone / filename
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        _MIRROR_STATE["pending"][filename] = target
+        _MIRROR_STATE["sources"][filename] = ipa_url
+        known[filename] = len(data)
+        log(f"  icon: fetched {filename} ({len(data):,} bytes)")
+        return "ok", f"{RAW_ASSETS_BASE}/{filename}"
+    except Exception as exc:  # noqa: BLE001 - icons are best-effort
+        log(f"  icon: {app_name}: {exc}")
+        return "error", None
+
+
 def mirror_commit() -> None:
     """Commit and push everything fetched during this run; revert on failure."""
     clone = _MIRROR_STATE.get("dir")
@@ -511,7 +553,7 @@ def mirror_commit() -> None:
                 "user.email=noreply@users.noreply.github.com",
                 "commit",
                 "-m",
-                f"mirror: add {len(pending)} IPA file(s)",
+                f"mirror: add {len(pending)} asset file(s)",
             ],
             cwd=clone,
         )
@@ -535,6 +577,112 @@ def mirror_commit() -> None:
                     if version.get("downloadURL") == mirrored_url:
                         version["downloadURL"] = original
         _MIRROR_STATE["ready"] = False
+
+
+def _normalize_png(data: bytes) -> bytes:
+    """Convert Apple CgBI PNGs into standard PNGs any client can decode."""
+    if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return data
+    chunks: list[tuple[bytes, bytes]] = []
+    cgbi = False
+    i = 8
+    try:
+        while i + 8 <= len(data):
+            length = struct.unpack(">I", data[i : i + 4])[0]
+            ctype = data[i + 4 : i + 8]
+            payload = data[i + 8 : i + 8 + length]
+            i += 12 + length
+            if ctype == b"CgBI":
+                cgbi = True
+                continue
+            if ctype == b"IEND":
+                break
+            chunks.append((ctype, payload))
+    except Exception:  # noqa: BLE001 - leave non-standard input untouched
+        return data
+    if not cgbi:
+        return data
+    ihdr = next((payload for ctype, payload in chunks if ctype == b"IHDR"), None)
+    idat = b"".join(payload for ctype, payload in chunks if ctype == b"IDAT")
+    if not ihdr or len(ihdr) < 13 or not idat:
+        return data
+    width, height, depth, color = struct.unpack(">IIBB", ihdr[:10])
+    if depth != 8 or color not in (2, 6):
+        return data
+    channels = 4 if color == 6 else 3
+    try:
+        raw = zlib.decompress(idat, -15)  # CgBI uses raw deflate, no zlib header
+    except zlib.error:
+        return data
+    stride = width * channels
+    has_filter = len(raw) >= (stride + 1) * height
+    if len(raw) < stride * height:
+        return data
+    out = bytearray()
+    pos = 0
+    for _ in range(height):
+        if has_filter:
+            out.append(raw[pos])
+            pos += 1
+        else:
+            out.append(0)
+        row = bytearray(raw[pos : pos + stride])
+        pos += stride
+        if channels == 4:
+            for j in range(0, len(row), 4):
+                b, g, r, a = row[j], row[j + 1], row[j + 2], row[j + 3]
+                if a:
+                    r = min(255, r * 255 // a)
+                    g = min(255, g * 255 // a)
+                    b = min(255, b * 255 // a)
+                row[j], row[j + 1], row[j + 2] = r, g, b
+        else:
+            for j in range(0, len(row), 3):
+                row[j], row[j + 2] = row[j + 2], row[j]
+        out.extend(row)
+
+    def chunk(ctype: bytes, payload: bytes) -> bytes:
+        return (
+            struct.pack(">I", len(payload))
+            + ctype
+            + payload
+            + struct.pack(">I", zlib.crc32(ctype + payload) & 0xFFFFFFFF)
+        )
+
+    return (
+        b"\x89PNG\r\n\x1a\n"
+        + chunk(b"IHDR", ihdr)
+        + chunk(b"IDAT", zlib.compress(bytes(out), 9))
+        + chunk(b"IEND", b"")
+    )
+
+
+def _extract_icon_bytes(path: Path) -> bytes | None:
+    """Pull the largest loose AppIcon PNG out of an IPA (if it has one)."""
+    try:
+        with zipfile.ZipFile(path) as archive:
+            candidates: list[tuple[int, int, str]] = []
+            for name in archive.namelist():
+                lower = name.lower()
+                if not lower.startswith("payload/") or not lower.endswith(".png"):
+                    continue
+                base = lower.rsplit("/", 1)[-1]
+                if "appicon" not in base and not base.startswith("icon"):
+                    continue
+                depth = name.count("/")
+                size = archive.getinfo(name).file_size
+                candidates.append((0 if depth == 2 else 1, -size, name))
+            if candidates:
+                candidates.sort()
+                with archive.open(candidates[0][2]) as fh:
+                    return _normalize_png(fh.read())
+            for name in archive.namelist():
+                if name.lower() in {"itunesartwork", "itunesartwork@2x"}:
+                    with archive.open(name) as fh:
+                        return _normalize_png(fh.read())
+    except Exception:  # noqa: BLE001 - a broken IPA just means no icon
+        return None
+    return None
 
 
 def ipa_metadata(
@@ -2153,7 +2301,7 @@ def _app_from_altstore(entry: dict[str, Any], name: str) -> dict[str, Any]:
         "developerName": entry.get("developerName") or "",
         "subtitle": entry.get("subtitle") or "",
         "description": description,
-        "icon": "app.png",
+        "icon": _unaccelerate(str(entry.get("iconURL") or "")) or "app.png",
         "tint": hex_color(name, hash_prefix=True),
         "category": entry.get("category") or "utilities",
         "repo": "",
@@ -2285,7 +2433,7 @@ def build_doc_github_apps() -> None:
                     " IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV "
                     "上安装。功能与兼容的系统版本以作者说明为准。"
                 ),
-                "icon": "app.png",
+                "icon": (cached.get("icon") if cached else None) or "app.png",
                 "tint": hex_color(name, hash_prefix=True),
                 "category": "utilities",
                 "repo": f"https://github.com/{repo}",
@@ -2634,6 +2782,19 @@ def main() -> int:
                 if final != original:
                     version["downloadURL"] = final
                     mirrored += 1
+            # Apps still on the generic icon get a real one pulled from the IPA.
+            if app.get("icon") == "app.png":
+                top = app["versions"][0]
+                status, icon = mirror_icon(
+                    app["name"],
+                    top.get("downloadURL") or "",
+                    int(top.get("size") or 0),
+                )
+                if status == "ok" and icon:
+                    app["icon"] = icon
+                elif status in {"no-icon", "too-big"}:
+                    # Remember the miss so the IPA is not re-downloaded hourly.
+                    app["icon"] = ICON_PLAN["app.png"]
         log(f"  {mirrored} URLs point at the assets branch")
         mirror_commit()
     else:
