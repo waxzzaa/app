@@ -496,14 +496,11 @@ def mirror_commit() -> None:
         log("  mirror: nothing new to commit")
         return
     try:
-        # Only add the files downloaded this run. `git add -A` would also try
-        # to stage tracked-but-sparse-skipped files and fail on a partial
-        # clone, so new files must be added by name.
-        proc = git_run(["add", "--", *pending.keys()], cwd=clone)
+        # --sparse is required: without it `git add` refuses paths outside the
+        # sparse-checkout (only README.md is checked out) and stages nothing.
+        proc = git_run(["add", "--sparse", "--", *pending.keys()], cwd=clone)
         if proc.returncode != 0:
-            proc = git_run(["add", "-A", "."], cwd=clone)
-        if proc.returncode != 0:
-            raise RuntimeError(f"git add failed: {proc.stderr.strip()[:200]}")
+            raise RuntimeError(f"git add failed: {proc.stderr.strip()[:300]}")
         proc = git_run(
             [
                 "-c",
