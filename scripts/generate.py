@@ -2307,6 +2307,58 @@ LINUXDO_GITHUB_APPS: list[
     # hsuehly/xiaoyu。
 ]
 
+# One-line functional intros shown at the top of the app description.
+LINUXDO_INTROS: dict[str, str] = {
+    "7788dev/PandaTv": "PandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。",
+    "lei-ctyh/MacroHardTodo": "MacroHard Todo 是本地优先的开源待办事项应用，可一键迁移 Microsoft To Do，支持 WebDAV 多端同步以及 MCP/CLI 的 AI Agent 接入。",
+    "Sxuan-Coder/open-apex-drama": "Apex-Drama 是免登录、无广告的红果短剧第三方客户端，支持真人剧、漫剧、AI 短剧、弹幕与倍速播放，覆盖 Windows、macOS、Android 和 iOS。",
+    "ldjx7/multi-agent-account-manager": "叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。",
+    "Duke486/PixAP": "PixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。",
+    "iiranlin/CatLoc": "CatLoc 是 iOS 虚拟定位工具，支持外设硬件定位与内置隧道，用于位置调试与测试。",
+    "troyluce/t3code-ios-cn": "T3Code 是一个极简的 iOS 编程 Agent 图形客户端（T3 Code 中文版），可在 iPhone 上连接并使用 Codex 等编码智能体，兼容 iOS 17。",
+    "RegramDev/Regram-ios": "Regram 是基于 Telegram iOS 源码的第三方 Telegram 客户端，支持消息过滤、AI 翻译和语音转文字等增强功能。",
+    "CKopoer/BiliSail": "BiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。",
+    "amiamii1983/iosdm": "iosdm 是轻量原生 iOS / iPadOS 多线程断点续传下载器，支持 MediaFire、Google Drive、GitHub 等直链解析，并可联动 Shadowrocket / Surge / Clash 自动代理。",
+    "benjipeng/dysprosium": "Dysprosium 是面向 iPhone Duo 等设备的原生 iOS 浏览器，基于 WebKit，内置媒体嗅探与多线程分段下载。",
+    "benjipeng/curium": "Curium 是原生 iOS 浏览器，内嵌 Chromium Blink 与 V8，支持 Manifest V3 扩展和相互隔离的指纹配置文件。",
+    "Aminark/legado-ios": "小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。",
+    "leorxx11/Tonari": "Tonari 是 iOS 上的 ASMR / 同人音声播放器，按 DLsite 作品 RJ 编号整理内容，支持 115、WebDAV 与字幕。",
+    "can4hou6joeng4/Sonar": "Sonar 是原生 SwiftUI 编写的 iOS / macOS 音乐播放器，支持本地播放列表、滚动歌词以及菜单栏/刘海播放控制。",
+    "q3cc/SPlayer-Next-ios": "SPlayer Next 是跨平台音乐播放器，支持丰富歌词与多种音频格式；此 iOS 版为其原生移动客户端。",
+    "Eilgnaw/dexo": "Dexo 是原生 iOS 的 Discourse 客户端，支持 LINUX DO 社区的浏览、发帖与互动。",
+    "Zhou-Shilin/Aether": "Aether（扶摇）是基于 Pi Coding Agent 内核的轻量 Agent 客户端，支持 Android、iOS 与 Mac，可远程派活、查看任务与审批。",
+    "LeoChen-CoreMind/codex-pocket": "Codex Pocket 是 Codex 的手机伴侣，可在 iPhone / Android 上查看会话、处理审批、管理队列与 MCP 对话。",
+    "xiaoqi419/JoyComic": "JoyComic 是 iOS 第三方漫画客户端，支持禁漫天堂、哔咔漫画等内容源的浏览与阅读。",
+    "Lingyan000/fluxdo": "FluxDO 是 LINUX DO 社区的第三方客户端，支持浏览话题、回复与消息通知。",
+    "darriousliu/PiPixiv": "PiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。",
+    "jizizr/mhub-ios": "MHub 是免费开源在线音乐平台 MHub 的 iOS 客户端，使用 SwiftUI 与 Liquid Glass 界面，可在线听歌与管理播放列表。",
+    "ZhuGeTian/newsnook-ios": "NewsNook 是聚合 LINUX DO、RSS 与新闻的轻量阅读客户端，内置 90+ 频道，iOS 版支持云端翻译。",
+    "RebornQ/fl_api_hub": "FL API Hub 是一站式 AI API 中转站管理工具，基于 Flutter，可统一管理多平台账号、余额、密钥并快速签到。",
+    "StephenDev0/StikDebug": "StikDebug 是运行在 iOS 17.4+ 设备上的调试器与 JIT 启用工具，基于 idevice，用于开发与调试。",
+    "L1Xu4n/FocuBili": "FocuBili 是专注学习、强调简洁降噪的第三方哔哩哔哩客户端。",
+    "scholay/rimes": "XSIME（犀术输入法）是基于 Rime 的跨平台输入法与文本工作台，iOS 版可自定义词库与输入方案。",
+    "zexadev/dsh-tether": "DSH Tether 让你在手机上远程使用电脑上的 DeepSeek Harness：点对点直连、无需自建服务器，支持 Android 与 iOS。",
+    "lswlc33/YJ_ai_tokenvault": "元记 TokenVault 是移动端 AI 供应商聚合记录工具，集中管理各家 AI 服务的账号、额度与令牌信息。",
+    "ahpxex/read-aware": "ReadAware 是带自进化 Agent 的电子书阅读器：跨书记住你的阅读进度与偏好，并可通过插件扩展阅读器与 Agent 能力。",
+    "Abyxs/codex-mobile-assistant": "Codex 手机助手让你在手机上同步 Codex 对话、处理任务并传输项目文件，支持 Windows、Android 与 iOS。",
+    "CyrilPeng/Venera-Next": "Venera Next 是跨平台漫画阅读器，支持本地漫画、WebDAV 与第三方网络漫画源，覆盖 Android、iOS、Windows、Linux、macOS 与鸿蒙。",
+    "zhuquan7237/deepseek-harness-mobile": "DSH Mobile 是 DeepSeek Harness 的手机伴侣，扫码配对后可查看会话、聊天、管理模型并自动更新（Android / iOS）。",
+    "try2love/codex-mobile-bridge": "Codex Mobile Bridge 让你从手机、平板或浏览器继续电脑上的 Codex / Claude / DSH / ZCode 会话，支持审批、通知与本地/SSH 会话。",
+    "jzcangshu/accessibility-assistant": "Accessibility Assistant 为视障用户设计：静默截屏后用 AI 识别屏幕内容，再通过语音与触觉反馈提示电脑操作（Windows + iOS）。",
+    "alvarolorentedev/opencode-mobile": "OpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。",
+    "Minireel/HGhub": "HGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。",
+    "Tesget512/Kurako": "Kurako 是基于 Flutter 与 Rust 的跨平台本地番剧库与视频播放器，可管理本地番剧、自动识别并接入 Bangumi 同步。",
+    "JunieXD/NextTodo": "NextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。",
+    "iffiX/neutrino": "Neutrino Hub 可在自己的 Windows / macOS / Linux 电脑上一键部署 AI 应用（编码 Agent、聊天机器人与本地模型），并从手机或电脑远程使用。",
+    "xinghe-labs/kuangshuati": "狂刷题把行测真题装进手机，断网也能刷；不注册、不登录、不埋点，作答记录只保存在本机。",
+    "vibex-ai/vibex": "Vibex 是支持 Codex、Claude Code、OpenCode、Grok、DeepSeek Harness 等多种 Agent 的工作台，可在桌面与手机间同步提示、提交与工作区。",
+    "Marchen-orz/Sshairy": "Sshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。",
+    "inokoru/yuyue": "语阅（Yuyue）是本地读书、听书阅读器，支持 Mac、Windows、Android、iPhone 与 iPad；免登录，书籍与笔记保存在本机。",
+    "znjhahaha/Codex-Pocket": "Codex Pocket 的 iOS 客户端：在 iPhone 上把电脑里的 Codex 任务装进口袋，查看会话、记录灵感并下发任务。",
+    "StackTao/DropDrawer": "DropDrawer 是可自托管的跨平台文件传输与暂存抽屉：桌面贴边拖放，手机随时收发，支持 P2P 直连、云盘中转与浏览器外链下载。",
+    "kbykb/CupO-X": "CupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。",
+}
+
 # Repos whose upstream releases were empty / gone / not iOS apps, kept here as
 # a record so they are easy to re-check later:
 #   khanhduytran0/LiveSimBooter (macOS 工具, no releases), hongson117/iSideload-releases
@@ -2349,7 +2401,8 @@ def _app_from_altstore(entry: dict[str, Any], name: str) -> dict[str, Any]:
     description = str(entry.get("localizedDescription") or "")
     marker = "📖 应用介绍\n\n"
     if marker in description:
-        description = description.split(marker, 1)[1].strip()
+        description = description.split(marker, 1)[1]
+        description = description.split("\n\n────────────────────", 1)[0].strip()
     versions: list[dict[str, Any]] = []
     for item in entry.get("versions") or []:
         if not isinstance(item, dict):
@@ -2422,10 +2475,19 @@ def _build_github_repo_apps(
     *,
     subtitle: str,
     source_note: str,
+    intros: dict[str, str] | None = None,
 ) -> None:
     """Add GitHub projects from one curated list."""
     existing = {app["bundleIdentifier"] for app in APPS}
     for repo, name, prefer, exclude, max_mb, direct in entries:
+        intro = (intros or {}).get(repo)
+        description = (
+            (f"{intro}\n\n" if intro else "")
+            + f"{name} 来自 GitHub 开源项目 {repo}，{source_note}。"
+            "安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；"
+            "若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本"
+            "以作者说明为准。"
+        )
         previous = _previous_apps.get(name)
         cached = _app_from_altstore(previous, name) if previous else None
         try:
@@ -2471,6 +2533,8 @@ def _build_github_repo_apps(
             if cached and cached.get("versions") and cached.get("bundleIdentifier"):
                 if direct or cached["versions"][0].get("date") == date:
                     app = json.loads(json.dumps(cached))
+                    app["description"] = description
+                    app["subtitle"] = subtitle
                     if app["bundleIdentifier"] in existing:
                         log(f"  = {name}: already listed")
                         continue
@@ -2503,12 +2567,7 @@ def _build_github_repo_apps(
                 "bundleIdentifier": bundle,
                 "developerName": repo.split("/")[0],
                 "subtitle": subtitle,
-                "description": (
-                    f"{name} 来自 GitHub 开源项目 {repo}，{source_note}。"
-                    "安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；"
-                    "若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本"
-                    "以作者说明为准。"
-                ),
+                "description": description,
                 "icon": (cached.get("icon") if cached else None) or "app.png",
                 "tint": hex_color(name, hash_prefix=True),
                 "category": "utilities",
@@ -2559,6 +2618,7 @@ def build_linuxdo_github_apps() -> None:
         LINUXDO_GITHUB_APPS,
         subtitle="收录自 linux.do「开源推广」标签",
         source_note="收录自 linux.do 社区「开源推广」标签下的分享帖",
+        intros=LINUXDO_INTROS,
     )
 
 
@@ -2674,17 +2734,18 @@ def latest(app: dict[str, Any]) -> dict[str, Any]:
 
 
 def app_intro(app: dict[str, Any]) -> str:
-    """Description shown by the client: latest changelog first, then app intro."""
+    """Description shown by the client: app intro first, then the latest changelog."""
     v = latest(app)
     when = esign_date(parse_date(v["date"]))[:16]
     build = f" (Build {v['buildVersion']})" if v.get("buildVersion") else ""
     notes = (v["notes"] or "").strip() or "暂无更新说明。"
     return (
-        f"📦 最近更新：v{v['version']}{build} · {when}\n\n"
-        f"{notes}\n\n"
-        f"────────────────────\n"
         f"📖 应用介绍\n\n"
-        f"{app['description'].strip()}"
+        f"{app['description'].strip()}\n\n"
+        f"────────────────────\n"
+        f"📦 更新记录\n\n"
+        f"v{v['version']}{build} · {when}\n\n"
+        f"{notes}"
     )
 
 
