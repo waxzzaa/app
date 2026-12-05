@@ -2250,6 +2250,43 @@ DOC_GITHUB_APPS: list[
     ),
 ]
 
+# iOS projects shared under linux.do's 开源推广 tag (tag id 2234).  Every entry
+# below was checked to have a downloadable .ipa in its GitHub Releases.
+LINUXDO_GITHUB_APPS: list[
+    tuple[str, str, str | None, tuple[str, ...], int | None, str | None]
+] = [
+    ("7788dev/PandaTv", "PandaTv", None, (), None, None),
+    ("lei-ctyh/MacroHardTodo", "MacroHard Todo", None, (), None, None),
+    ("Sxuan-Coder/open-apex-drama", "Apex-Drama", None, (), None, None),
+    ("ldjx7/multi-agent-account-manager", "DieHao", None, (), None, None),
+    ("Duke486/PixAP", "PixAP", None, (), None, None),
+    ("iiranlin/CatLoc", "CatLoc", None, (), None, None),
+    ("troyluce/t3code-ios-cn", "T3Code", None, (), None, None),
+    ("RegramDev/Regram-ios", "Regram", None, (), None, None),
+    ("CKopoer/BiliSail", "BiliSail", None, (), None, None),
+    ("amiamii1983/iosdm", "iosdm", "iphone", (), None, None),
+    ("benjipeng/dysprosium", "Dysprosium", None, (), None, None),
+    ("benjipeng/curium", "Curium", None, (), None, None),
+    ("Aminark/legado-ios", "Legado", None, (), None, None),
+    ("leorxx11/Tonari", "Tonari", None, (), None, None),
+    ("can4hou6joeng4/Sonar", "Sonar", None, (), None, None),
+    ("q3cc/SPlayer-Next-ios", "SPlayer Next", None, ("coexist",), None, None),
+    ("Eilgnaw/dexo", "Dexo", None, (), None, None),
+    ("Zhou-Shilin/Aether", "Aether", None, (), None, None),
+    ("LeoChen-CoreMind/codex-pocket", "Codex Pocket", None, (), None, None),
+    ("xiaoqi419/JoyComic", "JoyComic", None, (), None, None),
+    ("Lingyan000/fluxdo", "FluxDO", None, (), None, None),
+    ("darriousliu/PiPixiv", "PiPixiv", None, (), None, None),
+    ("jizizr/mhub-ios", "MHub", None, (), None, None),
+    ("ZhuGeTian/newsnook-ios", "NewsNook", None, (), None, None),
+    ("RebornQ/fl_api_hub", "FL API Hub", None, (), None, None),
+    ("StephenDev0/StikDebug", "StikDebug", None, (), None, None),
+    ("L1Xu4n/FocuBili", "FocuBili", None, (), None, None),
+    ("scholay/rimes", "XSIME", None, (), None, None),
+    # 已由其它构建函数收录，避免重复：D1ngtalk/iap2loc、infinityf4p/TiebaPure-iOS、
+    # hsuehly/xiaoyu。
+]
+
 # Repos whose upstream releases were empty / gone / not iOS apps, kept here as
 # a record so they are easy to re-check later:
 #   khanhduytran0/LiveSimBooter (macOS 工具, no releases), hongson117/iSideload-releases
@@ -2360,10 +2397,15 @@ def _http_head_size(url: str) -> int:
         return 0
 
 
-def build_doc_github_apps() -> None:
-    """Add the GitHub projects listed in the two 金山文档 sheets."""
+def _build_github_repo_apps(
+    entries: list[tuple[str, str, str | None, tuple[str, ...], int | None, str | None]],
+    *,
+    subtitle: str,
+    source_note: str,
+) -> None:
+    """Add GitHub projects from one curated list."""
     existing = {app["bundleIdentifier"] for app in APPS}
-    for repo, name, prefer, exclude, max_mb, direct in DOC_GITHUB_APPS:
+    for repo, name, prefer, exclude, max_mb, direct in entries:
         previous = _previous_apps.get(name)
         cached = _app_from_altstore(previous, name) if previous else None
         try:
@@ -2440,12 +2482,12 @@ def build_doc_github_apps() -> None:
                 "name": name,
                 "bundleIdentifier": bundle,
                 "developerName": repo.split("/")[0],
-                "subtitle": "收录自「iOS科研实验室」公众号文档",
+                "subtitle": subtitle,
                 "description": (
-                    f"{name} 来自 GitHub 开源项目 {repo}，收录自微信公众号"
-                    "「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名"
-                    " IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV "
-                    "上安装。功能与兼容的系统版本以作者说明为准。"
+                    f"{name} 来自 GitHub 开源项目 {repo}，{source_note}。"
+                    "安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；"
+                    "若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本"
+                    "以作者说明为准。"
                 ),
                 "icon": (cached.get("icon") if cached else None) or "app.png",
                 "tint": hex_color(name, hash_prefix=True),
@@ -2480,6 +2522,24 @@ def build_doc_github_apps() -> None:
                 log(f"  ! {name}: {exc} -> kept previous entry")
             else:
                 log(f"  ! {name}: {exc} (skipped)")
+
+
+def build_doc_github_apps() -> None:
+    """Add the GitHub projects listed in the two 金山文档 sheets."""
+    _build_github_repo_apps(
+        DOC_GITHUB_APPS,
+        subtitle="收录自「iOS科研实验室」公众号文档",
+        source_note="收录自微信公众号「iOS科研实验室」的在线文档",
+    )
+
+
+def build_linuxdo_github_apps() -> None:
+    """Add iOS projects shared under linux.do's 开源推广 tag."""
+    _build_github_repo_apps(
+        LINUXDO_GITHUB_APPS,
+        subtitle="收录自 linux.do「开源推广」标签",
+        source_note="收录自 linux.do 社区「开源推广」标签下的分享帖",
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -2776,6 +2836,7 @@ def main() -> int:
     build_ipadn()
     build_erosion()
     build_doc_github_apps()
+    build_linuxdo_github_apps()
 
     log("== auto-check apps ==")
     auto_add_latest_builds()
