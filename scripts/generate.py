@@ -450,6 +450,8 @@ def mirror_ipa(app_name: str, url: str, size: int) -> str:
     """
     if not _mirror_enabled or not _MIRROR_STATE["ready"]:
         return url
+    if url.startswith(RAW_ASSETS_BASE + "/"):
+        return url  # already mirrored (e.g. restored from the doc-apps cache)
     filename = (
         f"{_slugify(app_name)}-"
         f"{hashlib.sha256(url.encode('utf-8')).hexdigest()[:8]}.ipa"
@@ -535,11 +537,13 @@ def mirror_commit() -> None:
         _MIRROR_STATE["ready"] = False
 
 
-def ipa_metadata(url: str) -> dict[str, Any]:
+def ipa_metadata(
+    url: str, *, max_bytes: int = 300 * 1024 * 1024
+) -> dict[str, Any]:
     """Download an IPA and read the main app's Info.plist."""
     with tempfile.TemporaryDirectory(prefix="svipm-ipa-") as tmp:
         path = Path(tmp) / "app.ipa"
-        download_file(url, path)
+        download_file(url, path, max_bytes=max_bytes)
         with zipfile.ZipFile(path) as archive:
             names = archive.namelist()
             infos = [
@@ -2021,6 +2025,295 @@ def build_erosion() -> None:
 
 
 # ---------------------------------------------------------------------------
+# apps collected from the two Kingsoft Docs sheets published by the
+# «iOS科研实验室» WeChat account:
+#   https://www.kdocs.cn/l/clx7vo9I2h1b   公众号软件获取地址
+#   https://www.kdocs.cn/l/ci28NJWQtkMB   iOS科研实验室
+# Entries: (repo, display name, preferred asset substring, excluded
+# substrings, metadata download cap in MB, direct URL override).
+# When an upstream dies, the app is rebuilt from the previous altstore.json so
+# it stays in the index; the mirrored IPA stays on the assets branch.
+# ---------------------------------------------------------------------------
+
+DOC_GITHUB_APPS: list[
+    tuple[str, str, str | None, tuple[str, ...], int | None, str | None]
+] = [
+    ("mxhm11cr/LinuxRunner", "LinuxRunner", None, (), None, None),
+    ("mikevillarroel/tendiemaker", "TendieMaker", None, (), None, None),
+    ("CokePokes/LetraInstaller", "LetraInstaller", None, (), None, None),
+    ("YiHoooong/AirliftSilence-iOS", "AirliftSilence", None, (), None, None),
+    ("EduAlexxis/ByeTunes", "ByeTunes", None, (), None, None),
+    ("ndgthuan/tdrive", "TDrive", None, (), None, None),
+    ("wsvn53/scrcpy-mobile", "Scrcpy Remote", None, (), None, None),
+    ("mirazbakis/AltLoad", "AltLoad", None, (), None, None),
+    ("zhosix/sidekite", "SideKite", None, (), None, None),
+    ("huzaifahshahid71-ops/Strata", "Strata", None, (), None, None),
+    ("MinePlayer16/arsenic", "Arsenic", None, (), None, None),
+    ("Leviidev/Henge", "Henge", None, (), None, None),
+    ("NexSideloading/iRAM-Plus", "iRAM-Plus", None, (), None, None),
+    ("swipt-automation/swipt", "Swipt", None, (), None, None),
+    ("sasobhabha/Gester", "Gester", None, (), None, None),
+    ("suversal/WrapPin", "WrapPin", "standard", ("tunnel",), None, None),
+    ("pookjw/HermesEnabler", "HermesEnabler", None, (), None, None),
+    ("ichitaso/Regitela", "Regitela", None, (), None, None),
+    ("hubzzzgr/SideStore-tvOS", "SideTVstore", None, (), None, None),
+    ("mengangs/Cloudn", "Cloudn", None, (), None, None),
+    ("hseons/WQManager", "WQManager", None, (), None, None),
+    ("MchinaMd57764/WQToolkit", "WQToolkit", None, (), None, None),
+    ("93857536-pixel/DeviceToolbox", "DeviceToolbox", None, (), None, None),
+    ("LinkPass888/CarCanvas", "CarCanvas", None, (), None, None),
+    ("yangokok886/WCMigrate", "WCMigrate", None, (), None, None),
+    ("pwnapplehat/TetherlessiOS", "Tetherless", "modern", ("legacy",), None, None),
+    ("34306/ForceDuoApp", "ForceDuo", None, (), None, None),
+    ("beinglida/SDKShift-for-Duo", "SDKShift for Duo", None, (), None, None),
+    ("Kianuni/Camlo", "Camlo", None, (), None, None),
+    ("pookjw/Clocky", "Clocky", None, (), None, None),
+    ("hubzzzgr/TVContainer", "TVContainer", None, (), None, None),
+    ("imxieyi/Kernarium", "Andarium", None, (), 1400, None),
+    ("oneamendez/crate-ios", "Crate", None, (), None, None),
+    ("xmz28/CarWithin", "CarWithin", None, (), None, None),
+    ("boierito/Crumb", "Crumb", "release", ("debug",), None, None),
+    ("FrizzleM/SideInstaller", "SideInstaller", None, (), None, None),
+    ("SheldonJoO/TreeNB", "TreeNB", None, (), None, None),
+    ("Re13orn/IPA-Decrypt", "IPA Decrypt", None, (), None, None),
+    ("hsuehly/xiaoyu", "Xiaoyu", None, (), None, None),
+    # 上游 Release 资产已被作者删除，文档里给出了 Warehouse 的官方镜像直链。
+    (
+        "suversal/warehouse",
+        "Reloc",
+        None,
+        (),
+        None,
+        "https://raw.githubusercontent.com/suversal/warehouse/main/Reloc-1.0.7-Official.ipa",
+    ),
+]
+
+# Repos whose upstream releases were empty / gone / not iOS apps, kept here as
+# a record so they are easy to re-check later:
+#   khanhduytran0/LiveSimBooter (macOS 工具, no releases), hongson117/iSideload-releases
+#   (404), musubipapi/airpointer, umarz317/WatchPointer, Coolerwave/AimMac,
+#   MchinaMd57764/filza-wq, Rockykln/locsim (TestFlight), arkemys-consulting/SideRelay,
+#   EmCommunity/EmLoad, iiranlin/catgo, barismd/BariStore, brunostjohn/ios-on-switch-lmao,
+#   zheznanohana/nekodrop, nonenoobgamer-lab/BeamIPA (均无 IPA 资产);
+#   GestaltX / Erosion / iDuanJu / WQFiles / ipadn / Poki / iap2loc 已在其它构建函数中收录;
+#   EEliberto/Pastel-macOS 是 macOS 应用。
+
+
+def _load_previous_apps() -> dict[str, dict[str, Any]]:
+    """Index the previous altstore.json by app name (used as a fallback cache)."""
+    try:
+        data = json.loads((ROOT / "altstore.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001 - a missing or broken output is fine
+        return {}
+    apps = data.get("apps") if isinstance(data, dict) else None
+    if not isinstance(apps, list):
+        return {}
+    return {
+        str(entry.get("name")): entry
+        for entry in apps
+        if isinstance(entry, dict) and entry.get("name")
+    }
+
+
+_previous_apps = _load_previous_apps()
+
+
+def _app_from_altstore(entry: dict[str, Any], name: str) -> dict[str, Any]:
+    """Rebuild our internal app record from one rendered altstore.json entry."""
+    description = str(entry.get("localizedDescription") or "")
+    marker = "📖 应用介绍\n\n"
+    if marker in description:
+        description = description.split(marker, 1)[1].strip()
+    versions: list[dict[str, Any]] = []
+    for item in entry.get("versions") or []:
+        if not isinstance(item, dict):
+            continue
+        versions.append(
+            {
+                "version": str(item.get("version") or ""),
+                "buildVersion": item.get("buildVersion"),
+                "date": item.get("date"),
+                "notes": item.get("localizedDescription") or "",
+                "downloadURL": item.get("downloadURL"),
+                "size": int(item.get("size") or 0),
+                "minOSVersion": item.get("minOSVersion"),
+                "sha256": item.get("sha256"),
+            }
+        )
+    return {
+        "name": name,
+        "bundleIdentifier": entry.get("bundleIdentifier"),
+        "developerName": entry.get("developerName") or "",
+        "subtitle": entry.get("subtitle") or "",
+        "description": description,
+        "icon": "app.png",
+        "tint": hex_color(name, hash_prefix=True),
+        "category": entry.get("category") or "utilities",
+        "repo": "",
+        "entitlements": (entry.get("appPermissions") or {}).get("entitlements")
+        or [],
+        "screenshots": entry.get("screenshots") or [],
+        "versions": versions,
+    }
+
+
+def _doc_pick_asset(
+    rel: dict[str, Any], prefer: str | None, exclude: tuple[str, ...]
+) -> dict[str, Any] | None:
+    found: list[dict[str, Any]] = []
+    for asset in rel.get("assets", []):
+        name = asset.get("name") or ""
+        lower = name.lower()
+        if not lower.endswith(".ipa"):
+            continue
+        if any(token.lower() in lower for token in exclude):
+            continue
+        found.append(asset)
+    if not found:
+        return None
+    if prefer:
+        preferred = [
+            asset
+            for asset in found
+            if prefer.lower() in (asset.get("name") or "").lower()
+        ]
+        if preferred:
+            return preferred[0]
+    return found[0]
+
+
+def _http_head_size(url: str) -> int:
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return int(resp.headers.get("Content-Length") or 0)
+    except Exception:  # noqa: BLE001 - size is best-effort for direct URLs
+        return 0
+
+
+def build_doc_github_apps() -> None:
+    """Add the GitHub projects listed in the two 金山文档 sheets."""
+    existing = {app["bundleIdentifier"] for app in APPS}
+    for repo, name, prefer, exclude, max_mb, direct in DOC_GITHUB_APPS:
+        previous = _previous_apps.get(name)
+        cached = _app_from_altstore(previous, name) if previous else None
+        try:
+            if direct:
+                rel: dict[str, Any] = {"tag_name": "", "body": ""}
+                asset = {
+                    "name": direct.rsplit("/", 1)[-1],
+                    "size": _http_head_size(direct),
+                    "browser_download_url": direct,
+                }
+                stamp = datetime(2026, 11, 26, tzinfo=timezone.utc)
+                date = iso(stamp)
+            else:
+                rels = sorted(
+                    releases(repo).values(),
+                    key=lambda item: parse_date(
+                        item.get("published_at") or item.get("created_at")
+                    ),
+                    reverse=True,
+                )
+                picked = None
+                for stable_only in (True, False):
+                    for item in rels:
+                        if stable_only and (item.get("draft") or item.get("prerelease")):
+                            continue
+                        candidate = _doc_pick_asset(item, prefer, exclude)
+                        if candidate:
+                            picked = (item, candidate)
+                            break
+                    if picked:
+                        break
+                if not picked:
+                    raise RuntimeError("no IPA asset in releases")
+                rel, asset = picked
+                date = iso(
+                    parse_date(
+                        asset.get("updated_at")
+                        or rel.get("published_at")
+                        or rel.get("created_at")
+                    )
+                )
+
+            if cached and cached.get("versions") and cached.get("bundleIdentifier"):
+                if direct or cached["versions"][0].get("date") == date:
+                    app = json.loads(json.dumps(cached))
+                    if app["bundleIdentifier"] in existing:
+                        log(f"  = {name}: already listed")
+                        continue
+                    add_app(app)
+                    existing.add(app["bundleIdentifier"])
+                    log(f"  = {name}: cached ({app['versions'][0]['version']})")
+                    continue
+
+            url = asset["browser_download_url"]
+            cap = max_mb * 1024 * 1024 if max_mb else 300 * 1024 * 1024
+            meta = ipa_metadata(url, max_bytes=cap)
+            bundle = str(meta.get("bundleIdentifier") or "").strip()
+            if not bundle:
+                raise RuntimeError("IPA has no CFBundleIdentifier")
+            if bundle in existing:
+                log(f"  = {name}: {bundle} already listed, skipped")
+                continue
+            version = str(meta.get("version") or "").strip() or str(
+                rel.get("tag_name") or ""
+            ).lstrip("vV")
+            build_number = str(meta.get("buildVersion") or "").strip() or None
+            size = int(asset.get("size") or 0)
+            if size <= 0:
+                raise RuntimeError("asset size missing")
+            notes = clean_notes(rel.get("body") or "", 4000)
+            if direct:
+                notes = "官方镜像版本（上游 Release 资产已删除，由社区仓库保存）。"
+            app = {
+                "name": name,
+                "bundleIdentifier": bundle,
+                "developerName": repo.split("/")[0],
+                "subtitle": "收录自「iOS科研实验室」公众号文档",
+                "description": (
+                    f"{name} 来自 GitHub 开源项目 {repo}，收录自微信公众号"
+                    "「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名"
+                    " IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV "
+                    "上安装。功能与兼容的系统版本以作者说明为准。"
+                ),
+                "icon": "app.png",
+                "tint": hex_color(name, hash_prefix=True),
+                "category": "utilities",
+                "repo": f"https://github.com/{repo}",
+                "entitlements": [],
+                "screenshots": [],
+                "versions": [
+                    {
+                        "version": version,
+                        "buildVersion": build_number,
+                        "date": date,
+                        "notes": notes or f"{name} {version}",
+                        "downloadURL": url,
+                        "size": size,
+                        "minOSVersion": meta.get("minOSVersion"),
+                        "sha256": None,
+                    }
+                ],
+            }
+            add_app(app)
+            existing.add(bundle)
+            log(f"  + {name} {version} ({bundle})")
+        except Exception as exc:  # noqa: BLE001 - one dead repo must not break the build
+            if cached and cached.get("versions") and cached.get("bundleIdentifier"):
+                app = json.loads(json.dumps(cached))
+                if app["bundleIdentifier"] in existing:
+                    log(f"  = {name}: already listed")
+                    continue
+                add_app(app)
+                existing.add(app["bundleIdentifier"])
+                log(f"  ! {name}: {exc} -> kept previous entry")
+            else:
+                log(f"  ! {name}: {exc} (skipped)")
+
+
+# ---------------------------------------------------------------------------
 # auto-append new app builds (metadata read from the IPA itself)
 # ---------------------------------------------------------------------------
 
@@ -2313,6 +2606,7 @@ def main() -> int:
     build_poki()
     build_ipadn()
     build_erosion()
+    build_doc_github_apps()
 
     log("== auto-check apps ==")
     auto_add_latest_builds()
