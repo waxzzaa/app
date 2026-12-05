@@ -2118,6 +2118,13 @@ def _load_previous_apps() -> dict[str, dict[str, Any]]:
 _previous_apps = _load_previous_apps()
 
 
+def _unaccelerate(url: str) -> str:
+    """Undo the gh-proxy prefix added at render time."""
+    if PROXY_BASE and url.startswith(PROXY_BASE):
+        return url[len(PROXY_BASE) :]
+    return url
+
+
 def _app_from_altstore(entry: dict[str, Any], name: str) -> dict[str, Any]:
     """Rebuild our internal app record from one rendered altstore.json entry."""
     description = str(entry.get("localizedDescription") or "")
@@ -2134,7 +2141,7 @@ def _app_from_altstore(entry: dict[str, Any], name: str) -> dict[str, Any]:
                 "buildVersion": item.get("buildVersion"),
                 "date": item.get("date"),
                 "notes": item.get("localizedDescription") or "",
-                "downloadURL": item.get("downloadURL"),
+                "downloadURL": _unaccelerate(str(item.get("downloadURL") or "")),
                 "size": int(item.get("size") or 0),
                 "minOSVersion": item.get("minOSVersion"),
                 "sha256": item.get("sha256"),
