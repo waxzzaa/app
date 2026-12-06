@@ -757,11 +757,12 @@ def release_version(
     notes: str | None = None,
     label: str | None = None,
     notes_limit: int = 8000,
-) -> dict[str, Any]:
+) -> dict[str, Any] | None:
     rels = releases(repo)
     rel = rels.get(tag)
     if rel is None:
-        raise RuntimeError(f"release tag not found: {repo}@{tag}")
+        log(f"  ! {repo}: release tag gone, skipped: {tag}")
+        return None
 
     asset = next((a for a in rel.get("assets", []) if a.get("name") == asset_name), None)
     if asset is None:
@@ -770,7 +771,8 @@ def release_version(
             None,
         )
     if asset is None:
-        raise RuntimeError(f"no IPA asset for {repo}@{tag}")
+        log(f"  ! {repo}@{tag}: no IPA asset, skipped")
+        return None
 
     body = notes if notes is not None else clean_notes(rel.get("body") or "", notes_limit)
     if label:
@@ -940,8 +942,10 @@ NO_ICON_SENTINEL = GENERIC_ICON_URL + "#noicon"
 
 
 def add_app(app: dict[str, Any]) -> None:
+    # release_version() returns None when an upstream release/tag disappears;
+    # drop those slots without failing the whole build.
     app["versions"] = sorted(
-        app["versions"],
+        (v for v in app["versions"] if v),
         key=lambda v: parse_date(v["date"]),
         reverse=True,
     )
