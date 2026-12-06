@@ -7,11 +7,458 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "io.github.mhub.app",
-    "io.nekohasekai.swipt",
-    "app.panda.ios"
+    "com.duke486.pixez.ipad",
+    "com.liuliuya.PiliNative",
+    "com.hghub.player"
   ],
   "apps": [
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.3 (Build 565) · 2026-12-06 20:46\n\n> **现已支持 SideStore 订阅更新！**\n> 在 SideStore / AltStore / Feather 中前往 **浏览 → 源 → +**，添加永久订阅源即可持续接收正式版更新并支持回退历史版本：\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **网络连接更简单**：移除已失效的旧连接方式，仅保留「直接连接（推荐）」与「免代理连接（实验性功能）」，在「偏好设置」中可直接下拉切换。\n- **更新更省心**：检测到新版本时，如已安装 SideStore / AltStore / Feather 可一键跳转更新，也支持一键复制订阅源地址。\n- **连接体验优化**：提升免代理连接与账号登录的稳定性。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad（需 iOS / iPadOS 27 及以上），签名后即可安装；可用 `PixAP-iOS.sha256` 校验文件。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.3",
+          "date": "2026-12-06T12:46:16Z",
+          "localizedDescription": "> **现已支持 SideStore 订阅更新！**\n> 在 SideStore / AltStore / Feather 中前往 **浏览 → 源 → +**，添加永久订阅源即可持续接收正式版更新并支持回退历史版本：\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **网络连接更简单**：移除已失效的旧连接方式，仅保留「直接连接（推荐）」与「免代理连接（实验性功能）」，在「偏好设置」中可直接下拉切换。\n- **更新更省心**：检测到新版本时，如已安装 SideStore / AltStore / Feather 可一键跳转更新，也支持一键复制订阅源地址。\n- **连接体验优化**：提升免代理连接与账号登录的稳定性。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad（需 iOS / iPadOS 27 及以上），签名后即可安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-7729e4cf.ipa",
+          "size": 11315503,
+          "buildVersion": "565",
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.3",
+      "versionDate": "2026-12-06T12:46:16Z",
+      "versionDescription": "> **现已支持 SideStore 订阅更新！**\n> 在 SideStore / AltStore / Feather 中前往 **浏览 → 源 → +**，添加永久订阅源即可持续接收正式版更新并支持回退历史版本：\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **网络连接更简单**：移除已失效的旧连接方式，仅保留「直接连接（推荐）」与「免代理连接（实验性功能）」，在「偏好设置」中可直接下拉切换。\n- **更新更省心**：检测到新版本时，如已安装 SideStore / AltStore / Feather 可一键跳转更新，也支持一键复制订阅源地址。\n- **连接体验优化**：提升免代理连接与账号登录的稳定性。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad（需 iOS / iPadOS 27 及以上），签名后即可安装；可用 `PixAP-iOS.sha256` 校验文件。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-7729e4cf.ipa",
+      "size": 11315503,
+      "minOSVersion": "27.0"
+    },
+    {
+      "name": "轻哩 LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
+      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.65 · 2026-12-06 20:17\n\n### 新功能\n\n- 竖屏视频右上角 ⋯ 菜单加了「倍速」，不用把倍速键放进底栏也能选一个持续的速度。\n- 视频页画面支持多指操作：长按倍速时，另一只手指仍然可以点暂停等按钮。\n- `piliplus://story/<id>` 链接可以直接打开竖屏视频。\n\n### 改进\n\n- 底栏后面的内容不再被一层很重的模糊盖住，和系统自带 App 一样。\n- 顶栏：手机上首页和动态的顶栏回到整条磨砂；iPad 和 Duo 内屏展开时，头像、频道、搜索、铃铛各自悬浮，后面不再垫模糊。设置里的「顶栏渐变模糊」已去掉。\n- 半屏评论的「回复」页有了自己的顶栏（返回、简洁列表、发评论、关闭），侧滑返回用系统原生转场。\n- 竖屏视频左下角重新排版：名字比标题醒目，标题不再比名字大。\n- 切换底栏改用系统淡入，切换过程中底栏一直可以点。\n- 全面减少加载和切换时的闪烁与跳动：\n  - 列表第一页直接出现，不再先空白、转圈再淡入；换排序或筛选时不再整页重建。\n  - 消息、粉丝、黑名单、关注分组，以及删除、置顶 UP 动态时，都在原地更新，不再跳回顶部重载。\n  - 「我的」里观看记录等横排刷新时，不再先闪一排空白封面。\n  - 动态正文不再闪白，表情加载前先占好位置。\n  - 各处倍速菜单一出来就是当前倍速，不再先显示 1.0×；全屏顶部的时钟和电量不再晚到。\n  - 番剧和单集链接先显示播放页形状的占位，不再先出一张列表再整页换掉。\n  - 竖屏直播一开始就是竖屏布局。\n  - 离线视频先跳到上次看到的位置再出画面。\n  - AVPlayer 内核进全屏时从当前画面开始放大，不再从黑底开始。\n  - 首页热门下拉刷新，新内容等列表回弹停稳后再换上。\n\n### 修复\n\n- AVPlayer 内核：暂停时右下角不再冒出系统的「实况文本」按钮挡住画面。\n- 竖屏视频：底栏倍速键的读数跟上实际速度；滑动松手时不再先弹回上一条再跳过去。\n- 看完视频退回首页后，往下滑时底栏又能正常收起了。\n- iPad 和 Duo 内屏上，动态页「全部 / 投稿」胶囊的上半截不再被切掉。\n- 半屏评论的回复页推入时不再先高一截再落下；评论框里的 @ 和引用选择不再反复弹出。\n- 评论区切换最热 / 最新时不再丢掉投票卡；点翻译不再把已展开的评论收起来。\n- 空降助手的「跳过」按钮跟着播放进度出现和消失，不再卡住或晚到。\n- 换视频时不再闪一下上一个视频的时长；听视频换曲时，上一首的操作结果不再串到下一首。\n- 回到首页时，只有列表在顶部才展开搜索栏，不再在滚动中途弹出来。\n- 进 UP 主空间时，已关注的人一开始就显示「已关注」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.65",
+          "date": "2026-12-06T12:17:36Z",
+          "localizedDescription": "### 新功能\n\n- 竖屏视频右上角 ⋯ 菜单加了「倍速」，不用把倍速键放进底栏也能选一个持续的速度。\n- 视频页画面支持多指操作：长按倍速时，另一只手指仍然可以点暂停等按钮。\n- `piliplus://story/<id>` 链接可以直接打开竖屏视频。\n\n### 改进\n\n- 底栏后面的内容不再被一层很重的模糊盖住，和系统自带 App 一样。\n- 顶栏：手机上首页和动态的顶栏回到整条磨砂；iPad 和 Duo 内屏展开时，头像、频道、搜索、铃铛各自悬浮，后面不再垫模糊。设置里的「顶栏渐变模糊」已去掉。\n- 半屏评论的「回复」页有了自己的顶栏（返回、简洁列表、发评论、关闭），侧滑返回用系统原生转场。\n- 竖屏视频左下角重新排版：名字比标题醒目，标题不再比名字大。\n- 切换底栏改用系统淡入，切换过程中底栏一直可以点。\n- 全面减少加载和切换时的闪烁与跳动：\n  - 列表第一页直接出现，不再先空白、转圈再淡入；换排序或筛选时不再整页重建。\n  - 消息、粉丝、黑名单、关注分组，以及删除、置顶 UP 动态时，都在原地更新，不再跳回顶部重载。\n  - 「我的」里观看记录等横排刷新时，不再先闪一排空白封面。\n  - 动态正文不再闪白，表情加载前先占好位置。\n  - 各处倍速菜单一出来就是当前倍速，不再先显示 1.0×；全屏顶部的时钟和电量不再晚到。\n  - 番剧和单集链接先显示播放页形状的占位，不再先出一张列表再整页换掉。\n  - 竖屏直播一开始就是竖屏布局。\n  - 离线视频先跳到上次看到的位置再出画面。\n  - AVPlayer 内核进全屏时从当前画面开始放大，不再从黑底开始。\n  - 首页热门下拉刷新，新内容等列表回弹停稳后再换上。\n\n### 修复\n\n- AVPlayer 内核：暂停时右下角不再冒出系统的「实况文本」按钮挡住画面。\n- 竖屏视频：底栏倍速键的读数跟上实际速度；滑动松手时不再先弹回上一条再跳过去。\n- 看完视频退回首页后，往下滑时底栏又能正常收起了。\n- iPad 和 Duo 内屏上，动态页「全部 / 投稿」胶囊的上半截不再被切掉。\n- 半屏评论的回复页推入时不再先高一截再落下；评论框里的 @ 和引用选择不再反复弹出。\n- 评论区切换最热 / 最新时不再丢掉投票卡；点翻译不再把已展开的评论收起来。\n- 空降助手的「跳过」按钮跟着播放进度出现和消失，不再卡住或晚到。\n- 换视频时不再闪一下上一个视频的时长；听视频换曲时，上一首的操作结果不再串到下一首。\n- 回到首页时，只有列表在顶部才展开搜索栏，不再在滚动中途弹出来。\n- 进 UP 主空间时，已关注的人一开始就显示「已关注」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-779d92c6.ipa",
+          "size": 35969973,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.64",
+          "date": "2026-12-06T04:49:51Z",
+          "localizedDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「立即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按标题、列表排好，太长时可以滚动。\n- 直播小窗可以甩到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预览更流畅。\n\n### 修复\n\n- 评论区「删除这条评论？」的确认框从这条评论的 ⋮ 旁边弹出，不再跑到列表顶上或左上角。\n- AVPlayer 内核：「自动画中画」关着时，回桌面不再自己进小窗，和 mpv 内核一致。\n- AVPlayer 内核：「更多 → 画中画」按钮恢复可用。\n- 全屏面板里的「隔空播放」不再自己闪出一个高亮框。\n- 换回默认主题后，「我的」等分组列表的卡片之间不再露出白条；主题页「使用中」那一行的分隔线补全。\n- 观看记录、关注等带搜索框的页面，从左边缘滑动返回又取消后，不再变成大标题。\n- iOS 17 上首页长按卡片弹菜单时，如果卡片已经不在屏幕上，不再闪退。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-92c933ea.ipa",
+          "size": 35911770,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.63",
+          "date": "2026-12-05T11:58:50Z",
+          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d6121b92.ipa",
+          "size": 35833118,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.62",
+          "date": "2026-12-05T09:50:24Z",
+          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳过，跳过后可以「回看」。需要自己填写模型服务的 API Key（默认 DeepSeek，也支持 OpenAI 兼容接口），Key 只存在钥匙串里、不进备份，用量由你自己的账号计费。和普通空降助手二选一；没有字幕的视频不会分析。\n\n### 空降助手\n\n- 服务器改为 bsb.prts.cc，连不上时自动换到备用的 bsb.mugendaimewtype.com。也可以在 设置 › 播放器 › 空降助手 › 服务器 里填自定义地址（仅限 HTTPS）并检查连接。原来的 www.bsbsb.top 已停用，旧设置会自动改用默认服务器。\n\n### 播放\n\n- 横屏和全屏的长按加速改成按住 0.25 秒就触发（原来要约 1 秒）。\n- 滑动调音量改成每格 5%，显示的数字就是系统实际音量；直播间同样。\n- mpv 内核拖动进度条预览时不再关掉再打开音频，后台音乐不会在拖动途中冒出来又被打断。\n\n### 界面\n\n- iPad 等宽屏上，首页频道不超过 4 个时，频道胶囊按标题宽度居中，不再拉成一整条。\n- 动态页第一次左右滑动时，不再在手指下停顿一下再跳过去。\n- 底栏藏在二级页下面时不再跟着那一页的列表缩小；从观看记录等二级页返回后，首页往下滚时底栏能正常缩小。\n- UP 主空间：可以充电的 UP 主都会显示「为 TA 充电」，人数为 0 时不再写「0 人」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-b02d9372.ipa",
+          "size": 35824375,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.61",
+          "date": "2026-12-04T18:25:31Z",
+          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-2273362b.ipa",
+          "size": 35316205,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.65",
+      "versionDate": "2026-12-06T12:17:36Z",
+      "versionDescription": "### 新功能\n\n- 竖屏视频右上角 ⋯ 菜单加了「倍速」，不用把倍速键放进底栏也能选一个持续的速度。\n- 视频页画面支持多指操作：长按倍速时，另一只手指仍然可以点暂停等按钮。\n- `piliplus://story/<id>` 链接可以直接打开竖屏视频。\n\n### 改进\n\n- 底栏后面的内容不再被一层很重的模糊盖住，和系统自带 App 一样。\n- 顶栏：手机上首页和动态的顶栏回到整条磨砂；iPad 和 Duo 内屏展开时，头像、频道、搜索、铃铛各自悬浮，后面不再垫模糊。设置里的「顶栏渐变模糊」已去掉。\n- 半屏评论的「回复」页有了自己的顶栏（返回、简洁列表、发评论、关闭），侧滑返回用系统原生转场。\n- 竖屏视频左下角重新排版：名字比标题醒目，标题不再比名字大。\n- 切换底栏改用系统淡入，切换过程中底栏一直可以点。\n- 全面减少加载和切换时的闪烁与跳动：\n  - 列表第一页直接出现，不再先空白、转圈再淡入；换排序或筛选时不再整页重建。\n  - 消息、粉丝、黑名单、关注分组，以及删除、置顶 UP 动态时，都在原地更新，不再跳回顶部重载。\n  - 「我的」里观看记录等横排刷新时，不再先闪一排空白封面。\n  - 动态正文不再闪白，表情加载前先占好位置。\n  - 各处倍速菜单一出来就是当前倍速，不再先显示 1.0×；全屏顶部的时钟和电量不再晚到。\n  - 番剧和单集链接先显示播放页形状的占位，不再先出一张列表再整页换掉。\n  - 竖屏直播一开始就是竖屏布局。\n  - 离线视频先跳到上次看到的位置再出画面。\n  - AVPlayer 内核进全屏时从当前画面开始放大，不再从黑底开始。\n  - 首页热门下拉刷新，新内容等列表回弹停稳后再换上。\n\n### 修复\n\n- AVPlayer 内核：暂停时右下角不再冒出系统的「实况文本」按钮挡住画面。\n- 竖屏视频：底栏倍速键的读数跟上实际速度；滑动松手时不再先弹回上一条再跳过去。\n- 看完视频退回首页后，往下滑时底栏又能正常收起了。\n- iPad 和 Duo 内屏上，动态页「全部 / 投稿」胶囊的上半截不再被切掉。\n- 半屏评论的回复页推入时不再先高一截再落下；评论框里的 @ 和引用选择不再反复弹出。\n- 评论区切换最热 / 最新时不再丢掉投票卡；点翻译不再把已展开的评论收起来。\n- 空降助手的「跳过」按钮跟着播放进度出现和消失，不再卡住或晚到。\n- 换视频时不再闪一下上一个视频的时长；听视频换曲时，上一首的操作结果不再串到下一首。\n- 回到首页时，只有列表在顶部才展开搜索栏，不再在滚动中途弹出来。\n- 进 UP 主空间时，已关注的人一开始就显示「已关注」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-779d92c6.ipa",
+      "size": 35969973,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.player",
+      "developerName": "Minireel",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.7 (Build 0.0.7) · 2026-12-06 19:57\n\n# HGhub v0.0.7\n\n本次更新加入内容源标签，让分类浏览和首页选源更方便；同时修复插件排序、分集名称显示及 Linux AppImage 播放组件缺失问题。\n\n## 新增与调整\n\n- **内容源标签**：在插件中心新建、重命名、删除标签，并为内容源添加或移除标签。分类页可按标签筛选来源，也可直接为当前来源设置标签；保留现有底栏和侧栏导航，不增加独立标签页。感谢 @hujingnb 的贡献（#109）。\n- **首页按标签快速选源**：在首页播放片源设置中，按标签选中当前可播放的来源，再手动调整。保存的是具体来源，后续修改标签不会自动改变首页播放范围。\n- **内容范围**：原“显示成人内容”调整为“内容范围”，提供“标准 / 完整”两个选项，保留已有选择。\n\n## 修复\n\n- 修复插件中心鼠标按住排序手柄后立即移动无法排序的问题；触屏保留长按拖动（#106，感谢 @hujingnb）。\n- Linux AppImage 打包 GStreamer 播放组件和扫描器，修复缺少媒体组件导致无法起播的问题（#107，感谢 @hujingnb）。\n- 选集按钮与播放标题优先显示插件提供的分集标签，改善特别篇等非纯数字分集的展示（#103）。\n- HPP：重复响应头按协议使用 `, ` 合并（#96，感谢 @divya0795）；`hexDecode` 拒绝带正负号的非法十六进制输入（#101）；`TextDecoder.decode` 正确处理视图的偏移和长度（#102，感谢 @nmnhut0208）。\n\n## 验证范围\n\n- 本次内容范围调整与新增标签功能已由维护者在 Windows 开发版中体验验收。\n- 贡献者报告 Linux 标签、分类浏览和首页偏好回归通过，AppImage 实际播放通过；移动端标签界面验证为浏览器视口模拟。\n- iOS、macOS 安装包尚未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.6...v0.0.7",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.0.7",
+          "date": "2026-12-06T11:57:16Z",
+          "localizedDescription": "# HGhub v0.0.7\n\n本次更新加入内容源标签，让分类浏览和首页选源更方便；同时修复插件排序、分集名称显示及 Linux AppImage 播放组件缺失问题。\n\n## 新增与调整\n\n- **内容源标签**：在插件中心新建、重命名、删除标签，并为内容源添加或移除标签。分类页可按标签筛选来源，也可直接为当前来源设置标签；保留现有底栏和侧栏导航，不增加独立标签页。感谢 @hujingnb 的贡献（#109）。\n- **首页按标签快速选源**：在首页播放片源设置中，按标签选中当前可播放的来源，再手动调整。保存的是具体来源，后续修改标签不会自动改变首页播放范围。\n- **内容范围**：原“显示成人内容”调整为“内容范围”，提供“标准 / 完整”两个选项，保留已有选择。\n\n## 修复\n\n- 修复插件中心鼠标按住排序手柄后立即移动无法排序的问题；触屏保留长按拖动（#106，感谢 @hujingnb）。\n- Linux AppImage 打包 GStreamer 播放组件和扫描器，修复缺少媒体组件导致无法起播的问题（#107，感谢 @hujingnb）。\n- 选集按钮与播放标题优先显示插件提供的分集标签，改善特别篇等非纯数字分集的展示（#103）。\n- HPP：重复响应头按协议使用 `, ` 合并（#96，感谢 @divya0795）；`hexDecode` 拒绝带正负号的非法十六进制输入（#101）；`TextDecoder.decode` 正确处理视图的偏移和长度（#102，感谢 @nmnhut0208）。\n\n## 验证范围\n\n- 本次内容范围调整与新增标签功能已由维护者在 Windows 开发版中体验验收。\n- 贡献者报告 Linux 标签、分类浏览和首页偏好回归通过，AppImage 实际播放通过；移动端标签界面验证为浏览器视口模拟。\n- iOS、macOS 安装包尚未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.6...v0.0.7",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-fdaac9d3.ipa",
+          "size": 5569561,
+          "buildVersion": "0.0.7",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.7",
+      "versionDate": "2026-12-06T11:57:16Z",
+      "versionDescription": "# HGhub v0.0.7\n\n本次更新加入内容源标签，让分类浏览和首页选源更方便；同时修复插件排序、分集名称显示及 Linux AppImage 播放组件缺失问题。\n\n## 新增与调整\n\n- **内容源标签**：在插件中心新建、重命名、删除标签，并为内容源添加或移除标签。分类页可按标签筛选来源，也可直接为当前来源设置标签；保留现有底栏和侧栏导航，不增加独立标签页。感谢 @hujingnb 的贡献（#109）。\n- **首页按标签快速选源**：在首页播放片源设置中，按标签选中当前可播放的来源，再手动调整。保存的是具体来源，后续修改标签不会自动改变首页播放范围。\n- **内容范围**：原“显示成人内容”调整为“内容范围”，提供“标准 / 完整”两个选项，保留已有选择。\n\n## 修复\n\n- 修复插件中心鼠标按住排序手柄后立即移动无法排序的问题；触屏保留长按拖动（#106，感谢 @hujingnb）。\n- Linux AppImage 打包 GStreamer 播放组件和扫描器，修复缺少媒体组件导致无法起播的问题（#107，感谢 @hujingnb）。\n- 选集按钮与播放标题优先显示插件提供的分集标签，改善特别篇等非纯数字分集的展示（#103）。\n- HPP：重复响应头按协议使用 `, ` 合并（#96，感谢 @divya0795）；`hexDecode` 拒绝带正负号的非法十六进制输入（#101）；`TextDecoder.decode` 正确处理视图的偏移和长度（#102，感谢 @nmnhut0208）。\n\n## 验证范围\n\n- 本次内容范围调整与新增标签功能已由维护者在 Windows 开发版中体验验收。\n- 贡献者报告 Linux 标签、分类浏览和首页偏好回归通过，AppImage 实际播放通过；移动端标签界面验证为浏览器视口模拟。\n- iOS、macOS 安装包尚未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.6...v0.0.7",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-fdaac9d3.ipa",
+      "size": 5569561,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv3.0 · 2026-12-06 19:44\n\n## Antunes 3.0\n\n聚合音乐客户端 · 一处听五家（网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐）· Android / iOS 双端同步发布。\n\n### 3.0 更新内容\n\n- **双端接入自定义音源（LX Music 2.0）**：支持从本地文件、链接、剪贴板导入与导出自定义音源脚本，支持单条启停、延迟检测与多平台解析播放；播放来源支持「自动 / 官方 / 其他已登录平台 / 自定义音源」。\n- **播放页快捷切换播放来源**：双端播放页 `...` 菜单中「歌词来源」上方新增「播放来源」开关，与「设置 → 播放来源」共用同一开关并双向实时同步，切换后从当前进度立即重载播放。\n- **实时音源与音质展示**：进度条下方实时区分「实际音质」「来源平台/音源 + 实际音质」与「本地 + 实际音质」。\n- **Android 体验与视觉优化**：\n  - 设置、存储、账号登录与导入等全部弹窗统一跟随磨砂玻璃背景（含顶部导航区域）；\n  - 放行自定义音源与 CDN 的 HTTP 明文音频请求链路；\n  - 修复酷狗推荐页因骨架屏误缓存导致的卡死问题，并将首页 8 路接口改为并发加载（加载显著提速）；\n  - 修复搜索框按下键盘回车误触发清空搜索栏的问题；\n  - 修复部分安卓机型（WebView < Chromium 111）底栏歌词显示一瞬间后变透明消失的问题；\n  - 适配 Android 13–16 预测性返回手势（`OnBackInvokedDispatcher`）与分层返回栈，系统侧滑返回逐级退回上一页而非直接退出应用。\n\n### 致谢与参考\n\n- **[missuo](https://github.com/missuo) / [kumone](https://github.com/missuo/kumone)** 与 **MOE AI LLC**：上游原版项目作者，Antunes 的 iOS 核心架构、交互设计与绝大部分业务逻辑均源自 kumone。\n- **[youshen2](https://github.com/youshen2) / [MeloX](https://github.com/youshen2/MeloX)**（GPL-3.0）：参考了无损按帧定位播放、七档音质与降档回退提示、以及首页推荐板块槽位设计。\n- **[Wow-CaiCai](https://github.com/Wow-CaiCai) / [Coda](https://github.com/Wow-CaiCai/Coda)**（AGPL-3.0-or-later）：参考了五平台聚合形态、跨端界面组织方式，以及 **3.0 新增自定义音源的宿主页沙箱运行时、导入/导出、延迟检测与解析链路**。\n- **[lyswhut](https://github.com/lyswhut) / [LX Music（洛雪音乐）](https://github.com/lyswhut/lx-music-desktop)**：遵循 LX Music 2.0 自定义音源脚本宿主协议规范。\n- **node-qrcode**（MIT License）：二维码登录渲染。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-06T11:44:48Z",
+          "localizedDescription": "## Antunes 3.0\n\n聚合音乐客户端 · 一处听五家（网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐）· Android / iOS 双端同步发布。\n\n### 3.0 更新内容\n\n- **双端接入自定义音源（LX Music 2.0）**：支持从本地文件、链接、剪贴板导入与导出自定义音源脚本，支持单条启停、延迟检测与多平台解析播放；播放来源支持「自动 / 官方 / 其他已登录平台 / 自定义音源」。\n- **播放页快捷切换播放来源**：双端播放页 `...` 菜单中「歌词来源」上方新增「播放来源」开关，与「设置 → 播放来源」共用同一开关并双向实时同步，切换后从当前进度立即重载播放。\n- **实时音源与音质展示**：进度条下方实时区分「实际音质」「来源平台/音源 + 实际音质」与「本地 + 实际音质」。\n- **Android 体验与视觉优化**：\n  - 设置、存储、账号登录与导入等全部弹窗统一跟随磨砂玻璃背景（含顶部导航区域）；\n  - 放行自定义音源与 CDN 的 HTTP 明文音频请求链路；\n  - 修复酷狗推荐页因骨架屏误缓存导致的卡死问题，并将首页 8 路接口改为并发加载（加载显著提速）；\n  - 修复搜索框按下键盘回车误触发清空搜索栏的问题；\n  - 修复部分安卓机型（WebView < Chromium 111）底栏歌词显示一瞬间后变透明消失的问题；\n  - 适配 Android 13–16 预测性返回手势（`OnBackInvokedDispatcher`）与分层返回栈，系统侧滑返回逐级退回上一页而非直接退出应用。\n\n### 致谢与参考\n\n- **[missuo](https://github.com/missuo) / [kumone](https://github.com/missuo/kumone)** 与 **MOE AI LLC**：上游原版项目作者，Antunes 的 iOS 核心架构、交互设计与绝大部分业务逻辑均源自 kumone。\n- **[youshen2](https://github.com/youshen2) / [MeloX](https://github.com/youshen2/MeloX)**（GPL-3.0）：参考了无损按帧定位播放、七档音质与降档回退提示、以及首页推荐板块槽位设计。\n- **[Wow-CaiCai](https://github.com/Wow-CaiCai) / [Coda](https://github.com/Wow-CaiCai/Coda)**（AGPL-3.0-or-later）：参考了五平台聚合形态、跨端界面组织方式，以及 **3.0 新增自定义音源的宿主页沙箱运行时、导入/导出、延迟检测与解析链路**。\n- **[lyswhut](https://github.com/lyswhut) / [LX Music（洛雪音乐）](https://github.com/lyswhut/lx-music-desktop)**：遵循 LX Music 2.0 自定义音源脚本宿主协议规范。\n- **node-qrcode**（MIT License）：二维码登录渲染。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8e4cf3ce.ipa",
+          "size": 6698253,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.9",
+          "date": "2026-12-06T09:15:41Z",
+          "localizedDescription": "2.9：清除自定义音源、播放来源按账号、跨平台借源修复",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-99b9a8a6.ipa",
+          "size": 6528416,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.8",
+          "date": "2026-12-05T15:27:46Z",
+          "localizedDescription": "汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-565e0332.ipa",
+          "size": 6499796,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.7",
+          "date": "2026-12-03T13:05:20Z",
+          "localizedDescription": "多平台账号、批量操作，双端同步。\n\n- 五个平台各自登录，多账号随时切换\n- 任意列表多选：批量下载 / 收藏 / 加入歌单\n- 歌单跨平台编辑：改名、封面、简介\n- 下载完整性校验，行内标注实际档位\n- 无损及以上继续按帧播放，拖动进度不错位",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-02940c61.ipa",
+          "size": 6322460,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.6",
+          "date": "2026-12-01T15:43:06Z",
+          "localizedDescription": "Antunes 2.6（2.6 20）\n\n- 音源：网易云 + QQ 音乐双源，设置里可管理\n- 播放：无损及以上按帧播放；本地下载优先\n- 界面：播放页音质胶囊、下载页排序、队列定位等修正\n\n安装包：Antunes-2.6.ipa（iOS）、Antunes-2.6.apk（Android）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e1a5910b.ipa",
+          "size": 6159189,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0",
+      "versionDate": "2026-12-06T11:44:48Z",
+      "versionDescription": "## Antunes 3.0\n\n聚合音乐客户端 · 一处听五家（网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐）· Android / iOS 双端同步发布。\n\n### 3.0 更新内容\n\n- **双端接入自定义音源（LX Music 2.0）**：支持从本地文件、链接、剪贴板导入与导出自定义音源脚本，支持单条启停、延迟检测与多平台解析播放；播放来源支持「自动 / 官方 / 其他已登录平台 / 自定义音源」。\n- **播放页快捷切换播放来源**：双端播放页 `...` 菜单中「歌词来源」上方新增「播放来源」开关，与「设置 → 播放来源」共用同一开关并双向实时同步，切换后从当前进度立即重载播放。\n- **实时音源与音质展示**：进度条下方实时区分「实际音质」「来源平台/音源 + 实际音质」与「本地 + 实际音质」。\n- **Android 体验与视觉优化**：\n  - 设置、存储、账号登录与导入等全部弹窗统一跟随磨砂玻璃背景（含顶部导航区域）；\n  - 放行自定义音源与 CDN 的 HTTP 明文音频请求链路；\n  - 修复酷狗推荐页因骨架屏误缓存导致的卡死问题，并将首页 8 路接口改为并发加载（加载显著提速）；\n  - 修复搜索框按下键盘回车误触发清空搜索栏的问题；\n  - 修复部分安卓机型（WebView < Chromium 111）底栏歌词显示一瞬间后变透明消失的问题；\n  - 适配 Android 13–16 预测性返回手势（`OnBackInvokedDispatcher`）与分层返回栈，系统侧滑返回逐级退回上一页而非直接退出应用。\n\n### 致谢与参考\n\n- **[missuo](https://github.com/missuo) / [kumone](https://github.com/missuo/kumone)** 与 **MOE AI LLC**：上游原版项目作者，Antunes 的 iOS 核心架构、交互设计与绝大部分业务逻辑均源自 kumone。\n- **[youshen2](https://github.com/youshen2) / [MeloX](https://github.com/youshen2/MeloX)**（GPL-3.0）：参考了无损按帧定位播放、七档音质与降档回退提示、以及首页推荐板块槽位设计。\n- **[Wow-CaiCai](https://github.com/Wow-CaiCai) / [Coda](https://github.com/Wow-CaiCai/Coda)**（AGPL-3.0-or-later）：参考了五平台聚合形态、跨端界面组织方式，以及 **3.0 新增自定义音源的宿主页沙箱运行时、导入/导出、延迟检测与解析链路**。\n- **[lyswhut](https://github.com/lyswhut) / [LX Music（洛雪音乐）](https://github.com/lyswhut/lx-music-desktop)**：遵循 LX Music 2.0 自定义音源脚本宿主协议规范。\n- **node-qrcode**（MIT License）：二维码登录渲染。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8e4cf3ce.ipa",
+      "size": 6698253,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Swift C001APK",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "developerName": "AsrielXuwu",
+      "subtitle": "原生 iOS SwiftUI 酷安客户端",
+      "localizedDescription": "📖 应用介绍\n\nSwift C001APK（S001）是原生 SwiftUI 实现的酷安第三方客户端。\n\n安装包为未签名 IPA，需要自行签名安装。支持 TrollStore、AltStore / SideStore / Sideloadly / 轻松签等方式安装。\n\n────────────────────\n📦 更新记录\n\nv2.3.0 (Build 1) · 2026-12-06 18:07\n\n自动同步：Swift C001APK 2.3.0 (Build 1)\n\n## Swift C001APK（S001）v2.3.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.0`\n- **Commit**：`fe08e04` — 重大更新\n- 1. 加入首页头像长按菜单，精简顶栏UI\n- 2. 刷动态页面全新翻页动画，提升流畅度\n- 3. 全新顶部分类栏\n- 4. 分区页面重写，可自定义不同尺寸小组件，自由组合所有入口\n- 5. 修复数码设备同名话题无限加载讨论分类的问题\n- 6. 内置浏览器隐藏底栏并加入右上角菜单/前进后退按钮，加入自动取色\n- 7. 修复其他页面底栏无法自动收起\n- 8. 其他bug修复和更多无缝动画\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-v2.3.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.7...v2.3.0",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/C001APK/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#0FC060",
+      "category": "social",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-06T10:07:44Z",
+          "localizedDescription": "自动同步：Swift C001APK 2.3.0 (Build 1)\n\n## Swift C001APK（S001）v2.3.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.0`\n- **Commit**：`fe08e04` — 重大更新\n- 1. 加入首页头像长按菜单，精简顶栏UI\n- 2. 刷动态页面全新翻页动画，提升流畅度\n- 3. 全新顶部分类栏\n- 4. 分区页面重写，可自定义不同尺寸小组件，自由组合所有入口\n- 5. 修复数码设备同名话题无限加载讨论分类的问题\n- 6. 内置浏览器隐藏底栏并加入右上角菜单/前进后退按钮，加入自动取色\n- 7. 修复其他页面底栏无法自动收起\n- 8. 其他bug修复和更多无缝动画\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-v2.3.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.7...v2.3.0",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-9c1b396b.ipa",
+          "size": 10513051,
+          "buildVersion": "1",
+          "minOSVersion": "26.1"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-06T10:07:42Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.3.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.0`\n- **Commit**：`fe08e04` — 重大更新\n- 1. 加入首页头像长按菜单，精简顶栏UI\n- 2. 刷动态页面全新翻页动画，提升流畅度\n- 3. 全新顶部分类栏\n- 4. 分区页面重写，可自定义不同尺寸小组件，自由组合所有入口\n- 5. 修复数码设备同名话题无限加载讨论分类的问题\n- 6. 内置浏览器隐藏底栏并加入右上角菜单/前进后退按钮，加入自动取色\n- 7. 修复其他页面底栏无法自动收起\n- 8. 其他bug修复和更多无缝动画\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-v2.3.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.7...v2.3.0",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0cac4c89.ipa",
+          "size": 10513051,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.7",
+          "date": "2026-12-03T14:22:41Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.7\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.7`\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0caf4707.ipa",
+          "size": 10354082,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.5",
+          "date": "2026-12-02T20:54:47Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.3...v2.2.5",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0b16c2f8.ipa",
+          "size": 14720338,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.3",
+          "date": "2026-12-02T17:46:49Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.3\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.3`\n- **Commit**：`9782bdc` — 修改提及用户/插入话题面板UI，修复私信图片无法加载原图\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.3-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-v2.2.3-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.2...v2.2.3",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-2c3d4de7.ipa",
+          "size": 14661060,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.2.2",
+          "date": "2026-12-02T17:15:52Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.2`\n- **Commit**：`02e7213` — 修复私信图片显示，修改表情面板UI\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-v2.2.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.0...v2.2.2",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-70161419.ipa",
+          "size": 14645013,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.0",
+      "versionDate": "2026-12-06T10:07:44Z",
+      "versionDescription": "自动同步：Swift C001APK 2.3.0 (Build 1)\n\n## Swift C001APK（S001）v2.3.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.3.0`\n- **Commit**：`fe08e04` — 重大更新\n- 1. 加入首页头像长按菜单，精简顶栏UI\n- 2. 刷动态页面全新翻页动画，提升流畅度\n- 3. 全新顶部分类栏\n- 4. 分区页面重写，可自定义不同尺寸小组件，自由组合所有入口\n- 5. 修复数码设备同名话题无限加载讨论分类的问题\n- 6. 内置浏览器隐藏底栏并加入右上角菜单/前进后退按钮，加入自动取色\n- 7. 修复其他页面底栏无法自动收起\n- 8. 其他bug修复和更多无缝动画\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.3.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-v2.3.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.3.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.7...v2.3.0",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-9c1b396b.ipa",
+      "size": 10513051,
+      "minOSVersion": "26.1"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.0.8 · 2026-12-06 18:05\n\n# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:05:54Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
+          "size": 67946056,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-12-04T17:17:58Z",
+          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
+          "size": 73472086,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-02T12:08:12Z",
+          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
+          "size": 73341804,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-12-02T09:35:23Z",
+          "localizedDescription": "#修改\n\n1.修改：iOS17.4 -> iOS16.4",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-9a587e98.ipa",
+          "size": 73339128,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-01T16:21:10Z",
+          "localizedDescription": "#修改\n\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\n2.新增：设置页-字体-系统字体",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8d0b7e97.ipa",
+          "size": 73321393,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.3",
+          "date": "2026-12-01T15:39:36Z",
+          "localizedDescription": "#修改\n\n1.改进：删除一些代码，解决掉帧问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-04e5ad9d.ipa",
+          "size": 73328176,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.8",
+      "versionDate": "2026-12-06T10:05:54Z",
+      "versionDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
+      "size": 67946056,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.15 (Build 16) · 2026-12-06 16:59\n\n### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-06T08:59:48Z",
+          "localizedDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-4825643d.ipa",
+          "size": 60637483,
+          "buildVersion": "16",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.14",
+          "date": "2026-12-06T07:17:48Z",
+          "localizedDescription": "### i短剧 v1.0.14\n\n本版本带来 **Android 原生 TDLib Telegram 客户端接入**、**三端 TVBox 多仓直播源支持**、**三端音乐自动切源与沉浸全屏覆盖**，并重点修复 **iOS 播放中突然黑屏**、**偶发 `-1004` / `MPV (-17)` 代理异常**、**长时播放音画不同步**、**Android 6 TLS 与国内更新加速镜像**、**红果云端进度同步** 及多项四端播放/TV 交互问题。\n\n#### iOS 播放器黑屏自愈、本地代理与音画同步加固（#87 / #94）\n- **修复短剧播放中黑屏但声音/弹幕继续（#87）**：加固短剧竖屏 `EpisodeFeed` 与 `stage` 层级防止非当前页纯黑遮罩盖住视频层；修复 `MPVPlayerEngine` 进后台与停止切集后 `vid=\"no\"` 残留及后台 Metal 重建竞态；新增 `AVPlayer` / `MPV` 渲染面健康检测与运行期黑屏 Watchdog，播放中途画面脱离时先原地无感自愈（重绑 `AVPlayerLayer` / 重建 MoltenVK VO），持续异常则保留当前时间戳自动切内核或原地重开。\n- **修复偶发 `-1004` 与 `MPV unrecognized file format (-17)`**：加固 `LocalHLSProxy` 与 TVBox `LocalProxy` 监听保活、TCP FIN 半关闭与伪装图片头剥离，拒绝非 M3U8 错误页返回 `502` 避免透传给播放器；`MPVPlayerEngine` 兼容大小写 HTTP 请求头并隔离切集残余事件；本地代理端口断开时自动重建端口并无缝续播。\n- **横竖屏与长时音画同步（#94）**：优化 MPV 横竖屏切换防重缓冲与防自动熄屏；三端统一加固长时播放音画同步（MPV `video-sync=audio` + `autosync=30` + `audio-stream-silence`，Android 禁用易漂移的 OEM `AudioTrack` 倍速参数并启用网络唤醒锁，AVPlayer 续播与切换对齐时间基）。\n\n#### Android 原生 TDLib、旧设备兼容与 TV 模式优化（#88 / #90 / #92 / #93 / #95）\n- **原生 TDLib 客户端与流媒体播放**：Android 接入官方 TDLib 1.8.71（`io.github.tdlib-android:core:0.1.4`，支持 API 21+ 与 16KB 页对齐），补齐 Telegram 账号登录/二步验证、对话列表、机器人检索、原生 Media3 流式分片播放与 Coil 图片加载，并与公开频道预览平滑回退。\n- **Android 6 TLS 兼容与国内镜像加速更新（#88 / #92）**：修复 Android 6 及旧机安装插件/拉取订阅时的 TLS 握手与证书链问题；新增可配置的 GitHub 更新加速镜像（支持快捷预设，下载强制校验官方 SHA-256 与签名），补齐旧设备同步保护与弱网兜底。\n- **TV 模式触屏安全退出与交互优化（#90 / #93 / #95）**：非电视触屏设备进入 TV 模式前增加二次确认提示，并在 TV 界面右上角常驻可点按的「返回手机版」入口；支持触屏直接点击 TV 焦点控件；优化换源搜索关键词相关性过滤与排序（#93），修复图文详情裁切与漫画返回状态丢失（#95）。\n\n#### 红果观看进度同步、TVBox 多仓直播与音乐体验升级（#89 / #96）\n- **红果观看进度双向同步与清空保护（#89）**：配套红果插件升级至 `v2.0.17`（修复 `series_detail` 集数映射与播放进度上报），三端客户端同步修复剧集级进度合并与「清空本地历史」后被云端旧记录瞬间恢复的问题。\n- **三端 TVBox 多仓直播（#96）**：iOS、Android 与 PC 桌面端均支持解析并展示多仓 / 多组 `lives` 直播源，可在直播页自由切换不同直播源与分组频道。\n- **三端音乐自动切源与沉浸全屏覆盖**：支持多音源解析失败时自动依次回退其他音源，并在播放面板内提供快捷换源入口无需跳回设置页；修复 iOS / Android 音乐全屏播放面板未覆盖顶部状态栏与底部导航栏区域的问题。\n\n---\n- **iOS**：包内版本 1.0.14 build 15（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：8c7bea88f4dc6c8352c81f448fd6e86efa079bd5\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47620063216",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-49eb24b0.ipa",
+          "size": 60637231,
+          "buildVersion": "15",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.13",
+          "date": "2026-12-04T12:05:07Z",
+          "localizedDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-2f1b60f3.ipa",
+          "size": 60525586,
+          "buildVersion": "14",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.15",
+      "versionDate": "2026-12-06T08:59:48Z",
+      "versionDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-4825643d.ipa",
+      "size": 60637483,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。\n\nPiPixiv 来自 GitHub 开源项目 darriousliu/PiPixiv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.2 (Build 20802) · 2026-12-06 15:54\n\n## ✨ 新功能\n\n- 🐧 **Linux 改为 AppImage 和 deb 安装包。** Linux 版不再提供 tar.gz，改为提供 AppImage 和 deb 两种格式。deb 包声明了 GTK3、WebKitGTK 4.1 和 libXtst 依赖，用 apt 安装时会一并装好。更新弹窗会下载与当前安装方式相同的格式。从 2.8.1 及更早的 tar.gz 版本升级时，更新弹窗会打开 Release 页面，需手动下载一次。\n\n## 🐛 问题修复与体验优化\n\n- 修复 Android 与桌面端正式版中，用户主页「详细资料」无法从网页补齐简介、网站和社交链接的问题。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 修复搜索页弹出或收起键盘时，搜索历史列表上下跳动的问题。\n- 官网常见问题补充 Token 登录方式，ECH 说明扩展到 iOS，并标明网页登录和 iOS 作品下载会改为直连；Linux 下载区新增 deb 入口。\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | 正式版混淆后网页资料客户端无法注入，导致详细资料请求发不出去；已补充混淆保留规则。待报告设备复测 |\n\n## 🔧 依赖与构建\n\n- Linux 打包改用 Nucleus 的 AppImage 与 deb 目标，开启 AOT 时同样先校验缓存；CI 发布附件、README 与官网下载入口同步更新。\n- 为网页请求客户端的 Koin 限定符补充 Android 与桌面端混淆保留规则，并在源码中注明新增限定符时需同步添加。\n- 代码中的位置解构改用 Kotlin 2.5 的方括号语法。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.2-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🐧 **AppImage and deb packages for Linux.** The Linux build now ships as an AppImage and a deb package instead of a tar.gz. The deb package declares GTK 3, WebKitGTK 4.1, and libXtst as dependencies, so apt installs them for you. The update dialog downloads the same format you installed. When updating from the 2.8.1 or earlier tar.gz build, the update dialog opens the Releases page, so you'll need to download the new package manually once.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed a profile's **Details** sheet not filling in the bio, website, and social links from the Pixiv website in release builds on Android and desktop. [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- Fixed the search history list jumping when the keyboard opens or closes on the search page.\n- The website FAQ now covers Token sign-in, extends the ECH notes to iOS, and points out that web sign-in and artwork downloads on iOS use a direct connection. The Linux download section adds a deb button.\n\n## ✅ Issue Status\n\n| Status | Issue | Details |\n| --- | --- | --- |\n| 🟡 Fixed, awaiting a retest | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | In release builds, code shrinking broke injection of the web profile client, so profile detail requests were never sent. Added the missing keep rule. Awaiting a retest on the reported device. |\n\n## 🔧 Dependencies & Build\n\n- Linux packaging now uses Nucleus's AppImage and deb targets, and verifies the AOT cache first when AOT is enabled. CI release assets, the READMEs, and the website download links were updated to match.\n- Added Android and desktop keep rules for the web client's Koin qualifier, with a source comment noting that new qualifiers need one too.\n- Positional destructuring in the codebase now uses Kotlin 2.5's square-bracket syntax.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.2-android-default.apk](https\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PiPixiv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.8.2",
+          "date": "2026-12-06T07:54:14Z",
+          "localizedDescription": "## ✨ 新功能\n\n- 🐧 **Linux 改为 AppImage 和 deb 安装包。** Linux 版不再提供 tar.gz，改为提供 AppImage 和 deb 两种格式。deb 包声明了 GTK3、WebKitGTK 4.1 和 libXtst 依赖，用 apt 安装时会一并装好。更新弹窗会下载与当前安装方式相同的格式。从 2.8.1 及更早的 tar.gz 版本升级时，更新弹窗会打开 Release 页面，需手动下载一次。\n\n## 🐛 问题修复与体验优化\n\n- 修复 Android 与桌面端正式版中，用户主页「详细资料」无法从网页补齐简介、网站和社交链接的问题。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 修复搜索页弹出或收起键盘时，搜索历史列表上下跳动的问题。\n- 官网常见问题补充 Token 登录方式，ECH 说明扩展到 iOS，并标明网页登录和 iOS 作品下载会改为直连；Linux 下载区新增 deb 入口。\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | 正式版混淆后网页资料客户端无法注入，导致详细资料请求发不出去；已补充混淆保留规则。待报告设备复测 |\n\n## 🔧 依赖与构建\n\n- Linux 打包改用 Nucleus 的 AppImage 与 deb 目标，开启 AOT 时同样先校验缓存；CI 发布附件、README 与官网下载入口同步更新。\n- 为网页请求客户端的 Koin 限定符补充 Android 与桌面端混淆保留规则，并在源码中注明新增限定符时需同步添加。\n- 代码中的位置解构改用 Kotlin 2.5 的方括号语法。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.2-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🐧 **AppImage and deb packages for Linux.** The Linux build now ships as an AppImage and a deb package instead of a tar.gz. The deb package declares GTK 3, WebKitGTK 4.1, and libXtst as dependencies, so apt installs them for you. The update dialog downloads the same format you installed. When updating from the 2.8.1 or earlier tar.gz build, the update dialog opens the Releases page, so you'll need to download the new package manually once.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed a profile's **Details** sheet not filling in the bio, website, and social links from the Pixiv website in release builds on Android and desktop. [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- Fixed the search history list jumping when the keyboard opens or closes on the search page.\n- The website FAQ now covers Token sign-in, extends the ECH notes to iOS, and points out that web sign-in and artwork downloads on iOS use a direct connection. The Linux download section adds a deb button.\n\n## ✅ Issue Status\n\n| Status | Issue | Details |\n| --- | --- | --- |\n| 🟡 Fixed, awaiting a retest | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | In release builds, code shrinking broke injection of the web profile client, so profile detail requests were never sent. Added the missing keep rule. Awaiting a retest on the reported device. |\n\n## 🔧 Dependencies & Build\n\n- Linux packaging now uses Nucleus's AppImage and deb targets, and verifies the AOT cache first when AOT is enabled. CI release assets, the READMEs, and the website download links were updated to match.\n- Added Android and desktop keep rules for the web client's Koin qualifier, with a source comment noting that new qualifiers need one too.\n- Positional destructuring in the codebase now uses Kotlin 2.5's square-bracket syntax.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.2-android-default.apk](https\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-ded7e37c.ipa",
+          "size": 22294700,
+          "buildVersion": "20802",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.2",
+      "versionDate": "2026-12-06T07:54:14Z",
+      "versionDescription": "## ✨ 新功能\n\n- 🐧 **Linux 改为 AppImage 和 deb 安装包。** Linux 版不再提供 tar.gz，改为提供 AppImage 和 deb 两种格式。deb 包声明了 GTK3、WebKitGTK 4.1 和 libXtst 依赖，用 apt 安装时会一并装好。更新弹窗会下载与当前安装方式相同的格式。从 2.8.1 及更早的 tar.gz 版本升级时，更新弹窗会打开 Release 页面，需手动下载一次。\n\n## 🐛 问题修复与体验优化\n\n- 修复 Android 与桌面端正式版中，用户主页「详细资料」无法从网页补齐简介、网站和社交链接的问题。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 修复搜索页弹出或收起键盘时，搜索历史列表上下跳动的问题。\n- 官网常见问题补充 Token 登录方式，ECH 说明扩展到 iOS，并标明网页登录和 iOS 作品下载会改为直连；Linux 下载区新增 deb 入口。\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | 正式版混淆后网页资料客户端无法注入，导致详细资料请求发不出去；已补充混淆保留规则。待报告设备复测 |\n\n## 🔧 依赖与构建\n\n- Linux 打包改用 Nucleus 的 AppImage 与 deb 目标，开启 AOT 时同样先校验缓存；CI 发布附件、README 与官网下载入口同步更新。\n- 为网页请求客户端的 Koin 限定符补充 Android 与桌面端混淆保留规则，并在源码中注明新增限定符时需同步添加。\n- 代码中的位置解构改用 Kotlin 2.5 的方括号语法。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.2-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.2/PiPixiv-v2.8.2-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🐧 **AppImage and deb packages for Linux.** The Linux build now ships as an AppImage and a deb package instead of a tar.gz. The deb package declares GTK 3, WebKitGTK 4.1, and libXtst as dependencies, so apt installs them for you. The update dialog downloads the same format you installed. When updating from the 2.8.1 or earlier tar.gz build, the update dialog opens the Releases page, so you'll need to download the new package manually once.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed a profile's **Details** sheet not filling in the bio, website, and social links from the Pixiv website in release builds on Android and desktop. [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- Fixed the search history list jumping when the keyboard opens or closes on the search page.\n- The website FAQ now covers Token sign-in, extends the ECH notes to iOS, and points out that web sign-in and artwork downloads on iOS use a direct connection. The Linux download section adds a deb button.\n\n## ✅ Issue Status\n\n| Status | Issue | Details |\n| --- | --- | --- |\n| 🟡 Fixed, awaiting a retest | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | In release builds, code shrinking broke injection of the web profile client, so profile detail requests were never sent. Added the missing keep rule. Awaiting a retest on the reported device. |\n\n## 🔧 Dependencies & Build\n\n- Linux packaging now uses Nucleus's AppImage and deb targets, and verifies the AOT cache first when AOT is enabled. CI release assets, the READMEs, and the website download links were updated to match.\n- Added Android and desktop keep rules for the web client's Koin qualifier, with a source comment noting that new qualifiers need one too.\n- Positional destructuring in the codebase now uses Kotlin 2.5's square-bracket syntax.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.2-android-default.apk](https\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-ded7e37c.ipa",
+      "size": 22294700,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "swipt-automation",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 108) · 2026-12-06 14:04\n\n* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility AP\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-06T06:04:42Z",
+          "localizedDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility AP\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+          "size": 65676016,
+          "buildVersion": "108",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-06T06:04:42Z",
+      "versionDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility AP\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+      "size": 65676016,
+      "minOSVersion": "16.4"
+    },
     {
       "name": "MHub",
       "bundleIdentifier": "io.github.mhub.app",
@@ -43,38 +490,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MHub-da923bb1.ipa",
       "size": 1156603,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "swipt-automation",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 107) · 2026-12-06 10:33\n\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add st\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-06T02:33:51Z",
-          "localizedDescription": "* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add st\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-          "size": 65563444,
-          "buildVersion": "107",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.0",
-      "versionDate": "2026-12-06T02:33:51Z",
-      "versionDescription": "* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add st\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-      "size": 65563444,
-      "minOSVersion": "16.4"
     },
     {
       "name": "PandaTv",
@@ -223,38 +638,6 @@
       "size": 22087393
     },
     {
-      "name": "PiPixiv",
-      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
-      "developerName": "darriousliu",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。\n\nPiPixiv 来自 GitHub 开源项目 darriousliu/PiPixiv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.1 (Build 20801) · 2026-12-06 03:58\n\n## ✨ 新功能\n\n- 🔒 **iOS 支持 ECH。** iOS 的「网络设置」新增 ECH 模式。开启后，API 与网页请求通过 ECH 加密握手，图片请求不发送 SNI，其余请求仍使用系统网络。「网络自检」会显示 ECH 路由。\n- 🔔 **新版本自动提醒。** 启动时发现新版本会自动弹出更新弹窗，当天关闭后不再弹出。通过 F-Droid、Obtainium 等商店安装时不自动弹出，只显示红点。\n- 🔍 **搜索类型改为筛选行，ID 搜索重做。** 搜索页去掉插画 / 小说切换按钮，改为两排筛选：第一排选择插画、小说或用户，第二排开关「ID 搜索」。ID 搜索只查所选类型，结果页直接显示对应的作品或用户卡片，不再分标签页。ID 搜索是精确查找，不受「显示 R-18 内容」开关限制。\n- 📖 **小说支持 pixiv 全部特殊标记。** 正文支持粗体、斜体、傍点、注音和段内链接，傍点与注音显示在文字上方。章节标题加大加粗，跳页链接点按后滚动到对应页。无法识别或未闭合的标记按原文显示。\n- 🖼️ **小说插图整宽显示。** 正文插图单独成段，按原图比例占满正文列宽；平板和桌面宽度下居中显示，占列宽的 75%。图片加载完成前先占好位置，并显示加载或失败图标。\n- 🧭 **「关于」移至「我的」页。** 「关于」入口从设置页移到「我的」页的设置下方，新版本红点随之迁移；应用日志和 Telegram 频道也从这里进入。关于页新增 GitHub Star 卡片。\n- 🌐 **官网新增繁体中文和日语。** [pipixiv.com](https://pipixiv.com) 会按浏览器语言自动匹配页面，截图已更新为 2.8.0 的新界面。\n\n## 🐛 问题修复与体验优化\n\n- ECH 模式下，用户主页「详细资料」等网页请求也会通过 ECH 连接 `www.pixiv.net`，握手被拒时不会改用明文。修复部分网络下详细资料无法补齐、网络自检中官网超时的问题。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 作品简介、漫画系列简介、小说简介与正文、用户「详细资料」中指向 pixiv 作品、小说和用户的链接，改为在应用内打开；其他网页链接仍在浏览器中打开。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 修复 iOS 上用户「详细资料」简介中的网址无法点击的问题。\n- 修复系列小说的下一篇不可见（如好P友限定）时，当前章节正文显示为空的问题。\n- AI 翻译的内置模型更新为各厂商最新版本：OpenAI 新增 GPT-6.2 Astra / Sol 和 GPT-6.1 Terra，Claude 改为 Fable 5.2、Sonnet 5.5 和 Haiku 5.5，Gemini 改为 Gemini 4 Carbon / Neon / Hydrogen。Claude 和 Gemini 的默认模型分别改为 Haiku 5.5 和 Gemini 4 Hydrogen。\n- 登录页加载失败时显示应用自己的错误提示，可返回重试或改用其他登录方式，不再出现空白页或系统错误页。\n- 网页登录无法沿用所选连接方式时（桌面端、iOS 直连，以及不支持代理覆盖的 Android WebView），改用系统网络加载，不再拦截登录。\n- 更新弹窗点击下载时改为在浏览器中打开当前平台的安装包，找不到安装包时打开 Release 页面。\n- 修复桌面端列表滚到顶部后顶栏无法展开、下拉刷新不触发的问题。使用鼠标滚轮或触控板时，每次下拉最多刷新一次。\n- 修复在历史记录页搜索时，软键盘遮挡列表底部和悬浮按钮的问题。\n- 检查更新接口改用 `update.pipixiv.com` 域名。\n- 修正法语和土耳其语界面文案中多余的反斜杠。\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | ECH 模式下网页资料请求也走 ECH，修复部分网络下详细资料无法补齐的问题；ID 搜索重做，选择「用户」后可按 ID 直接查到用户；作品简介中的站内链接改为在应用内打开。待报告设备复测 |\n\n## 🔧 依赖与构建\n\n- iOS 新增基于 rustls 的 Rust 传输库，经 cinterop 接入自定义 Ktor 引擎；ECH 配置缓存与 DNS 解析移至公共模块，与 Android 共用。CI 的 iOS 构建安装 Rust 稳定版工具链。\n- Gradle 升级至 9.9.3，KSP 升级至 2.3.15，桌面端 Nucleus 升级至 3.0.2。\n- Koin 定义改由各平台 KSP 生成，并按模块组织注解；JVM 与 Android 构建不再编译 iOS 元数据。\n- HotSwan 升级至 2.4.1，Android 调试与 iOS 模拟器构建恢复默认插桩；发布构建不再解析 HotSwan 插件。\n- 修复非 Mac 主机编译 iosMain 元数据失败，以及 Android Studio 干净构建时提前读取 Swift Export 元数据的问题。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-macos-arm64.dmg) |\n| Linux x86_64 | [PiPixiv-v2.8.1-linux-x86_64.tar.gz](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-linux-x86_64.tar.gz) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🔒 **ECH on iOS.** **Network settings** on iOS now include an ECH mode. When it's on, API and web requests use an ECH-encrypted handshake, image requests are sent without SNI, and other requests still use the system network. **Network check** shows the ECH route.\n- 🔔 **Automatic update prompts.** When a new version is available, an update dialog opens at launch. Once closed, it stays hidden for the rest of the day. Installs from stores such as F-Droid or Obtainium show only a badge.\n- 🔍 **Search type filters and a reworked ID Search.** The search page replaces the illustration/novel toggle with two rows of filters: the first picks **Illustrations**, **Novels**, or **Users**, and the second turns **ID Sea\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PiPixiv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.8.1",
-          "date": "2026-12-05T19:58:33Z",
-          "localizedDescription": "## ✨ 新功能\n\n- 🔒 **iOS 支持 ECH。** iOS 的「网络设置」新增 ECH 模式。开启后，API 与网页请求通过 ECH 加密握手，图片请求不发送 SNI，其余请求仍使用系统网络。「网络自检」会显示 ECH 路由。\n- 🔔 **新版本自动提醒。** 启动时发现新版本会自动弹出更新弹窗，当天关闭后不再弹出。通过 F-Droid、Obtainium 等商店安装时不自动弹出，只显示红点。\n- 🔍 **搜索类型改为筛选行，ID 搜索重做。** 搜索页去掉插画 / 小说切换按钮，改为两排筛选：第一排选择插画、小说或用户，第二排开关「ID 搜索」。ID 搜索只查所选类型，结果页直接显示对应的作品或用户卡片，不再分标签页。ID 搜索是精确查找，不受「显示 R-18 内容」开关限制。\n- 📖 **小说支持 pixiv 全部特殊标记。** 正文支持粗体、斜体、傍点、注音和段内链接，傍点与注音显示在文字上方。章节标题加大加粗，跳页链接点按后滚动到对应页。无法识别或未闭合的标记按原文显示。\n- 🖼️ **小说插图整宽显示。** 正文插图单独成段，按原图比例占满正文列宽；平板和桌面宽度下居中显示，占列宽的 75%。图片加载完成前先占好位置，并显示加载或失败图标。\n- 🧭 **「关于」移至「我的」页。** 「关于」入口从设置页移到「我的」页的设置下方，新版本红点随之迁移；应用日志和 Telegram 频道也从这里进入。关于页新增 GitHub Star 卡片。\n- 🌐 **官网新增繁体中文和日语。** [pipixiv.com](https://pipixiv.com) 会按浏览器语言自动匹配页面，截图已更新为 2.8.0 的新界面。\n\n## 🐛 问题修复与体验优化\n\n- ECH 模式下，用户主页「详细资料」等网页请求也会通过 ECH 连接 `www.pixiv.net`，握手被拒时不会改用明文。修复部分网络下详细资料无法补齐、网络自检中官网超时的问题。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 作品简介、漫画系列简介、小说简介与正文、用户「详细资料」中指向 pixiv 作品、小说和用户的链接，改为在应用内打开；其他网页链接仍在浏览器中打开。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 修复 iOS 上用户「详细资料」简介中的网址无法点击的问题。\n- 修复系列小说的下一篇不可见（如好P友限定）时，当前章节正文显示为空的问题。\n- AI 翻译的内置模型更新为各厂商最新版本：OpenAI 新增 GPT-6.2 Astra / Sol 和 GPT-6.1 Terra，Claude 改为 Fable 5.2、Sonnet 5.5 和 Haiku 5.5，Gemini 改为 Gemini 4 Carbon / Neon / Hydrogen。Claude 和 Gemini 的默认模型分别改为 Haiku 5.5 和 Gemini 4 Hydrogen。\n- 登录页加载失败时显示应用自己的错误提示，可返回重试或改用其他登录方式，不再出现空白页或系统错误页。\n- 网页登录无法沿用所选连接方式时（桌面端、iOS 直连，以及不支持代理覆盖的 Android WebView），改用系统网络加载，不再拦截登录。\n- 更新弹窗点击下载时改为在浏览器中打开当前平台的安装包，找不到安装包时打开 Release 页面。\n- 修复桌面端列表滚到顶部后顶栏无法展开、下拉刷新不触发的问题。使用鼠标滚轮或触控板时，每次下拉最多刷新一次。\n- 修复在历史记录页搜索时，软键盘遮挡列表底部和悬浮按钮的问题。\n- 检查更新接口改用 `update.pipixiv.com` 域名。\n- 修正法语和土耳其语界面文案中多余的反斜杠。\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | ECH 模式下网页资料请求也走 ECH，修复部分网络下详细资料无法补齐的问题；ID 搜索重做，选择「用户」后可按 ID 直接查到用户；作品简介中的站内链接改为在应用内打开。待报告设备复测 |\n\n## 🔧 依赖与构建\n\n- iOS 新增基于 rustls 的 Rust 传输库，经 cinterop 接入自定义 Ktor 引擎；ECH 配置缓存与 DNS 解析移至公共模块，与 Android 共用。CI 的 iOS 构建安装 Rust 稳定版工具链。\n- Gradle 升级至 9.9.3，KSP 升级至 2.3.15，桌面端 Nucleus 升级至 3.0.2。\n- Koin 定义改由各平台 KSP 生成，并按模块组织注解；JVM 与 Android 构建不再编译 iOS 元数据。\n- HotSwan 升级至 2.4.1，Android 调试与 iOS 模拟器构建恢复默认插桩；发布构建不再解析 HotSwan 插件。\n- 修复非 Mac 主机编译 iosMain 元数据失败，以及 Android Studio 干净构建时提前读取 Swift Export 元数据的问题。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-macos-arm64.dmg) |\n| Linux x86_64 | [PiPixiv-v2.8.1-linux-x86_64.tar.gz](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-linux-x86_64.tar.gz) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🔒 **ECH on iOS.** **Network settings** on iOS now include an ECH mode. When it's on, API and web requests use an ECH-encrypted handshake, image requests are sent without SNI, and other requests still use the system network. **Network check** shows the ECH route.\n- 🔔 **Automatic update prompts.** When a new version is available, an update dialog opens at launch. Once closed, it stays hidden for the rest of the day. Installs from stores such as F-Droid or Obtainium show only a badge.\n- 🔍 **Search type filters and a reworked ID Search.** The search page replaces the illustration/novel toggle with two rows of filters: the first picks **Illustrations**, **Novels**, or **Users**, and the second turns **ID Sea\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-a7f92926.ipa",
-          "size": 22299594,
-          "buildVersion": "20801",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8.1",
-      "versionDate": "2026-12-05T19:58:33Z",
-      "versionDescription": "## ✨ 新功能\n\n- 🔒 **iOS 支持 ECH。** iOS 的「网络设置」新增 ECH 模式。开启后，API 与网页请求通过 ECH 加密握手，图片请求不发送 SNI，其余请求仍使用系统网络。「网络自检」会显示 ECH 路由。\n- 🔔 **新版本自动提醒。** 启动时发现新版本会自动弹出更新弹窗，当天关闭后不再弹出。通过 F-Droid、Obtainium 等商店安装时不自动弹出，只显示红点。\n- 🔍 **搜索类型改为筛选行，ID 搜索重做。** 搜索页去掉插画 / 小说切换按钮，改为两排筛选：第一排选择插画、小说或用户，第二排开关「ID 搜索」。ID 搜索只查所选类型，结果页直接显示对应的作品或用户卡片，不再分标签页。ID 搜索是精确查找，不受「显示 R-18 内容」开关限制。\n- 📖 **小说支持 pixiv 全部特殊标记。** 正文支持粗体、斜体、傍点、注音和段内链接，傍点与注音显示在文字上方。章节标题加大加粗，跳页链接点按后滚动到对应页。无法识别或未闭合的标记按原文显示。\n- 🖼️ **小说插图整宽显示。** 正文插图单独成段，按原图比例占满正文列宽；平板和桌面宽度下居中显示，占列宽的 75%。图片加载完成前先占好位置，并显示加载或失败图标。\n- 🧭 **「关于」移至「我的」页。** 「关于」入口从设置页移到「我的」页的设置下方，新版本红点随之迁移；应用日志和 Telegram 频道也从这里进入。关于页新增 GitHub Star 卡片。\n- 🌐 **官网新增繁体中文和日语。** [pipixiv.com](https://pipixiv.com) 会按浏览器语言自动匹配页面，截图已更新为 2.8.0 的新界面。\n\n## 🐛 问题修复与体验优化\n\n- ECH 模式下，用户主页「详细资料」等网页请求也会通过 ECH 连接 `www.pixiv.net`，握手被拒时不会改用明文。修复部分网络下详细资料无法补齐、网络自检中官网超时的问题。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 作品简介、漫画系列简介、小说简介与正文、用户「详细资料」中指向 pixiv 作品、小说和用户的链接，改为在应用内打开；其他网页链接仍在浏览器中打开。 [#175](https://github.com/darriousliu/PiPixiv/issues/175)\n- 修复 iOS 上用户「详细资料」简介中的网址无法点击的问题。\n- 修复系列小说的下一篇不可见（如好P友限定）时，当前章节正文显示为空的问题。\n- AI 翻译的内置模型更新为各厂商最新版本：OpenAI 新增 GPT-6.2 Astra / Sol 和 GPT-6.1 Terra，Claude 改为 Fable 5.2、Sonnet 5.5 和 Haiku 5.5，Gemini 改为 Gemini 4 Carbon / Neon / Hydrogen。Claude 和 Gemini 的默认模型分别改为 Haiku 5.5 和 Gemini 4 Hydrogen。\n- 登录页加载失败时显示应用自己的错误提示，可返回重试或改用其他登录方式，不再出现空白页或系统错误页。\n- 网页登录无法沿用所选连接方式时（桌面端、iOS 直连，以及不支持代理覆盖的 Android WebView），改用系统网络加载，不再拦截登录。\n- 更新弹窗点击下载时改为在浏览器中打开当前平台的安装包，找不到安装包时打开 Release 页面。\n- 修复桌面端列表滚到顶部后顶栏无法展开、下拉刷新不触发的问题。使用鼠标滚轮或触控板时，每次下拉最多刷新一次。\n- 修复在历史记录页搜索时，软键盘遮挡列表底部和悬浮按钮的问题。\n- 检查更新接口改用 `update.pipixiv.com` 域名。\n- 修正法语和土耳其语界面文案中多余的反斜杠。\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#175](https://github.com/darriousliu/PiPixiv/issues/175) | ECH 模式下网页资料请求也走 ECH，修复部分网络下详细资料无法补齐的问题；ID 搜索重做，选择「用户」后可按 ID 直接查到用户；作品简介中的站内链接改为在应用内打开。待报告设备复测 |\n\n## 🔧 依赖与构建\n\n- iOS 新增基于 rustls 的 Rust 传输库，经 cinterop 接入自定义 Ktor 引擎；ECH 配置缓存与 DNS 解析移至公共模块，与 Android 共用。CI 的 iOS 构建安装 Rust 稳定版工具链。\n- Gradle 升级至 9.9.3，KSP 升级至 2.3.15，桌面端 Nucleus 升级至 3.0.2。\n- Koin 定义改由各平台 KSP 生成，并按模块组织注解；JVM 与 Android 构建不再编译 iOS 元数据。\n- HotSwan 升级至 2.4.1，Android 调试与 iOS 模拟器构建恢复默认插桩；发布构建不再解析 HotSwan 插件。\n- 修复非 Mac 主机编译 iosMain 元数据失败，以及 Android Studio 干净构建时提前读取 Swift Export 元数据的问题。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-macos-arm64.dmg) |\n| Linux x86_64 | [PiPixiv-v2.8.1-linux-x86_64.tar.gz](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.1/PiPixiv-v2.8.1-linux-x86_64.tar.gz) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🔒 **ECH on iOS.** **Network settings** on iOS now include an ECH mode. When it's on, API and web requests use an ECH-encrypted handshake, image requests are sent without SNI, and other requests still use the system network. **Network check** shows the ECH route.\n- 🔔 **Automatic update prompts.** When a new version is available, an update dialog opens at launch. Once closed, it stays hidden for the rest of the day. Installs from stores such as F-Droid or Obtainium show only a badge.\n- 🔍 **Search type filters and a reworked ID Search.** The search page replaces the illustration/novel toggle with two rows of filters: the first picks **Illustrations**, **Novels**, or **Users**, and the second turns **ID Sea\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-a7f92926.ipa",
-      "size": 22299594,
-      "minOSVersion": "18.0"
-    },
-    {
       "name": "Vibex",
       "bundleIdentifier": "ai.vibex.mobile",
       "developerName": "vibex-ai",
@@ -349,69 +732,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-a7bd721a.ipa",
       "size": 12394782,
       "minOSVersion": "17.4"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv2.8 · 2026-12-05 23:27\n\n汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.8",
-          "date": "2026-12-05T15:27:46Z",
-          "localizedDescription": "汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-565e0332.ipa",
-          "size": 6499796,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.7",
-          "date": "2026-12-03T13:05:20Z",
-          "localizedDescription": "多平台账号、批量操作，双端同步。\n\n- 五个平台各自登录，多账号随时切换\n- 任意列表多选：批量下载 / 收藏 / 加入歌单\n- 歌单跨平台编辑：改名、封面、简介\n- 下载完整性校验，行内标注实际档位\n- 无损及以上继续按帧播放，拖动进度不错位",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-02940c61.ipa",
-          "size": 6322460,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.6",
-          "date": "2026-12-01T15:43:06Z",
-          "localizedDescription": "Antunes 2.6（2.6 20）\n\n- 音源：网易云 + QQ 音乐双源，设置里可管理\n- 播放：无损及以上按帧播放；本地下载优先\n- 界面：播放页音质胶囊、下载页排序、队列定位等修正\n\n安装包：Antunes-2.6.ipa（iOS）、Antunes-2.6.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e1a5910b.ipa",
-          "size": 6159189,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.5",
-          "date": "2026-12-01T04:59:30Z",
-          "localizedDescription": "Antunes 2.5（2.5 19）\n\n- 音频：缓存与下载路径调整、FLAC 本地整曲播放修正\n- 播放器：状态与进度同步、播放列表定位\n- 界面：若干页面细节修正；关于页版本号同步 2.5\n\n安装包：Antunes-2.5.ipa（iOS）、Antunes-2.5.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-3e2a2910.ipa",
-          "size": 5207134,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.4",
-          "date": "2026-11-29T15:13:25Z",
-          "localizedDescription": "Antunes 2.4（2.4 18）\n\n- 音源：接入 QQ 音乐音源与歌单详情（QQMusicAuth），可在设置里管理\n- 播放：音频源选择与缓存路径调整\n- 界面：设置页、每日推荐、听歌排行、播放列表（当前曲居中）、迷你播放条等一批修正\n- 音频：无损及以上按帧播放（跳过 AVFoundation 对 FLAC 的 seek 误差），安卓 flac 整曲落盘后再播\n\n安装包：Antunes-2.4.ipa（iOS）、Antunes-2.4.apk（Android）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-cc8ed24c.ipa",
-          "size": 7547548,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8",
-      "versionDate": "2026-12-05T15:27:46Z",
-      "versionDescription": "汽水渐变封面与 iOS 对齐（原生取色、透明封面去白底、遮罩同值）；横屏听歌模式 8 列铺满；推荐/精选/我的 往返切换不再刷新并保留滚动位置；六条审查建议落地。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-565e0332.ipa",
-      "size": 6499796,
-      "minOSVersion": "17.0"
     },
     {
       "name": "DieHao",
@@ -574,69 +894,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "轻哩 LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
-      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.63 · 2026-12-05 19:58\n\n### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.63",
-          "date": "2026-12-05T11:58:50Z",
-          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d6121b92.ipa",
-          "size": 35833118,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.62",
-          "date": "2026-12-05T09:50:24Z",
-          "localizedDescription": "### 新功能\n\n- 扫一扫：在「我的」右上角菜单里。可以像官方客户端一样扫码登录电视、平板和电脑网页，确认页显示当前账号，异地登录时会提示；也能扫视频、空间、直播等链接直接打开，其他网址和文字可以复制或在浏览器打开。支持相机、从相册识别和手电筒。\n- 主题包：设置 › 外观与布局 › 主题，导入 `.lilitetheme` 主题包，可以自定义配色（浅色、深色各一套）、底栏和各处图标、首页和「我的」头图、加载和空状态插图、进度条滑块，以及切换底栏、下拉刷新、加载时的小动画。轻哩不内置主题包。\n- 播放器按钮可自定义：设置 › 播放器 › 详情与播放控制 › 播放器按钮。竖屏、竖屏全屏、横屏全屏、竖屏刷视频四处的按钮都能增删和排序；原来的「显示截图按钮」并入其中，全屏的点赞、投币、收藏可以加到右上角。\n- 视频章节：有章节的视频在播放器上方显示当前章节，点开是带缩略图的章节列表，点一段就跳过去；竖屏刷视频拖动进度时也显示章节名。\n- 首页单列模式：设置 › 内容与推荐 › 推荐过滤 › 首页单列模式，推荐和热门一行一张大卡片，iPad 上居中显示。默认仍是双列。\n- 屏蔽大肥鱼：设置 › 内容与推荐 › 评论设置，隐藏评论区的 AI 人格账号「大肥鱼」和召唤它的评论，有四档强度，默认关闭。\n- AI 空降助手（实验性）：设置 › 实验性功能。用大模型读视频字幕，找出口播广告并自动跳过，跳过后可以「回看」。需要自己填写模型服务的 API Key（默认 DeepSeek，也支持 OpenAI 兼容接口），Key 只存在钥匙串里、不进备份，用量由你自己的账号计费。和普通空降助手二选一；没有字幕的视频不会分析。\n\n### 空降助手\n\n- 服务器改为 bsb.prts.cc，连不上时自动换到备用的 bsb.mugendaimewtype.com。也可以在 设置 › 播放器 › 空降助手 › 服务器 里填自定义地址（仅限 HTTPS）并检查连接。原来的 www.bsbsb.top 已停用，旧设置会自动改用默认服务器。\n\n### 播放\n\n- 横屏和全屏的长按加速改成按住 0.25 秒就触发（原来要约 1 秒）。\n- 滑动调音量改成每格 5%，显示的数字就是系统实际音量；直播间同样。\n- mpv 内核拖动进度条预览时不再关掉再打开音频，后台音乐不会在拖动途中冒出来又被打断。\n\n### 界面\n\n- iPad 等宽屏上，首页频道不超过 4 个时，频道胶囊按标题宽度居中，不再拉成一整条。\n- 动态页第一次左右滑动时，不再在手指下停顿一下再跳过去。\n- 底栏藏在二级页下面时不再跟着那一页的列表缩小；从观看记录等二级页返回后，首页往下滚时底栏能正常缩小。\n- UP 主空间：可以充电的 UP 主都会显示「为 TA 充电」，人数为 0 时不再写「0 人」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-b02d9372.ipa",
-          "size": 35824375,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.61",
-          "date": "2026-12-04T18:25:31Z",
-          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-2273362b.ipa",
-          "size": 35316205,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.60",
-          "date": "2026-12-04T01:13:53Z",
-          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-247f08e2.ipa",
-          "size": 35311561,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.59",
-          "date": "2026-12-03T18:09:04Z",
-          "localizedDescription": "### 评论\n\n- 修复评论发出后只有自己能看到、游客看不到的问题。原因是读取评论、发表评论和设备激活用的客户端身份不一致，现在统一成同一个身份，评论也从所在页面发出。\n- 评论可见性检查只给出明确结果：游客能看到、仅自己可见，或没找到这条评论。\n\n### 竖屏视频\n\n- 打开评论区时视频继续播放，不再暂停。\n- 展开和收起评论区时，视频和评论区一起移动。\n- iPad 和 iPhone Duo 展开时，评论区显示在右侧栏，楼中楼在栏内展开。右侧评论栏不再被竖向标签栏挡住，右边不再空出一条。\n- iPhone Duo 外屏打开评论后展开，评论转到右侧栏，视频停在原来那一页；外屏进入竖屏视频再展开，不再出现空白侧栏和底栏。\n- 从推荐页进入竖屏视频时，已关注的 UP 主不再显示「+关注」。\n- 上下滑动切换视频时不再有触感反馈。\n\n### 首页、动态和播放\n\n- iPad 启动时，首页顶栏不再在顶部标签栏旁边和下一行之间来回跳动。\n- 优化 iPad 动态瀑布流的上下滚动性能。动态页顶栏不再随滚动自动收起，修复顶栏高度来回抽动。\n- 锁屏或切到后台一会儿再回来，系统播放器不再黑屏一直加载。\n- 应用内小窗可以用双指缩放大小，松手后记住。\n- 投币成功、已投过币和已完成三连改为轻提示，不再弹出需要关闭的对话框。\n- iOS 26 起，「点我发弹幕」和关注按钮使用液态玻璃。直播页分区改为胶囊标签。\n\n### 设备和系统\n\n- iOS 27 进入设置、关注列表等带搜索框的页面时，搜索框不再先丢失玻璃样式再恢复。\n- 选择缓存和图片保存文件夹改由系统直接弹出文件选择器，自签安装点「打开」也能选中文件夹。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-9c6b78a5.ipa",
-          "size": 35289116,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.63",
-      "versionDate": "2026-12-05T11:58:50Z",
-      "versionDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d6121b92.ipa",
-      "size": 35833118,
-      "minOSVersion": "17.0"
-    },
-    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -710,38 +967,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.2 (Build 564) · 2026-12-05 17:07\n\n## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.3.2",
-          "date": "2026-12-05T09:07:30Z",
-          "localizedDescription": "## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-3da3fa41.ipa",
-          "size": 13931802,
-          "buildVersion": "564",
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.2",
-      "versionDate": "2026-12-05T09:07:30Z",
-      "versionDescription": "## 新增纯本地「统计」与回忆海报\n\n- **纯本机记录、按账号隔离**：入口位于「更多 → 数据与关于 → 应用数据」上方，默认关闭，开启后所有数据仅存于本机数据库，绝不上传网络；不同 Pixiv 账号与游客各自独立统计。\n- **隐私锁与状态管理**：有统计数据时强制经面容 ID / 锁屏密码验证才可查看，离开页面或退回后台立即重锁；随时可暂停统计或一键清除当前/全部账号记录。\n- **全方位浏览仪表盘**：支持周 / 月 / 年 / 全部周期切换，呈现浏览总数、使用时长、连续天数、趋势图、24 小时活跃节律、插画/漫画/动图/小说分布与阅读字数、手绘/AI 占比、最爱标签、每月最爱标签演变与最常看画师；自动过滤 `users入り` 热度标签，默认隐藏 R-18 并支持长按屏蔽任意标签。\n- **PixAP Replay 与分享海报工坊**：提供 7 页全屏沉浸回顾，以及「完整长图 / 3:4 精简卡片」双版式 × 6 套配色（极简浅色 / OLED 极夜 / 主题流光 / 樱花粉 / 男娘蓝粉 / 森屿青岚）分享海报，支持一键隐藏 R-18 与昵称。\n\n## 轻小说翻页稳态与大屏手感优化\n\n- **双语翻页按行平滑续接**：修复页面剩余空间不足容纳整段双语内容时段落闪现或留下大块空白的问题，并避免未完成流式译文触发抖动重排。\n- **按话缓存与位置锁定**：翻页模式按话缓存已译内容，来回切话瞬时还原；后台译文陆续返回时锁死当前视口位置，不再反复跳动。\n- **iPad 大屏滑动手感**：按人手滑动跨度优化大屏左右滑翻页的松手速度，与点按翻页保持同样干脆利落。\n\n## 多端布局、引导与多模式备份\n\n- **iPhone 横屏与 iPad 详情布局**：iPhone 偏好设置新增「允许横屏浏览」开关（默认关闭，开启后横屏自动双栏）；iPad 竖屏详情支持单栏 / 双栏切换（默认双栏），横屏分栏的「更多」列表宽度也更舒展。\n- **按页升级的首次引导**：首次启动引导改为按页记录，老用户升级后仅补跑新增的统计开启引导页，支持全步骤液态玻璃导航。\n- **更灵活的数据备份**：「完整设置与数据备份」导出时可弹窗勾选一并打包插画历史、小说历史与统计数据；导入自动适配完整包、旧版包及各类单项备份文件；「应用数据」底部同步提供统计数据单独导出与导入。\n\n## 细节改进与修复\n\n- **统一视觉与锁屏体验**：历史记录与统计锁定页统一为极简无背景卡片样式；所有打开外部浏览器的行与按钮统一使用外链箭头图标。\n- **排行与首页修复**：排行榜「重选」允许全部取消勾选并点击「重置」恢复默认榜单；修复首页横屏启动或完成引导后列数先闪变再恢复的问题。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad。请使用自己的签名工具对未签名 IPA 签名后安装。本版本需要 iOS / iPadOS 27 及以上系统。可用 `PixAP-iOS.sha256` 验证下载。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-3da3fa41.ipa",
-      "size": 13931802,
-      "minOSVersion": "27.0"
-    },
-    {
       "name": "Regram",
       "bundleIdentifier": "app.swiftgram.ios",
       "developerName": "RegramDev",
@@ -806,77 +1031,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.0.7 · 2026-12-05 01:17\n\n#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.7",
-          "date": "2026-12-04T17:17:58Z",
-          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
-          "size": 73472086,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.6",
-          "date": "2026-12-02T12:08:12Z",
-          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
-          "size": 73341804,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-02T09:35:23Z",
-          "localizedDescription": "#修改\n\n1.修改：iOS17.4 -> iOS16.4",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-9a587e98.ipa",
-          "size": 73339128,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-01T16:21:10Z",
-          "localizedDescription": "#修改\n\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\n2.新增：设置页-字体-系统字体",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8d0b7e97.ipa",
-          "size": 73321393,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.3",
-          "date": "2026-12-01T15:39:36Z",
-          "localizedDescription": "#修改\n\n1.改进：删除一些代码，解决掉帧问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-04e5ad9d.ipa",
-          "size": 73328176,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.2",
-          "date": "2026-12-01T05:13:06Z",
-          "localizedDescription": "#修改\n\n1.修复：解压缩增量问题（下载第1个ipa正常，下载第2个出现增量包错误导致失败问题）\n2.修改：调整HDR代码",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-32ad0d58.ipa",
-          "size": 73423174,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.7",
-      "versionDate": "2026-12-04T17:17:58Z",
-      "versionDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
-      "size": 73472086,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "Legado Tauri",
       "bundleIdentifier": "com.suixincrazy.legado",
       "developerName": "suixincrazy",
@@ -907,56 +1061,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-Tauri-207e6e79.ipa",
       "size": 7686967,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.13 (Build 14) · 2026-12-04 20:05\n\n### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#E85D75",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.13",
-          "date": "2026-12-04T12:05:07Z",
-          "localizedDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-2f1b60f3.ipa",
-          "size": 60525586,
-          "buildVersion": "14",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.12",
-          "date": "2026-12-03T13:24:47Z",
-          "localizedDescription": "### i短剧 v1.0.12\n\n本版本合入 **Android TV 正式端（含 Android 5.0 兼容）**、**全端 WebDAV 配置三方合并引擎**，并集中修复多个影响播放、同步与桌面端交互的核心问题。\n\n#### Android TV 正式端与低版本兼容（#64 / #58）\n- 新增独立 Android TV 遥控器端界面（首页、片源、搜索、播放器与 WebDAV 同步），支持焦点导航与 TV 端交互。\n- Android 最低系统支持下探至 Android 5.0（API 21），补齐画中画与宽色域等高版本 API 降级保护。\n\n#### WebDAV 配置三方合并（三端 + 电视端，#69）\n- 引入跨端统一规格与共享测试集，基于本地哈希基线 `sync-base.json`（不含密码）对设置项、采集站、订阅、插件、TG 频道、首页文件夹、TVBox 与书源执行三方合并，彻底解决旧云端覆盖本机最新配置及已删除条目复活问题。\n- 接入 HTTP `ETag` / `If-Match` / `If-None-Match: *` 乐观并发与 412 自动重试机制，并在三端统一补齐恢复后过渡基线（`interimBase`）、混合大小写 TG 频道删除与排序、插件清空设置/域名同步、Android `music.preferLXSource` 合并及桌面端移动端前缀保留。\n\n#### 关键修复与体验增强\n- **红果同步与历史播放（#66）**：修复桌面端红果账号同步携带封面 URL 时的 Rust `RwLock` 自锁死锁；三端观看进度合并保护本机已解析剧名与封面不被空值/纯数字 ID 覆盖；修复红果插件更新后播放历史仍命中旧内置源或旧缓存导致空包报错的问题。\n- **桌面端 CMS 与搜索修复（#65）**：苹果 CMS 资源站自动处理一级父分类空列表（新增「全部/最新」及子分类回退）、透出站点关闭搜索的明确提示，并修复 Windows 搜索弹窗无法输入字符的问题。\n- **插件日志清理（#67）**：iOS、Android、Desktop 三端均支持查看并一键清空 JS 插件运行日志。\n- **竖屏视频方向锁定（#68）**：iOS 与 Android 手机端播放竖屏视频时锁定竖屏，防止重力感应误转横屏（手动全屏与平板设备不受影响）。\n- **音乐登录与 macOS 托盘**：iOS / Android 音乐插件恢复手机号、扫码、桌面端网页与手动 Cookie 登录入口；修复 macOS 桌面端开启「关闭按钮最小化到托盘」后点击红叉直接退出的问题，并支持点击 Dock 图标还原窗口。\n\n---\n- **iOS**：包内版本 1.0.12 build 13（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：109b649c604803199314072a5216dc16ae64b155\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47110498921",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-d73ac1c0.ipa",
-          "size": 60250677,
-          "buildVersion": "13",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.11",
-          "date": "2026-12-02T16:01:34Z",
-          "localizedDescription": "### i短剧 v1.0.11\n\n本版本合入社区重磅视觉与交互动效更新（#60），带来 **Android 自研 Compose AGSL 液态玻璃引擎** 与 **iOS / Android / Desktop 三端统一连续性动画体系及无障碍适配**。\n\n#### Android 自研 AGSL 液态玻璃引擎（#60）\n- **原生 AGSL 光学渲染**：新增自研 `LiquidGlassEngine`（API 33+ `RenderNode` + `RenderEffect` + AGSL `RuntimeShader`），移除外部 `io.github.kyant0:backdrop` 依赖；支持局部裁切录制、1/4 降采样模糊、1/8 环境光晕、小控件与大面板自适应光学、外缘折射与镜面高光。\n- **全版本平滑降级与可读性优化**：API 31–32 及毛玻璃（`FROSTED`）模式自动走硬件 `FrostedBlurRenderer` 真实模糊，低版本与未就绪帧平滑降级为高对比基底；抬升浅色模式液态玻璃雾面基底与模糊散射，确保深色海报滚动透底时底栏图标与文字保持高可读性。\n- **稳定性与性能保护**：内置 `isRecording` 重入保护防止 `RenderNode` 循环绘制崩溃；平板侧边 Rail 布局跳过无用背景采样以节省显存；修复小说根 Tab 顶栏状态栏避让与播放器面板切换布局崩溃。\n\n#### 三端连续性动画体系与无障碍适配（#60）\n- **全局「减弱动态效果」支持**：Android 监听系统 `ANIMATOR_DURATION_SCALE`、iOS 适配 `accessibilityReduceMotion`、Desktop 适配 `MediaQuery.disableAnimationsOf`，开启后自动降级为温和淡入淡出过渡。\n- **卡片、搜索框与音乐播放器连续展开**：Android 接入 `SharedTransitionLayout` 与 `PredictiveBackHandler`（采用稳定卡片键支持返回退场共享动画，音乐封面/歌词手势互斥）；iOS 接入 iOS 18+ `.navigationTransition(.zoom)` / `.matchedTransitionSource` 与共享 `@Namespace` 全屏音乐页（修复浅色模式 Sheet 对比度与 iPad 横屏歌词手势）；Desktop 实现源矩形展开、2/3 节奏时长与关闭过程数据保留。\n- **细节动效统一**：三端统一胶囊标签平滑伸展指示器、详情/榜单页滚动收拢顶栏标题、触发边角展开菜单及稳定键列表重排动画。\n\n---\n- **iOS**：包内版本 1.0.11 build 12（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：b379a775b97609256ed72b847a7357b05d3e6bef\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46916880672",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-1b3205b1.ipa",
-          "size": 59902825,
-          "buildVersion": "12",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.13",
-      "versionDate": "2026-12-04T12:05:07Z",
-      "versionDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-2f1b60f3.ipa",
-      "size": 60525586,
-      "minOSVersion": "16.0"
     },
     {
       "name": "DSH Tether",
@@ -1189,69 +1293,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-a260ece5.ipa",
       "size": 48601115,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Swift C001APK",
-      "bundleIdentifier": "app.asxw.s001.ios",
-      "developerName": "AsrielXuwu",
-      "subtitle": "原生 iOS SwiftUI 酷安客户端",
-      "localizedDescription": "📖 应用介绍\n\nSwift C001APK（S001）是原生 SwiftUI 实现的酷安第三方客户端。\n\n安装包为未签名 IPA，需要自行签名安装。支持 TrollStore、AltStore / SideStore / Sideloadly / 轻松签等方式安装。\n\n────────────────────\n📦 更新记录\n\nv2.2.7 · 2026-12-03 22:22\n\n## Swift C001APK（S001）v2.2.7\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.7`\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/C001APK/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
-      "tintColor": "#0FC060",
-      "category": "social",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.2.7",
-          "date": "2026-12-03T14:22:41Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.7\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.7`\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0caf4707.ipa",
-          "size": 10354082,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.5",
-          "date": "2026-12-02T20:54:47Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.3...v2.2.5",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0b16c2f8.ipa",
-          "size": 14720338,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.3",
-          "date": "2026-12-02T17:46:49Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.3\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.3`\n- **Commit**：`9782bdc` — 修改提及用户/插入话题面板UI，修复私信图片无法加载原图\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.3-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-v2.2.3-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.3/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.2...v2.2.3",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-2c3d4de7.ipa",
-          "size": 14661060,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.2",
-          "date": "2026-12-02T17:15:52Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.2`\n- **Commit**：`02e7213` — 修复私信图片显示，修改表情面板UI\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-v2.2.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.2/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.0...v2.2.2",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-70161419.ipa",
-          "size": 14645013,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-02T13:55:27Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.0`\n- **Commit**：`ac9cc10` — fix188\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-v2.2.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.1.10...v2.2.0",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0bd86292.ipa",
-          "size": 14629763,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2.7",
-      "versionDate": "2026-12-03T14:22:41Z",
-      "versionDescription": "## Swift C001APK（S001）v2.2.7\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.7`\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-0caf4707.ipa",
-      "size": 10354082,
-      "minOSVersion": "26.0"
     },
     {
       "name": "DropDrawer",
@@ -1917,7 +1958,7 @@
       "developerName": "zxfccmm4",
       "subtitle": "GitHub 开源项目",
       "localizedDescription": "📖 应用介绍\n\nQuickCover（秒遮）是端侧运行的 iOS 隐私打码应用，基于 iOS 26 与 Liquid Glass 界面，可自动遮住人脸、号码、二维码与语义隐私，支持 Apple Intelligence 语义扫描、魔法擦除、彩色马赛克与 48+ 表情，图片不离开手机，离线也能用。\n\nQuickCover 来自 GitHub 开源项目 zxfccmm4/QuickCover，由仓库维护者手动收录。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2 (Build 9) · 2026-11-29 12:16\n\n## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/QuickCover.png",
       "tintColor": "#5B8DEF",
       "category": "utilities",
       "screenshots": [],
@@ -2006,38 +2047,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
       "size": 108570045,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "HGhub",
-      "bundleIdentifier": "com.hghub.player",
-      "developerName": "Minireel",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.6 (Build 0.0.6) · 2026-11-28 11:43\n\n## 更新内容\n\n- **启动首选页**：可选择首页、搜索、分类或我的，默认仍为首页。\n- **首页播放偏好**：新增自动播放开关，允许清空首页片源。关闭自动播放后手动开始观看；启动至其他页面时，不提前加载首页视频。\n- **每行卡片数**：可选自动或 4–8 列，统一控制分类横向预览和完整网格；大屏下单张卡片最大宽度为 220px。\n- **历史记录管理**：支持勾选删除指定作品的观看历史，保留收藏、追更和其他来源的观看进度。\n- **桌面窗口记忆**：恢复上次的普通窗口尺寸和最大化状态，全屏、最小化不覆盖普通尺寸。\n\n## 修复与兼容性\n\n- 改进较旧 Android WebView 的页面布局和交互兼容性。\n- 修复旧版 WebView 中搜索封面比例异常，以及倍速控件按下时偏移、无法正常点击的问题。\n- 修复分类网格封面未填满卡片、显示过小的问题。\n- 修复“选择首页片源”列表横向溢出，长名称和描述正常省略，选择按钮保持可见。\n\n新增设置项已实测可用；旧版 WebView 兼容性继续收集社区设备反馈。\n\n## 下载说明\n\n- **Windows**：安装版 `.exe` 或便携版 `_portable.zip`。\n- **Android**：根据设备架构选择 `arm64`、`arm` 或 `x86_64` 的签名 `.apk`。\n- **macOS**：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- **iOS**：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- **Linux**：`.deb` 或 `.AppImage`。\n\n**macOS、iOS 安装包尚未完成设备上的安装、启动和播放验证；构建成功不代表已完成可用性验收。**\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## 致谢\n\n感谢 @zxsos 在 [#88](https://github.com/Minireel/HGhub/pull/88) 中贡献旧版 WebView 兼容性改进，也是其首次参与本项目。\n\n[完整更新记录：v0.0.5 → v0.0.6](https://github.com/Minireel/HGhub/compare/v0.0.5...v0.0.6)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.0.6",
-          "date": "2026-11-28T03:43:07Z",
-          "localizedDescription": "## 更新内容\n\n- **启动首选页**：可选择首页、搜索、分类或我的，默认仍为首页。\n- **首页播放偏好**：新增自动播放开关，允许清空首页片源。关闭自动播放后手动开始观看；启动至其他页面时，不提前加载首页视频。\n- **每行卡片数**：可选自动或 4–8 列，统一控制分类横向预览和完整网格；大屏下单张卡片最大宽度为 220px。\n- **历史记录管理**：支持勾选删除指定作品的观看历史，保留收藏、追更和其他来源的观看进度。\n- **桌面窗口记忆**：恢复上次的普通窗口尺寸和最大化状态，全屏、最小化不覆盖普通尺寸。\n\n## 修复与兼容性\n\n- 改进较旧 Android WebView 的页面布局和交互兼容性。\n- 修复旧版 WebView 中搜索封面比例异常，以及倍速控件按下时偏移、无法正常点击的问题。\n- 修复分类网格封面未填满卡片、显示过小的问题。\n- 修复“选择首页片源”列表横向溢出，长名称和描述正常省略，选择按钮保持可见。\n\n新增设置项已实测可用；旧版 WebView 兼容性继续收集社区设备反馈。\n\n## 下载说明\n\n- **Windows**：安装版 `.exe` 或便携版 `_portable.zip`。\n- **Android**：根据设备架构选择 `arm64`、`arm` 或 `x86_64` 的签名 `.apk`。\n- **macOS**：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- **iOS**：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- **Linux**：`.deb` 或 `.AppImage`。\n\n**macOS、iOS 安装包尚未完成设备上的安装、启动和播放验证；构建成功不代表已完成可用性验收。**\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## 致谢\n\n感谢 @zxsos 在 [#88](https://github.com/Minireel/HGhub/pull/88) 中贡献旧版 WebView 兼容性改进，也是其首次参与本项目。\n\n[完整更新记录：v0.0.5 → v0.0.6](https://github.com/Minireel/HGhub/compare/v0.0.5...v0.0.6)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-eacbe0e0.ipa",
-          "size": 5565707,
-          "buildVersion": "0.0.6",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.0.6",
-      "versionDate": "2026-11-28T03:43:07Z",
-      "versionDescription": "## 更新内容\n\n- **启动首选页**：可选择首页、搜索、分类或我的，默认仍为首页。\n- **首页播放偏好**：新增自动播放开关，允许清空首页片源。关闭自动播放后手动开始观看；启动至其他页面时，不提前加载首页视频。\n- **每行卡片数**：可选自动或 4–8 列，统一控制分类横向预览和完整网格；大屏下单张卡片最大宽度为 220px。\n- **历史记录管理**：支持勾选删除指定作品的观看历史，保留收藏、追更和其他来源的观看进度。\n- **桌面窗口记忆**：恢复上次的普通窗口尺寸和最大化状态，全屏、最小化不覆盖普通尺寸。\n\n## 修复与兼容性\n\n- 改进较旧 Android WebView 的页面布局和交互兼容性。\n- 修复旧版 WebView 中搜索封面比例异常，以及倍速控件按下时偏移、无法正常点击的问题。\n- 修复分类网格封面未填满卡片、显示过小的问题。\n- 修复“选择首页片源”列表横向溢出，长名称和描述正常省略，选择按钮保持可见。\n\n新增设置项已实测可用；旧版 WebView 兼容性继续收集社区设备反馈。\n\n## 下载说明\n\n- **Windows**：安装版 `.exe` 或便携版 `_portable.zip`。\n- **Android**：根据设备架构选择 `arm64`、`arm` 或 `x86_64` 的签名 `.apk`。\n- **macOS**：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- **iOS**：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- **Linux**：`.deb` 或 `.AppImage`。\n\n**macOS、iOS 安装包尚未完成设备上的安装、启动和播放验证；构建成功不代表已完成可用性验收。**\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## 致谢\n\n感谢 @zxsos 在 [#88](https://github.com/Minireel/HGhub/pull/88) 中贡献旧版 WebView 兼容性改进，也是其首次参与本项目。\n\n[完整更新记录：v0.0.5 → v0.0.6](https://github.com/Minireel/HGhub/compare/v0.0.5...v0.0.6)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-eacbe0e0.ipa",
-      "size": 5565707,
-      "minOSVersion": "15.0"
     },
     {
       "name": "Erosion-CN",
