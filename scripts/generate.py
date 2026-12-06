@@ -2317,6 +2317,7 @@ EXTRA_GITHUB_APPS: list[
     tuple[str, str, str | None, tuple[str, ...], int | None, str | None]
 ] = [
     ("suixincrazy/legado-tauri", "Legado Tauri", None, (), None, None),
+    ("zxfccmm4/QuickCover", "QuickCover", None, (), None, None),
 ]
 
 # One-line functional intros shown at the top of the app description.
@@ -2373,6 +2374,7 @@ LINUXDO_INTROS: dict[str, str] = {
 
 EXTRA_INTROS: dict[str, str] = {
     "suixincrazy/legado-tauri": "Legado Tauri 是基于 Tauri 2 开发的开源阅读应用，面向 Android 与 iOS，持续迁移「阅读」（Legado）的书源、书架与经典界面。",
+    "zxfccmm4/QuickCover": "QuickCover（秒遮）是端侧运行的 iOS 隐私打码应用，基于 iOS 26 与 Liquid Glass 界面，可自动遮住人脸、号码、二维码与语义隐私，支持 Apple Intelligence 语义扫描、魔法擦除、彩色马赛克与 48+ 表情，图片不离开手机，离线也能用。",
 }
 
 # Repos whose upstream releases were empty / gone / not iOS apps, kept here as
