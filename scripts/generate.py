@@ -2307,6 +2307,14 @@ LINUXDO_GITHUB_APPS: list[
     # hsuehly/xiaoyu。
 ]
 
+# Standalone GitHub projects requested directly by the repo owner, not tied to
+# any curated document or tag.  Same tuple layout as the lists above.
+EXTRA_GITHUB_APPS: list[
+    tuple[str, str, str | None, tuple[str, ...], int | None, str | None]
+] = [
+    ("suixincrazy/legado-tauri", "Legado Tauri", None, (), None, None),
+]
+
 # One-line functional intros shown at the top of the app description.
 LINUXDO_INTROS: dict[str, str] = {
     "7788dev/PandaTv": "PandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。",
@@ -2357,6 +2365,10 @@ LINUXDO_INTROS: dict[str, str] = {
     "znjhahaha/Codex-Pocket": "Codex Pocket 的 iOS 客户端：在 iPhone 上把电脑里的 Codex 任务装进口袋，查看会话、记录灵感并下发任务。",
     "StackTao/DropDrawer": "DropDrawer 是可自托管的跨平台文件传输与暂存抽屉：桌面贴边拖放，手机随时收发，支持 P2P 直连、云盘中转与浏览器外链下载。",
     "kbykb/CupO-X": "CupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。",
+}
+
+EXTRA_INTROS: dict[str, str] = {
+    "suixincrazy/legado-tauri": "Legado Tauri 是基于 Tauri 2 开发的开源阅读应用，面向 Android 与 iOS，持续迁移「阅读」（Legado）的书源、书架与经典界面。",
 }
 
 # Repos whose upstream releases were empty / gone / not iOS apps, kept here as
@@ -2619,6 +2631,16 @@ def build_linuxdo_github_apps() -> None:
         subtitle="收录自 linux.do「开源推广」标签",
         source_note="收录自 linux.do 社区「开源推广」标签下的分享帖",
         intros=LINUXDO_INTROS,
+    )
+
+
+def build_extra_github_apps() -> None:
+    """Add standalone GitHub projects requested directly by the repo owner."""
+    _build_github_repo_apps(
+        EXTRA_GITHUB_APPS,
+        subtitle="GitHub 开源项目",
+        source_note="由仓库维护者手动收录",
+        intros=EXTRA_INTROS,
     )
 
 
@@ -2918,6 +2940,7 @@ def main() -> int:
     build_erosion()
     build_doc_github_apps()
     build_linuxdo_github_apps()
+    build_extra_github_apps()
 
     log("== auto-check apps ==")
     auto_add_latest_builds()
