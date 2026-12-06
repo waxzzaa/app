@@ -2,16 +2,48 @@
   "name": "iOS 个人收藏",
   "identifier": "com.waxzzaa.app.collection",
   "subtitle": "签名工具 · 代理 · 短剧 · 短视频 · 实用工具",
-  "description": "⚠️ 仅供个人学习与研究使用（Personal study & research only），请勿用于任何商业用途，下载内容请在 24 小时内自行删除。\n\nSVIPM 聚合软件源：聚合 113 款 iOS 应用的未签名 / patched 安装包，数据来自各上游 GitHub Release 与官方源，自动同步。\n\n所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather 或签名工具安装。版权归各上游作者所有。为防止上游删除发布资产导致下载失效，本仓库保存了安装包镜像副本；若你是上游作者且不希望自己的作品被镜像，请提 issue，我们会尽快移除对应文件。",
+  "description": "⚠️ 仅供个人学习与研究使用（Personal study & research only），请勿用于任何商业用途，下载内容请在 24 小时内自行删除。\n\nSVIPM 聚合软件源：聚合 114 款 iOS 应用的未签名 / patched 安装包，数据来自各上游 GitHub Release 与官方源，自动同步。\n\n所有 IPA 均未签名，需要自备证书使用 SideStore / AltStore / Feather 或签名工具安装。版权归各上游作者所有。为防止上游删除发布资产导致下载失效，本仓库保存了安装包镜像副本；若你是上游作者且不希望自己的作品被镜像，请提 issue，我们会尽快移除对应文件。",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
+    "io.github.mhub.app",
     "io.nekohasekai.swipt",
-    "app.panda.ios",
-    "me.rrmm.hongguo"
+    "app.panda.ios"
   ],
   "apps": [
+    {
+      "name": "MHub",
+      "bundleIdentifier": "io.github.mhub.app",
+      "developerName": "jizizr",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nMHub 是免费开源在线音乐平台 MHub 的 iOS 客户端，使用 SwiftUI 与 Liquid Glass 界面，可在线听歌与管理播放列表。\n\nMHub 来自 GitHub 开源项目 jizizr/mhub-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.1 (Build 12) · 2026-12-06 11:53\n\n## 0.1.1\n- 修复 iOS 27 上登录、注册和恢复码登录的窗口一打开就自动关闭\n\nMHub iOS 0.1.1。需要 iOS／iPadOS 16 或更新（iOS 26 起为液态玻璃界面）；默认连接公共服务器 https://music.op.wiki，也可在设置里改为自托管的 [MHub](https://github.com/jizizr/mhub) 服务端。\n\n**未签名 IPA**：用 AltStore、SideStore、Sideloadly 或 TrollStore 以你自己的 Apple ID 签名后安装。免费 Apple ID 签名 7 天后需重新签名。\n\n**Mac 版**（`-mac.dmg`，需 macOS 13 或更新，Intel 与 Apple 芯片通用）：打开后把 MHub 拖进「应用程序」。`-mac.zip` 内容相同，供 0.1.0-beta.9 及更早的 Mac 版自动更新使用。未经 Apple 公证，首次打开若提示「已损坏」或「无法验证开发者」，在终端运行 `xattr -dr com.apple.quarantine /Applications/MHub.app` 后再打开。\n\nApp 会自动检查新版本（设置 › 关于）。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/MHub.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-06T03:53:35Z",
+          "localizedDescription": "## 0.1.1\n- 修复 iOS 27 上登录、注册和恢复码登录的窗口一打开就自动关闭\n\nMHub iOS 0.1.1。需要 iOS／iPadOS 16 或更新（iOS 26 起为液态玻璃界面）；默认连接公共服务器 https://music.op.wiki，也可在设置里改为自托管的 [MHub](https://github.com/jizizr/mhub) 服务端。\n\n**未签名 IPA**：用 AltStore、SideStore、Sideloadly 或 TrollStore 以你自己的 Apple ID 签名后安装。免费 Apple ID 签名 7 天后需重新签名。\n\n**Mac 版**（`-mac.dmg`，需 macOS 13 或更新，Intel 与 Apple 芯片通用）：打开后把 MHub 拖进「应用程序」。`-mac.zip` 内容相同，供 0.1.0-beta.9 及更早的 Mac 版自动更新使用。未经 Apple 公证，首次打开若提示「已损坏」或「无法验证开发者」，在终端运行 `xattr -dr com.apple.quarantine /Applications/MHub.app` 后再打开。\n\nApp 会自动检查新版本（设置 › 关于）。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MHub-da923bb1.ipa",
+          "size": 1156603,
+          "buildVersion": "12",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.1",
+      "versionDate": "2026-12-06T03:53:35Z",
+      "versionDescription": "## 0.1.1\n- 修复 iOS 27 上登录、注册和恢复码登录的窗口一打开就自动关闭\n\nMHub iOS 0.1.1。需要 iOS／iPadOS 16 或更新（iOS 26 起为液态玻璃界面）；默认连接公共服务器 https://music.op.wiki，也可在设置里改为自托管的 [MHub](https://github.com/jizizr/mhub) 服务端。\n\n**未签名 IPA**：用 AltStore、SideStore、Sideloadly 或 TrollStore 以你自己的 Apple ID 签名后安装。免费 Apple ID 签名 7 天后需重新签名。\n\n**Mac 版**（`-mac.dmg`，需 macOS 13 或更新，Intel 与 Apple 芯片通用）：打开后把 MHub 拖进「应用程序」。`-mac.zip` 内容相同，供 0.1.0-beta.9 及更早的 Mac 版自动更新使用。未经 Apple 公证，首次打开若提示「已损坏」或「无法验证开发者」，在终端运行 `xattr -dr com.apple.quarantine /Applications/MHub.app` 后再打开。\n\nApp 会自动检查新版本（设置 › 关于）。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MHub-da923bb1.ipa",
+      "size": 1156603,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
@@ -1880,6 +1912,38 @@
       "minOSVersion": "18.0"
     },
     {
+      "name": "QuickCover",
+      "bundleIdentifier": "sb.moe.quickcover",
+      "developerName": "zxfccmm4",
+      "subtitle": "GitHub 开源项目",
+      "localizedDescription": "📖 应用介绍\n\nQuickCover（秒遮）是端侧运行的 iOS 隐私打码应用，基于 iOS 26 与 Liquid Glass 界面，可自动遮住人脸、号码、二维码与语义隐私，支持 Apple Intelligence 语义扫描、魔法擦除、彩色马赛克与 48+ 表情，图片不离开手机，离线也能用。\n\nQuickCover 来自 GitHub 开源项目 zxfccmm4/QuickCover，由仓库维护者手动收录。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2 (Build 9) · 2026-11-29 12:16\n\n## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-11-29T04:16:07Z",
+          "localizedDescription": "## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/QuickCover-e0456f11.ipa",
+          "size": 31698023,
+          "buildVersion": "9",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2",
+      "versionDate": "2026-11-29T04:16:07Z",
+      "versionDescription": "## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/QuickCover-e0456f11.ipa",
+      "size": 31698023,
+      "minOSVersion": "26.0"
+    },
+    {
       "name": "Neutrino",
       "bundleIdentifier": "io.github.iffix.neutrino",
       "developerName": "iffiX",
@@ -2750,38 +2814,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/KuangShuati-e58eff28.ipa",
       "size": 11686554,
       "minOSVersion": "14.0"
-    },
-    {
-      "name": "MHub",
-      "bundleIdentifier": "io.github.mhub.app",
-      "developerName": "jizizr",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nMHub 是免费开源在线音乐平台 MHub 的 iOS 客户端，使用 SwiftUI 与 Liquid Glass 界面，可在线听歌与管理播放列表。\n\nMHub 来自 GitHub 开源项目 jizizr/mhub-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 11) · 2026-11-19 07:55\n\n## 0.1.0 正式版\n- 首个正式版，包含此前各测试版的全部功能\n- Mac 版改为 DMG 安装包：打开后把 MHub 拖进「应用程序」\n- 修复 Mac 版「分享歌词」窗口太小、无法滚动和选择歌词\n\nMHub iOS 0.1.0。需要 iOS／iPadOS 16 或更新（iOS 26 起为液态玻璃界面）；默认连接公共服务器 https://music.op.wiki，也可在设置里改为自托管的 [MHub](https://github.com/jizizr/mhub) 服务端。\n\n**未签名 IPA**：用 AltStore、SideStore、Sideloadly 或 TrollStore 以你自己的 Apple ID 签名后安装。免费 Apple ID 签名 7 天后需重新签名。\n\n**Mac 版**（`-mac.dmg`，需 macOS 13 或更新，Intel 与 Apple 芯片通用）：打开后把 MHub 拖进「应用程序」。`-mac.zip` 内容相同，供 0.1.0-beta.9 及更早的 Mac 版自动更新使用。未经 Apple 公证，首次打开若提示「已损坏」或「无法验证开发者」，在终端运行 `xattr -dr com.apple.quarantine /Applications/MHub.app` 后再打开。\n\nApp 会自动检查新版本（设置 › 关于）。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/MHub.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-11-18T23:55:44Z",
-          "localizedDescription": "## 0.1.0 正式版\n- 首个正式版，包含此前各测试版的全部功能\n- Mac 版改为 DMG 安装包：打开后把 MHub 拖进「应用程序」\n- 修复 Mac 版「分享歌词」窗口太小、无法滚动和选择歌词\n\nMHub iOS 0.1.0。需要 iOS／iPadOS 16 或更新（iOS 26 起为液态玻璃界面）；默认连接公共服务器 https://music.op.wiki，也可在设置里改为自托管的 [MHub](https://github.com/jizizr/mhub) 服务端。\n\n**未签名 IPA**：用 AltStore、SideStore、Sideloadly 或 TrollStore 以你自己的 Apple ID 签名后安装。免费 Apple ID 签名 7 天后需重新签名。\n\n**Mac 版**（`-mac.dmg`，需 macOS 13 或更新，Intel 与 Apple 芯片通用）：打开后把 MHub 拖进「应用程序」。`-mac.zip` 内容相同，供 0.1.0-beta.9 及更早的 Mac 版自动更新使用。未经 Apple 公证，首次打开若提示「已损坏」或「无法验证开发者」，在终端运行 `xattr -dr com.apple.quarantine /Applications/MHub.app` 后再打开。\n\nApp 会自动检查新版本（设置 › 关于）。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MHub-e660dd20.ipa",
-          "size": 1154903,
-          "buildVersion": "11",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.0",
-      "versionDate": "2026-11-18T23:55:44Z",
-      "versionDescription": "## 0.1.0 正式版\n- 首个正式版，包含此前各测试版的全部功能\n- Mac 版改为 DMG 安装包：打开后把 MHub 拖进「应用程序」\n- 修复 Mac 版「分享歌词」窗口太小、无法滚动和选择歌词\n\nMHub iOS 0.1.0。需要 iOS／iPadOS 16 或更新（iOS 26 起为液态玻璃界面）；默认连接公共服务器 https://music.op.wiki，也可在设置里改为自托管的 [MHub](https://github.com/jizizr/mhub) 服务端。\n\n**未签名 IPA**：用 AltStore、SideStore、Sideloadly 或 TrollStore 以你自己的 Apple ID 签名后安装。免费 Apple ID 签名 7 天后需重新签名。\n\n**Mac 版**（`-mac.dmg`，需 macOS 13 或更新，Intel 与 Apple 芯片通用）：打开后把 MHub 拖进「应用程序」。`-mac.zip` 内容相同，供 0.1.0-beta.9 及更早的 Mac 版自动更新使用。未经 Apple 公证，首次打开若提示「已损坏」或「无法验证开发者」，在终端运行 `xattr -dr com.apple.quarantine /Applications/MHub.app` 后再打开。\n\nApp 会自动检查新版本（设置 › 关于）。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MHub-e660dd20.ipa",
-      "size": 1154903,
-      "minOSVersion": "16.0"
     },
     {
       "name": "CarCanvas",
