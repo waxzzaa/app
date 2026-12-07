@@ -7,11 +7,178 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.ichitaso.regitela",
-    "me.rrmm.douduo",
-    "com.apex.apexduanju"
+    "cc.zexa.dshtether",
+    "io.nekohasekai.swipt",
+    "sb.moe.quickcover"
   ],
   "apps": [
+    {
+      "name": "DSH Tether",
+      "bundleIdentifier": "cc.zexa.dshtether",
+      "developerName": "zexadev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nDSH Tether 让你在手机上远程使用电脑上的 DeepSeek Harness：点对点直连、无需自建服务器，支持 Android 与 iOS。\n\nDSH Tether 来自 GitHub 开源项目 zexadev/dsh-tether，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.2.2 (Build 0.2.2) · 2026-12-07 11:14\n\n### 修复\n\n- **安卓 App 在部分蜂窝网络下连不上电脑**(#31)。App 之前读不到手机自己的 DNS,只能去问几家公共 DNS;这几家到不了的网络上(比如国内的蜂窝网络)就会报「连不上主机」,换到 WiFi 又正常。现在 App 用手机当前网络的 DNS。为此多了一项「查看网络状态」权限,不会弹授权框。感谢 @wtry 的定位。\n\n只更新手机 App 就行,电脑端插件的内容和 0.2.1 相同。\n\n### English\n\nFixed: the Android app could not reach the computer on some cellular networks (#31). The app could not read the phone's own DNS servers and fell back to a few public resolvers; where those are unreachable it reported that the host could not be reached, while Wi-Fi worked. The app now uses the DNS servers of the phone's current network. This adds the \"view network state\" permission, which does not prompt. Thanks to @wtry for tracking it down.\n\nOnly the phone app needs updating; the desktop plugin is the same as 0.2.1.\n\n---\n\n### 下载说明\n\n- **电脑端插件**:不用在这里下。在 dsh 的插件页添加 `dsh-plugin-tether`(npm 包),对应平台的 sidecar 会一起装好。下面的 `dsh-tether-host-*.tgz` 是同一份 npm 子包,一般用不到。\n- **Android**:大多数手机选 `dsh-tether-0.2.2-arm64.apk`,只有它带本地模式(在手机上直接跑 dsh)。32 位老手机选 `arm`,模拟器选 `x86_64` / `x86`。国内下载慢可以去 [官网](https://dsh-tether.zexa.cc) 下。已装 0.1.32 及以上的,在 App「关于 → 检查更新」里就能直接更新。\n- **iOS(测试版)**:`dsh-tether-0.2.2-ios-unsigned.ipa` 是未签名包,可以用 TrollStore 直接装,或用 AltStore、Sideloadly 等工具自签(免费 Apple ID 签的 7 天过期)。本项目没有 iPhone,ipa 只在 CI 上构建过、没有在真机上验证;装不上或闪退请提 issue 并附上崩溃日志。\n\n### Downloads\n\n- **Desktop plugin**: nothing to download here. Add `dsh-plugin-tether` (npm) from dsh's Plugins page and the sidecar for your platform comes with it. The `dsh-tether-host-*.tgz` files below are the same npm sub-packages; you normally don't need them.\n- **Android**: most phones want `dsh-tether-0.2.2-arm64.apk`, the only build with local mode (running dsh on the phone itself). Older 32-bit phones take `arm`, emulators `x86_64` / `x86`. The [website](https://dsh-tether.zexa.cc) has the same files. From 0.1.32 on, About → Check for updates in the app updates it in place.\n- **iOS (beta)**: `dsh-tether-0.2.2-ios-unsigned.ipa` is unsigned. Install it with TrollStore, or sign it yourself with AltStore, Sideloadly or similar (apps signed with a free Apple ID expire after 7 days). This project has no iPhone: the ipa is only built in CI and has never been run on a real device. If it won't install or crashes, please open an issue with the crash log.\n\n**Full Changelog**: https://github.com/zexadev/dsh-tether/compare/v0.2.1...v0.2.2",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DSH-Tether.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-07T03:14:52Z",
+          "localizedDescription": "### 修复\n\n- **安卓 App 在部分蜂窝网络下连不上电脑**(#31)。App 之前读不到手机自己的 DNS,只能去问几家公共 DNS;这几家到不了的网络上(比如国内的蜂窝网络)就会报「连不上主机」,换到 WiFi 又正常。现在 App 用手机当前网络的 DNS。为此多了一项「查看网络状态」权限,不会弹授权框。感谢 @wtry 的定位。\n\n只更新手机 App 就行,电脑端插件的内容和 0.2.1 相同。\n\n### English\n\nFixed: the Android app could not reach the computer on some cellular networks (#31). The app could not read the phone's own DNS servers and fell back to a few public resolvers; where those are unreachable it reported that the host could not be reached, while Wi-Fi worked. The app now uses the DNS servers of the phone's current network. This adds the \"view network state\" permission, which does not prompt. Thanks to @wtry for tracking it down.\n\nOnly the phone app needs updating; the desktop plugin is the same as 0.2.1.\n\n---\n\n### 下载说明\n\n- **电脑端插件**:不用在这里下。在 dsh 的插件页添加 `dsh-plugin-tether`(npm 包),对应平台的 sidecar 会一起装好。下面的 `dsh-tether-host-*.tgz` 是同一份 npm 子包,一般用不到。\n- **Android**:大多数手机选 `dsh-tether-0.2.2-arm64.apk`,只有它带本地模式(在手机上直接跑 dsh)。32 位老手机选 `arm`,模拟器选 `x86_64` / `x86`。国内下载慢可以去 [官网](https://dsh-tether.zexa.cc) 下。已装 0.1.32 及以上的,在 App「关于 → 检查更新」里就能直接更新。\n- **iOS(测试版)**:`dsh-tether-0.2.2-ios-unsigned.ipa` 是未签名包,可以用 TrollStore 直接装,或用 AltStore、Sideloadly 等工具自签(免费 Apple ID 签的 7 天过期)。本项目没有 iPhone,ipa 只在 CI 上构建过、没有在真机上验证;装不上或闪退请提 issue 并附上崩溃日志。\n\n### Downloads\n\n- **Desktop plugin**: nothing to download here. Add `dsh-plugin-tether` (npm) from dsh's Plugins page and the sidecar for your platform comes with it. The `dsh-tether-host-*.tgz` files below are the same npm sub-packages; you normally don't need them.\n- **Android**: most phones want `dsh-tether-0.2.2-arm64.apk`, the only build with local mode (running dsh on the phone itself). Older 32-bit phones take `arm`, emulators `x86_64` / `x86`. The [website](https://dsh-tether.zexa.cc) has the same files. From 0.1.32 on, About → Check for updates in the app updates it in place.\n- **iOS (beta)**: `dsh-tether-0.2.2-ios-unsigned.ipa` is unsigned. Install it with TrollStore, or sign it yourself with AltStore, Sideloadly or similar (apps signed with a free Apple ID expire after 7 days). This project has no iPhone: the ipa is only built in CI and has never been run on a real device. If it won't install or crashes, please open an issue with the crash log.\n\n**Full Changelog**: https://github.com/zexadev/dsh-tether/compare/v0.2.1...v0.2.2",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DSH-Tether-1c434481.ipa",
+          "size": 7045343,
+          "buildVersion": "0.2.2",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.2",
+      "versionDate": "2026-12-07T03:14:52Z",
+      "versionDescription": "### 修复\n\n- **安卓 App 在部分蜂窝网络下连不上电脑**(#31)。App 之前读不到手机自己的 DNS,只能去问几家公共 DNS;这几家到不了的网络上(比如国内的蜂窝网络)就会报「连不上主机」,换到 WiFi 又正常。现在 App 用手机当前网络的 DNS。为此多了一项「查看网络状态」权限,不会弹授权框。感谢 @wtry 的定位。\n\n只更新手机 App 就行,电脑端插件的内容和 0.2.1 相同。\n\n### English\n\nFixed: the Android app could not reach the computer on some cellular networks (#31). The app could not read the phone's own DNS servers and fell back to a few public resolvers; where those are unreachable it reported that the host could not be reached, while Wi-Fi worked. The app now uses the DNS servers of the phone's current network. This adds the \"view network state\" permission, which does not prompt. Thanks to @wtry for tracking it down.\n\nOnly the phone app needs updating; the desktop plugin is the same as 0.2.1.\n\n---\n\n### 下载说明\n\n- **电脑端插件**:不用在这里下。在 dsh 的插件页添加 `dsh-plugin-tether`(npm 包),对应平台的 sidecar 会一起装好。下面的 `dsh-tether-host-*.tgz` 是同一份 npm 子包,一般用不到。\n- **Android**:大多数手机选 `dsh-tether-0.2.2-arm64.apk`,只有它带本地模式(在手机上直接跑 dsh)。32 位老手机选 `arm`,模拟器选 `x86_64` / `x86`。国内下载慢可以去 [官网](https://dsh-tether.zexa.cc) 下。已装 0.1.32 及以上的,在 App「关于 → 检查更新」里就能直接更新。\n- **iOS(测试版)**:`dsh-tether-0.2.2-ios-unsigned.ipa` 是未签名包,可以用 TrollStore 直接装,或用 AltStore、Sideloadly 等工具自签(免费 Apple ID 签的 7 天过期)。本项目没有 iPhone,ipa 只在 CI 上构建过、没有在真机上验证;装不上或闪退请提 issue 并附上崩溃日志。\n\n### Downloads\n\n- **Desktop plugin**: nothing to download here. Add `dsh-plugin-tether` (npm) from dsh's Plugins page and the sidecar for your platform comes with it. The `dsh-tether-host-*.tgz` files below are the same npm sub-packages; you normally don't need them.\n- **Android**: most phones want `dsh-tether-0.2.2-arm64.apk`, the only build with local mode (running dsh on the phone itself). Older 32-bit phones take `arm`, emulators `x86_64` / `x86`. The [website](https://dsh-tether.zexa.cc) has the same files. From 0.1.32 on, About → Check for updates in the app updates it in place.\n- **iOS (beta)**: `dsh-tether-0.2.2-ios-unsigned.ipa` is unsigned. Install it with TrollStore, or sign it yourself with AltStore, Sideloadly or similar (apps signed with a free Apple ID expire after 7 days). This project has no iPhone: the ipa is only built in CI and has never been run on a real device. If it won't install or crashes, please open an issue with the crash log.\n\n**Full Changelog**: https://github.com/zexadev/dsh-tether/compare/v0.2.1...v0.2.2",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DSH-Tether-1c434481.ipa",
+      "size": 7045343,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "swipt-automation",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 109) · 2026-12-07 10:17\n\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data g\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-07T02:17:02Z",
+          "localizedDescription": "* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data g\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+          "size": 65665860,
+          "buildVersion": "109",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-07T02:17:02Z",
+      "versionDescription": "* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data g\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+      "size": 65665860,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "QuickCover",
+      "bundleIdentifier": "sb.moe.quickcover",
+      "developerName": "zxfccmm4",
+      "subtitle": "GitHub 开源项目",
+      "localizedDescription": "📖 应用介绍\n\nQuickCover（秒遮）是端侧运行的 iOS 隐私打码应用，基于 iOS 26 与 Liquid Glass 界面，可自动遮住人脸、号码、二维码与语义隐私，支持 Apple Intelligence 语义扫描、魔法擦除、彩色马赛克与 48+ 表情，图片不离开手机，离线也能用。\n\nQuickCover 来自 GitHub 开源项目 zxfccmm4/QuickCover，由仓库维护者手动收录。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3 (Build 10) · 2026-12-07 09:58\n\n## 更新内容\n\n### 新增\n- **1:1 超清无损样机与智能套壳引擎**：彻底移除旧版 588×1200 低分栅格图集（安装包瘦身约 8.6 MB），改用纯矢量 1:1 原生像素向外扩边合成，原图零缩水保持 Retina 锐度；提供「智能匹配 / 悬浮玻璃卡 / 窗口顶栏 / Apple 真机外壳」4 种模式与 5 大类 13 款全系 Apple 设备，支持 5 层连续曲率光学金属边框、侧边物理按键顶部锚定（超长图绝不拉伸变形）、横竖屏自动旋转、灵动岛开关与 `9:41` 满电满信号纯净状态栏一键替换。\n- **长图 OCR 避让智能切片**：新增小红书 `3:4`、Instagram `4:5`、竖屏 `9:16`、单屏高度与 `1:1` 方图切片预设；自动避开 OCR 文字行与隐私打码框间隙下刀，告别半行字截断，支持为每张切片单独套用卡片衬底与右上角 `1 / N` 页码角标。\n- **自适应主色光晕与真高斯模糊背景**：新增自动提取原图双主色柔光渐变与 `CoreImage` 真高斯模糊环境光背景；将渲染管线拆分为「隐私打码原图」与「套壳画幅单遍合成」两阶段，配合双层光学漫反射阴影，彻底消除画幅二次描边与套娃双重阴影。\n- **PDF / HEIC 多格式导出与 100% 缩放预览**：新增单页/多页高清 PDF 与 HEIC 格式、三档压缩画质与实时文件体积/像素尺寸显示；预览区支持两级缓存 60fps 滑杆调节、点击进入全屏双指 100% 细节放大与长图滚动检视，以及多切片横向翻页轮播。\n- **一键拷贝、长按快出与原图清理闭环**：导出页底部并列提供「存入相册 / 复制图片 / 分享」三按钮，编辑页右下角「导出」支持长按唤出快捷菜单（直接拷贝打码图、直接存到照片、智能套壳并拷贝）；保存至相册后若原图来自系统相册，自动浮现「顺手删除未打码原截图」轻量提示条。\n\n### 优化\n- **4 栏精简套壳与导出工作台**：将原先零散拥挤的参数重构为「套壳 / 背景与画幅 / 切片与水印 / 格式与隐私」4 栏卡片式工作台，补齐简中 / 繁中 / 英文三语全量文案，并扩充 1:1 像素保真、长键防拉伸、OCR 避让切片与多页 PDF 单元测试覆盖。\n\n查看本次提交记录（2 条）\n\n- [`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3) chore(ios): update What's New, CHANGELOG, and bump version to 1.3 (10)\n- [`2c084de`](https://github.com/zxfccmm4/QuickCover/commit/2c084de556fe9b86ea6c54dc5339020ffafd2ad0) feat(ios): overhaul 1:1 optical device framing, smart OCR slicing, and export studio\n\n完整代码对比：[`v1.2-9...v1.3-10`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-9...v1.3-10)\n\n## 构建与安装信息\n\n- 版本：1.3 (10)\n- 代码：[`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.3-10-selfcheck.ipa`（22M）\n- SHA-256：`555baee1a01405b28f0e737531d4b549be8bc4d972bd95096c637a2abfa68102`\n- 这次构建：[#24](https://github.com/zxfccmm4/QuickCover/actions/runs/47731493668)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/QuickCover.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-07T01:58:58Z",
+          "localizedDescription": "## 更新内容\n\n### 新增\n- **1:1 超清无损样机与智能套壳引擎**：彻底移除旧版 588×1200 低分栅格图集（安装包瘦身约 8.6 MB），改用纯矢量 1:1 原生像素向外扩边合成，原图零缩水保持 Retina 锐度；提供「智能匹配 / 悬浮玻璃卡 / 窗口顶栏 / Apple 真机外壳」4 种模式与 5 大类 13 款全系 Apple 设备，支持 5 层连续曲率光学金属边框、侧边物理按键顶部锚定（超长图绝不拉伸变形）、横竖屏自动旋转、灵动岛开关与 `9:41` 满电满信号纯净状态栏一键替换。\n- **长图 OCR 避让智能切片**：新增小红书 `3:4`、Instagram `4:5`、竖屏 `9:16`、单屏高度与 `1:1` 方图切片预设；自动避开 OCR 文字行与隐私打码框间隙下刀，告别半行字截断，支持为每张切片单独套用卡片衬底与右上角 `1 / N` 页码角标。\n- **自适应主色光晕与真高斯模糊背景**：新增自动提取原图双主色柔光渐变与 `CoreImage` 真高斯模糊环境光背景；将渲染管线拆分为「隐私打码原图」与「套壳画幅单遍合成」两阶段，配合双层光学漫反射阴影，彻底消除画幅二次描边与套娃双重阴影。\n- **PDF / HEIC 多格式导出与 100% 缩放预览**：新增单页/多页高清 PDF 与 HEIC 格式、三档压缩画质与实时文件体积/像素尺寸显示；预览区支持两级缓存 60fps 滑杆调节、点击进入全屏双指 100% 细节放大与长图滚动检视，以及多切片横向翻页轮播。\n- **一键拷贝、长按快出与原图清理闭环**：导出页底部并列提供「存入相册 / 复制图片 / 分享」三按钮，编辑页右下角「导出」支持长按唤出快捷菜单（直接拷贝打码图、直接存到照片、智能套壳并拷贝）；保存至相册后若原图来自系统相册，自动浮现「顺手删除未打码原截图」轻量提示条。\n\n### 优化\n- **4 栏精简套壳与导出工作台**：将原先零散拥挤的参数重构为「套壳 / 背景与画幅 / 切片与水印 / 格式与隐私」4 栏卡片式工作台，补齐简中 / 繁中 / 英文三语全量文案，并扩充 1:1 像素保真、长键防拉伸、OCR 避让切片与多页 PDF 单元测试覆盖。\n\n查看本次提交记录（2 条）\n\n- [`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3) chore(ios): update What's New, CHANGELOG, and bump version to 1.3 (10)\n- [`2c084de`](https://github.com/zxfccmm4/QuickCover/commit/2c084de556fe9b86ea6c54dc5339020ffafd2ad0) feat(ios): overhaul 1:1 optical device framing, smart OCR slicing, and export studio\n\n完整代码对比：[`v1.2-9...v1.3-10`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-9...v1.3-10)\n\n## 构建与安装信息\n\n- 版本：1.3 (10)\n- 代码：[`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.3-10-selfcheck.ipa`（22M）\n- SHA-256：`555baee1a01405b28f0e737531d4b549be8bc4d972bd95096c637a2abfa68102`\n- 这次构建：[#24](https://github.com/zxfccmm4/QuickCover/actions/runs/47731493668)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/QuickCover-3931d256.ipa",
+          "size": 23209381,
+          "buildVersion": "10",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3",
+      "versionDate": "2026-12-07T01:58:58Z",
+      "versionDescription": "## 更新内容\n\n### 新增\n- **1:1 超清无损样机与智能套壳引擎**：彻底移除旧版 588×1200 低分栅格图集（安装包瘦身约 8.6 MB），改用纯矢量 1:1 原生像素向外扩边合成，原图零缩水保持 Retina 锐度；提供「智能匹配 / 悬浮玻璃卡 / 窗口顶栏 / Apple 真机外壳」4 种模式与 5 大类 13 款全系 Apple 设备，支持 5 层连续曲率光学金属边框、侧边物理按键顶部锚定（超长图绝不拉伸变形）、横竖屏自动旋转、灵动岛开关与 `9:41` 满电满信号纯净状态栏一键替换。\n- **长图 OCR 避让智能切片**：新增小红书 `3:4`、Instagram `4:5`、竖屏 `9:16`、单屏高度与 `1:1` 方图切片预设；自动避开 OCR 文字行与隐私打码框间隙下刀，告别半行字截断，支持为每张切片单独套用卡片衬底与右上角 `1 / N` 页码角标。\n- **自适应主色光晕与真高斯模糊背景**：新增自动提取原图双主色柔光渐变与 `CoreImage` 真高斯模糊环境光背景；将渲染管线拆分为「隐私打码原图」与「套壳画幅单遍合成」两阶段，配合双层光学漫反射阴影，彻底消除画幅二次描边与套娃双重阴影。\n- **PDF / HEIC 多格式导出与 100% 缩放预览**：新增单页/多页高清 PDF 与 HEIC 格式、三档压缩画质与实时文件体积/像素尺寸显示；预览区支持两级缓存 60fps 滑杆调节、点击进入全屏双指 100% 细节放大与长图滚动检视，以及多切片横向翻页轮播。\n- **一键拷贝、长按快出与原图清理闭环**：导出页底部并列提供「存入相册 / 复制图片 / 分享」三按钮，编辑页右下角「导出」支持长按唤出快捷菜单（直接拷贝打码图、直接存到照片、智能套壳并拷贝）；保存至相册后若原图来自系统相册，自动浮现「顺手删除未打码原截图」轻量提示条。\n\n### 优化\n- **4 栏精简套壳与导出工作台**：将原先零散拥挤的参数重构为「套壳 / 背景与画幅 / 切片与水印 / 格式与隐私」4 栏卡片式工作台，补齐简中 / 繁中 / 英文三语全量文案，并扩充 1:1 像素保真、长键防拉伸、OCR 避让切片与多页 PDF 单元测试覆盖。\n\n查看本次提交记录（2 条）\n\n- [`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3) chore(ios): update What's New, CHANGELOG, and bump version to 1.3 (10)\n- [`2c084de`](https://github.com/zxfccmm4/QuickCover/commit/2c084de556fe9b86ea6c54dc5339020ffafd2ad0) feat(ios): overhaul 1:1 optical device framing, smart OCR slicing, and export studio\n\n完整代码对比：[`v1.2-9...v1.3-10`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-9...v1.3-10)\n\n## 构建与安装信息\n\n- 版本：1.3 (10)\n- 代码：[`a0863f9`](https://github.com/zxfccmm4/QuickCover/commit/a0863f9abe805f277a01b4a0cf127805b92d6df3)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.3-10-selfcheck.ipa`（22M）\n- SHA-256：`555baee1a01405b28f0e737531d4b549be8bc4d972bd95096c637a2abfa68102`\n- 这次构建：[#24](https://github.com/zxfccmm4/QuickCover/actions/runs/47731493668)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/QuickCover-3931d256.ipa",
+      "size": 23209381,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.0.9 · 2026-12-07 05:52\n\n# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:52:34Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
+          "size": 67997673,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:05:54Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
+          "size": 67946056,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-12-04T17:17:58Z",
+          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
+          "size": 73472086,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-02T12:08:12Z",
+          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
+          "size": 73341804,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-12-02T09:35:23Z",
+          "localizedDescription": "#修改\n\n1.修改：iOS17.4 -> iOS16.4",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-9a587e98.ipa",
+          "size": 73339128,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-01T16:21:10Z",
+          "localizedDescription": "#修改\n\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\n2.新增：设置页-字体-系统字体",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8d0b7e97.ipa",
+          "size": 73321393,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.9",
+      "versionDate": "2026-12-06T21:52:34Z",
+      "versionDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
+      "size": 67997673,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "Regitela",
       "bundleIdentifier": "com.ichitaso.regitela",
@@ -451,77 +618,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.0.8 · 2026-12-06 18:05\n\n# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:05:54Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
-          "size": 67946056,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.7",
-          "date": "2026-12-04T17:17:58Z",
-          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
-          "size": 73472086,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.6",
-          "date": "2026-12-02T12:08:12Z",
-          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
-          "size": 73341804,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-02T09:35:23Z",
-          "localizedDescription": "#修改\n\n1.修改：iOS17.4 -> iOS16.4",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-9a587e98.ipa",
-          "size": 73339128,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-01T16:21:10Z",
-          "localizedDescription": "#修改\n\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\n2.新增：设置页-字体-系统字体",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8d0b7e97.ipa",
-          "size": 73321393,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.3",
-          "date": "2026-12-01T15:39:36Z",
-          "localizedDescription": "#修改\n\n1.改进：删除一些代码，解决掉帧问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-04e5ad9d.ipa",
-          "size": 73328176,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.8",
-      "versionDate": "2026-12-06T10:05:54Z",
-      "versionDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
-      "size": 67946056,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
@@ -602,38 +698,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-ded7e37c.ipa",
       "size": 22294700,
       "minOSVersion": "18.0"
-    },
-    {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "swipt-automation",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 108) · 2026-12-06 14:04\n\n* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility AP\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-06T06:04:42Z",
-          "localizedDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility AP\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-          "size": 65676016,
-          "buildVersion": "108",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.0",
-      "versionDate": "2026-12-06T06:04:42Z",
-      "versionDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility AP\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-      "size": 65676016,
-      "minOSVersion": "16.4"
     },
     {
       "name": "PandaTv",
@@ -1116,38 +1180,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-Tauri-207e6e79.ipa",
       "size": 7686967,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "DSH Tether",
-      "bundleIdentifier": "cc.zexa.dshtether",
-      "developerName": "zexadev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nDSH Tether 让你在手机上远程使用电脑上的 DeepSeek Harness：点对点直连、无需自建服务器，支持 Android 与 iOS。\n\nDSH Tether 来自 GitHub 开源项目 zexadev/dsh-tether，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.2.2 (Build 0.2.2) · 2026-12-04 18:32\n\n### 修复\n\n- **安卓 App 在部分蜂窝网络下连不上电脑**(#31)。App 之前读不到手机自己的 DNS,只能去问几家公共 DNS;这几家到不了的网络上(比如国内的蜂窝网络)就会报「连不上主机」,换到 WiFi 又正常。现在 App 用手机当前网络的 DNS。为此多了一项「查看网络状态」权限,不会弹授权框。感谢 @wtry 的定位。\n\n只更新手机 App 就行,电脑端插件的内容和 0.2.1 相同。\n\n### English\n\nFixed: the Android app could not reach the computer on some cellular networks (#31). The app could not read the phone's own DNS servers and fell back to a few public resolvers; where those are unreachable it reported that the host could not be reached, while Wi-Fi worked. The app now uses the DNS servers of the phone's current network. This adds the \"view network state\" permission, which does not prompt. Thanks to @wtry for tracking it down.\n\nOnly the phone app needs updating; the desktop plugin is the same as 0.2.1.\n\n---\n\n### 下载说明\n\n- **电脑端插件**:不用在这里下。在 dsh 的插件页添加 `dsh-plugin-tether`(npm 包),对应平台的 sidecar 会一起装好。下面的 `dsh-tether-host-*.tgz` 是同一份 npm 子包,一般用不到。\n- **Android**:大多数手机选 `dsh-tether-0.2.2-arm64.apk`,只有它带本地模式(在手机上直接跑 dsh)。32 位老手机选 `arm`,模拟器选 `x86_64` / `x86`。国内下载慢可以去 [官网](https://dsh-tether.zexa.cc) 下。已装 0.1.32 及以上的,在 App「关于 → 检查更新」里就能直接更新。\n- **iOS(测试版)**:`dsh-tether-0.2.2-ios-unsigned.ipa` 是未签名包,可以用 TrollStore 直接装,或用 AltStore、Sideloadly 等工具自签(免费 Apple ID 签的 7 天过期)。本项目没有 iPhone,ipa 只在 CI 上构建过、没有在真机上验证;装不上或闪退请提 issue 并附上崩溃日志。\n\n### Downloads\n\n- **Desktop plugin**: nothing to download here. Add `dsh-plugin-tether` (npm) from dsh's Plugins page and the sidecar for your platform comes with it. The `dsh-tether-host-*.tgz` files below are the same npm sub-packages; you normally don't need them.\n- **Android**: most phones want `dsh-tether-0.2.2-arm64.apk`, the only build with local mode (running dsh on the phone itself). Older 32-bit phones take `arm`, emulators `x86_64` / `x86`. The [website](https://dsh-tether.zexa.cc) has the same files. From 0.1.32 on, About → Check for updates in the app updates it in place.\n- **iOS (beta)**: `dsh-tether-0.2.2-ios-unsigned.ipa` is unsigned. Install it with TrollStore, or sign it yourself with AltStore, Sideloadly or similar (apps signed with a free Apple ID expire after 7 days). This project has no iPhone: the ipa is only built in CI and has never been run on a real device. If it won't install or crashes, please open an issue with the crash log.\n\n**Full Changelog**: https://github.com/zexadev/dsh-tether/compare/v0.2.1...v0.2.2",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DSH-Tether.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.2.2",
-          "date": "2026-12-04T10:32:48Z",
-          "localizedDescription": "### 修复\n\n- **安卓 App 在部分蜂窝网络下连不上电脑**(#31)。App 之前读不到手机自己的 DNS,只能去问几家公共 DNS;这几家到不了的网络上(比如国内的蜂窝网络)就会报「连不上主机」,换到 WiFi 又正常。现在 App 用手机当前网络的 DNS。为此多了一项「查看网络状态」权限,不会弹授权框。感谢 @wtry 的定位。\n\n只更新手机 App 就行,电脑端插件的内容和 0.2.1 相同。\n\n### English\n\nFixed: the Android app could not reach the computer on some cellular networks (#31). The app could not read the phone's own DNS servers and fell back to a few public resolvers; where those are unreachable it reported that the host could not be reached, while Wi-Fi worked. The app now uses the DNS servers of the phone's current network. This adds the \"view network state\" permission, which does not prompt. Thanks to @wtry for tracking it down.\n\nOnly the phone app needs updating; the desktop plugin is the same as 0.2.1.\n\n---\n\n### 下载说明\n\n- **电脑端插件**:不用在这里下。在 dsh 的插件页添加 `dsh-plugin-tether`(npm 包),对应平台的 sidecar 会一起装好。下面的 `dsh-tether-host-*.tgz` 是同一份 npm 子包,一般用不到。\n- **Android**:大多数手机选 `dsh-tether-0.2.2-arm64.apk`,只有它带本地模式(在手机上直接跑 dsh)。32 位老手机选 `arm`,模拟器选 `x86_64` / `x86`。国内下载慢可以去 [官网](https://dsh-tether.zexa.cc) 下。已装 0.1.32 及以上的,在 App「关于 → 检查更新」里就能直接更新。\n- **iOS(测试版)**:`dsh-tether-0.2.2-ios-unsigned.ipa` 是未签名包,可以用 TrollStore 直接装,或用 AltStore、Sideloadly 等工具自签(免费 Apple ID 签的 7 天过期)。本项目没有 iPhone,ipa 只在 CI 上构建过、没有在真机上验证;装不上或闪退请提 issue 并附上崩溃日志。\n\n### Downloads\n\n- **Desktop plugin**: nothing to download here. Add `dsh-plugin-tether` (npm) from dsh's Plugins page and the sidecar for your platform comes with it. The `dsh-tether-host-*.tgz` files below are the same npm sub-packages; you normally don't need them.\n- **Android**: most phones want `dsh-tether-0.2.2-arm64.apk`, the only build with local mode (running dsh on the phone itself). Older 32-bit phones take `arm`, emulators `x86_64` / `x86`. The [website](https://dsh-tether.zexa.cc) has the same files. From 0.1.32 on, About → Check for updates in the app updates it in place.\n- **iOS (beta)**: `dsh-tether-0.2.2-ios-unsigned.ipa` is unsigned. Install it with TrollStore, or sign it yourself with AltStore, Sideloadly or similar (apps signed with a free Apple ID expire after 7 days). This project has no iPhone: the ipa is only built in CI and has never been run on a real device. If it won't install or crashes, please open an issue with the crash log.\n\n**Full Changelog**: https://github.com/zexadev/dsh-tether/compare/v0.2.1...v0.2.2",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DSH-Tether-1c434481.ipa",
-          "size": 7045343,
-          "buildVersion": "0.2.2",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.2.2",
-      "versionDate": "2026-12-04T10:32:48Z",
-      "versionDescription": "### 修复\n\n- **安卓 App 在部分蜂窝网络下连不上电脑**(#31)。App 之前读不到手机自己的 DNS,只能去问几家公共 DNS;这几家到不了的网络上(比如国内的蜂窝网络)就会报「连不上主机」,换到 WiFi 又正常。现在 App 用手机当前网络的 DNS。为此多了一项「查看网络状态」权限,不会弹授权框。感谢 @wtry 的定位。\n\n只更新手机 App 就行,电脑端插件的内容和 0.2.1 相同。\n\n### English\n\nFixed: the Android app could not reach the computer on some cellular networks (#31). The app could not read the phone's own DNS servers and fell back to a few public resolvers; where those are unreachable it reported that the host could not be reached, while Wi-Fi worked. The app now uses the DNS servers of the phone's current network. This adds the \"view network state\" permission, which does not prompt. Thanks to @wtry for tracking it down.\n\nOnly the phone app needs updating; the desktop plugin is the same as 0.2.1.\n\n---\n\n### 下载说明\n\n- **电脑端插件**:不用在这里下。在 dsh 的插件页添加 `dsh-plugin-tether`(npm 包),对应平台的 sidecar 会一起装好。下面的 `dsh-tether-host-*.tgz` 是同一份 npm 子包,一般用不到。\n- **Android**:大多数手机选 `dsh-tether-0.2.2-arm64.apk`,只有它带本地模式(在手机上直接跑 dsh)。32 位老手机选 `arm`,模拟器选 `x86_64` / `x86`。国内下载慢可以去 [官网](https://dsh-tether.zexa.cc) 下。已装 0.1.32 及以上的,在 App「关于 → 检查更新」里就能直接更新。\n- **iOS(测试版)**:`dsh-tether-0.2.2-ios-unsigned.ipa` 是未签名包,可以用 TrollStore 直接装,或用 AltStore、Sideloadly 等工具自签(免费 Apple ID 签的 7 天过期)。本项目没有 iPhone,ipa 只在 CI 上构建过、没有在真机上验证;装不上或闪退请提 issue 并附上崩溃日志。\n\n### Downloads\n\n- **Desktop plugin**: nothing to download here. Add `dsh-plugin-tether` (npm) from dsh's Plugins page and the sidecar for your platform comes with it. The `dsh-tether-host-*.tgz` files below are the same npm sub-packages; you normally don't need them.\n- **Android**: most phones want `dsh-tether-0.2.2-arm64.apk`, the only build with local mode (running dsh on the phone itself). Older 32-bit phones take `arm`, emulators `x86_64` / `x86`. The [website](https://dsh-tether.zexa.cc) has the same files. From 0.1.32 on, About → Check for updates in the app updates it in place.\n- **iOS (beta)**: `dsh-tether-0.2.2-ios-unsigned.ipa` is unsigned. Install it with TrollStore, or sign it yourself with AltStore, Sideloadly or similar (apps signed with a free Apple ID expire after 7 days). This project has no iPhone: the ipa is only built in CI and has never been run on a real device. If it won't install or crashes, please open an issue with the crash log.\n\n**Full Changelog**: https://github.com/zexadev/dsh-tether/compare/v0.2.1...v0.2.2",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DSH-Tether-1c434481.ipa",
-      "size": 7045343,
-      "minOSVersion": "14.0"
     },
     {
       "name": "SideInstaller",
@@ -1974,38 +2006,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.2/Poki-external-0.5.2-2927.ipa",
       "size": 140147067,
       "minOSVersion": "18.0"
-    },
-    {
-      "name": "QuickCover",
-      "bundleIdentifier": "sb.moe.quickcover",
-      "developerName": "zxfccmm4",
-      "subtitle": "GitHub 开源项目",
-      "localizedDescription": "📖 应用介绍\n\nQuickCover（秒遮）是端侧运行的 iOS 隐私打码应用，基于 iOS 26 与 Liquid Glass 界面，可自动遮住人脸、号码、二维码与语义隐私，支持 Apple Intelligence 语义扫描、魔法擦除、彩色马赛克与 48+ 表情，图片不离开手机，离线也能用。\n\nQuickCover 来自 GitHub 开源项目 zxfccmm4/QuickCover，由仓库维护者手动收录。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2 (Build 9) · 2026-11-29 12:16\n\n## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/QuickCover.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2026-11-29T04:16:07Z",
-          "localizedDescription": "## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/QuickCover-e0456f11.ipa",
-          "size": 31698023,
-          "buildVersion": "9",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2",
-      "versionDate": "2026-11-29T04:16:07Z",
-      "versionDescription": "## 更新内容\n\n### 修复\n- **彻底修复中文语义隐私 NER 下载与导入报错「所选文件不包含完整的 CoreML 模型组件」**：\n  - 将托管包升级为 iOS 26 预编译版 `QuickCoverChineseNER-pack-v2.zip`（内置 `QuickCoverChineseNER.mlmodelc` + `vocab.txt` + `labels.json`），下载校验 SHA-256 后即刻就绪，无需真机耗时高内存现场编译 `.mlpackage`。\n  - 重写 `LocalModelManager.unzip` 的符号链接根目录归一化路径校验与逐段防穿越拼接，并用确定性目录树扫描替代 `FileManager.enumerator`（遇到 `.mlpackage` / `.mlmodelc` bundle 即停止下钻，避免子目录 `Manifest.json` 干扰或漏采）。\n  - 为 `invalidPackageStructure` 增加精确缺失明细提示，并新增模拟器端到端真实模型包导入及 CoreML 实体推理回归测试。\n\n查看本次提交记录（1 条）\n\n- [`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc) fix(ios): precompile Chinese NER pack v2 and harden ZIP/bundle import for v1.2-9\n\n完整代码对比：[`v1.2-8...v1.2-9`](https://github.com/zxfccmm4/QuickCover/compare/v1.2-8...v1.2-9)\n\n## 构建与安装信息\n\n- 版本：1.2 (9)\n- 代码：[`ef67e8e`](https://github.com/zxfccmm4/QuickCover/commit/ef67e8e0a5b3e47af6552d0f8c6ce1c7714cf0cc)，main\n- 工具：Xcode 26.5，iphoneos26.5，X64 的编译机\n- 文件：`QuickCover-1.2-9-selfcheck.ipa`（30M）\n- SHA-256：`8f24e931d30cad63f0ee529efcb8079a6cb5fbbaeab38865473f2fc8ae20f6d5`\n- 这次构建：[#23](https://github.com/zxfccmm4/QuickCover/actions/runs/46223809238)\n\n> 这是自检包：带自检页（首页标题按住两秒）和 30 张测试图，不是 App Store 包。IPA 不带签名，先用自签工具签名再装；系统需 iOS 26 或更新。每次 `main` 推送都会自动构建，版本号未变时会覆盖同标签 Release 文件。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/QuickCover-e0456f11.ipa",
-      "size": 31698023,
-      "minOSVersion": "26.0"
     },
     {
       "name": "Neutrino",
