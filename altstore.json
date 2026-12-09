@@ -7,29 +7,228 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.thm.orcaios",
-    "com.ldjx.accountmanager",
-    "mumu.pduola.WQManager"
+    "com.mrl.pixiv.PiPixiv",
+    "app.getopencode.mobile",
+    "com.pxx917144686.App"
   ],
   "apps": [
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。\n\nPiPixiv 来自 GitHub 开源项目 darriousliu/PiPixiv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.4 (Build 20804) · 2026-12-09 09:32\n\n## ✨ 新功能\n\n- 🔍 **重构网络自检页面。** 新增顶部总览卡展示检测结论与当前网络配置，端点检测与 DNS 详情改为分组可展开卡片，支持一键复制完整自检报告。\n\n## 🐛 问题修复与体验优化\n\n- 修复多列瀑布流列表数据缩容后滚动时可能触发越界崩溃的问题。\n- 过滤关注动态、推荐、排行、搜索、收藏、历史记录及作者页等列表中的已删除、非公开及已屏蔽占位作品；整页均为占位项时自动继续加载下一页，并拦截无效作品触发详情或作者页跳转。 [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | 统一过滤动态与各列表中的已删除 / 非公开占位作品，并在详情页拦截无效 ID 跳转。待报告设备复测 |\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.4-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.4-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.4-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.4-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.4-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.4-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🔍 **Redesigned Network check page.** Added a top overview card showing the check summary and current network configuration, reorganized endpoint and DNS details into expandable cards, and added one-tap copy for the full diagnostic report.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed an out-of-bounds crash when scrolling multi-column waterfall grids after the item list shrinks.\n- Filtered deleted, private, and muted placeholder works across Following feeds, recommendations, rankings, search, bookmarks, history, and user profiles. Automatically loads the next page when an entire feed page is filtered out, and prevents invalid placeholders from opening broken detail or author pages. [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue Status\n\n| Status | Issue | Details |\n| --- | --- | --- |\n| 🟡 Fixed, awaiting a retest | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | Filtered deleted and private placeholder works across feeds and lists, and guarded artwork details against invalid IDs. Awaiting a retest on the reported device. |\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.4-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.4-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.4-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.4-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.4-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.4-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.deb) |\n\n> The iOS IPA must be signed before installing. You can use AltStore or Sideloadly.\n> Minimum deskt\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PiPixiv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.8.4",
+          "date": "2026-12-09T01:32:30Z",
+          "localizedDescription": "## ✨ 新功能\n\n- 🔍 **重构网络自检页面。** 新增顶部总览卡展示检测结论与当前网络配置，端点检测与 DNS 详情改为分组可展开卡片，支持一键复制完整自检报告。\n\n## 🐛 问题修复与体验优化\n\n- 修复多列瀑布流列表数据缩容后滚动时可能触发越界崩溃的问题。\n- 过滤关注动态、推荐、排行、搜索、收藏、历史记录及作者页等列表中的已删除、非公开及已屏蔽占位作品；整页均为占位项时自动继续加载下一页，并拦截无效作品触发详情或作者页跳转。 [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | 统一过滤动态与各列表中的已删除 / 非公开占位作品，并在详情页拦截无效 ID 跳转。待报告设备复测 |\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.4-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.4-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.4-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.4-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.4-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.4-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🔍 **Redesigned Network check page.** Added a top overview card showing the check summary and current network configuration, reorganized endpoint and DNS details into expandable cards, and added one-tap copy for the full diagnostic report.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed an out-of-bounds crash when scrolling multi-column waterfall grids after the item list shrinks.\n- Filtered deleted, private, and muted placeholder works across Following feeds, recommendations, rankings, search, bookmarks, history, and user profiles. Automatically loads the next page when an entire feed page is filtered out, and prevents invalid placeholders from opening broken detail or author pages. [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue Status\n\n| Status | Issue | Details |\n| --- | --- | --- |\n| 🟡 Fixed, awaiting a retest | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | Filtered deleted and private placeholder works across feeds and lists, and guarded artwork details against invalid IDs. Awaiting a retest on the reported device. |\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.4-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.4-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.4-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.4-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.4-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.4-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.deb) |\n\n> The iOS IPA must be signed before installing. You can use AltStore or Sideloadly.\n> Minimum deskt\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-6aba74e8.ipa",
+          "size": 22572535,
+          "buildVersion": "20804",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.4",
+      "versionDate": "2026-12-09T01:32:30Z",
+      "versionDescription": "## ✨ 新功能\n\n- 🔍 **重构网络自检页面。** 新增顶部总览卡展示检测结论与当前网络配置，端点检测与 DNS 详情改为分组可展开卡片，支持一键复制完整自检报告。\n\n## 🐛 问题修复与体验优化\n\n- 修复多列瀑布流列表数据缩容后滚动时可能触发越界崩溃的问题。\n- 过滤关注动态、推荐、排行、搜索、收藏、历史记录及作者页等列表中的已删除、非公开及已屏蔽占位作品；整页均为占位项时自动继续加载下一页，并拦截无效作品触发详情或作者页跳转。 [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| 🟡 已修复，待复测 | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | 统一过滤动态与各列表中的已删除 / 非公开占位作品，并在详情页拦截无效 ID 跳转。待报告设备复测 |\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.4-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.4-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.4-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.4-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.4-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.4-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🔍 **Redesigned Network check page.** Added a top overview card showing the check summary and current network configuration, reorganized endpoint and DNS details into expandable cards, and added one-tap copy for the full diagnostic report.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed an out-of-bounds crash when scrolling multi-column waterfall grids after the item list shrinks.\n- Filtered deleted, private, and muted placeholder works across Following feeds, recommendations, rankings, search, bookmarks, history, and user profiles. Automatically loads the next page when an entire feed page is filtered out, and prevents invalid placeholders from opening broken detail or author pages. [#179](https://github.com/darriousliu/PiPixiv/issues/179)\n\n## ✅ Issue Status\n\n| Status | Issue | Details |\n| --- | --- | --- |\n| 🟡 Fixed, awaiting a retest | [#179](https://github.com/darriousliu/PiPixiv/issues/179) | Filtered deleted and private placeholder works across feeds and lists, and guarded artwork details against invalid IDs. Awaiting a retest on the reported device. |\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.4-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.4-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.4-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.4-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.4-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.4-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.4-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.4/PiPixiv-v2.8.4-linux-x86_64.deb) |\n\n> The iOS IPA must be signed before installing. You can use AltStore or Sideloadly.\n> Minimum deskt\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-6aba74e8.ipa",
+      "size": 22572535,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.getopencode.mobile",
+      "developerName": "alvarolorentedev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.191 (Build 191) · 2026-12-09 03:53\n\n## What's Changed\n* [Taskfeed] #139 [Feature]: Do not replay the last reply when leaving conversation mode by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/141\n* fix: scope MCP elicitation replies to their project location by @Yitter96 in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n* feat(android): add a local x86_64 emulator build by @donbowman in https://github.com/alvarolorentedev/opencode-mobile/pull/130\n* [Taskfeed] #137 [Bug]: Android: imported per-connection CA (feature from #92) is accepted by the native TLS probe but not applied to HTTP requests — \"could not reach the server\" by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/142\n* [Taskfeed] #140 [Feature]: Show tool activity inside the conversation overlay by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/143\n\n## New Contributors\n* @Yitter96 made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.190...v1.0.191",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.191",
+          "date": "2026-12-08T19:53:00Z",
+          "localizedDescription": "## What's Changed\n* [Taskfeed] #139 [Feature]: Do not replay the last reply when leaving conversation mode by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/141\n* fix: scope MCP elicitation replies to their project location by @Yitter96 in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n* feat(android): add a local x86_64 emulator build by @donbowman in https://github.com/alvarolorentedev/opencode-mobile/pull/130\n* [Taskfeed] #137 [Bug]: Android: imported per-connection CA (feature from #92) is accepted by the native TLS probe but not applied to HTTP requests — \"could not reach the server\" by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/142\n* [Taskfeed] #140 [Feature]: Show tool activity inside the conversation overlay by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/143\n\n## New Contributors\n* @Yitter96 made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.190...v1.0.191",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-3fdc4b95.ipa",
+          "size": 58822766,
+          "buildVersion": "191",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.191",
+      "versionDate": "2026-12-08T19:53:00Z",
+      "versionDescription": "## What's Changed\n* [Taskfeed] #139 [Feature]: Do not replay the last reply when leaving conversation mode by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/141\n* fix: scope MCP elicitation replies to their project location by @Yitter96 in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n* feat(android): add a local x86_64 emulator build by @donbowman in https://github.com/alvarolorentedev/opencode-mobile/pull/130\n* [Taskfeed] #137 [Bug]: Android: imported per-connection CA (feature from #92) is accepted by the native TLS probe but not applied to HTTP requests — \"could not reach the server\" by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/142\n* [Taskfeed] #140 [Feature]: Show tool activity inside the conversation overlay by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/143\n\n## New Contributors\n* @Yitter96 made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.190...v1.0.191",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-3fdc4b95.ipa",
+      "size": 58822766,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.0 · 2026-12-09 02:20\n\n1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:17Z",
+          "localizedDescription": "1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-2013af40.ipa",
+          "size": 68041200,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:52:34Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
+          "size": 67997673,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:05:54Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
+          "size": 67946056,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.7",
+          "date": "2026-12-04T17:17:58Z",
+          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
+          "size": 73472086,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-02T12:08:12Z",
+          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
+          "size": 73341804,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.5",
+          "date": "2026-12-02T09:35:23Z",
+          "localizedDescription": "#修改\n\n1.修改：iOS17.4 -> iOS16.4",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-9a587e98.ipa",
+          "size": 73339128,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.1.0",
+      "versionDate": "2026-12-08T18:20:17Z",
+      "versionDescription": "1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-2013af40.ipa",
+      "size": 68041200,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "developerName": "CKopoer",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nBiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。\n\nBiliSail 来自 GitHub 开源项目 CKopoer/BiliSail，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3.2 (Build 8) · 2026-12-09 01:38\n\n> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+8 · 投屏遥控与连续播放 ⛵**\n\n本次汇总自 1.3.2+7 以来的更新。投屏后可直接在播放页遥控电视、选集和切换画质，稍后再看、收藏等队列可以在电视上接着播。空降助手新增自定义服务器，App 推荐和 Android 音频输出也更新了默认值。\n\n**📺 投屏遥控与连播**\n\n- **播放页遥控**连接电视后，普通播放和全屏共用遥控界面，可查看电视上的节目和进度、暂停、继续或结束投屏。点播可拖动进度并选择分 P、合集条目、影视剧集或队列中的视频。支持弹幕控制的接收端还可直接开关电视弹幕。\n- **投屏连续播放**点播投屏沿用当前的播放模式、队列顺序和连播设置。云视听小电视临近片尾时会预取下一条，等当前节目播完再切换，保留完整片尾。\n- **云视听进度与画质**兼容的云视听小电视可通过原生控制通道暂停、继续和跳转。改进首次投屏的进度衔接，以及选集后拖动和片尾误跳到结束的问题。点播画质菜单显示当前分集实际可用的档位，切换时保留电视上的位置和暂停状态。\n- **设备发现**投屏选择器会同时主动搜索并监听局域网设备公告。自动搜索找不到电视时，可在「指定 IP 地址」输入接收端的 IPv4 或 IPv6 地址。Android 在自动搜索时会接收 Wi-Fi 组播公告。\n\n**⚙️ 播放与推荐设置**\n\n- **空降助手服务器**可在「设置 → 空降助手」或播放器的空降助手设置中填写自定义服务器 URL，留空时使用默认服务器。\n- **App 推荐请求列数**默认由 2 列改为 4 列，仍可在「设置 → 推荐流」选 1 至 4 列，已保存的有效选择继续生效。\n- **Android 音频输出**mpv 的「自动」模式改为依次尝试 AudioTrack、AAudio、OpenSL ES。手动选择的音频驱动和已保存的性能模式继续生效。\n\n完整更新范围：[v1.3.2+7 → v1.3.2+8](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B7...694dc6cae315b45181c15f24a3a3d4de304e27ac)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：694dc6cae315b45181c15f24a3a3d4de304e27ac\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48119444735) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.2+8-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/BiliSail.png",
+      "tintColor": "#BILISAIL",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-08T17:38:48Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+8 · 投屏遥控与连续播放 ⛵**\n\n本次汇总自 1.3.2+7 以来的更新。投屏后可直接在播放页遥控电视、选集和切换画质，稍后再看、收藏等队列可以在电视上接着播。空降助手新增自定义服务器，App 推荐和 Android 音频输出也更新了默认值。\n\n**📺 投屏遥控与连播**\n\n- **播放页遥控**连接电视后，普通播放和全屏共用遥控界面，可查看电视上的节目和进度、暂停、继续或结束投屏。点播可拖动进度并选择分 P、合集条目、影视剧集或队列中的视频。支持弹幕控制的接收端还可直接开关电视弹幕。\n- **投屏连续播放**点播投屏沿用当前的播放模式、队列顺序和连播设置。云视听小电视临近片尾时会预取下一条，等当前节目播完再切换，保留完整片尾。\n- **云视听进度与画质**兼容的云视听小电视可通过原生控制通道暂停、继续和跳转。改进首次投屏的进度衔接，以及选集后拖动和片尾误跳到结束的问题。点播画质菜单显示当前分集实际可用的档位，切换时保留电视上的位置和暂停状态。\n- **设备发现**投屏选择器会同时主动搜索并监听局域网设备公告。自动搜索找不到电视时，可在「指定 IP 地址」输入接收端的 IPv4 或 IPv6 地址。Android 在自动搜索时会接收 Wi-Fi 组播公告。\n\n**⚙️ 播放与推荐设置**\n\n- **空降助手服务器**可在「设置 → 空降助手」或播放器的空降助手设置中填写自定义服务器 URL，留空时使用默认服务器。\n- **App 推荐请求列数**默认由 2 列改为 4 列，仍可在「设置 → 推荐流」选 1 至 4 列，已保存的有效选择继续生效。\n- **Android 音频输出**mpv 的「自动」模式改为依次尝试 AudioTrack、AAudio、OpenSL ES。手动选择的音频驱动和已保存的性能模式继续生效。\n\n完整更新范围：[v1.3.2+7 → v1.3.2+8](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B7...694dc6cae315b45181c15f24a3a3d4de304e27ac)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：694dc6cae315b45181c15f24a3a3d4de304e27ac\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48119444735) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.2+8-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-93e23d82.ipa",
+          "size": 48747300,
+          "buildVersion": "8",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.2",
+      "versionDate": "2026-12-08T17:38:48Z",
+      "versionDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+8 · 投屏遥控与连续播放 ⛵**\n\n本次汇总自 1.3.2+7 以来的更新。投屏后可直接在播放页遥控电视、选集和切换画质，稍后再看、收藏等队列可以在电视上接着播。空降助手新增自定义服务器，App 推荐和 Android 音频输出也更新了默认值。\n\n**📺 投屏遥控与连播**\n\n- **播放页遥控**连接电视后，普通播放和全屏共用遥控界面，可查看电视上的节目和进度、暂停、继续或结束投屏。点播可拖动进度并选择分 P、合集条目、影视剧集或队列中的视频。支持弹幕控制的接收端还可直接开关电视弹幕。\n- **投屏连续播放**点播投屏沿用当前的播放模式、队列顺序和连播设置。云视听小电视临近片尾时会预取下一条，等当前节目播完再切换，保留完整片尾。\n- **云视听进度与画质**兼容的云视听小电视可通过原生控制通道暂停、继续和跳转。改进首次投屏的进度衔接，以及选集后拖动和片尾误跳到结束的问题。点播画质菜单显示当前分集实际可用的档位，切换时保留电视上的位置和暂停状态。\n- **设备发现**投屏选择器会同时主动搜索并监听局域网设备公告。自动搜索找不到电视时，可在「指定 IP 地址」输入接收端的 IPv4 或 IPv6 地址。Android 在自动搜索时会接收 Wi-Fi 组播公告。\n\n**⚙️ 播放与推荐设置**\n\n- **空降助手服务器**可在「设置 → 空降助手」或播放器的空降助手设置中填写自定义服务器 URL，留空时使用默认服务器。\n- **App 推荐请求列数**默认由 2 列改为 4 列，仍可在「设置 → 推荐流」选 1 至 4 列，已保存的有效选择继续生效。\n- **Android 音频输出**mpv 的「自动」模式改为依次尝试 AudioTrack、AAudio、OpenSL ES。手动选择的音频驱动和已保存的性能模式继续生效。\n\n完整更新范围：[v1.3.2+7 → v1.3.2+8](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B7...694dc6cae315b45181c15f24a3a3d4de304e27ac)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：694dc6cae315b45181c15f24a3a3d4de304e27ac\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48119444735) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.2+8-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-93e23d82.ipa",
+      "size": 48747300,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "ReadAware",
+      "bundleIdentifier": "com.readaware.app",
+      "developerName": "ahpxex",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nReadAware 是带自进化 Agent 的电子书阅读器：跨书记住你的阅读进度与偏好，并可通过插件扩展阅读器与 Agent 能力。\n\nReadAware 来自 GitHub 开源项目 ahpxex/read-aware，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.0 (Build 0.7.0) · 2026-12-09 01:24\n\nReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/ReadAware.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-08T17:24:29Z",
+          "localizedDescription": "ReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-2688ade6.ipa",
+          "size": 16767671,
+          "buildVersion": "0.7.0",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.7.0",
+      "versionDate": "2026-12-08T17:24:29Z",
+      "versionDescription": "ReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-2688ade6.ipa",
+      "size": 16767671,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "Orca",
       "bundleIdentifier": "com.thm.orcaios",
       "developerName": "huami1314",
       "subtitle": "Orca AI Agent 的 iPhone 客户端",
-      "localizedDescription": "📖 应用介绍\n\nOrca 是一个用于运行和管理多个 AI Agent（Claude Code、Grok、Agy、Codex 等）的工具；这里是社区维护的 iPhone 客户端，支持 Live Activity、画中画和远程会话。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.1.9 (Build 10) · 2026-12-08 19:45\n\n自动同步：Orca 0.1.9 (Build 10)\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
+      "localizedDescription": "📖 应用介绍\n\nOrca 是一个用于运行和管理多个 AI Agent（Claude Code、Grok、Agy、Codex 等）的工具；这里是社区维护的 iPhone 客户端，支持 Live Activity、画中画和远程会话。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.1.10 (Build 11) · 2026-12-09 01:12\n\n自动同步：Orca 0.1.10 (Build 11)\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/orca-ios/main/docs/images/icon.png",
       "tintColor": "#4F7CFF",
       "category": "developer",
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.9",
-          "date": "2026-12-08T11:45:02Z",
-          "localizedDescription": "自动同步：Orca 0.1.9 (Build 10)\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Orca-23240003.ipa",
-          "size": 15351637,
-          "buildVersion": "10",
+          "version": "0.1.10",
+          "date": "2026-12-08T17:12:31Z",
+          "localizedDescription": "自动同步：Orca 0.1.10 (Build 11)\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Orca-e4340c1b.ipa",
+          "size": 15354937,
+          "buildVersion": "11",
           "minOSVersion": "26.0"
         },
         {
@@ -46,11 +245,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.9",
-      "versionDate": "2026-12-08T11:45:02Z",
-      "versionDescription": "自动同步：Orca 0.1.9 (Build 10)\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.8...v0.1.9",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Orca-23240003.ipa",
-      "size": 15351637,
+      "version": "0.1.10",
+      "versionDate": "2026-12-08T17:12:31Z",
+      "versionDescription": "自动同步：Orca 0.1.10 (Build 11)\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Orca-e4340c1b.ipa",
+      "size": 15354937,
       "minOSVersion": "26.0"
     },
     {
@@ -650,38 +849,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "PiPixiv",
-      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
-      "developerName": "darriousliu",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。\n\nPiPixiv 来自 GitHub 开源项目 darriousliu/PiPixiv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.3 (Build 20803) · 2026-12-08 02:58\n\n## ✨ 新功能\n\n- 🌐 **全局小说 AI 翻译与断点续译。** 翻译任务改为应用级统一托管，阅读页与稍后读共享同一任务，离开阅读页不再中断。译文按分块保存草稿，遇到瞬时网络错误时自动重试；中断后保留已译内容并提供继续入口，可从断点续译，整篇完成后自动清理草稿。\n- 📲 **Android 与 iOS 后台翻译与进度通知。** Android 切到后台或锁屏后通过前台服务继续翻译，在通知栏实时显示进度和停止按钮（Android 16 支持实时更新样式），完成或中断时推送结果通知，点击直达对应译文；首次翻译时会请求通知权限。iOS 在系统支持时接入后台继续处理任务（iOS 26 及以上）并同步进度，受限时以短时后台兜底并在到期暂停后推送提醒，回到前台自动撤回提醒并继续翻译。\n- ✨ **流式翻译淡入动效与自动跟随底部。** 重写小说流式翻译的逐字羽化淡入动画并优化滚动性能。阅读底部面板的翻译区新增「翻译时吸附底部」开关，开启后在流式输出时自动平滑滚动跟随底部；手动向上滚动时临时暂停跟随，滚回底部后自动恢复。\n- 🛡️ **后台保护扩展至 iOS 动图合成与备份恢复。** iOS 的作品保存与动图 GIF 合成接入系统后台时间保护，切到后台不再被立即挂起。数据备份与恢复改为应用级托管，离开设置页不会中断；历史数据导入确认改为状态驱动，返回页面后仍会正常弹出。\n\n## 🐛 问题修复与体验优化\n\n- 支持长篇小说多分片全程流式翻译，并补齐 Claude 与 Gemini 模型的流式输出解析。\n- 稍后读翻译队列在当前任务运行期间实时更新待处理总数；从通知栏停止后，当前项会回到待处理状态，再次继续时沿用已有草稿。\n- 修复 Android 上小说翻译与稍后读的目标语言被旧应用语言配置覆盖的问题；兼容带地区或脚本子标签的语言代码并补齐土耳其语提示词映射；修复切换应用语言时误重建导航栈的问题。\n- 修复宽屏分栏导航下因布局嵌套导致重复状态 key 引发的崩溃。\n- 修复 iOS 与桌面端切换到阿拉伯语等 RTL 语言后，界面布局方向未同步更新的问题。\n- 精简底部导航栏「新作」在多种语言下的文案，改善窄屏显示效果。\n- 修复旧版数据库迁移校验未包含版本 11 导致迁移失败的问题。\n\n## 🔧 依赖与构建\n\n- 新增 `kotlinx-atomicfu`（0.33.0）依赖；本地数据库升级至版本 11，新增小说翻译分块草稿表（`novel_translation_chunk`）与迁移逻辑。\n- Android 新增小说翻译前台服务与通知权限声明；iOS 在 `Info.plist` 注册翻译继续处理后台任务标识（`BGTaskSchedulerPermittedIdentifiers`）。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.3-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.3-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.3-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.3-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.3-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.3-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.3-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🌐 **App-wide AI novel translation with chunked resume.** Translation tasks are now managed globally and shared between the novel reader and Read Later, so leaving the reader no longer stops translation. Completed chunks are saved as drafts, transient errors retry automatically, and interrupted translations keep their progress so you can resume from where they stopped. Drafts are cleaned up once the full translation finishes.\n- 📲 **Background translation and progress notifications on Android and iOS.** On Android, translation continues in the background or with the screen locked via a foreground service, showing live progress and a Stop button in the notification shade (with Live Update styling on Android 16). Completion and interruption notifications open straight to the translated novel, and notification permission is requested on your first translation. On iOS, translation uses continued processing tasks where supported (iOS 26 and later) with live progress, falling back to short background time with a pause notification when restricted by the system, and resumes automatically when you return to the app.\n- ✨ **Smoother streaming fade-in and stick-to-bottom toggle.** Rewrote the streaming translation reveal animation and improved scrolling performance. Added a **Stick to bottom while translating** toggle to the reader's bottom sheet to smoothly follow incoming text; scrolling up pauses following for the current session, and scrolling back to the bottom resumes it automatically.\n- 🛡️ **Background protection for iOS Ugoira encoding and data backups.** Saving artwo\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PiPixiv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.8.3",
-          "date": "2026-12-07T18:58:05Z",
-          "localizedDescription": "## ✨ 新功能\n\n- 🌐 **全局小说 AI 翻译与断点续译。** 翻译任务改为应用级统一托管，阅读页与稍后读共享同一任务，离开阅读页不再中断。译文按分块保存草稿，遇到瞬时网络错误时自动重试；中断后保留已译内容并提供继续入口，可从断点续译，整篇完成后自动清理草稿。\n- 📲 **Android 与 iOS 后台翻译与进度通知。** Android 切到后台或锁屏后通过前台服务继续翻译，在通知栏实时显示进度和停止按钮（Android 16 支持实时更新样式），完成或中断时推送结果通知，点击直达对应译文；首次翻译时会请求通知权限。iOS 在系统支持时接入后台继续处理任务（iOS 26 及以上）并同步进度，受限时以短时后台兜底并在到期暂停后推送提醒，回到前台自动撤回提醒并继续翻译。\n- ✨ **流式翻译淡入动效与自动跟随底部。** 重写小说流式翻译的逐字羽化淡入动画并优化滚动性能。阅读底部面板的翻译区新增「翻译时吸附底部」开关，开启后在流式输出时自动平滑滚动跟随底部；手动向上滚动时临时暂停跟随，滚回底部后自动恢复。\n- 🛡️ **后台保护扩展至 iOS 动图合成与备份恢复。** iOS 的作品保存与动图 GIF 合成接入系统后台时间保护，切到后台不再被立即挂起。数据备份与恢复改为应用级托管，离开设置页不会中断；历史数据导入确认改为状态驱动，返回页面后仍会正常弹出。\n\n## 🐛 问题修复与体验优化\n\n- 支持长篇小说多分片全程流式翻译，并补齐 Claude 与 Gemini 模型的流式输出解析。\n- 稍后读翻译队列在当前任务运行期间实时更新待处理总数；从通知栏停止后，当前项会回到待处理状态，再次继续时沿用已有草稿。\n- 修复 Android 上小说翻译与稍后读的目标语言被旧应用语言配置覆盖的问题；兼容带地区或脚本子标签的语言代码并补齐土耳其语提示词映射；修复切换应用语言时误重建导航栈的问题。\n- 修复宽屏分栏导航下因布局嵌套导致重复状态 key 引发的崩溃。\n- 修复 iOS 与桌面端切换到阿拉伯语等 RTL 语言后，界面布局方向未同步更新的问题。\n- 精简底部导航栏「新作」在多种语言下的文案，改善窄屏显示效果。\n- 修复旧版数据库迁移校验未包含版本 11 导致迁移失败的问题。\n\n## 🔧 依赖与构建\n\n- 新增 `kotlinx-atomicfu`（0.33.0）依赖；本地数据库升级至版本 11，新增小说翻译分块草稿表（`novel_translation_chunk`）与迁移逻辑。\n- Android 新增小说翻译前台服务与通知权限声明；iOS 在 `Info.plist` 注册翻译继续处理后台任务标识（`BGTaskSchedulerPermittedIdentifiers`）。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.3-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.3-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.3-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.3-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.3-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.3-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.3-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🌐 **App-wide AI novel translation with chunked resume.** Translation tasks are now managed globally and shared between the novel reader and Read Later, so leaving the reader no longer stops translation. Completed chunks are saved as drafts, transient errors retry automatically, and interrupted translations keep their progress so you can resume from where they stopped. Drafts are cleaned up once the full translation finishes.\n- 📲 **Background translation and progress notifications on Android and iOS.** On Android, translation continues in the background or with the screen locked via a foreground service, showing live progress and a Stop button in the notification shade (with Live Update styling on Android 16). Completion and interruption notifications open straight to the translated novel, and notification permission is requested on your first translation. On iOS, translation uses continued processing tasks where supported (iOS 26 and later) with live progress, falling back to short background time with a pause notification when restricted by the system, and resumes automatically when you return to the app.\n- ✨ **Smoother streaming fade-in and stick-to-bottom toggle.** Rewrote the streaming translation reveal animation and improved scrolling performance. Added a **Stick to bottom while translating** toggle to the reader's bottom sheet to smoothly follow incoming text; scrolling up pauses following for the current session, and scrolling back to the bottom resumes it automatically.\n- 🛡️ **Background protection for iOS Ugoira encoding and data backups.** Saving artwo\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-73e56184.ipa",
-          "size": 22490430,
-          "buildVersion": "20803",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.8.3",
-      "versionDate": "2026-12-07T18:58:05Z",
-      "versionDescription": "## ✨ 新功能\n\n- 🌐 **全局小说 AI 翻译与断点续译。** 翻译任务改为应用级统一托管，阅读页与稍后读共享同一任务，离开阅读页不再中断。译文按分块保存草稿，遇到瞬时网络错误时自动重试；中断后保留已译内容并提供继续入口，可从断点续译，整篇完成后自动清理草稿。\n- 📲 **Android 与 iOS 后台翻译与进度通知。** Android 切到后台或锁屏后通过前台服务继续翻译，在通知栏实时显示进度和停止按钮（Android 16 支持实时更新样式），完成或中断时推送结果通知，点击直达对应译文；首次翻译时会请求通知权限。iOS 在系统支持时接入后台继续处理任务（iOS 26 及以上）并同步进度，受限时以短时后台兜底并在到期暂停后推送提醒，回到前台自动撤回提醒并继续翻译。\n- ✨ **流式翻译淡入动效与自动跟随底部。** 重写小说流式翻译的逐字羽化淡入动画并优化滚动性能。阅读底部面板的翻译区新增「翻译时吸附底部」开关，开启后在流式输出时自动平滑滚动跟随底部；手动向上滚动时临时暂停跟随，滚回底部后自动恢复。\n- 🛡️ **后台保护扩展至 iOS 动图合成与备份恢复。** iOS 的作品保存与动图 GIF 合成接入系统后台时间保护，切到后台不再被立即挂起。数据备份与恢复改为应用级托管，离开设置页不会中断；历史数据导入确认改为状态驱动，返回页面后仍会正常弹出。\n\n## 🐛 问题修复与体验优化\n\n- 支持长篇小说多分片全程流式翻译，并补齐 Claude 与 Gemini 模型的流式输出解析。\n- 稍后读翻译队列在当前任务运行期间实时更新待处理总数；从通知栏停止后，当前项会回到待处理状态，再次继续时沿用已有草稿。\n- 修复 Android 上小说翻译与稍后读的目标语言被旧应用语言配置覆盖的问题；兼容带地区或脚本子标签的语言代码并补齐土耳其语提示词映射；修复切换应用语言时误重建导航栈的问题。\n- 修复宽屏分栏导航下因布局嵌套导致重复状态 key 引发的崩溃。\n- 修复 iOS 与桌面端切换到阿拉伯语等 RTL 语言后，界面布局方向未同步更新的问题。\n- 精简底部导航栏「新作」在多种语言下的文案，改善窄屏显示效果。\n- 修复旧版数据库迁移校验未包含版本 11 导致迁移失败的问题。\n\n## 🔧 依赖与构建\n\n- 新增 `kotlinx-atomicfu`（0.33.0）依赖；本地数据库升级至版本 11，新增小说翻译分块草稿表（`novel_translation_chunk`）与迁移逻辑。\n- Android 新增小说翻译前台服务与通知权限声明；iOS 在 `Info.plist` 注册翻译继续处理后台任务标识（`BGTaskSchedulerPermittedIdentifiers`）。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.8.3-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.8.3-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-android-foss.apk) |\n| iOS | [PiPixiv-v2.8.3-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.8.3-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.8.3-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.8.3-linux-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-linux-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.8.3-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.8.3/PiPixiv-v2.8.3-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 AltStore 或 Sideloadly。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 24.04 / Debian 13 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 🌐 **App-wide AI novel translation with chunked resume.** Translation tasks are now managed globally and shared between the novel reader and Read Later, so leaving the reader no longer stops translation. Completed chunks are saved as drafts, transient errors retry automatically, and interrupted translations keep their progress so you can resume from where they stopped. Drafts are cleaned up once the full translation finishes.\n- 📲 **Background translation and progress notifications on Android and iOS.** On Android, translation continues in the background or with the screen locked via a foreground service, showing live progress and a Stop button in the notification shade (with Live Update styling on Android 16). Completion and interruption notifications open straight to the translated novel, and notification permission is requested on your first translation. On iOS, translation uses continued processing tasks where supported (iOS 26 and later) with live progress, falling back to short background time with a pause notification when restricted by the system, and resumes automatically when you return to the app.\n- ✨ **Smoother streaming fade-in and stick-to-bottom toggle.** Rewrote the streaming translation reveal animation and improved scrolling performance. Added a **Stick to bottom while translating** toggle to the reader's bottom sheet to smoothly follow incoming text; scrolling up pauses following for the current session, and scrolling back to the bottom resumes it automatically.\n- 🛡️ **Background protection for iOS Ugoira encoding and data backups.** Saving artwo\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-73e56184.ipa",
-      "size": 22490430,
-      "minOSVersion": "18.0"
-    },
-    {
       "name": "SideKite",
       "bundleIdentifier": "com.zhosix.sidekite",
       "developerName": "zhosix",
@@ -1102,77 +1269,6 @@
       "minOSVersion": "26.0"
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.0.9 · 2026-12-07 05:52\n\n# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.9",
-          "date": "2026-12-06T21:52:34Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
-          "size": 67997673,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:05:54Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
-          "size": 67946056,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.7",
-          "date": "2026-12-04T17:17:58Z",
-          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
-          "size": 73472086,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.6",
-          "date": "2026-12-02T12:08:12Z",
-          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
-          "size": 73341804,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-02T09:35:23Z",
-          "localizedDescription": "#修改\n\n1.修改：iOS17.4 -> iOS16.4",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-9a587e98.ipa",
-          "size": 73339128,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-01T16:21:10Z",
-          "localizedDescription": "#修改\n\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\n2.新增：设置页-字体-系统字体",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8d0b7e97.ipa",
-          "size": 73321393,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.9",
-      "versionDate": "2026-12-06T21:52:34Z",
-      "versionDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
-      "size": 67997673,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "Regitela",
       "bundleIdentifier": "com.ichitaso.regitela",
       "developerName": "ichitaso",
@@ -1332,38 +1428,6 @@
       "minOSVersion": "16.0"
     },
     {
-      "name": "BiliSail",
-      "bundleIdentifier": "dev.bilisail.bilisail",
-      "developerName": "CKopoer",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nBiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。\n\nBiliSail 来自 GitHub 开源项目 CKopoer/BiliSail，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3.2 (Build 7) · 2026-12-06 22:51\n\n> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+7 · 播放器内选集、推荐历史与 Linux HDR ⛵**\n\n本次汇总自 1.3.2+5 以来的更新，包含 1.3.2+6 的改动。播放时可在播放器内直接选集或切换分 P。App 推荐视频现在可以写入云端观看历史。Linux 新增 Wayland HDR 输出与 HDMI 杜比全景声透传支持。\n\n**🎬 播放与控件**\n\n- **播放器内选集**在完整播放控件中点击「选集」，可在普通播放和全屏中选择分 P、合集条目、番剧剧集、课程课时或已下载的条目。稍后再看、收藏夹和 UP 主投稿沿用当前播放队列。\n- **队列分 P**队列侧栏和播放器内选集支持展开多 P 投稿，当前稿件自动定位到正在播放的分 P。投稿列表确认有多个分 P 时才显示展开按钮，合集也可直接选择第 100 P 之后的内容。\n- **画面横滑**普通播放与全屏按 B 站 Android 客户端的默认规则，根据视频长度调整横滑快进、后退的幅度。\n- **精选悬停**鼠标停留在画面上的推荐卡片等浮层时，播放控件会保持显示。\n- **Android 后台连播**修复应用退到后台后，下一条视频可能卡在首帧、需要回到前台才继续播放的问题。\n\n**🛠️ 缓冲恢复与平台播放**\n\n- **点播与直播恢复**点播遇到持续缓冲且原线路补数过慢时，可切换到可用备线，从当前进度继续并保留画质、音质和倍速。直播断流优先重连当前线路，反复断流或卡顿时可换线。短时断供仍由播放器在原线路恢复。\n- **Windows／Linux 进度条回跳**播放库固定到 FFmpeg 9.1，修复部分 DASH 分片 MP4 在多次前后拖动后回到错误位置的问题。\n- **Linux Wayland HDR**在支持 HDR 的 Wayland 合成器与显示器上输出 10 位 HDR10／HLG，支持将杜比视界 P5／P8 映射到 HDR 输出。X11 或显示环境不满足条件时沿用常规输出。\n- **Linux HDMI 全景声**支持在兼容的 HDMI 音频输出上透传 DD+／Atmos，音频端点需支持 E-AC-3 编码输出。PulseAudio 16.1 的测试端点未能建立透传，实体 HDR 屏和 Atmos 功放仍待验证。\n\n**💬 推荐、观看历史与登录**\n\n- **App 推荐请求列数**在「设置 → 推荐流 → App 推荐请求列数」可选 1、2、3 或 4，默认 2。请求列数决定服务端版式。单独切换 4:3 或 16:9 封面比例时，保留当前推荐列表和分页位置。\n- **推荐卡片**优先显示服务端提供的推荐理由，补充识别单列卡片的「已关注」状态，直播推荐封面的左上角新增「直播」标记。同步完善 App 推荐的曝光、点击和播放心跳上报。\n- **云端观看历史**修复从 App 推荐打开的视频可能缺少云端历史和进度的问题。「设置 → 播放 → 进度上报接口」可选「自动」「客户端」或「网页端」。默认自动，已登录 App 的推荐视频优先走客户端接口，其他来源沿用网页端。\n- **密码与短信登录**新发起的密码、短信登录统一使用与 App 推荐一致的 Android 手机版身份，已保存的登录会话可继续使用。\n\n**📦 桌面与构建**\n\n- **Windows 退出**修复隐藏的推荐页面可能导致点击关闭后窗口和进程迟迟不退出的问题。\n- **Flutter SDK**本地与 CI 构建统一固定到 Flutter 3.50.2 stable。\n\n完整更新范围：[v1.3.2+5 → v1.3.2+7](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B5...955dfe4f9463b8244f440dc486e67dfc0590cf86)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：955dfe4f9463b8244f440dc486e67dfc0590cf86\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/47662978034) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.2+7-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/BiliSail.png",
-      "tintColor": "#BILISAIL",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.3.2",
-          "date": "2026-12-06T14:51:32Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+7 · 播放器内选集、推荐历史与 Linux HDR ⛵**\n\n本次汇总自 1.3.2+5 以来的更新，包含 1.3.2+6 的改动。播放时可在播放器内直接选集或切换分 P。App 推荐视频现在可以写入云端观看历史。Linux 新增 Wayland HDR 输出与 HDMI 杜比全景声透传支持。\n\n**🎬 播放与控件**\n\n- **播放器内选集**在完整播放控件中点击「选集」，可在普通播放和全屏中选择分 P、合集条目、番剧剧集、课程课时或已下载的条目。稍后再看、收藏夹和 UP 主投稿沿用当前播放队列。\n- **队列分 P**队列侧栏和播放器内选集支持展开多 P 投稿，当前稿件自动定位到正在播放的分 P。投稿列表确认有多个分 P 时才显示展开按钮，合集也可直接选择第 100 P 之后的内容。\n- **画面横滑**普通播放与全屏按 B 站 Android 客户端的默认规则，根据视频长度调整横滑快进、后退的幅度。\n- **精选悬停**鼠标停留在画面上的推荐卡片等浮层时，播放控件会保持显示。\n- **Android 后台连播**修复应用退到后台后，下一条视频可能卡在首帧、需要回到前台才继续播放的问题。\n\n**🛠️ 缓冲恢复与平台播放**\n\n- **点播与直播恢复**点播遇到持续缓冲且原线路补数过慢时，可切换到可用备线，从当前进度继续并保留画质、音质和倍速。直播断流优先重连当前线路，反复断流或卡顿时可换线。短时断供仍由播放器在原线路恢复。\n- **Windows／Linux 进度条回跳**播放库固定到 FFmpeg 9.1，修复部分 DASH 分片 MP4 在多次前后拖动后回到错误位置的问题。\n- **Linux Wayland HDR**在支持 HDR 的 Wayland 合成器与显示器上输出 10 位 HDR10／HLG，支持将杜比视界 P5／P8 映射到 HDR 输出。X11 或显示环境不满足条件时沿用常规输出。\n- **Linux HDMI 全景声**支持在兼容的 HDMI 音频输出上透传 DD+／Atmos，音频端点需支持 E-AC-3 编码输出。PulseAudio 16.1 的测试端点未能建立透传，实体 HDR 屏和 Atmos 功放仍待验证。\n\n**💬 推荐、观看历史与登录**\n\n- **App 推荐请求列数**在「设置 → 推荐流 → App 推荐请求列数」可选 1、2、3 或 4，默认 2。请求列数决定服务端版式。单独切换 4:3 或 16:9 封面比例时，保留当前推荐列表和分页位置。\n- **推荐卡片**优先显示服务端提供的推荐理由，补充识别单列卡片的「已关注」状态，直播推荐封面的左上角新增「直播」标记。同步完善 App 推荐的曝光、点击和播放心跳上报。\n- **云端观看历史**修复从 App 推荐打开的视频可能缺少云端历史和进度的问题。「设置 → 播放 → 进度上报接口」可选「自动」「客户端」或「网页端」。默认自动，已登录 App 的推荐视频优先走客户端接口，其他来源沿用网页端。\n- **密码与短信登录**新发起的密码、短信登录统一使用与 App 推荐一致的 Android 手机版身份，已保存的登录会话可继续使用。\n\n**📦 桌面与构建**\n\n- **Windows 退出**修复隐藏的推荐页面可能导致点击关闭后窗口和进程迟迟不退出的问题。\n- **Flutter SDK**本地与 CI 构建统一固定到 Flutter 3.50.2 stable。\n\n完整更新范围：[v1.3.2+5 → v1.3.2+7](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B5...955dfe4f9463b8244f440dc486e67dfc0590cf86)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：955dfe4f9463b8244f440dc486e67dfc0590cf86\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/47662978034) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.2+7-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-155f67ae.ipa",
-          "size": 48670926,
-          "buildVersion": "7",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.3.2",
-      "versionDate": "2026-12-06T14:51:32Z",
-      "versionDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.2+7 · 播放器内选集、推荐历史与 Linux HDR ⛵**\n\n本次汇总自 1.3.2+5 以来的更新，包含 1.3.2+6 的改动。播放时可在播放器内直接选集或切换分 P。App 推荐视频现在可以写入云端观看历史。Linux 新增 Wayland HDR 输出与 HDMI 杜比全景声透传支持。\n\n**🎬 播放与控件**\n\n- **播放器内选集**在完整播放控件中点击「选集」，可在普通播放和全屏中选择分 P、合集条目、番剧剧集、课程课时或已下载的条目。稍后再看、收藏夹和 UP 主投稿沿用当前播放队列。\n- **队列分 P**队列侧栏和播放器内选集支持展开多 P 投稿，当前稿件自动定位到正在播放的分 P。投稿列表确认有多个分 P 时才显示展开按钮，合集也可直接选择第 100 P 之后的内容。\n- **画面横滑**普通播放与全屏按 B 站 Android 客户端的默认规则，根据视频长度调整横滑快进、后退的幅度。\n- **精选悬停**鼠标停留在画面上的推荐卡片等浮层时，播放控件会保持显示。\n- **Android 后台连播**修复应用退到后台后，下一条视频可能卡在首帧、需要回到前台才继续播放的问题。\n\n**🛠️ 缓冲恢复与平台播放**\n\n- **点播与直播恢复**点播遇到持续缓冲且原线路补数过慢时，可切换到可用备线，从当前进度继续并保留画质、音质和倍速。直播断流优先重连当前线路，反复断流或卡顿时可换线。短时断供仍由播放器在原线路恢复。\n- **Windows／Linux 进度条回跳**播放库固定到 FFmpeg 9.1，修复部分 DASH 分片 MP4 在多次前后拖动后回到错误位置的问题。\n- **Linux Wayland HDR**在支持 HDR 的 Wayland 合成器与显示器上输出 10 位 HDR10／HLG，支持将杜比视界 P5／P8 映射到 HDR 输出。X11 或显示环境不满足条件时沿用常规输出。\n- **Linux HDMI 全景声**支持在兼容的 HDMI 音频输出上透传 DD+／Atmos，音频端点需支持 E-AC-3 编码输出。PulseAudio 16.1 的测试端点未能建立透传，实体 HDR 屏和 Atmos 功放仍待验证。\n\n**💬 推荐、观看历史与登录**\n\n- **App 推荐请求列数**在「设置 → 推荐流 → App 推荐请求列数」可选 1、2、3 或 4，默认 2。请求列数决定服务端版式。单独切换 4:3 或 16:9 封面比例时，保留当前推荐列表和分页位置。\n- **推荐卡片**优先显示服务端提供的推荐理由，补充识别单列卡片的「已关注」状态，直播推荐封面的左上角新增「直播」标记。同步完善 App 推荐的曝光、点击和播放心跳上报。\n- **云端观看历史**修复从 App 推荐打开的视频可能缺少云端历史和进度的问题。「设置 → 播放 → 进度上报接口」可选「自动」「客户端」或「网页端」。默认自动，已登录 App 的推荐视频优先走客户端接口，其他来源沿用网页端。\n- **密码与短信登录**新发起的密码、短信登录统一使用与 App 推荐一致的 Android 手机版身份，已保存的登录会话可继续使用。\n\n**📦 桌面与构建**\n\n- **Windows 退出**修复隐藏的推荐页面可能导致点击关闭后窗口和进程迟迟不退出的问题。\n- **Flutter SDK**本地与 CI 构建统一固定到 Flutter 3.50.2 stable。\n\n完整更新范围：[v1.3.2+5 → v1.3.2+7](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B5...955dfe4f9463b8244f440dc486e67dfc0590cf86)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：955dfe4f9463b8244f440dc486e67dfc0590cf86\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/47662978034) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.2+7-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-155f67ae.ipa",
-      "size": 48670926,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "HGhub",
       "bundleIdentifier": "com.hghub.player",
       "developerName": "Minireel",
@@ -1426,38 +1490,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Vibex-288a8342.ipa",
       "size": 22114092,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "OpenCode Mobile",
-      "bundleIdentifier": "app.getopencode.mobile",
-      "developerName": "alvarolorentedev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.190 (Build 190) · 2026-12-06 02:17\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.189...v1.0.190",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.190",
-          "date": "2026-12-05T18:17:21Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.189...v1.0.190",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-5510ba0c.ipa",
-          "size": 58810872,
-          "buildVersion": "190",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.190",
-      "versionDate": "2026-12-05T18:17:21Z",
-      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.189...v1.0.190",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-5510ba0c.ipa",
-      "size": 58810872,
-      "minOSVersion": "16.4"
     },
     {
       "name": "AltLoad",
@@ -2677,38 +2709,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/iosdm-b2d5a8b5.ipa",
       "size": 1061219,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "ReadAware",
-      "bundleIdentifier": "com.readaware.app",
-      "developerName": "ahpxex",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nReadAware 是带自进化 Agent 的电子书阅读器：跨书记住你的阅读进度与偏好，并可通过插件扩展阅读器与 Agent 能力。\n\nReadAware 来自 GitHub 开源项目 ahpxex/read-aware，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.6.12 (Build 0.6.12) · 2026-11-22 14:13\n\n## New\n\n- **Smart selection.** When you select text by hand, the selection now snaps to the text before anything uses it. An edge that lands a character or two from a sentence or clause boundary moves onto it, cut words are completed, and a selection shaped like whole sentences takes its closing punctuation and quotes. In paged layouts, a selection that runs off the page continues to the end of its sentence. Short selections, phrases inside a sentence and quotations stay as you made them, and dragging the handles afterwards (on Android) is never undone. Highlight, note, copy, look up and Ask AI all use the snapped text. It is on by default; turn it off under Settings → Reading → Text Selection. In PDFs, a selection is only trimmed and has its cut words completed.\n\n## Improved\n\n- **A shorter About page.** Version and build share one row, community and help are one row of links (GitHub, Discord, website, email), and projection repair moves into Diagnostics. On iOS, where the App Store handles updates, there is no update check or channel.\n- **Phones list only what they can use.** On Android and iOS, Settings no longer lists Shortcuts (keyboard bindings; the volume keys are set under Reading), and Data & Sync no longer shows the desktop-only data location and context bundle controls.\n- **More useful diagnostics.** A diagnostics bundle now names the build, the device model and system version, the time zone, and the installed plugins with their versions. Log lines carry their UTC offset, a plugin failure names the plugin and where it broke, and errors include their full cause chain. Harmless ResizeObserver notices are no longer logged as uncaught errors, and logs hide credentials in URLs more thoroughly.\n- **Clearer model list timeout.** When loading a provider's model list times out, the picker now says it timed out instead of showing a generic network error.\n\n## Fixed\n\n- **Battery indicator and folder import on Android.** Release builds stripped the code behind the reader's battery item and the folder import, so the battery never showed and folder import never started. Both work again.\n- **Installing plugins on phones and tablets.** On Android both install buttons failed. Mobile now offers installing from a zip, which works like importing a book; installing from a folder stays on desktop.\n- **Plugins on older Android.** On Android 12 and earlier (including HarmonyOS 4), every plugin file operation failed with \"Permission denied\", which broke, for example, creating a theme in Image Background. Plugins now keep these files in the app's own cache.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.11...v0.6.12",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/ReadAware.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.6.12",
-          "date": "2026-11-22T06:13:03Z",
-          "localizedDescription": "## New\n\n- **Smart selection.** When you select text by hand, the selection now snaps to the text before anything uses it. An edge that lands a character or two from a sentence or clause boundary moves onto it, cut words are completed, and a selection shaped like whole sentences takes its closing punctuation and quotes. In paged layouts, a selection that runs off the page continues to the end of its sentence. Short selections, phrases inside a sentence and quotations stay as you made them, and dragging the handles afterwards (on Android) is never undone. Highlight, note, copy, look up and Ask AI all use the snapped text. It is on by default; turn it off under Settings → Reading → Text Selection. In PDFs, a selection is only trimmed and has its cut words completed.\n\n## Improved\n\n- **A shorter About page.** Version and build share one row, community and help are one row of links (GitHub, Discord, website, email), and projection repair moves into Diagnostics. On iOS, where the App Store handles updates, there is no update check or channel.\n- **Phones list only what they can use.** On Android and iOS, Settings no longer lists Shortcuts (keyboard bindings; the volume keys are set under Reading), and Data & Sync no longer shows the desktop-only data location and context bundle controls.\n- **More useful diagnostics.** A diagnostics bundle now names the build, the device model and system version, the time zone, and the installed plugins with their versions. Log lines carry their UTC offset, a plugin failure names the plugin and where it broke, and errors include their full cause chain. Harmless ResizeObserver notices are no longer logged as uncaught errors, and logs hide credentials in URLs more thoroughly.\n- **Clearer model list timeout.** When loading a provider's model list times out, the picker now says it timed out instead of showing a generic network error.\n\n## Fixed\n\n- **Battery indicator and folder import on Android.** Release builds stripped the code behind the reader's battery item and the folder import, so the battery never showed and folder import never started. Both work again.\n- **Installing plugins on phones and tablets.** On Android both install buttons failed. Mobile now offers installing from a zip, which works like importing a book; installing from a folder stays on desktop.\n- **Plugins on older Android.** On Android 12 and earlier (including HarmonyOS 4), every plugin file operation failed with \"Permission denied\", which broke, for example, creating a theme in Image Background. Plugins now keep these files in the app's own cache.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.11...v0.6.12",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-5eb76644.ipa",
-          "size": 16407434,
-          "buildVersion": "0.6.12",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.6.12",
-      "versionDate": "2026-11-22T06:13:03Z",
-      "versionDescription": "## New\n\n- **Smart selection.** When you select text by hand, the selection now snaps to the text before anything uses it. An edge that lands a character or two from a sentence or clause boundary moves onto it, cut words are completed, and a selection shaped like whole sentences takes its closing punctuation and quotes. In paged layouts, a selection that runs off the page continues to the end of its sentence. Short selections, phrases inside a sentence and quotations stay as you made them, and dragging the handles afterwards (on Android) is never undone. Highlight, note, copy, look up and Ask AI all use the snapped text. It is on by default; turn it off under Settings → Reading → Text Selection. In PDFs, a selection is only trimmed and has its cut words completed.\n\n## Improved\n\n- **A shorter About page.** Version and build share one row, community and help are one row of links (GitHub, Discord, website, email), and projection repair moves into Diagnostics. On iOS, where the App Store handles updates, there is no update check or channel.\n- **Phones list only what they can use.** On Android and iOS, Settings no longer lists Shortcuts (keyboard bindings; the volume keys are set under Reading), and Data & Sync no longer shows the desktop-only data location and context bundle controls.\n- **More useful diagnostics.** A diagnostics bundle now names the build, the device model and system version, the time zone, and the installed plugins with their versions. Log lines carry their UTC offset, a plugin failure names the plugin and where it broke, and errors include their full cause chain. Harmless ResizeObserver notices are no longer logged as uncaught errors, and logs hide credentials in URLs more thoroughly.\n- **Clearer model list timeout.** When loading a provider's model list times out, the picker now says it timed out instead of showing a generic network error.\n\n## Fixed\n\n- **Battery indicator and folder import on Android.** Release builds stripped the code behind the reader's battery item and the folder import, so the battery never showed and folder import never started. Both work again.\n- **Installing plugins on phones and tablets.** On Android both install buttons failed. Mobile now offers installing from a zip, which works like importing a book; installing from a folder stays on desktop.\n- **Plugins on older Android.** On Android 12 and earlier (including HarmonyOS 4), every plugin file operation failed with \"Permission denied\", which broke, for example, creating a theme in Image Background. Plugins now keep these files in the app's own cache.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.11...v0.6.12",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-5eb76644.ipa",
-      "size": 16407434,
-      "minOSVersion": "16.0"
     },
     {
       "name": "Crumb",
