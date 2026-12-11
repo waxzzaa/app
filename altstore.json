@@ -7,11 +7,323 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "io.github.try2love.codexbridge.preview",
-    "me.rrmm.douduo",
-    "me.rrmm.hongguo"
+    "com.liuliuya.PiliNative",
+    "dev.sshairy.sshairy",
+    "com.github.cyrilpeng.veneranext"
   ],
   "apps": [
+    {
+      "name": "轻哩 LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
+      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.72 · 2026-12-11 22:49\n\n### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（#38）。\n- 空降助手：和内置备用地址相同的服务器显示为备用，打开页面时只同步一次（#39）。\n- 直播间的关注按钮改用直播间样式。\n- 听视频开始或继续时，会暂停正在播放的视频、直播和画中画，避免两路声音同时响。\n\n### 修复\n\n- 评论区的 GIF 图片会动了。\n- 从搜索结果进视频，右滑会回到搜索结果，不再回到首页。\n- 弱网下启动检查不再一直转圈、重试不停。\n- iPhone Duo 横放时，视频页的标签胶囊避开了屏幕圆角；放大界面后，首页和动态的页头也会避开状态栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
+      "tintColor": "#3F8DF5",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.72",
+          "date": "2026-12-11T14:49:52Z",
+          "localizedDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（#38）。\n- 空降助手：和内置备用地址相同的服务器显示为备用，打开页面时只同步一次（#39）。\n- 直播间的关注按钮改用直播间样式。\n- 听视频开始或继续时，会暂停正在播放的视频、直播和画中画，避免两路声音同时响。\n\n### 修复\n\n- 评论区的 GIF 图片会动了。\n- 从搜索结果进视频，右滑会回到搜索结果，不再回到首页。\n- 弱网下启动检查不再一直转圈、重试不停。\n- iPhone Duo 横放时，视频页的标签胶囊避开了屏幕圆角；放大界面后，首页和动态的页头也会避开状态栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-dcad84f7.ipa",
+          "size": 38264595,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.71",
+          "date": "2026-12-11T01:25:58Z",
+          "localizedDescription": "### 新功能\n\n- 主题商店的预览改成展示主题的「我的」页：\n  - 卡片上能看到这个主题的「我的」页头图。\n  - 详情页把「我的」页和首页并排摆出来。\n  - 没有「我的」页头图的主题照旧显示首页。\n- 主题可以给「我的」页头部放一段循环视频：\n  - 视频没有声音，叠在同一位置的头图上播放。\n  - 开了「减弱动态效果」或低电量模式、离开「我的」页、App 退到后台时，显示静态图。\n  - 和头图一样只在 iPhone 上显示。\n- 字幕样式可以调文字颜色、字重、背景颜色、背景不透明度和描边（#33）：\n  - 在设置 › 播放器 › 字幕样式里调。\n  - 竖屏的字幕面板和全屏 ⋯ › 字幕里也能边看边调。\n- 「我的」加了大会员入口：\n  - 显示到期日、会员卡片、开通或续费、自动续费管理、我的钱包（B 币余额）、领取大会员经验。\n  - 开通、续费、充值都打开官方网页，付款不经过轻哩。\n\n### 改进\n\n- 主题商店更快了：\n  - 主题列表压缩后再传，没有变化时不再整份重新下载。\n  - 预览图会缓存，翻回来不用重新加载。\n  - 卡片不再画看不见的阴影和图标。\n  - 主题装扮页的已安装列表、搜索和预览也更流畅。\n- iPhone Duo 展开竖着拿时，首页和动态的顶栏升到状态栏那一行，卡片往上多出约 107 pt。\n- iPad 和 iPhone Duo 上，主题不再画首页顶区图和「我的」页头图（这两张图是照手机画的）。主题的颜色、图标、底栏和壁纸照常生效。\n- 观看历史、我的订阅等列表左滑删除时，确认框从被滑的那一行弹出，不再出现在页面顶上（#36）。\n\n### 修复\n\n- 打开「首页推荐不显示竖屏视频」后，有的账号整页推荐都被当成竖屏滤掉，只剩「这一页没有可显示的视频」：\n  - 现在只按画面宽高判断是不是竖屏。\n  - 第一页被滤空时会继续往下加载。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-1c72a0ea.ipa",
+          "size": 37794235,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.70",
+          "date": "2026-12-09T18:18:48Z",
+          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-98974c08.ipa",
+          "size": 37697627,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.69",
+          "date": "2026-12-09T05:42:08Z",
+          "localizedDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n- 竖屏刷视频：\n  - 新增「竖屏播完自动翻页」开关。\n  - 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n  - 评论区会记住看到的楼层，关掉再打开还在原处。\n- 竖屏视频点标题打开的面板照官方客户端重做：\n  - 「简介 / 评论」两个标签，可点也可横滑。\n  - 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n  - 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。\n  - iPad 和折叠屏内屏上放在右侧栏。\n\n### 改进\n\n- 动态页：\n  - 手机头像栏里的直播收进一格，点一下展开或收起。\n  - 有更新的 UP 主排在前面。\n  - 点 UP 主在原地筛选，不再推出新页面。\n- 首页顶栏：搜索放进底栏后，频道上移到头像旁那一行；消息放进底栏后不再显示铃铛。\n- 视频页：从评论打开的楼中楼往上滑时，暂停的播放器会跟着折起来。\n- 评论里楼中楼预览的名字和「共 N 条回复」不再用主题色：名字灰色，年度大会员粉色，和楼主名字一致。\n- 弹幕设置等滑块拖动时跟手不掉帧。\n- 听视频时 App 不再每 8 秒整体重算一次，旧的收听进度会自动迁移。\n\n### 修复\n\n- 画中画：\n  - 竖屏视频进小窗不再灰屏。\n  - mpv 内核横屏视频进小窗时画面不再卡一下。\n  - mpv 内核从小窗回到 App 时不再卡死、被系统关掉。\n  - mpv 内核在小窗里播完、自动连播下一个时，小窗接着放新视频；不再变黑、显示成直播，回到 App 后小窗也不再一直浮着。\n- mpv 内核播 4K 等高负载视频、开高倍速时，从画中画或后台回到 App 不再只有声音、画面一直黑着。\n- 后台连播下一个视频时不再报 audio output initialization failed、没有声音。定时关闭恰好在换视频时到点，也会停下来。\n- iPad、折叠屏内屏上，应用内小窗点还原后不再自己缩回去。\n- 「外观」选浅色时，竖屏、视频页播放器、直播间等黑底页面的状态栏改为白字，不再看不清。\n- 顶栏渐变模糊停在顶部时，不再糊住第一排卡片的上沿。\n- iPad 切回首页时，首页标签不再先跑到顶栏旁边、又掉到下一行。\n- 展开的 Duo 横过来时，视频页下方不再留出一大块空白。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d9d1cda8.ipa",
+          "size": 37302136,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.68",
+          "date": "2026-12-08T01:49:11Z",
+          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-ce4d8ac0.ipa",
+          "size": 37140992,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.72",
+      "versionDate": "2026-12-11T14:49:52Z",
+      "versionDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（#38）。\n- 空降助手：和内置备用地址相同的服务器显示为备用，打开页面时只同步一次（#39）。\n- 直播间的关注按钮改用直播间样式。\n- 听视频开始或继续时，会暂停正在播放的视频、直播和画中画，避免两路声音同时响。\n\n### 修复\n\n- 评论区的 GIF 图片会动了。\n- 从搜索结果进视频，右滑会回到搜索结果，不再回到首页。\n- 弱网下启动检查不再一直转圈、重试不停。\n- iPhone Duo 横放时，视频页的标签胶囊避开了屏幕圆角；放大界面后，首页和动态的页头也会避开状态栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-dcad84f7.ipa",
+      "size": 38264595,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Sshairy",
+      "bundleIdentifier": "dev.sshairy.sshairy",
+      "developerName": "Marchen-orz",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nSshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。\n\nSshairy 来自 GitHub 开源项目 Marchen-orz/Sshairy，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.4.0 (Build 37) · 2026-12-11 21:34\n\n# Sshairy 0.4.0\n\n<!-- zh -->\n本版本让 Airy 和 MCP 可以在桌面本机终端里执行命令，新增更新线路（GitHub / 国内镜像 / 自动）和 Windows 应用内更新，Airy 的回答可以核对引用、按固定验证项检查变更结果，排查过程可以保存后重跑；另外新增能力审计、已知秘密拦截与诊断日志的失败阶段。\n\n## 更新\n\n- 新增「更新线路」：设置「关于」和手机「我的」页可选 GitHub、国内镜像（CNB）或自动；自动会同时查两边，跳过连不上的，同版本用先回复的、版本不同取较新的。镜像在每次 GitHub 发布后自动同步，安装包与 GitHub 使用同一份 SHA256 校验（`8536090`、`f1c540f`、`e054a8a`）\n- 手机经电脑更新时，按电脑选择的线路下载（`6ef6e22`）\n- 下载好的更新会被记住：点「稍后」或重启后再打开更新，不会重新下载，旧的更新包也会清理（`98af121`，#12）\n- Windows 安装版和便携版改为在应用内下载经校验的压缩包、后台解压，退出 Sshairy 时替换，失败自动回滚，必要时回退到安装程序（`98af121`，#12）\n- 关闭按钮可选择询问、最小化到托盘或直接退出，并记住选择（`98af121`，#12）\n- 下载校验失败时明确提示校验不通过，不再报成网络问题；更新卡片至少显示 1.5 秒，并在关闭前启动新版本（`fa7e7f0`、`a852178`）\n\n> 0.3.11 及更早版本只会从 GitHub 检查更新；升级到本版本后才能选择国内镜像。\n\n## Airy\n\n- Airy 和 MCP 可以在桌面当前聚焦的本机终端执行命令，支持本机诊断和停止整个进程树，审批方式与 SSH 主机相同（`f7c5cb1`）\n- 回答中的引用会对照模型实际收到的结果核对：`[E3]`、`[E3:L10-14]`、`[E3:data.field]` 只有在编号存在、行号或字段确实在该结果内时才显示为可点开的已核对引用，其余显示为淡色未核对（`ea1c630`）\n- Airy 可以列出本轮计划，每一步的状态由关联的执行卡决定，不由模型的措辞决定；变更前可以先固定验证项，变更后用新采集的结果核对，结论由客户端给出：变更失败、未知、验证未通过、已验证或需要你确认（`84d93b8`、`0e59c4d`）\n- 新增多主机诊断对比：对 2–5 台主机同一模板的采集结果列出文字不同、数值相差 10% 以上和缺失的项，不重新连接；系统或架构不同会标为不可比（`906e616`）\n- 一次排查可以「保存为排查流程」，只保存诊断模板和验证项，不保存命令或主机；之后从 Airy 顶部的流程列表对选中主机重跑，主机授权与审批照常（`d6ed612`）\n- Airy 改过的设置和标签名可以在执行卡上撤销；其间被你改过的项保持不动（`f913f0a`）\n- 历史会话可以导出为 Markdown，撤回的内容、附件正文和模型服务地址不导出（`c008c3b`）\n- 终端右键新增「发送到 Airy」：把选区（或没有选区时的可见屏幕）作为附件放进输入框，敏感行替换为 `***`，发送前可以预览或移除（`690d70a`）\n- 显示模型服务返回的实际 token 用量；请求过大（413）时自动整理上下文后重发一次（`4fa93ba`）\n- Airy 打开或重连会话时，会等到真正连上、失败或断开后再返回结果（`65143a1`）\n- 修复下一条消息后先前回答的引用变为未核对、撤销按钮消失（`d30ba93`）\n\n## 安全与诊断\n\n- Airy 与 MCP 的每次能力调用写入审计日志，只记录时间、来源、能力、主机 ID 和结果，不记录命令、路径或输出；保留 30 天、最多 20 MiB，日志面板可切换查看（`ec183f2`）\n- 刚用于认证的 SSH 密码、键盘交互回答、私钥口令、代理密码以及 AI、翻译和 WebDAV 密钥，在一小时内出现在发给 AI 的文本里时，整行不发送（`30851ba`）\n- 诊断日志记录失败停在哪个阶段（DNS、连接、代理、跳板、握手、认证、HTTP 状态等），同一次连接或传输用操作 ID 串起来，点击即可筛选（`88ecb53`）\n\n## 修复\n\n- 识别带 `user@host` 前缀的本地 CMD 和 PowerShell 提示符（`8c8d3f9`）\n- Windows 本地终端中执行 `sz`/`rz` 不再卡住，改为取消并提示使用文件面板（`64fb41d`）\n- 界面缩放较大时，设置行不再超出对话框（`315e568`）\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n\n[查看自 v0.3.11 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.3.11...v0.4.0)\n<!-- /zh -->\n\n<!-- en -->\nThis release lets Airy and MCP run commands in the desktop's local terminal, adds update routes (GitHub, China mirror or auto) and in-app updates on Windows, and makes Airy's answers checkable: citations are verified, changes are checked against fixed checks, and a diagnosis can be saved and run again. It also adds a capability audit, withholding of just-used secrets, and failure stages in the diagnostics log.\n\n## Updates\n\n- New update route in Settings > About and on the phone's Me page: GitHub, the China mirror (CNB) or auto. Auto asks both, skips one that fails, takes the quicker answer for the same version and the newer release otherwise. The mirror syncs after every GitHub release, and its files are checked against the same SHA256 list (`8536090`, `f1c540f`, `e054a8a`)\n- Phones updating through the computer download over the computer's route (`6ef6e22`)\n- A downloaded update is remembered: choosing Later or restarting no longer makes you download it again, and old packages are cleaned up (`98af121`, #12)\n- Windows installs and portable copies now download a verified ZIP in the app, unpack it in the background and apply it when Sshairy exits, rolling back on failure and falling back to the installer when needed (`98af121`, #12)\n- The close button can ask, minimize to the tray or quit, and remembers the choice (`98af121`, #12)\n- A download that fails its checksum now says so instead of blaming the connection, and the update card stays up at least 1.5 s and starts the new version before it closes (`fa7e7f0`, `a852178`)\n\n> 0.3.11 and earlier only check GitHub for updates; the China mirror can be chosen once you are on this version.\n\n## Airy\n\n- Airy and MCP can\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Sshairy.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-11T13:34:15Z",
+          "localizedDescription": "# Sshairy 0.4.0\n\n<!-- zh -->\n本版本让 Airy 和 MCP 可以在桌面本机终端里执行命令，新增更新线路（GitHub / 国内镜像 / 自动）和 Windows 应用内更新，Airy 的回答可以核对引用、按固定验证项检查变更结果，排查过程可以保存后重跑；另外新增能力审计、已知秘密拦截与诊断日志的失败阶段。\n\n## 更新\n\n- 新增「更新线路」：设置「关于」和手机「我的」页可选 GitHub、国内镜像（CNB）或自动；自动会同时查两边，跳过连不上的，同版本用先回复的、版本不同取较新的。镜像在每次 GitHub 发布后自动同步，安装包与 GitHub 使用同一份 SHA256 校验（`8536090`、`f1c540f`、`e054a8a`）\n- 手机经电脑更新时，按电脑选择的线路下载（`6ef6e22`）\n- 下载好的更新会被记住：点「稍后」或重启后再打开更新，不会重新下载，旧的更新包也会清理（`98af121`，#12）\n- Windows 安装版和便携版改为在应用内下载经校验的压缩包、后台解压，退出 Sshairy 时替换，失败自动回滚，必要时回退到安装程序（`98af121`，#12）\n- 关闭按钮可选择询问、最小化到托盘或直接退出，并记住选择（`98af121`，#12）\n- 下载校验失败时明确提示校验不通过，不再报成网络问题；更新卡片至少显示 1.5 秒，并在关闭前启动新版本（`fa7e7f0`、`a852178`）\n\n> 0.3.11 及更早版本只会从 GitHub 检查更新；升级到本版本后才能选择国内镜像。\n\n## Airy\n\n- Airy 和 MCP 可以在桌面当前聚焦的本机终端执行命令，支持本机诊断和停止整个进程树，审批方式与 SSH 主机相同（`f7c5cb1`）\n- 回答中的引用会对照模型实际收到的结果核对：`[E3]`、`[E3:L10-14]`、`[E3:data.field]` 只有在编号存在、行号或字段确实在该结果内时才显示为可点开的已核对引用，其余显示为淡色未核对（`ea1c630`）\n- Airy 可以列出本轮计划，每一步的状态由关联的执行卡决定，不由模型的措辞决定；变更前可以先固定验证项，变更后用新采集的结果核对，结论由客户端给出：变更失败、未知、验证未通过、已验证或需要你确认（`84d93b8`、`0e59c4d`）\n- 新增多主机诊断对比：对 2–5 台主机同一模板的采集结果列出文字不同、数值相差 10% 以上和缺失的项，不重新连接；系统或架构不同会标为不可比（`906e616`）\n- 一次排查可以「保存为排查流程」，只保存诊断模板和验证项，不保存命令或主机；之后从 Airy 顶部的流程列表对选中主机重跑，主机授权与审批照常（`d6ed612`）\n- Airy 改过的设置和标签名可以在执行卡上撤销；其间被你改过的项保持不动（`f913f0a`）\n- 历史会话可以导出为 Markdown，撤回的内容、附件正文和模型服务地址不导出（`c008c3b`）\n- 终端右键新增「发送到 Airy」：把选区（或没有选区时的可见屏幕）作为附件放进输入框，敏感行替换为 `***`，发送前可以预览或移除（`690d70a`）\n- 显示模型服务返回的实际 token 用量；请求过大（413）时自动整理上下文后重发一次（`4fa93ba`）\n- Airy 打开或重连会话时，会等到真正连上、失败或断开后再返回结果（`65143a1`）\n- 修复下一条消息后先前回答的引用变为未核对、撤销按钮消失（`d30ba93`）\n\n## 安全与诊断\n\n- Airy 与 MCP 的每次能力调用写入审计日志，只记录时间、来源、能力、主机 ID 和结果，不记录命令、路径或输出；保留 30 天、最多 20 MiB，日志面板可切换查看（`ec183f2`）\n- 刚用于认证的 SSH 密码、键盘交互回答、私钥口令、代理密码以及 AI、翻译和 WebDAV 密钥，在一小时内出现在发给 AI 的文本里时，整行不发送（`30851ba`）\n- 诊断日志记录失败停在哪个阶段（DNS、连接、代理、跳板、握手、认证、HTTP 状态等），同一次连接或传输用操作 ID 串起来，点击即可筛选（`88ecb53`）\n\n## 修复\n\n- 识别带 `user@host` 前缀的本地 CMD 和 PowerShell 提示符（`8c8d3f9`）\n- Windows 本地终端中执行 `sz`/`rz` 不再卡住，改为取消并提示使用文件面板（`64fb41d`）\n- 界面缩放较大时，设置行不再超出对话框（`315e568`）\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n\n[查看自 v0.3.11 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.3.11...v0.4.0)\n<!-- /zh -->\n\n<!-- en -->\nThis release lets Airy and MCP run commands in the desktop's local terminal, adds update routes (GitHub, China mirror or auto) and in-app updates on Windows, and makes Airy's answers checkable: citations are verified, changes are checked against fixed checks, and a diagnosis can be saved and run again. It also adds a capability audit, withholding of just-used secrets, and failure stages in the diagnostics log.\n\n## Updates\n\n- New update route in Settings > About and on the phone's Me page: GitHub, the China mirror (CNB) or auto. Auto asks both, skips one that fails, takes the quicker answer for the same version and the newer release otherwise. The mirror syncs after every GitHub release, and its files are checked against the same SHA256 list (`8536090`, `f1c540f`, `e054a8a`)\n- Phones updating through the computer download over the computer's route (`6ef6e22`)\n- A downloaded update is remembered: choosing Later or restarting no longer makes you download it again, and old packages are cleaned up (`98af121`, #12)\n- Windows installs and portable copies now download a verified ZIP in the app, unpack it in the background and apply it when Sshairy exits, rolling back on failure and falling back to the installer when needed (`98af121`, #12)\n- The close button can ask, minimize to the tray or quit, and remembers the choice (`98af121`, #12)\n- A download that fails its checksum now says so instead of blaming the connection, and the update card stays up at least 1.5 s and starts the new version before it closes (`fa7e7f0`, `a852178`)\n\n> 0.3.11 and earlier only check GitHub for updates; the China mirror can be chosen once you are on this version.\n\n## Airy\n\n- Airy and MCP can\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-8ce96c9d.ipa",
+          "size": 25082796,
+          "buildVersion": "37",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.4.0",
+      "versionDate": "2026-12-11T13:34:15Z",
+      "versionDescription": "# Sshairy 0.4.0\n\n<!-- zh -->\n本版本让 Airy 和 MCP 可以在桌面本机终端里执行命令，新增更新线路（GitHub / 国内镜像 / 自动）和 Windows 应用内更新，Airy 的回答可以核对引用、按固定验证项检查变更结果，排查过程可以保存后重跑；另外新增能力审计、已知秘密拦截与诊断日志的失败阶段。\n\n## 更新\n\n- 新增「更新线路」：设置「关于」和手机「我的」页可选 GitHub、国内镜像（CNB）或自动；自动会同时查两边，跳过连不上的，同版本用先回复的、版本不同取较新的。镜像在每次 GitHub 发布后自动同步，安装包与 GitHub 使用同一份 SHA256 校验（`8536090`、`f1c540f`、`e054a8a`）\n- 手机经电脑更新时，按电脑选择的线路下载（`6ef6e22`）\n- 下载好的更新会被记住：点「稍后」或重启后再打开更新，不会重新下载，旧的更新包也会清理（`98af121`，#12）\n- Windows 安装版和便携版改为在应用内下载经校验的压缩包、后台解压，退出 Sshairy 时替换，失败自动回滚，必要时回退到安装程序（`98af121`，#12）\n- 关闭按钮可选择询问、最小化到托盘或直接退出，并记住选择（`98af121`，#12）\n- 下载校验失败时明确提示校验不通过，不再报成网络问题；更新卡片至少显示 1.5 秒，并在关闭前启动新版本（`fa7e7f0`、`a852178`）\n\n> 0.3.11 及更早版本只会从 GitHub 检查更新；升级到本版本后才能选择国内镜像。\n\n## Airy\n\n- Airy 和 MCP 可以在桌面当前聚焦的本机终端执行命令，支持本机诊断和停止整个进程树，审批方式与 SSH 主机相同（`f7c5cb1`）\n- 回答中的引用会对照模型实际收到的结果核对：`[E3]`、`[E3:L10-14]`、`[E3:data.field]` 只有在编号存在、行号或字段确实在该结果内时才显示为可点开的已核对引用，其余显示为淡色未核对（`ea1c630`）\n- Airy 可以列出本轮计划，每一步的状态由关联的执行卡决定，不由模型的措辞决定；变更前可以先固定验证项，变更后用新采集的结果核对，结论由客户端给出：变更失败、未知、验证未通过、已验证或需要你确认（`84d93b8`、`0e59c4d`）\n- 新增多主机诊断对比：对 2–5 台主机同一模板的采集结果列出文字不同、数值相差 10% 以上和缺失的项，不重新连接；系统或架构不同会标为不可比（`906e616`）\n- 一次排查可以「保存为排查流程」，只保存诊断模板和验证项，不保存命令或主机；之后从 Airy 顶部的流程列表对选中主机重跑，主机授权与审批照常（`d6ed612`）\n- Airy 改过的设置和标签名可以在执行卡上撤销；其间被你改过的项保持不动（`f913f0a`）\n- 历史会话可以导出为 Markdown，撤回的内容、附件正文和模型服务地址不导出（`c008c3b`）\n- 终端右键新增「发送到 Airy」：把选区（或没有选区时的可见屏幕）作为附件放进输入框，敏感行替换为 `***`，发送前可以预览或移除（`690d70a`）\n- 显示模型服务返回的实际 token 用量；请求过大（413）时自动整理上下文后重发一次（`4fa93ba`）\n- Airy 打开或重连会话时，会等到真正连上、失败或断开后再返回结果（`65143a1`）\n- 修复下一条消息后先前回答的引用变为未核对、撤销按钮消失（`d30ba93`）\n\n## 安全与诊断\n\n- Airy 与 MCP 的每次能力调用写入审计日志，只记录时间、来源、能力、主机 ID 和结果，不记录命令、路径或输出；保留 30 天、最多 20 MiB，日志面板可切换查看（`ec183f2`）\n- 刚用于认证的 SSH 密码、键盘交互回答、私钥口令、代理密码以及 AI、翻译和 WebDAV 密钥，在一小时内出现在发给 AI 的文本里时，整行不发送（`30851ba`）\n- 诊断日志记录失败停在哪个阶段（DNS、连接、代理、跳板、握手、认证、HTTP 状态等），同一次连接或传输用操作 ID 串起来，点击即可筛选（`88ecb53`）\n\n## 修复\n\n- 识别带 `user@host` 前缀的本地 CMD 和 PowerShell 提示符（`8c8d3f9`）\n- Windows 本地终端中执行 `sz`/`rz` 不再卡住，改为取消并提示使用文件面板（`64fb41d`）\n- 界面缩放较大时，设置行不再超出对话框（`315e568`）\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n\n[查看自 v0.3.11 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.3.11...v0.4.0)\n<!-- /zh -->\n\n<!-- en -->\nThis release lets Airy and MCP run commands in the desktop's local terminal, adds update routes (GitHub, China mirror or auto) and in-app updates on Windows, and makes Airy's answers checkable: citations are verified, changes are checked against fixed checks, and a diagnosis can be saved and run again. It also adds a capability audit, withholding of just-used secrets, and failure stages in the diagnostics log.\n\n## Updates\n\n- New update route in Settings > About and on the phone's Me page: GitHub, the China mirror (CNB) or auto. Auto asks both, skips one that fails, takes the quicker answer for the same version and the newer release otherwise. The mirror syncs after every GitHub release, and its files are checked against the same SHA256 list (`8536090`, `f1c540f`, `e054a8a`)\n- Phones updating through the computer download over the computer's route (`6ef6e22`)\n- A downloaded update is remembered: choosing Later or restarting no longer makes you download it again, and old packages are cleaned up (`98af121`, #12)\n- Windows installs and portable copies now download a verified ZIP in the app, unpack it in the background and apply it when Sshairy exits, rolling back on failure and falling back to the installer when needed (`98af121`, #12)\n- The close button can ask, minimize to the tray or quit, and remembers the choice (`98af121`, #12)\n- A download that fails its checksum now says so instead of blaming the connection, and the update card stays up at least 1.5 s and starts the new version before it closes (`fa7e7f0`, `a852178`)\n\n> 0.3.11 and earlier only check GitHub for updates; the China mirror can be chosen once you are on this version.\n\n## Airy\n\n- Airy and MCP can\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-8ce96c9d.ipa",
+      "size": 25082796,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Venera Next",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nVenera Next 是跨平台漫画阅读器，支持本地漫画、WebDAV 与第三方网络漫画源，覆盖 Android、iOS、Windows、Linux、macOS 与鸿蒙。\n\nVenera Next 来自 GitHub 开源项目 CyrilPeng/Venera-Next，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.20.0 (Build 257) · 2026-12-11 20:59\n\n### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查找，切换后保留当前页面与滚动位置（#230）。\n- 「管理与排序」入口固定在搜索旁，可集中管理探索、分类、网络收藏和搜索源。长按排序手柄拖动，轻点可上移或下移，减少滑动时的误触（#230）。\n- 搜索范围改为可筛选的选择器，方便查找单个源，并保留聚合搜索（#230）。\n- 阅读菜单的小锁支持长按拖动并吸附到上下左右边缘，分别记住横竖屏位置；以锁形图标呈现，闲置时去掉底色、操作时增强反馈，也可在阅读器设置中快捷定位和恢复默认位置（#241）。\n- 赞助页优先展示单独鸣谢，集体鸣谢改为独立入口。App 移除昵称搜索与人数统计，网页保留全名单搜索，默认收起集体名单。\n- 改进 Android 自定义存储目录的本地漫画读取，减少翻页时反复扫描文件夹的开销（#239）。\n- 提高鸿蒙安装包的构建稳定性，减少依赖下载中断造成的构建失败。\n\n### 修复\n\n- 漫画资料与章节加载期间保留返回按钮，图片尚未就绪时也能点按唤出菜单；加载失败可重试或导出日志，避免 iOS 用户因请求卡住而无法退出阅读器（#254）。\n- 修复瀑布流和连续阅读从历史续读时可能跳回前一页的问题；读到较短的末页时，书尾也不会留下多余空白。\n- 修复 Android 平板侧栏的设置按钮被系统导航栏遮挡的问题；较矮窗口中的侧栏可滚动访问全部入口（#247）。\n- 修复 Android 自定义存储目录中删除本地漫画时，勾选「同时删除磁盘上的文件」后文件仍保留的问题（#240）。\n- 赞助者取消展示后，旧版兼容名单也会同步隐藏；赞助名单刷新失败时保留已加载的新版名单，避免回退后丢失 Ko-fi 记录。\n- 修复正式版发布后官网更新清单未及时刷新的问题，让无法连接 GitHub 的设备也能及时看到新版本。\n- 完善官网、AltStore 与 WinGet 的发布同步，减少安装渠道更新遗漏。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Venera-Next.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.20.0",
+          "date": "2026-12-11T12:59:27Z",
+          "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查找，切换后保留当前页面与滚动位置（#230）。\n- 「管理与排序」入口固定在搜索旁，可集中管理探索、分类、网络收藏和搜索源。长按排序手柄拖动，轻点可上移或下移，减少滑动时的误触（#230）。\n- 搜索范围改为可筛选的选择器，方便查找单个源，并保留聚合搜索（#230）。\n- 阅读菜单的小锁支持长按拖动并吸附到上下左右边缘，分别记住横竖屏位置；以锁形图标呈现，闲置时去掉底色、操作时增强反馈，也可在阅读器设置中快捷定位和恢复默认位置（#241）。\n- 赞助页优先展示单独鸣谢，集体鸣谢改为独立入口。App 移除昵称搜索与人数统计，网页保留全名单搜索，默认收起集体名单。\n- 改进 Android 自定义存储目录的本地漫画读取，减少翻页时反复扫描文件夹的开销（#239）。\n- 提高鸿蒙安装包的构建稳定性，减少依赖下载中断造成的构建失败。\n\n### 修复\n\n- 漫画资料与章节加载期间保留返回按钮，图片尚未就绪时也能点按唤出菜单；加载失败可重试或导出日志，避免 iOS 用户因请求卡住而无法退出阅读器（#254）。\n- 修复瀑布流和连续阅读从历史续读时可能跳回前一页的问题；读到较短的末页时，书尾也不会留下多余空白。\n- 修复 Android 平板侧栏的设置按钮被系统导航栏遮挡的问题；较矮窗口中的侧栏可滚动访问全部入口（#247）。\n- 修复 Android 自定义存储目录中删除本地漫画时，勾选「同时删除磁盘上的文件」后文件仍保留的问题（#240）。\n- 赞助者取消展示后，旧版兼容名单也会同步隐藏；赞助名单刷新失败时保留已加载的新版名单，避免回退后丢失 Ko-fi 记录。\n- 修复正式版发布后官网更新清单未及时刷新的问题，让无法连接 GitHub 的设备也能及时看到新版本。\n- 完善官网、AltStore 与 WinGet 的发布同步，减少安装渠道更新遗漏。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-41802242.ipa",
+          "size": 22098051,
+          "buildVersion": "257",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.20.0",
+      "versionDate": "2026-12-11T12:59:27Z",
+      "versionDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查找，切换后保留当前页面与滚动位置（#230）。\n- 「管理与排序」入口固定在搜索旁，可集中管理探索、分类、网络收藏和搜索源。长按排序手柄拖动，轻点可上移或下移，减少滑动时的误触（#230）。\n- 搜索范围改为可筛选的选择器，方便查找单个源，并保留聚合搜索（#230）。\n- 阅读菜单的小锁支持长按拖动并吸附到上下左右边缘，分别记住横竖屏位置；以锁形图标呈现，闲置时去掉底色、操作时增强反馈，也可在阅读器设置中快捷定位和恢复默认位置（#241）。\n- 赞助页优先展示单独鸣谢，集体鸣谢改为独立入口。App 移除昵称搜索与人数统计，网页保留全名单搜索，默认收起集体名单。\n- 改进 Android 自定义存储目录的本地漫画读取，减少翻页时反复扫描文件夹的开销（#239）。\n- 提高鸿蒙安装包的构建稳定性，减少依赖下载中断造成的构建失败。\n\n### 修复\n\n- 漫画资料与章节加载期间保留返回按钮，图片尚未就绪时也能点按唤出菜单；加载失败可重试或导出日志，避免 iOS 用户因请求卡住而无法退出阅读器（#254）。\n- 修复瀑布流和连续阅读从历史续读时可能跳回前一页的问题；读到较短的末页时，书尾也不会留下多余空白。\n- 修复 Android 平板侧栏的设置按钮被系统导航栏遮挡的问题；较矮窗口中的侧栏可滚动访问全部入口（#247）。\n- 修复 Android 自定义存储目录中删除本地漫画时，勾选「同时删除磁盘上的文件」后文件仍保留的问题（#240）。\n- 赞助者取消展示后，旧版兼容名单也会同步隐藏；赞助名单刷新失败时保留已加载的新版名单，避免回退后丢失 Ko-fi 记录。\n- 修复正式版发布后官网更新清单未及时刷新的问题，让无法连接 GitHub 的设备也能及时看到新版本。\n- 完善官网、AltStore 与 WinGet 的发布同步，减少安装渠道更新遗漏。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-41802242.ipa",
+      "size": 22098051,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.3 · 2026-12-11 17:12\n\n1.改进：UI",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.1.3",
+          "date": "2026-12-11T09:12:42Z",
+          "localizedDescription": "1.改进：UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a8ef1b84.ipa",
+          "size": 68742842,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-12-11T05:29:57Z",
+          "localizedDescription": "1.整体：改进底层设计，参考TG iOS源代码\n\n2.下载页：改进UI\n\n3.签名页：改进UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-be35520a.ipa",
+          "size": 68500358,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.1",
+          "date": "2026-12-09T19:56:09Z",
+          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\n\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\n\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-dc396c04.ipa",
+          "size": 68125948,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:17Z",
+          "localizedDescription": "1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-2013af40.ipa",
+          "size": 68041200,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:52:34Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
+          "size": 67997673,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.8",
+          "date": "2026-12-06T10:05:54Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
+          "size": 67946056,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.1.3",
+      "versionDate": "2026-12-11T09:12:42Z",
+      "versionDescription": "1.改进：UI",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a8ef1b84.ipa",
+      "size": 68742842,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.22 (Build 23) · 2026-12-11 16:14\n\n### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.22",
+          "date": "2026-12-11T08:14:46Z",
+          "localizedDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-402a57c5.ipa",
+          "size": 60982156,
+          "buildVersion": "23",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.21",
+          "date": "2026-12-10T11:03:25Z",
+          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-8b0dba58.ipa",
+          "size": 60809009,
+          "buildVersion": "22",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.20",
+          "date": "2026-12-10T07:38:15Z",
+          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm64 包；只有对端架构安装包的 Release 视为不兼容并跳过。\n- Intel 发版任务补齐 `cargo test` 与 `flutter analyze/test` 校验。\n\n#### PC 桌面端播放体验修复\n- 控制栏自动隐藏时同步隐藏鼠标指针；「16:9 影院 / 9:16 竖屏」选择会持久化，重新打开不再重置为竖屏（#105）。\n- 筛选找片列表在打开详情后用有效封面回填，修复红果筛选页海报空白（#105）。\n- 9:16 小窗关闭时记住位置与尺寸，下次按上次状态恢复（#106）。\n- 修复退出应用后系统托盘图标残留到下次悬停才消失（#112）。\n\n#### iOS 播放与听书\n- 长按倍速时自动切集：倍速浮层立即复位并恢复锁定 / 正常速率，页面回收时取消进行中的长按识别（#104）。\n- 插件小说听书接入全端音频仲裁，切后台 / 切页面不再被音乐抢占而停止；听书面板改为全屏呈现（#108）。\n- 书源听书与插件听书接入锁屏 / 控制中心：显示书名、章节、封面与进度，支持播放暂停、上一章 / 下一章与拖动进度；插件 `audioPlay` 的 `format` 映射为 MIME 提示，修复无扩展名 m4a/AAC 卡在 0:00（#109）。\n- AVPlayer 视频按 VOD 设置 12 秒前向缓冲与 `automaticallyWaitsToMinimizeStalling`，直播保持低延迟；听书音频同步启用缓冲（#110）。\n- 更多设置新增「切集集数提示」显示 / 隐藏开关；长按倍速期间保持弹幕可见（#113）。\n\n#### 全端：插件短剧连刷下一季\n- 播完最后一集后，插件短剧同样触发「播完连刷推荐」倒计时；插件未返回 `seasons` 时用同一插件按剧名搜索并按季号挑选下一季，找不到则推荐同插件其它短剧，不再跳转到红果榜单（#102）。\n- Android 端放开 `type=shortdrama` 插件片源的连刷能力；iOS 端补齐同片源多季发现。\n\n#### Android\n- 黄果新 AI CDN 封面（`pic.gwvoos.com` 等）在旧插件未声明 `coverTransform` 时兜底走解密代理，修复短剧海报破图。\n\n---\n- **iOS**：包内版本 1.0.20 build 21（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：419f92effab03ca1274058a5388a2f76a1b52f46\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48489988962",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ce50e40b.ipa",
+          "size": 60749124,
+          "buildVersion": "21",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.22",
+      "versionDate": "2026-12-11T08:14:46Z",
+      "versionDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-402a57c5.ipa",
+      "size": 60982156,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.player",
+      "developerName": "Minireel",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.9 (Build 0.0.9) · 2026-12-11 11:16\n\n# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.0.9",
+          "date": "2026-12-11T03:16:48Z",
+          "localizedDescription": "# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-75da7091.ipa",
+          "size": 5917863,
+          "buildVersion": "0.0.9",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.9",
+      "versionDate": "2026-12-11T03:16:48Z",
+      "versionDescription": "# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-75da7091.ipa",
+      "size": 5917863,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.7 (Build 569) · 2026-12-11 10:48\n\n## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **图片翻译正式版**：从实验性全面升级为正式版本——大幅提升文字识别定位与画面重绘还原度，支持倾斜文字与局部彩色字样，点击译文即可随时对照原图；新增**滑图自动翻译**与 **1–5 页后台预翻译**（可在 AI 翻译设置中自由开关与调节页数），连续看漫画流畅不等待；特定内容自动切换本机离线翻译，兼顾隐私与可用性。\n- **多语言更新日志与近期历史**：更新内容支持按当前应用语言自动呈现（简体中文、繁體中文、English、日本語、한국어），切换语言即刻生效；「关于」页新增「更新日志」入口，更新弹窗下方也同步展示最近 5 个版本记录。\n- **轻小说单段落菜单**：长按单个段落即可呼出原生操作菜单，顺滑跟手，不再误触翻页或切换顶栏。\n- **小组件与界面打磨**：修复桌面小组件在透明 / 色调主屏幕模式下的遮罩显示与图片内存占用；稳定画师主页在 iPhone / iPad 上的布局宽度，优化评论翻译展开动效，并精简多处设置文案。\n\n### 近期回顾（含 v2.3.6）\n\n如您跳过了 v2.3.6，本次更新同样包含以下改进：\n\n- **启动页与搜索提效**：「启动时打开」支持直接指定首页或速览的具体分栏；在搜索页再点底部「搜索」可直接呼出键盘。\n- **资源下载体验修复**：修复小说字体与离线翻译语言包持续加载的问题，支持实时下载进度与后台续传。\n- **更多控制选项**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片磁盘缓存上限。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.7",
+          "date": "2026-12-11T02:48:42Z",
+          "localizedDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **图片翻译正式版**：从实验性全面升级为正式版本——大幅提升文字识别定位与画面重绘还原度，支持倾斜文字与局部彩色字样，点击译文即可随时对照原图；新增**滑图自动翻译**与 **1–5 页后台预翻译**（可在 AI 翻译设置中自由开关与调节页数），连续看漫画流畅不等待；特定内容自动切换本机离线翻译，兼顾隐私与可用性。\n- **多语言更新日志与近期历史**：更新内容支持按当前应用语言自动呈现（简体中文、繁體中文、English、日本語、한국어），切换语言即刻生效；「关于」页新增「更新日志」入口，更新弹窗下方也同步展示最近 5 个版本记录。\n- **轻小说单段落菜单**：长按单个段落即可呼出原生操作菜单，顺滑跟手，不再误触翻页或切换顶栏。\n- **小组件与界面打磨**：修复桌面小组件在透明 / 色调主屏幕模式下的遮罩显示与图片内存占用；稳定画师主页在 iPhone / iPad 上的布局宽度，优化评论翻译展开动效，并精简多处设置文案。\n\n### 近期回顾（含 v2.3.6）\n\n如您跳过了 v2.3.6，本次更新同样包含以下改进：\n\n- **启动页与搜索提效**：「启动时打开」支持直接指定首页或速览的具体分栏；在搜索页再点底部「搜索」可直接呼出键盘。\n- **资源下载体验修复**：修复小说字体与离线翻译语言包持续加载的问题，支持实时下载进度与后台续传。\n- **更多控制选项**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片磁盘缓存上限。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-7f225c21.ipa",
+          "size": 15831948,
+          "buildVersion": "569",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.7",
+      "versionDate": "2026-12-11T02:48:42Z",
+      "versionDescription": "## 简体中文\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### 更新内容\n\n- **图片翻译正式版**：从实验性全面升级为正式版本——大幅提升文字识别定位与画面重绘还原度，支持倾斜文字与局部彩色字样，点击译文即可随时对照原图；新增**滑图自动翻译**与 **1–5 页后台预翻译**（可在 AI 翻译设置中自由开关与调节页数），连续看漫画流畅不等待；特定内容自动切换本机离线翻译，兼顾隐私与可用性。\n- **多语言更新日志与近期历史**：更新内容支持按当前应用语言自动呈现（简体中文、繁體中文、English、日本語、한국어），切换语言即刻生效；「关于」页新增「更新日志」入口，更新弹窗下方也同步展示最近 5 个版本记录。\n- **轻小说单段落菜单**：长按单个段落即可呼出原生操作菜单，顺滑跟手，不再误触翻页或切换顶栏。\n- **小组件与界面打磨**：修复桌面小组件在透明 / 色调主屏幕模式下的遮罩显示与图片内存占用；稳定画师主页在 iPhone / iPad 上的布局宽度，优化评论翻译展开动效，并精简多处设置文案。\n\n### 近期回顾（含 v2.3.6）\n\n如您跳过了 v2.3.6，本次更新同样包含以下改进：\n\n- **启动页与搜索提效**：「启动时打开」支持直接指定首页或速览的具体分栏；在搜索页再点底部「搜索」可直接呼出键盘。\n- **资源下载体验修复**：修复小说字体与离线翻译语言包持续加载的问题，支持实时下载进度与后台续传。\n- **更多控制选项**：新增桌面小组件内容过滤、小说关键词屏蔽与自定义图片磁盘缓存上限。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> **SideStore / AltStore / Feather / appdb Source**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n### What's New\n\n- **Image Translation (Full Release)**: Graduating from experimental to full release with sharper text grounding and cleaner typesetting, rotated text and inline accent colors, and tap-to-peek original comparison. Added **Auto-Translate on Swipe** and configurable **1–5 Page Prefetch** in AI Translation settings for effortless multi-page manga reading, plus automatic on-device offline fallback for specific artworks.\n- **Localized Release Notes & History**: Release notes now automatically adapt to your in-app language (English, Simplified/Traditional Chinese, Japanese, Korean) with instant switching. Added a **Release Notes** entry in *About* and a recent 5-version history section inside the update details sheet.\n- **Single-Paragraph Menu in Novel Reader**: Long-press any paragraph to open a native context menu without accidentally triggering page turns or toggling reader controls.\n- **Widgets & UI Polish**: Fixed Home Screen widget scrim legibility in Clear/Tinted modes and capped archival image memory across sizes; stabilized artist profile header sizing on iPhone/iPad, smoothed comment translation animations, and tightened settings copy.\n\n### Also Included from v2.3.6\n\nIn case you missed v2.3.6, this release also includes:\n\n- **Faster Launch & Search**: Choose the exact Home feed or QuickView tab for *Open on Launch*, and tap the Search tab again while on Search to summon the keyboard.\n- **Reliable Downloads**: Fixed stuck downloads for novel fonts and offline translation packs with live progress and background continuation.\n- **More Controls**: Added widget content filtering, novel keyword muting, and configurable image disk cache limits.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-7f225c21.ipa",
+      "size": 15831948,
+      "minOSVersion": "26.0"
+    },
     {
       "name": "Codex Mobile Bridge",
       "bundleIdentifier": "io.github.try2love.codexbridge.preview",
@@ -514,88 +826,6 @@
       "minOSVersion": "17.4"
     },
     {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.21 (Build 22) · 2026-12-10 19:03\n\n### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#E85D75",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.21",
-          "date": "2026-12-10T11:03:25Z",
-          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-8b0dba58.ipa",
-          "size": 60809009,
-          "buildVersion": "22",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-12-10T07:38:15Z",
-          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm64 包；只有对端架构安装包的 Release 视为不兼容并跳过。\n- Intel 发版任务补齐 `cargo test` 与 `flutter analyze/test` 校验。\n\n#### PC 桌面端播放体验修复\n- 控制栏自动隐藏时同步隐藏鼠标指针；「16:9 影院 / 9:16 竖屏」选择会持久化，重新打开不再重置为竖屏（#105）。\n- 筛选找片列表在打开详情后用有效封面回填，修复红果筛选页海报空白（#105）。\n- 9:16 小窗关闭时记住位置与尺寸，下次按上次状态恢复（#106）。\n- 修复退出应用后系统托盘图标残留到下次悬停才消失（#112）。\n\n#### iOS 播放与听书\n- 长按倍速时自动切集：倍速浮层立即复位并恢复锁定 / 正常速率，页面回收时取消进行中的长按识别（#104）。\n- 插件小说听书接入全端音频仲裁，切后台 / 切页面不再被音乐抢占而停止；听书面板改为全屏呈现（#108）。\n- 书源听书与插件听书接入锁屏 / 控制中心：显示书名、章节、封面与进度，支持播放暂停、上一章 / 下一章与拖动进度；插件 `audioPlay` 的 `format` 映射为 MIME 提示，修复无扩展名 m4a/AAC 卡在 0:00（#109）。\n- AVPlayer 视频按 VOD 设置 12 秒前向缓冲与 `automaticallyWaitsToMinimizeStalling`，直播保持低延迟；听书音频同步启用缓冲（#110）。\n- 更多设置新增「切集集数提示」显示 / 隐藏开关；长按倍速期间保持弹幕可见（#113）。\n\n#### 全端：插件短剧连刷下一季\n- 播完最后一集后，插件短剧同样触发「播完连刷推荐」倒计时；插件未返回 `seasons` 时用同一插件按剧名搜索并按季号挑选下一季，找不到则推荐同插件其它短剧，不再跳转到红果榜单（#102）。\n- Android 端放开 `type=shortdrama` 插件片源的连刷能力；iOS 端补齐同片源多季发现。\n\n#### Android\n- 黄果新 AI CDN 封面（`pic.gwvoos.com` 等）在旧插件未声明 `coverTransform` 时兜底走解密代理，修复短剧海报破图。\n\n---\n- **iOS**：包内版本 1.0.20 build 21（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：419f92effab03ca1274058a5388a2f76a1b52f46\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48489988962",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ce50e40b.ipa",
-          "size": 60749124,
-          "buildVersion": "21",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.19",
-          "date": "2026-12-09T04:03:47Z",
-          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-17e80442.ipa",
-          "size": 60729074,
-          "buildVersion": "20",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.21",
-      "versionDate": "2026-12-10T11:03:25Z",
-      "versionDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-8b0dba58.ipa",
-      "size": 60809009,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.6 (Build 568) · 2026-12-10 18:53\n\n> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件敏感内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.3.6",
-          "date": "2026-12-10T10:53:37Z",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件敏感内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-a52c6af2.ipa",
-          "size": 15585762,
-          "buildVersion": "568",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.6",
-      "versionDate": "2026-12-10T10:53:37Z",
-      "versionDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件敏感内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-a52c6af2.ipa",
-      "size": 15585762,
-      "minOSVersion": "26.0"
-    },
-    {
       "name": "DieHao",
       "bundleIdentifier": "com.ldjx.accountmanager",
       "developerName": "ldjx7",
@@ -852,172 +1082,6 @@
       "minOSVersion": "16.4"
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.1 · 2026-12-10 03:56\n\n## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\n\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\n\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.1.1",
-          "date": "2026-12-09T19:56:09Z",
-          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\n\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\n\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-dc396c04.ipa",
-          "size": 68125948,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:17Z",
-          "localizedDescription": "1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-2013af40.ipa",
-          "size": 68041200,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.9",
-          "date": "2026-12-06T21:52:34Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
-          "size": 67997673,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:05:54Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
-          "size": 67946056,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.7",
-          "date": "2026-12-04T17:17:58Z",
-          "localizedDescription": "#修改\n\n1.新增：完善多国语言字符串\n2.改进：修改一些已知错误",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-30c970ca.ipa",
-          "size": 73472086,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.6",
-          "date": "2026-12-02T12:08:12Z",
-          "localizedDescription": "#修改\n\n1.修改：TF 页面，登录A账号，下拉刷新的时候，出现商店页面 B 账号的Apple 6 位数弹窗",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-73933234.ipa",
-          "size": 73341804,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.1.1",
-      "versionDate": "2026-12-09T19:56:09Z",
-      "versionDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\n\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\n\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-dc396c04.ipa",
-      "size": 68125948,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "轻哩 LiLite",
-      "bundleIdentifier": "com.liuliuya.PiliNative",
-      "developerName": "liuliuya2333",
-      "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
-      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.70 · 2026-12-10 02:18\n\n### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
-      "tintColor": "#3F8DF5",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.70",
-          "date": "2026-12-09T18:18:48Z",
-          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-98974c08.ipa",
-          "size": 37697627,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.69",
-          "date": "2026-12-09T05:42:08Z",
-          "localizedDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n- 竖屏刷视频：\n  - 新增「竖屏播完自动翻页」开关。\n  - 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n  - 评论区会记住看到的楼层，关掉再打开还在原处。\n- 竖屏视频点标题打开的面板照官方客户端重做：\n  - 「简介 / 评论」两个标签，可点也可横滑。\n  - 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n  - 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。\n  - iPad 和折叠屏内屏上放在右侧栏。\n\n### 改进\n\n- 动态页：\n  - 手机头像栏里的直播收进一格，点一下展开或收起。\n  - 有更新的 UP 主排在前面。\n  - 点 UP 主在原地筛选，不再推出新页面。\n- 首页顶栏：搜索放进底栏后，频道上移到头像旁那一行；消息放进底栏后不再显示铃铛。\n- 视频页：从评论打开的楼中楼往上滑时，暂停的播放器会跟着折起来。\n- 评论里楼中楼预览的名字和「共 N 条回复」不再用主题色：名字灰色，年度大会员粉色，和楼主名字一致。\n- 弹幕设置等滑块拖动时跟手不掉帧。\n- 听视频时 App 不再每 8 秒整体重算一次，旧的收听进度会自动迁移。\n\n### 修复\n\n- 画中画：\n  - 竖屏视频进小窗不再灰屏。\n  - mpv 内核横屏视频进小窗时画面不再卡一下。\n  - mpv 内核从小窗回到 App 时不再卡死、被系统关掉。\n  - mpv 内核在小窗里播完、自动连播下一个时，小窗接着放新视频；不再变黑、显示成直播，回到 App 后小窗也不再一直浮着。\n- mpv 内核播 4K 等高负载视频、开高倍速时，从画中画或后台回到 App 不再只有声音、画面一直黑着。\n- 后台连播下一个视频时不再报 audio output initialization failed、没有声音。定时关闭恰好在换视频时到点，也会停下来。\n- iPad、折叠屏内屏上，应用内小窗点还原后不再自己缩回去。\n- 「外观」选浅色时，竖屏、视频页播放器、直播间等黑底页面的状态栏改为白字，不再看不清。\n- 顶栏渐变模糊停在顶部时，不再糊住第一排卡片的上沿。\n- iPad 切回首页时，首页标签不再先跑到顶栏旁边、又掉到下一行。\n- 展开的 Duo 横过来时，视频页下方不再留出一大块空白。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d9d1cda8.ipa",
-          "size": 37302136,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.68",
-          "date": "2026-12-08T01:49:11Z",
-          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-ce4d8ac0.ipa",
-          "size": 37140992,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.67",
-          "date": "2026-12-07T09:32:48Z",
-          "localizedDescription": "### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕却不显示。\n- 扫一扫：扫电视、平板或第三方客户端的登录二维码后卡住，不跳确认页。\n- 换过应用图标后，再选「默认」换不回来。\n- UP 主空间：标签条固定在顶栏下时，顶栏和「主页 / 动态 / 投稿」之间不再夹着一道模糊横条。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-a5dcb4ca.ipa",
-          "size": 37003036,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.66",
-          "date": "2026-12-06T15:00:55Z",
-          "localizedDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-eb6a3b13.ipa",
-          "size": 35999434,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.70",
-      "versionDate": "2026-12-09T18:18:48Z",
-      "versionDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-98974c08.ipa",
-      "size": 37697627,
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "Sshairy",
-      "bundleIdentifier": "dev.sshairy.sshairy",
-      "developerName": "Marchen-orz",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nSshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。\n\nSshairy 来自 GitHub 开源项目 Marchen-orz/Sshairy，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.3.11 (Build 36) · 2026-12-10 00:12\n\n# Sshairy 0.3.11\n\n<!-- zh -->\n本版本新增隐私模式与桌面终端快捷栏，片段支持「按键」类型、录制按键和快捷键，手机端可以使用 WebDAV 同步，并修复了 MCP 会话占满后无法再连接、远程转发断线后无法恢复等问题。\n\n## 隐私模式\n\n- 新增隐私模式：开启后，界面中的 IPv4/IPv6 地址、域名和本地路径会被等长的 `*` 和模糊马赛克遮住，可点小眼睛临时查看；可从顶栏或 Ctrl+Shift+E（macOS 为 Cmd+Shift+E）切换。AI「填入终端」仍发送真实内容，Agent 无法关闭隐私模式（`3b0c9d8`，#10）\n\n## 快捷栏与片段\n\n- 桌面终端下方新增扁平快捷栏，点一下即可把常用命令发到当前终端；快捷栏只贴在终端分屏区域下方，不会被文件面板或监控栏挤开（`7e8c063`，#11，感谢 @aerostone；`4537a01`）\n- 片段新增「文本 / 按键」类型：按键片段把 `\\x02n`、`\\r`、`\\e` 等转义作为真实按键直接发送（适合 tmux 等），文本片段照旧受控粘贴；类型随片段同步（`0d90193`）\n- 片段编辑器可直接录制按键生成转义，例如按 Ctrl+B、c 得到 `\\x02c`，方向键、F 键和 Alt 组合按 xterm 写法转换（`2bdbded`）\n- 片段可以设置快捷键，在终端获得焦点时触发，不必固定到快捷栏（`0d90193`）\n- 快捷栏改为在片段面板中管理：用图钉固定或取消，拖动调整顺序，最多固定 32 个（`0d90193`）\n\n## 终端与补全\n\n- 补全时完整输入的命令或选项仍保留在候选中，并置顶显示说明（`8aab16a`）\n- 「历史记录」提示移到补全列表顶部，起始层不再显示当前目录行；上下翻 shell 历史时行内 AI 图标照常显示（`922f130`）\n\n## 同步、转发与 MCP\n\n- 手机端支持 WebDAV 加密同步（`213f36e`）\n- 远程转发断线后会显示断开原因（网络中断、服务器断开或 SSH 协议错误），诊断日志新增「断开」记录；重连时服务器若因旧监听未释放而拒绝，改为每 15 秒重试，最多 8 次（`f436151`）\n- MCP 会话占满 16 个后，新连接获批时会腾出最久未活动、且没有调用在进行的会话；此前 Agent 反复重启后只能重启 Sshairy 才能再连接（`5b420f0`）\n- MCP 读取终端屏幕遇到敏感行时，改为把该行替换为 `***`，不再拒绝整次读取（`cc9264e`）\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版和无版本号的便携版 EXE\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装；版本号改为由版本计算（`98a817e`）\n- iOS 提供未签名 IPA，需要自行签名后安装；尚未在真机上验证\n\n[查看自 v0.3.10 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.3.10...v0.3.11)\n<!-- /zh -->\n\n<!-- en -->\nThis release adds Privacy Mode and a desktop terminal quick bar, gives snippets a keys type with key recording and shortcuts, brings WebDAV sync to mobile, and fixes MCP connections being refused once sessions filled up and remote forwards that could not recover after a dropped connection.\n\n## Privacy Mode\n\n- New Privacy Mode masks IPv4/IPv6 addresses, domain names and local paths across the interface with same-length `*` and a blur, with an eye button to reveal them briefly. Toggle it from the title bar or with Ctrl+Shift+E (Cmd+Shift+E on macOS). AI \"fill into terminal\" still sends the real text, and the agent cannot turn the mode off (`3b0c9d8`, #10)\n\n## Quick bar and snippets\n\n- A flat quick bar under the desktop terminal sends frequent commands to the focused terminal in one click. It sits only under the terminal panes, so the files dock and monitor no longer push it aside (`7e8c063`, #11, thanks @aerostone; `4537a01`)\n- Snippets now have a text or keys type. Key snippets send escapes such as `\\x02n`, `\\r` and `\\e` as real key presses (useful for tmux), while text snippets keep the guarded paste. The type syncs with the snippet (`0d90193`)\n- The snippet editor records key presses into escapes, for example Ctrl+B then c gives `\\x02c`; arrows, function keys and Alt combinations follow xterm (`2bdbded`)\n- Snippets can have a shortcut that works while a terminal has focus, without being pinned to the quick bar (`0d90193`)\n- The quick bar is managed from the snippets panel: pin or unpin with the pin button, drag to reorder, up to 32 pins (`0d90193`)\n\n## Terminal and completion\n\n- A fully typed command or option stays in the completion list, on top with its description (`8aab16a`)\n- The history hint moved to the top of the completion list, the root level no longer shows the current directory row, and the inline AI icon stays visible while scrolling shell history (`922f130`)\n\n## Sync, forwarding and MCP\n\n- WebDAV encrypted sync on mobile (`213f36e`)\n- Remote forwards now show why the connection dropped (network, server disconnect or SSH protocol error), and the diagnostics log records a disconnect entry. When reconnecting is refused because the server still holds the old listener, it retries every 15 seconds up to 8 times (`f436151`)\n- When all 16 MCP sessions are taken, a newly approved connection replaces the longest idle session with no call in flight. Before, agents that restarted repeatedly could only reconnect after restarting Sshairy (`5b420f0`)\n- MCP terminal screen reads replace s\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Sshairy.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.3.11",
-          "date": "2026-12-09T16:12:16Z",
-          "localizedDescription": "# Sshairy 0.3.11\n\n<!-- zh -->\n本版本新增隐私模式与桌面终端快捷栏，片段支持「按键」类型、录制按键和快捷键，手机端可以使用 WebDAV 同步，并修复了 MCP 会话占满后无法再连接、远程转发断线后无法恢复等问题。\n\n## 隐私模式\n\n- 新增隐私模式：开启后，界面中的 IPv4/IPv6 地址、域名和本地路径会被等长的 `*` 和模糊马赛克遮住，可点小眼睛临时查看；可从顶栏或 Ctrl+Shift+E（macOS 为 Cmd+Shift+E）切换。AI「填入终端」仍发送真实内容，Agent 无法关闭隐私模式（`3b0c9d8`，#10）\n\n## 快捷栏与片段\n\n- 桌面终端下方新增扁平快捷栏，点一下即可把常用命令发到当前终端；快捷栏只贴在终端分屏区域下方，不会被文件面板或监控栏挤开（`7e8c063`，#11，感谢 @aerostone；`4537a01`）\n- 片段新增「文本 / 按键」类型：按键片段把 `\\x02n`、`\\r`、`\\e` 等转义作为真实按键直接发送（适合 tmux 等），文本片段照旧受控粘贴；类型随片段同步（`0d90193`）\n- 片段编辑器可直接录制按键生成转义，例如按 Ctrl+B、c 得到 `\\x02c`，方向键、F 键和 Alt 组合按 xterm 写法转换（`2bdbded`）\n- 片段可以设置快捷键，在终端获得焦点时触发，不必固定到快捷栏（`0d90193`）\n- 快捷栏改为在片段面板中管理：用图钉固定或取消，拖动调整顺序，最多固定 32 个（`0d90193`）\n\n## 终端与补全\n\n- 补全时完整输入的命令或选项仍保留在候选中，并置顶显示说明（`8aab16a`）\n- 「历史记录」提示移到补全列表顶部，起始层不再显示当前目录行；上下翻 shell 历史时行内 AI 图标照常显示（`922f130`）\n\n## 同步、转发与 MCP\n\n- 手机端支持 WebDAV 加密同步（`213f36e`）\n- 远程转发断线后会显示断开原因（网络中断、服务器断开或 SSH 协议错误），诊断日志新增「断开」记录；重连时服务器若因旧监听未释放而拒绝，改为每 15 秒重试，最多 8 次（`f436151`）\n- MCP 会话占满 16 个后，新连接获批时会腾出最久未活动、且没有调用在进行的会话；此前 Agent 反复重启后只能重启 Sshairy 才能再连接（`5b420f0`）\n- MCP 读取终端屏幕遇到敏感行时，改为把该行替换为 `***`，不再拒绝整次读取（`cc9264e`）\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版和无版本号的便携版 EXE\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装；版本号改为由版本计算（`98a817e`）\n- iOS 提供未签名 IPA，需要自行签名后安装；尚未在真机上验证\n\n[查看自 v0.3.10 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.3.10...v0.3.11)\n<!-- /zh -->\n\n<!-- en -->\nThis release adds Privacy Mode and a desktop terminal quick bar, gives snippets a keys type with key recording and shortcuts, brings WebDAV sync to mobile, and fixes MCP connections being refused once sessions filled up and remote forwards that could not recover after a dropped connection.\n\n## Privacy Mode\n\n- New Privacy Mode masks IPv4/IPv6 addresses, domain names and local paths across the interface with same-length `*` and a blur, with an eye button to reveal them briefly. Toggle it from the title bar or with Ctrl+Shift+E (Cmd+Shift+E on macOS). AI \"fill into terminal\" still sends the real text, and the agent cannot turn the mode off (`3b0c9d8`, #10)\n\n## Quick bar and snippets\n\n- A flat quick bar under the desktop terminal sends frequent commands to the focused terminal in one click. It sits only under the terminal panes, so the files dock and monitor no longer push it aside (`7e8c063`, #11, thanks @aerostone; `4537a01`)\n- Snippets now have a text or keys type. Key snippets send escapes such as `\\x02n`, `\\r` and `\\e` as real key presses (useful for tmux), while text snippets keep the guarded paste. The type syncs with the snippet (`0d90193`)\n- The snippet editor records key presses into escapes, for example Ctrl+B then c gives `\\x02c`; arrows, function keys and Alt combinations follow xterm (`2bdbded`)\n- Snippets can have a shortcut that works while a terminal has focus, without being pinned to the quick bar (`0d90193`)\n- The quick bar is managed from the snippets panel: pin or unpin with the pin button, drag to reorder, up to 32 pins (`0d90193`)\n\n## Terminal and completion\n\n- A fully typed command or option stays in the completion list, on top with its description (`8aab16a`)\n- The history hint moved to the top of the completion list, the root level no longer shows the current directory row, and the inline AI icon stays visible while scrolling shell history (`922f130`)\n\n## Sync, forwarding and MCP\n\n- WebDAV encrypted sync on mobile (`213f36e`)\n- Remote forwards now show why the connection dropped (network, server disconnect or SSH protocol error), and the diagnostics log records a disconnect entry. When reconnecting is refused because the server still holds the old listener, it retries every 15 seconds up to 8 times (`f436151`)\n- When all 16 MCP sessions are taken, a newly approved connection replaces the longest idle session with no call in flight. Before, agents that restarted repeatedly could only reconnect after restarting Sshairy (`5b420f0`)\n- MCP terminal screen reads replace s\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-dc98f96c.ipa",
-          "size": 24772546,
-          "buildVersion": "36",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.3.11",
-      "versionDate": "2026-12-09T16:12:16Z",
-      "versionDescription": "# Sshairy 0.3.11\n\n<!-- zh -->\n本版本新增隐私模式与桌面终端快捷栏，片段支持「按键」类型、录制按键和快捷键，手机端可以使用 WebDAV 同步，并修复了 MCP 会话占满后无法再连接、远程转发断线后无法恢复等问题。\n\n## 隐私模式\n\n- 新增隐私模式：开启后，界面中的 IPv4/IPv6 地址、域名和本地路径会被等长的 `*` 和模糊马赛克遮住，可点小眼睛临时查看；可从顶栏或 Ctrl+Shift+E（macOS 为 Cmd+Shift+E）切换。AI「填入终端」仍发送真实内容，Agent 无法关闭隐私模式（`3b0c9d8`，#10）\n\n## 快捷栏与片段\n\n- 桌面终端下方新增扁平快捷栏，点一下即可把常用命令发到当前终端；快捷栏只贴在终端分屏区域下方，不会被文件面板或监控栏挤开（`7e8c063`，#11，感谢 @aerostone；`4537a01`）\n- 片段新增「文本 / 按键」类型：按键片段把 `\\x02n`、`\\r`、`\\e` 等转义作为真实按键直接发送（适合 tmux 等），文本片段照旧受控粘贴；类型随片段同步（`0d90193`）\n- 片段编辑器可直接录制按键生成转义，例如按 Ctrl+B、c 得到 `\\x02c`，方向键、F 键和 Alt 组合按 xterm 写法转换（`2bdbded`）\n- 片段可以设置快捷键，在终端获得焦点时触发，不必固定到快捷栏（`0d90193`）\n- 快捷栏改为在片段面板中管理：用图钉固定或取消，拖动调整顺序，最多固定 32 个（`0d90193`）\n\n## 终端与补全\n\n- 补全时完整输入的命令或选项仍保留在候选中，并置顶显示说明（`8aab16a`）\n- 「历史记录」提示移到补全列表顶部，起始层不再显示当前目录行；上下翻 shell 历史时行内 AI 图标照常显示（`922f130`）\n\n## 同步、转发与 MCP\n\n- 手机端支持 WebDAV 加密同步（`213f36e`）\n- 远程转发断线后会显示断开原因（网络中断、服务器断开或 SSH 协议错误），诊断日志新增「断开」记录；重连时服务器若因旧监听未释放而拒绝，改为每 15 秒重试，最多 8 次（`f436151`）\n- MCP 会话占满 16 个后，新连接获批时会腾出最久未活动、且没有调用在进行的会话；此前 Agent 反复重启后只能重启 Sshairy 才能再连接（`5b420f0`）\n- MCP 读取终端屏幕遇到敏感行时，改为把该行替换为 `***`，不再拒绝整次读取（`cc9264e`）\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版和无版本号的便携版 EXE\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装；版本号改为由版本计算（`98a817e`）\n- iOS 提供未签名 IPA，需要自行签名后安装；尚未在真机上验证\n\n[查看自 v0.3.10 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.3.10...v0.3.11)\n<!-- /zh -->\n\n<!-- en -->\nThis release adds Privacy Mode and a desktop terminal quick bar, gives snippets a keys type with key recording and shortcuts, brings WebDAV sync to mobile, and fixes MCP connections being refused once sessions filled up and remote forwards that could not recover after a dropped connection.\n\n## Privacy Mode\n\n- New Privacy Mode masks IPv4/IPv6 addresses, domain names and local paths across the interface with same-length `*` and a blur, with an eye button to reveal them briefly. Toggle it from the title bar or with Ctrl+Shift+E (Cmd+Shift+E on macOS). AI \"fill into terminal\" still sends the real text, and the agent cannot turn the mode off (`3b0c9d8`, #10)\n\n## Quick bar and snippets\n\n- A flat quick bar under the desktop terminal sends frequent commands to the focused terminal in one click. It sits only under the terminal panes, so the files dock and monitor no longer push it aside (`7e8c063`, #11, thanks @aerostone; `4537a01`)\n- Snippets now have a text or keys type. Key snippets send escapes such as `\\x02n`, `\\r` and `\\e` as real key presses (useful for tmux), while text snippets keep the guarded paste. The type syncs with the snippet (`0d90193`)\n- The snippet editor records key presses into escapes, for example Ctrl+B then c gives `\\x02c`; arrows, function keys and Alt combinations follow xterm (`2bdbded`)\n- Snippets can have a shortcut that works while a terminal has focus, without being pinned to the quick bar (`0d90193`)\n- The quick bar is managed from the snippets panel: pin or unpin with the pin button, drag to reorder, up to 32 pins (`0d90193`)\n\n## Terminal and completion\n\n- A fully typed command or option stays in the completion list, on top with its description (`8aab16a`)\n- The history hint moved to the top of the completion list, the root level no longer shows the current directory row, and the inline AI icon stays visible while scrolling shell history (`922f130`)\n\n## Sync, forwarding and MCP\n\n- WebDAV encrypted sync on mobile (`213f36e`)\n- Remote forwards now show why the connection dropped (network, server disconnect or SSH protocol error), and the diagnostics log records a disconnect entry. When reconnecting is refused because the server still holds the old listener, it retries every 15 seconds up to 8 times (`f436151`)\n- When all 16 MCP sessions are taken, a newly approved connection replaces the longest idle session with no call in flight. Before, agents that restarted repeatedly could only reconnect after restarting Sshairy (`5b420f0`)\n- MCP terminal screen reads replace s\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-dc98f96c.ipa",
-      "size": 24772546,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "Poki",
       "bundleIdentifier": "nz.zheha.poki",
       "developerName": "JosssphZhou",
@@ -1162,38 +1226,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
       "size": 100154929,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "HGhub",
-      "bundleIdentifier": "com.hghub.player",
-      "developerName": "Minireel",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.8 (Build 0.0.8) · 2026-12-09 16:28\n\n# HGhub v0.0.8\n\n本次更新带来跟随系统的深浅色外观、更快的冷启动、移动端底栏开关，并集中修复了播放填充、搜索封面、评论分页与聚合搜索提示的问题；安卓端系统栏留白也已适配。\n\n## 新增与调整\n\n- **外观跟随系统**：设置中的「深色外观」开关改为「外观」下拉，可选「跟随系统 / 浅色 / 深色」，默认跟随系统，随系统深浅色实时切换（#121，感谢 @Rensr0）。\n- **冷启动更快**：插件并行初始化限制并发（最多同时 4 个），首页片源列表增加本地缓存，插件更新检查不再重复拉取列表（#121，感谢 @Rensr0）。\n- **移动端底栏**：新增「底部导航显示图标」开关（仅手机设置可见，默认关闭仅显示文字），底栏高度随开关联动；预览底栏改为半透明（#121，感谢 @Rensr0）。\n- **播放填充可切换**：全屏控制栏的「放大铺满 / 完整适应」胶囊对横屏视频同样可用；横屏与竖屏视频的适应方式都按片源记忆，换集后回到默认的完整适应（#117，感谢 @CryptographyBloke）。\n- **首页读取片源失败可重试**：读取超时（20 秒）或失败时显示「读取片源失败」与「重试读取片源」，不再一直停在「正在加载…」。\n\n## 修复\n\n- 移动端竖屏视频在竖屏视口下默认铺满，起播不再先按封面完整显示再跳成铺满（#74、#115、#117）。\n- 评论分页游标回环时结束并给出提示，不再静默消失（#118，感谢 @CryptographyBloke）。\n- 搜索结果封面加载失败时显示标题占位；标题按字符截取，emoji 开头的标题不再出现半个字符；同一地址失败后自动重试一次（#119，感谢 @CryptographyBloke），卡片与片库的同类标题截取一并修正。\n- 聚合搜索把「来源失败」与「翻页失败」分开计数并一次性播报，修复同一失败被重复提示（#116，感谢 @usfese）。\n- 安卓底部导航与系统三键栏重叠：按系统栏、刘海与手势区高度留白（#108，感谢 @hujingnb）。\n- HPP：`url` 的 `search` / `hash` 遵循 WHATWG 语义——赋值时只去掉一个前导 `?` / `#`，空查询串与空片段读取为空字符串（#110，感谢 @Sinfinal）；`TextDecoder` 与 `hg.codec.decodeText` 只在 UTF-8 下去除 BOM，其余字符集不再误判（#111，感谢 @Sinfinal）。\n\n## 验证范围\n\n- 自动化验证在 Linux 构建机上完成：`tsc` 两项、`vite build`、HPP `cargo test`、`--browsing`、`--experience` 全部通过。\n- `--frontend`、`--social` 两个脚本在本次基线上仍因环境问题失败（收藏按钮等待超时、分类页视频数量断言），与上一版基线同因，因此 #118 / #119 新增的断言未被执行，这两处只做了代码核对。\n- Windows、Android 实机未在本轮逐项验收；iOS、macOS 安装包仍未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.7...v0.0.8",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.0.8",
-          "date": "2026-12-09T08:28:20Z",
-          "localizedDescription": "# HGhub v0.0.8\n\n本次更新带来跟随系统的深浅色外观、更快的冷启动、移动端底栏开关，并集中修复了播放填充、搜索封面、评论分页与聚合搜索提示的问题；安卓端系统栏留白也已适配。\n\n## 新增与调整\n\n- **外观跟随系统**：设置中的「深色外观」开关改为「外观」下拉，可选「跟随系统 / 浅色 / 深色」，默认跟随系统，随系统深浅色实时切换（#121，感谢 @Rensr0）。\n- **冷启动更快**：插件并行初始化限制并发（最多同时 4 个），首页片源列表增加本地缓存，插件更新检查不再重复拉取列表（#121，感谢 @Rensr0）。\n- **移动端底栏**：新增「底部导航显示图标」开关（仅手机设置可见，默认关闭仅显示文字），底栏高度随开关联动；预览底栏改为半透明（#121，感谢 @Rensr0）。\n- **播放填充可切换**：全屏控制栏的「放大铺满 / 完整适应」胶囊对横屏视频同样可用；横屏与竖屏视频的适应方式都按片源记忆，换集后回到默认的完整适应（#117，感谢 @CryptographyBloke）。\n- **首页读取片源失败可重试**：读取超时（20 秒）或失败时显示「读取片源失败」与「重试读取片源」，不再一直停在「正在加载…」。\n\n## 修复\n\n- 移动端竖屏视频在竖屏视口下默认铺满，起播不再先按封面完整显示再跳成铺满（#74、#115、#117）。\n- 评论分页游标回环时结束并给出提示，不再静默消失（#118，感谢 @CryptographyBloke）。\n- 搜索结果封面加载失败时显示标题占位；标题按字符截取，emoji 开头的标题不再出现半个字符；同一地址失败后自动重试一次（#119，感谢 @CryptographyBloke），卡片与片库的同类标题截取一并修正。\n- 聚合搜索把「来源失败」与「翻页失败」分开计数并一次性播报，修复同一失败被重复提示（#116，感谢 @usfese）。\n- 安卓底部导航与系统三键栏重叠：按系统栏、刘海与手势区高度留白（#108，感谢 @hujingnb）。\n- HPP：`url` 的 `search` / `hash` 遵循 WHATWG 语义——赋值时只去掉一个前导 `?` / `#`，空查询串与空片段读取为空字符串（#110，感谢 @Sinfinal）；`TextDecoder` 与 `hg.codec.decodeText` 只在 UTF-8 下去除 BOM，其余字符集不再误判（#111，感谢 @Sinfinal）。\n\n## 验证范围\n\n- 自动化验证在 Linux 构建机上完成：`tsc` 两项、`vite build`、HPP `cargo test`、`--browsing`、`--experience` 全部通过。\n- `--frontend`、`--social` 两个脚本在本次基线上仍因环境问题失败（收藏按钮等待超时、分类页视频数量断言），与上一版基线同因，因此 #118 / #119 新增的断言未被执行，这两处只做了代码核对。\n- Windows、Android 实机未在本轮逐项验收；iOS、macOS 安装包仍未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.7...v0.0.8",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-81b61bd5.ipa",
-          "size": 5576478,
-          "buildVersion": "0.0.8",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.0.8",
-      "versionDate": "2026-12-09T08:28:20Z",
-      "versionDescription": "# HGhub v0.0.8\n\n本次更新带来跟随系统的深浅色外观、更快的冷启动、移动端底栏开关，并集中修复了播放填充、搜索封面、评论分页与聚合搜索提示的问题；安卓端系统栏留白也已适配。\n\n## 新增与调整\n\n- **外观跟随系统**：设置中的「深色外观」开关改为「外观」下拉，可选「跟随系统 / 浅色 / 深色」，默认跟随系统，随系统深浅色实时切换（#121，感谢 @Rensr0）。\n- **冷启动更快**：插件并行初始化限制并发（最多同时 4 个），首页片源列表增加本地缓存，插件更新检查不再重复拉取列表（#121，感谢 @Rensr0）。\n- **移动端底栏**：新增「底部导航显示图标」开关（仅手机设置可见，默认关闭仅显示文字），底栏高度随开关联动；预览底栏改为半透明（#121，感谢 @Rensr0）。\n- **播放填充可切换**：全屏控制栏的「放大铺满 / 完整适应」胶囊对横屏视频同样可用；横屏与竖屏视频的适应方式都按片源记忆，换集后回到默认的完整适应（#117，感谢 @CryptographyBloke）。\n- **首页读取片源失败可重试**：读取超时（20 秒）或失败时显示「读取片源失败」与「重试读取片源」，不再一直停在「正在加载…」。\n\n## 修复\n\n- 移动端竖屏视频在竖屏视口下默认铺满，起播不再先按封面完整显示再跳成铺满（#74、#115、#117）。\n- 评论分页游标回环时结束并给出提示，不再静默消失（#118，感谢 @CryptographyBloke）。\n- 搜索结果封面加载失败时显示标题占位；标题按字符截取，emoji 开头的标题不再出现半个字符；同一地址失败后自动重试一次（#119，感谢 @CryptographyBloke），卡片与片库的同类标题截取一并修正。\n- 聚合搜索把「来源失败」与「翻页失败」分开计数并一次性播报，修复同一失败被重复提示（#116，感谢 @usfese）。\n- 安卓底部导航与系统三键栏重叠：按系统栏、刘海与手势区高度留白（#108，感谢 @hujingnb）。\n- HPP：`url` 的 `search` / `hash` 遵循 WHATWG 语义——赋值时只去掉一个前导 `?` / `#`，空查询串与空片段读取为空字符串（#110，感谢 @Sinfinal）；`TextDecoder` 与 `hg.codec.decodeText` 只在 UTF-8 下去除 BOM，其余字符集不再误判（#111，感谢 @Sinfinal）。\n\n## 验证范围\n\n- 自动化验证在 Linux 构建机上完成：`tsc` 两项、`vite build`、HPP `cargo test`、`--browsing`、`--experience` 全部通过。\n- `--frontend`、`--social` 两个脚本在本次基线上仍因环境问题失败（收藏按钮等待超时、分类页视频数量断言），与上一版基线同因，因此 #118 / #119 新增的断言未被执行，这两处只做了代码核对。\n- Windows、Android 实机未在本轮逐项验收；iOS、macOS 安装包仍未完成设备可用性验收。\n\n## 下载说明\n\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nHGhub 与 HPP 插件协议仍处于完善阶段，欢迎反馈问题。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.7...v0.0.8",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-81b61bd5.ipa",
-      "size": 5576478,
-      "minOSVersion": "15.0"
     },
     {
       "name": "JoyComic",
@@ -1969,38 +2001,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/FocuBili-df01f314.ipa",
       "size": 22012768,
       "minOSVersion": "13.0"
-    },
-    {
-      "name": "Venera Next",
-      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
-      "developerName": "CyrilPeng",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nVenera Next 是跨平台漫画阅读器，支持本地漫画、WebDAV 与第三方网络漫画源，覆盖 Android、iOS、Windows、Linux、macOS 与鸿蒙。\n\nVenera Next 来自 GitHub 开源项目 CyrilPeng/Venera-Next，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.19.0 (Build 256) · 2026-12-03 13:30\n\n### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从列表打开时沿用列表封面（#221）。\n- 修复空章节黑屏和异常页码，显示暂无图片提示并允许重试（#223）。\n- 修复源站短暂返回空内容后封面持续加载失败的问题。已有的空缓存会在再次加载时清除（#233）。\n- 修复从首页「历史」打开本地漫画并返回后封面悬浮残留的问题（#216）。\n- 修复 Android 外链或文本分享拉起重复引擎，导致 SQLite 数据库锁冲突的问题（#209）。\n- 修复官网 Linux 安装说明错位、长文本挤占布局，以及封面越界遮挡内容的问题。\n- 鸿蒙更新提醒统一使用正式版本称呼，并明确覆盖升级需要沿用原签名密钥。\n\n鸿蒙安装指南 / HarmonyOS installation: [简体中文](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.zh.md) · [English](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.en.md)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Venera-Next.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.19.0",
-          "date": "2026-12-03T05:30:33Z",
-          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从列表打开时沿用列表封面（#221）。\n- 修复空章节黑屏和异常页码，显示暂无图片提示并允许重试（#223）。\n- 修复源站短暂返回空内容后封面持续加载失败的问题。已有的空缓存会在再次加载时清除（#233）。\n- 修复从首页「历史」打开本地漫画并返回后封面悬浮残留的问题（#216）。\n- 修复 Android 外链或文本分享拉起重复引擎，导致 SQLite 数据库锁冲突的问题（#209）。\n- 修复官网 Linux 安装说明错位、长文本挤占布局，以及封面越界遮挡内容的问题。\n- 鸿蒙更新提醒统一使用正式版本称呼，并明确覆盖升级需要沿用原签名密钥。\n\n鸿蒙安装指南 / HarmonyOS installation: [简体中文](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.zh.md) · [English](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.en.md)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-6434a568.ipa",
-          "size": 22073920,
-          "buildVersion": "256",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.19.0",
-      "versionDate": "2026-12-03T05:30:33Z",
-      "versionDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从列表打开时沿用列表封面（#221）。\n- 修复空章节黑屏和异常页码，显示暂无图片提示并允许重试（#223）。\n- 修复源站短暂返回空内容后封面持续加载失败的问题。已有的空缓存会在再次加载时清除（#233）。\n- 修复从首页「历史」打开本地漫画并返回后封面悬浮残留的问题（#216）。\n- 修复 Android 外链或文本分享拉起重复引擎，导致 SQLite 数据库锁冲突的问题（#209）。\n- 修复官网 Linux 安装说明错位、长文本挤占布局，以及封面越界遮挡内容的问题。\n- 鸿蒙更新提醒统一使用正式版本称呼，并明确覆盖升级需要沿用原签名密钥。\n\n鸿蒙安装指南 / HarmonyOS installation: [简体中文](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.zh.md) · [English](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.en.md)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-6434a568.ipa",
-      "size": 22073920,
-      "minOSVersion": "14.0"
     },
     {
       "name": "T3Code",
