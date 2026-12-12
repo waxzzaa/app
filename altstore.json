@@ -7,22 +7,317 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.liuliuya.PiliNative",
-    "dev.sshairy.sshairy",
-    "com.github.cyrilpeng.veneranext"
+    "com.cupo.x",
+    "com.local.STV",
+    "com.nssurge.inc.surge-ios"
   ],
   "apps": [
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.19 (Build 20) · 2026-12-12 15:27\n\n## CupO-X v1.0.19\n\n### 核心修复与体验升级\n\n1. **修复播放页画面比例循环切换异常**\n   - 根治播放页画面比例切换一圈后无法恢复原始 16:9 的底层参数 Bug，同步校正 Apple EDR 原生层填充比例行为，确保各比例模式精准还原。\n\n2. **Android 永久正式签名 & 应用内一键检查更新**\n   - Android / TV 端全面切用永久固定正式签名，支持未来版本无缝直接覆盖安装。\n   - 新增「设置 → 检查更新」功能，支持国内多镜像加速拉取版本清单与安装包、内置 SHA-256 完整性校验及应用内一键下载安装。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n3. **直播自动续播 & TV 侧栏零误触**\n   - 点击进入「直播」页自动续播上次观看频道，并对 TV 侧栏导航路过场景做好防护，杜绝焦点经过时误触起播。\n\n4. **TV 直播遥控器 180ms 防抖秒换台**\n   - 直播播放页支持遥控器上下键与频道加减键快速换台，接入 180ms 防抖机制，连按顺滑选台、松手即切不卡顿。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.19-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.19-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.19-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.19-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.19-android-armeabi_v7a.apk`\n- **更新清单与校验**：`latest.json`、`SHA256SUMS.txt`",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-12T07:27:14Z",
+          "localizedDescription": "## CupO-X v1.0.19\n\n### 核心修复与体验升级\n\n1. **修复播放页画面比例循环切换异常**\n   - 根治播放页画面比例切换一圈后无法恢复原始 16:9 的底层参数 Bug，同步校正 Apple EDR 原生层填充比例行为，确保各比例模式精准还原。\n\n2. **Android 永久正式签名 & 应用内一键检查更新**\n   - Android / TV 端全面切用永久固定正式签名，支持未来版本无缝直接覆盖安装。\n   - 新增「设置 → 检查更新」功能，支持国内多镜像加速拉取版本清单与安装包、内置 SHA-256 完整性校验及应用内一键下载安装。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n3. **直播自动续播 & TV 侧栏零误触**\n   - 点击进入「直播」页自动续播上次观看频道，并对 TV 侧栏导航路过场景做好防护，杜绝焦点经过时误触起播。\n\n4. **TV 直播遥控器 180ms 防抖秒换台**\n   - 直播播放页支持遥控器上下键与频道加减键快速换台，接入 180ms 防抖机制，连按顺滑选台、松手即切不卡顿。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.19-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.19-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.19-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.19-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.19-android-armeabi_v7a.apk`\n- **更新清单与校验**：`latest.json`、`SHA256SUMS.txt`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-309ab2e0.ipa",
+          "size": 16402380,
+          "buildVersion": "20",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.19",
+      "versionDate": "2026-12-12T07:27:14Z",
+      "versionDescription": "## CupO-X v1.0.19\n\n### 核心修复与体验升级\n\n1. **修复播放页画面比例循环切换异常**\n   - 根治播放页画面比例切换一圈后无法恢复原始 16:9 的底层参数 Bug，同步校正 Apple EDR 原生层填充比例行为，确保各比例模式精准还原。\n\n2. **Android 永久正式签名 & 应用内一键检查更新**\n   - Android / TV 端全面切用永久固定正式签名，支持未来版本无缝直接覆盖安装。\n   - 新增「设置 → 检查更新」功能，支持国内多镜像加速拉取版本清单与安装包、内置 SHA-256 完整性校验及应用内一键下载安装。\n   - > **升级提示**：首次从旧版切换至正式签名版需先卸载旧版安装一次，后续全版本均可应用内直接覆盖更新。\n\n3. **直播自动续播 & TV 侧栏零误触**\n   - 点击进入「直播」页自动续播上次观看频道，并对 TV 侧栏导航路过场景做好防护，杜绝焦点经过时误触起播。\n\n4. **TV 直播遥控器 180ms 防抖秒换台**\n   - 直播播放页支持遥控器上下键与频道加减键快速换台，接入 180ms 防抖机制，连按顺滑选台、松手即切不卡顿。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码配置。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.19-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.19-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.19-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.19-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.19-android-armeabi_v7a.apk`\n- **更新清单与校验**：`latest.json`、`SHA256SUMS.txt`",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-309ab2e0.ipa",
+      "size": 16402380,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.23 (Build 24) · 2026-12-12 14:49\n\n### 更新内容\n\n- **音乐板块界面与多端布局升级**：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n- **在线歌单搜索全端接入（#130）**：在插件规范新增可选 `searchPlaylists` 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n- **PC 桌面端 HEIC / HEIF 封面转码兼容**：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n- **弹幕大字号、7 档速度与移动端防掉帧优化**：\n  - 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 `240% / 38pt`，Android 手机/平板/TV 最高 `250% / 40sp`，PC 桌面端 `12–52px` 且解除 `280px` 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。\n  - Android TV 新增遥控器专属「弹幕设置」侧边面板（支持实时预览）与「我的 → 电视弹幕偏好」全局入口。\n  - iOS 重构为原生 `CADisplayLink`（60/120Hz ProMotion）+ `CALayer` 对象池 + `CGImage` 精灵缓存渲染；Android 引入 `ImageBitmap` 精灵缓存、VSync 单调插值时钟与后台线程排布；PC 桌面端改用 `ValueNotifier` 直驱重绘与 `TextPainter` 缓存，显著减少掉帧卡顿。\n- **iOS 隐私锁与细节修复（#126）**：修复后台重锁后「继续观看」列表未立即刷新隐藏的问题。\n\n---\n- **iOS**：包内版本 1.0.23 build 24（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.23-android（versionCode 123）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4481075f726f271e0c8454e1d4c2f1641150c2c\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48940725680",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.23",
+          "date": "2026-12-12T06:49:42Z",
+          "localizedDescription": "### 更新内容\n\n- **音乐板块界面与多端布局升级**：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n- **在线歌单搜索全端接入（#130）**：在插件规范新增可选 `searchPlaylists` 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n- **PC 桌面端 HEIC / HEIF 封面转码兼容**：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n- **弹幕大字号、7 档速度与移动端防掉帧优化**：\n  - 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 `240% / 38pt`，Android 手机/平板/TV 最高 `250% / 40sp`，PC 桌面端 `12–52px` 且解除 `280px` 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。\n  - Android TV 新增遥控器专属「弹幕设置」侧边面板（支持实时预览）与「我的 → 电视弹幕偏好」全局入口。\n  - iOS 重构为原生 `CADisplayLink`（60/120Hz ProMotion）+ `CALayer` 对象池 + `CGImage` 精灵缓存渲染；Android 引入 `ImageBitmap` 精灵缓存、VSync 单调插值时钟与后台线程排布；PC 桌面端改用 `ValueNotifier` 直驱重绘与 `TextPainter` 缓存，显著减少掉帧卡顿。\n- **iOS 隐私锁与细节修复（#126）**：修复后台重锁后「继续观看」列表未立即刷新隐藏的问题。\n\n---\n- **iOS**：包内版本 1.0.23 build 24（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.23-android（versionCode 123）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4481075f726f271e0c8454e1d4c2f1641150c2c\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48940725680",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ca1b6d2c.ipa",
+          "size": 61310730,
+          "buildVersion": "24",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.22",
+          "date": "2026-12-11T08:14:46Z",
+          "localizedDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-402a57c5.ipa",
+          "size": 60982156,
+          "buildVersion": "23",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.21",
+          "date": "2026-12-10T11:03:25Z",
+          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-8b0dba58.ipa",
+          "size": 60809009,
+          "buildVersion": "22",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.23",
+      "versionDate": "2026-12-12T06:49:42Z",
+      "versionDescription": "### 更新内容\n\n- **音乐板块界面与多端布局升级**：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n- **在线歌单搜索全端接入（#130）**：在插件规范新增可选 `searchPlaylists` 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n- **PC 桌面端 HEIC / HEIF 封面转码兼容**：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n- **弹幕大字号、7 档速度与移动端防掉帧优化**：\n  - 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 `240% / 38pt`，Android 手机/平板/TV 最高 `250% / 40sp`，PC 桌面端 `12–52px` 且解除 `280px` 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。\n  - Android TV 新增遥控器专属「弹幕设置」侧边面板（支持实时预览）与「我的 → 电视弹幕偏好」全局入口。\n  - iOS 重构为原生 `CADisplayLink`（60/120Hz ProMotion）+ `CALayer` 对象池 + `CGImage` 精灵缓存渲染；Android 引入 `ImageBitmap` 精灵缓存、VSync 单调插值时钟与后台线程排布；PC 桌面端改用 `ValueNotifier` 直驱重绘与 `TextPainter` 缓存，显著减少掉帧卡顿。\n- **iOS 隐私锁与细节修复（#126）**：修复后台重锁后「继续观看」列表未立即刷新隐藏的问题。\n\n---\n- **iOS**：包内版本 1.0.23 build 24（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.23-android（versionCode 123）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4481075f726f271e0c8454e1d4c2f1641150c2c\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48940725680",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ca1b6d2c.ipa",
+      "size": 61310730,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Surge 6",
+      "bundleIdentifier": "com.nssurge.inc.surge-ios",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "网络调试代理 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4058) · 2026-12-12 12:07\n\n自动同步：Surge 6 6.100.0 (Build 4058)",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.100.0",
+          "date": "2026-12-12T04:07:26Z",
+          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4058)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-3e62d203.ipa",
+          "size": 56172517,
+          "buildVersion": "4058",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.0.1",
+          "date": "2026-11-23T16:00:37Z",
+          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
+          "size": 52824731,
+          "buildVersion": "4037",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-14T08:05:22Z",
+          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
+          "size": 44435617,
+          "buildVersion": "4026",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "5.22.1",
+          "date": "2026-09-14T17:00:00Z",
+          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
+          "size": 53203069,
+          "buildVersion": "3838",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.100.0",
+      "versionDate": "2026-12-12T04:07:26Z",
+      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4058)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-3e62d203.ipa",
+      "size": 56172517,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "swipt-automation",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 113) · 2026-12-12 10:51\n\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-12T02:51:05Z",
+          "localizedDescription": "* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+          "size": 65661856,
+          "buildVersion": "113",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-12T02:51:05Z",
+      "versionDescription": "* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+      "size": 65661856,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.0 · 2026-12-12 08:00\n\n音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-12T00:00:00Z",
+          "localizedDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-09f4e79c.ipa",
+          "size": 67364888
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-10T19:13:44Z",
+          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6ef8ec27.ipa",
+          "size": 22719774
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-45d0a824.ipa",
+          "size": 11056223
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:08Z",
+          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-546285d7.ipa",
+          "size": 22620807
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-723ba423.ipa",
+          "size": 10929187
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0",
+      "versionDate": "2026-12-12T00:00:00Z",
+      "versionDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-09f4e79c.ipa",
+      "size": 67364888
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.0 · 2026-12-12 08:00\n\n音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
+      "tintColor": "#EE3B45",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-12T00:00:00Z",
+          "localizedDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-09f4e79c.ipa",
+          "size": 67364888
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-10T19:13:44Z",
+          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6ef8ec27.ipa",
+          "size": 22719774
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-45d0a824.ipa",
+          "size": 11056223
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:08Z",
+          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-546285d7.ipa",
+          "size": 22620807
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-723ba423.ipa",
+          "size": 10929187
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0",
+      "versionDate": "2026-12-12T00:00:00Z",
+      "versionDescription": "音多 2.0\n- 起播提速：抽到哪家就放哪家，酷狗、QQ 起播明显变快\n- 没会员时借别家音源会明确提示，并指引去官方 App 开通会员——音多不破解任何平台会员\n- 修复切歌偶尔卡住、断流重取、开头缓存拼错版本\n- 灵动岛正在播放、歌词字体扩充、壁纸广场、今天页卡片\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-09f4e79c.ipa",
+      "size": 67364888
+    },
     {
       "name": "轻哩 LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
       "subtitle": "面向 iPhone 和 iPad 的哔哩哔哩第三方客户端",
-      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.72 · 2026-12-11 22:49\n\n### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（#38）。\n- 空降助手：和内置备用地址相同的服务器显示为备用，打开页面时只同步一次（#39）。\n- 直播间的关注按钮改用直播间样式。\n- 听视频开始或继续时，会暂停正在播放的视频、直播和画中画，避免两路声音同时响。\n\n### 修复\n\n- 评论区的 GIF 图片会动了。\n- 从搜索结果进视频，右滑会回到搜索结果，不再回到首页。\n- 弱网下启动检查不再一直转圈、重试不停。\n- iPhone Duo 横放时，视频页的标签胶囊避开了屏幕圆角；放大界面后，首页和动态的页头也会避开状态栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "localizedDescription": "📖 应用介绍\n\n轻哩 LiLite 是面向 iPhone 和 iPad 的哔哩哔哩（B站）第三方客户端。SwiftUI 原生界面，支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer。\n\n安装包为未签名 IPA，需要自行签名安装。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.0.73 · 2026-12-12 07:51\n\n### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼中楼手势返回，评论区不再变暗闪一下。\n  - 点发评论按钮，按钮不再消失、键盘收回后又闪出来。\n  - 楼中楼的「按时间 / 按热度」排版对齐了。\n  - 点进空间页和返回时不再闪出错乱的布局。\n  - 去掉了下拉刷新。\n- 用了主题时，底栏图标偶尔先闪一下系统图标再变回主题图标。\n- 竖屏视频偶尔有画面没声音、要划走再回来才有声（#42）：播放器发现这种情况会自己恢复一次。真正的原因还没确认，更新后仍遇到请反馈。\n- 听视频的 0.75× 和 1.25× 之前会被记成 0.8× 和 1.3×。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/liuliuya2333/LiLite/main/Resources/Brand/icon.png",
       "tintColor": "#3F8DF5",
       "category": "entertainment",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.0.73",
+          "date": "2026-12-11T23:51:30Z",
+          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼中楼手势返回，评论区不再变暗闪一下。\n  - 点发评论按钮，按钮不再消失、键盘收回后又闪出来。\n  - 楼中楼的「按时间 / 按热度」排版对齐了。\n  - 点进空间页和返回时不再闪出错乱的布局。\n  - 去掉了下拉刷新。\n- 用了主题时，底栏图标偶尔先闪一下系统图标再变回主题图标。\n- 竖屏视频偶尔有画面没声音、要划走再回来才有声（#42）：播放器发现这种情况会自己恢复一次。真正的原因还没确认，更新后仍遇到请反馈。\n- 听视频的 0.75× 和 1.25× 之前会被记成 0.8× 和 1.3×。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-308c52ed.ipa",
+          "size": 38424180,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.72",
           "date": "2026-12-11T14:49:52Z",
@@ -54,13 +349,100 @@
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d9d1cda8.ipa",
           "size": 37302136,
           "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.73",
+      "versionDate": "2026-12-11T23:51:30Z",
+      "versionDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼中楼手势返回，评论区不再变暗闪一下。\n  - 点发评论按钮，按钮不再消失、键盘收回后又闪出来。\n  - 楼中楼的「按时间 / 按热度」排版对齐了。\n  - 点进空间页和返回时不再闪出错乱的布局。\n  - 去掉了下拉刷新。\n- 用了主题时，底栏图标偶尔先闪一下系统图标再变回主题图标。\n- 竖屏视频偶尔有画面没声音、要划走再回来才有声（#42）：播放器发现这种情况会自己恢复一次。真正的原因还没确认，更新后仍遇到请反馈。\n- 听视频的 0.75× 和 1.25× 之前会被记成 0.8× 和 1.3×。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-308c52ed.ipa",
+      "size": 38424180,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.2.0 (Build 19) · 2026-12-12 04:08\n\n## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-11T20:08:04Z",
+          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-f25d963f.ipa",
+          "size": 12655110,
+          "buildVersion": "19",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2.0",
+      "versionDate": "2026-12-11T20:08:04Z",
+      "versionDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-f25d963f.ipa",
+      "size": 12655110,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv3.6 · 2026-12-12 02:14\n\n本版主线：把「私人漫游」做成真正的电台，并把每日推荐与漫游合成一个入口；两个端一起新增「我的」页壁纸与玻璃质感。以下为用户可见的全部变化。\n\n**新增**\n\n1. 私人漫游：五个平台都能开漫游电台，锁屏后长时间连续播放不再断流。\n2. 每日推荐与私人漫游合并为同一个入口，进入时按当前平台取歌；还没形成个人口味时，自动补上该平台的公开榜单。\n3. 合集页常驻收藏、播放、随机三个主按钮，歌单、专辑、下载合集一致。\n4. 下载合集、QQ 歌单、QQ 专辑支持随机播放：从随机一首开始，后续队列也保持随机。\n5. 「我的」页壁纸：竖屏与横屏可分别选图，支持拖动裁切、更换与清除。\n6. 壁纸作用范围可选：只用于「我的」页，或同时铺到其他板块页。\n7. 「我的」页玻璃效果开关：iOS 26 及以上为液态玻璃，其余版本为磨砂。\n8. 探索页顶部新增五平台标签，一键切换网易云、QQ、酷狗、汽水、波点。\n9. 首页快捷入口在内容未加载完或加载失败时也会显示。\n10. 首页「每日推荐」卡片改用本平台配色，并显示当天第一首歌的封面。\n11. 播放页收起操控栏后仍显示歌词，轻点或下滑即可召回操控栏。\n12. 电台播放时，歌词区会说明当前歌词是自动匹配还是手动指定。\n\n**改进**\n\n13. 切歌不再出现无声空白，上一首会持续响到下一首就绪。\n14. 漫游换歌失败会自动重试，也不会把刚听过的歌再塞回来。\n15. 漫游的「不喜欢」只对网易云生效，其他平台不会误报。\n16. 汽水漫游遇到空列表自动重开一轮，继续播放。\n17. 每日推荐和探索页的缓存按账号隔离，切换账号后不会看到上一个账号的内容。\n18. 登录已过期的账号不会再被当成当前账号。\n19. 网易云的推荐与榜单请求可以指定平台，不会再被当前选中的平台顶掉。\n20. 合集 Cover Flow 与普通列表互不影响：横屏封面墙有独立底色，也不再叠加环境色。\n21. 合集页标题不再重复显示，长标题自动缩小保持一行。\n22. QQ 精选页快速切换分类或账号时不再串页、不再闪回旧数据。\n23. 没有歌词条时底部标签栏铺满整行，与安卓端一致。\n24. 空态与失败提示统一为「暂无歌曲」「暂未取得歌单」「暂未取得下一首，请点击下一首重试」。\n25. 安卓端「我的」页的玻璃与壁纸与 iOS 对齐，并支持在应用内选择本地图片。\n\n**下载**\n\n| 平台 | 文件 | 要求 |\n| --- | --- | --- |\n| Android | `Antunes-3.6.apk`（versionCode 36） | Android 10（API 29）及以上 |\n| iOS | `Antunes-3.6.ipa`（构建号 47） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在本仓库 `3.6` 分支（安装包在 `dist/`），上一个发布分支是 `3.5`。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.6",
+          "date": "2026-12-11T18:14:34Z",
+          "localizedDescription": "本版主线：把「私人漫游」做成真正的电台，并把每日推荐与漫游合成一个入口；两个端一起新增「我的」页壁纸与玻璃质感。以下为用户可见的全部变化。\n\n**新增**\n\n1. 私人漫游：五个平台都能开漫游电台，锁屏后长时间连续播放不再断流。\n2. 每日推荐与私人漫游合并为同一个入口，进入时按当前平台取歌；还没形成个人口味时，自动补上该平台的公开榜单。\n3. 合集页常驻收藏、播放、随机三个主按钮，歌单、专辑、下载合集一致。\n4. 下载合集、QQ 歌单、QQ 专辑支持随机播放：从随机一首开始，后续队列也保持随机。\n5. 「我的」页壁纸：竖屏与横屏可分别选图，支持拖动裁切、更换与清除。\n6. 壁纸作用范围可选：只用于「我的」页，或同时铺到其他板块页。\n7. 「我的」页玻璃效果开关：iOS 26 及以上为液态玻璃，其余版本为磨砂。\n8. 探索页顶部新增五平台标签，一键切换网易云、QQ、酷狗、汽水、波点。\n9. 首页快捷入口在内容未加载完或加载失败时也会显示。\n10. 首页「每日推荐」卡片改用本平台配色，并显示当天第一首歌的封面。\n11. 播放页收起操控栏后仍显示歌词，轻点或下滑即可召回操控栏。\n12. 电台播放时，歌词区会说明当前歌词是自动匹配还是手动指定。\n\n**改进**\n\n13. 切歌不再出现无声空白，上一首会持续响到下一首就绪。\n14. 漫游换歌失败会自动重试，也不会把刚听过的歌再塞回来。\n15. 漫游的「不喜欢」只对网易云生效，其他平台不会误报。\n16. 汽水漫游遇到空列表自动重开一轮，继续播放。\n17. 每日推荐和探索页的缓存按账号隔离，切换账号后不会看到上一个账号的内容。\n18. 登录已过期的账号不会再被当成当前账号。\n19. 网易云的推荐与榜单请求可以指定平台，不会再被当前选中的平台顶掉。\n20. 合集 Cover Flow 与普通列表互不影响：横屏封面墙有独立底色，也不再叠加环境色。\n21. 合集页标题不再重复显示，长标题自动缩小保持一行。\n22. QQ 精选页快速切换分类或账号时不再串页、不再闪回旧数据。\n23. 没有歌词条时底部标签栏铺满整行，与安卓端一致。\n24. 空态与失败提示统一为「暂无歌曲」「暂未取得歌单」「暂未取得下一首，请点击下一首重试」。\n25. 安卓端「我的」页的玻璃与壁纸与 iOS 对齐，并支持在应用内选择本地图片。\n\n**下载**\n\n| 平台 | 文件 | 要求 |\n| --- | --- | --- |\n| Android | `Antunes-3.6.apk`（versionCode 36） | Android 10（API 29）及以上 |\n| iOS | `Antunes-3.6.ipa`（构建号 47） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在本仓库 `3.6` 分支（安装包在 `dist/`），上一个发布分支是 `3.5`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-0fae8187.ipa",
+          "size": 10188558,
+          "minOSVersion": "17.0"
         },
         {
-          "version": "1.0.68",
-          "date": "2026-12-08T01:49:11Z",
-          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-ce4d8ac0.ipa",
-          "size": 37140992,
+          "version": "3.5",
+          "date": "2026-12-10T16:10:35Z",
+          "localizedDescription": "## 新增\n\n1. 播放时收起操控栏（双端）：听歌 3 秒无操作，进度条、播放键、音量条、底栏一起收起，歌词铺到底；碰歌词或空白立刻恢复。入口在播放页「⋯」→「歌词显示」下面，Android 在设置里。\n2. 歌词对齐（iOS）：「歌词显示」面板新增居左 / 居中 / 居右。\n3. 首页推荐「分组方式」：全屏分组 / 不分组 / 横屏分组。\n4. 完整免责声明页（双端）：关于页新增「查看完整免责声明」。\n5. 关于页新增「交流群」（Telegram）。\n6. 其他平台的推荐歌单可在本机直接打开（iOS）。\n7. 自定义音源「命中即播」（双端）：扫到达标音源当场起播，不等整轮扫描；同曲同档位听过的整曲落盘，下次直接本地起播。\n8. QQ 歌单页新增「随机播放」：整张歌单按随机顺序播放。\n\n## 修改\n\n9. 播放页右滑：横滑不再带动歌词，判定为横向就退出播放页；歌词页左滑翻到评论（iOS）。\n10. 流光歌词改为整条色带跨行连续，横屏三行也接得上（iOS）。\n11. 操控栏收起时歌词随之铺满，可视区高度变化后当前行自动回到正中（双端）。\n12. 「定位当前歌曲」统一挪到导航栏右上角，横屏与各种封面风格一致（iOS）。\n13. 首页各平台块按来源账号或游客身份取数，标题跟着平台名走（iOS）。\n14. 酷狗请求补上 Cookie、DFID 与 Android 参数，修复鉴权失败（iOS）。\n15. 未登录打开公开歌单、单曲链接时改用游客身份重试，不再直接报错（iOS）。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-d26e31f0.ipa",
+          "size": 10081907,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4",
+          "date": "2026-12-09T21:50:38Z",
+          "localizedDescription": "# Antunes 3.4\n\niOS：`Antunes-3.4.ipa`（构建号 41）　Android：`Antunes-3.4.apk`（versionCode 34，覆盖安装保留登录态）\n\n1. **播放来源拆成两种「自动」**：音质优先——同时问所有来源，先给出当前最高音质的先播；路径优先——按官方 → 其他已登录平台 → 自定义音源逐类尝试，每类内从所选档位逐档下降。\n2. **歌词可自定义**：导入 .ttf / .otf 字体，调字号、颜色（浅色与深色分开）与流光渐变。\n3. **主题色**：新增调色盘与十六进制输入，浅色、深色可分别设置。\n4. **歌单排序**：自建歌单可拖动或用上下按钮调整，只改本机顺序，亦可恢复服务端顺序。\n5. **封面 Cover Flow**：专辑、歌单封面可切换 Cover Flow 视图。\n6. **多平台推荐页**：可只留常用平台，平台标题收纳条可隐藏。\n7. **我的页**：可展示其他已登录账号的歌单。\n8. **登录数据导出 / 导入**：换设备不用逐个平台重新扫码。\n9. **自动续播**：冷启动接着上次进度播，并可设置「主动暂停时不续播」。\n10. **汽水听歌模式**：支持连续电台续播。\n11. **不再降档凑合**：所选档位所有来源都取不到时，继续找达标档位，而不是直接放低一档。\n12. **音质名跟着平台走**：臻品母带 2.0 / 臻品全景声 / 超清母带 / 蝰蛇母带 等，播放面板同时显示所选与实际档位。\n13. **下载如实标注**：记录按文件实际档位显示，不再标着无损、实际是母带。\n14. **自定义音源恢复取流**：取不到时直接显示原因（额度用尽、Key 失效、超时）。\n15. **登录过期可见**：账号被挤下线后在列表标注「（登录过期，请重新登录）」，重新登录即恢复。\n16. **错误提示具体化**：试听片段、下载不完整等情况分别提示，不再只报「播放失败」。\n17. **会员识别**：酷狗概念版会员可正确识别。\n18. **界面收紧**：多平台推荐页之间的空白收窄，切换平台不再出现大片空档。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-38be22e2.ipa",
+          "size": 10024079,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.1",
+          "date": "2026-12-07T19:00:56Z",
+          "localizedDescription": "## Antunes 3.1 更新内容\n\n### 自定义音源与音质\n- **完整高音质保留**：双端解除自定义音源最高只到 Hi-Res 的限制，完整支持并保留脚本声明的「超清母带 / 沉浸环绕声 / 高清臻音」等档位；Android 同步补全 FLAC STREAMINFO 采样率与位深解析。\n- **进度条音质菜单按实际音源切换**：双端点击进度条下方音质按钮时，按当前「播放来源」与实际命中的平台/自定义音源展示真实可用档位，并在列表顶部标注当前来源。\n- **修复 `.js` 文件导入失败**：iOS 改用 UIKit `UIDocumentPickerViewController`（`asCopy` + `NSFileCoordinator` 协同读取），解决 iOS 26+ 无法选中 `.js` 文件问题；Android 修复 Android 10–12 读取兼容性与长选文件超时；双端统一兼容 UTF-8(BOM)/UTF-16/GB18030 编码与混淆脚本识别，并移除剪贴板导入导出入口。\n\n### 播放与界面体验\n- **我喜欢的音乐 · 心动模式**：双端在网易云「我喜欢的音乐」歌单「选择」按钮左侧新增心动模式入口。\n- **播放页菜单精简**：双端将下载按钮移至「歌词来源」下方，播放模式合并收拢；iOS 端移除「音量」与菜单内「喜欢」入口并将「减少推荐」放在播放模式下方；Android 移除「歌词来源 / 播放来源」前缀图标并将勾选放在右侧。\n\n### Android 稳定性修复\n- 修复荣耀（MagicOS）及 Android 10–12 点击登录闪退及多次闪退后无法进 App 的问题（全 WebView 增加 `onRenderProcessGone` 恢复与护眼无模糊回退、KeyStore 跨类锁与异常容错、安全区与广播接收器 API 兼容、`crypto.randomUUID()` 降级兼容）。\n\n### 安装包\n- Android: `Antunes-3.1.apk`（Android 10 / API 29 及以上）\n- iOS: `Antunes-3.1.ipa`（需自签名安装）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-47d17033.ipa",
+          "size": 6738905,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.0",
+          "date": "2026-12-06T11:44:48Z",
+          "localizedDescription": "## Antunes 3.0\n\n聚合音乐客户端 · 一处听五家（网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐）· Android / iOS 双端同步发布。\n\n### 3.0 更新内容\n\n- **双端接入自定义音源（LX Music 2.0）**：支持从本地文件、链接、剪贴板导入与导出自定义音源脚本，支持单条启停、延迟检测与多平台解析播放；播放来源支持「自动 / 官方 / 其他已登录平台 / 自定义音源」。\n- **播放页快捷切换播放来源**：双端播放页 `...` 菜单中「歌词来源」上方新增「播放来源」开关，与「设置 → 播放来源」共用同一开关并双向实时同步，切换后从当前进度立即重载播放。\n- **实时音源与音质展示**：进度条下方实时区分「实际音质」「来源平台/音源 + 实际音质」与「本地 + 实际音质」。\n- **Android 体验与视觉优化**：\n  - 设置、存储、账号登录与导入等全部弹窗统一跟随磨砂玻璃背景（含顶部导航区域）；\n  - 放行自定义音源与 CDN 的 HTTP 明文音频请求链路；\n  - 修复酷狗推荐页因骨架屏误缓存导致的卡死问题，并将首页 8 路接口改为并发加载（加载显著提速）；\n  - 修复搜索框按下键盘回车误触发清空搜索栏的问题；\n  - 修复部分安卓机型（WebView < Chromium 111）底栏歌词显示一瞬间后变透明消失、以及渐变封面底部硬截断的问题；\n  - 适配 Android 13–16 预测性返回手势（`OnBackInvokedDispatcher`）与分层返回栈，系统侧滑返回逐级退回上一页而非直接退出应用；\n  - 修复汽水音乐扫码截屏切后台返回后一直停在「等待扫码」的问题，并将五平台全部扫码登录统一为退后台暂停、回前台立即唤醒的防重入轮询。\n\n### 致谢与参考\n\n- **[missuo](https://github.com/missuo) / [kumone](https://github.com/missuo/kumone)** 与 **MOE AI LLC**：上游原版项目作者，Antunes 的 iOS 核心架构、交互设计与绝大部分业务逻辑均源自 kumone。\n- **[youshen2](https://github.com/youshen2) / [MeloX](https://github.com/youshen2/MeloX)**（GPL-3.0）：参考了无损按帧定位播放、七档音质与降档回退提示、以及首页推荐板块槽位设计。\n- **[Wow-CaiCai](https://github.com/Wow-CaiCai) / [Coda](https://github.com/Wow-CaiCai/Coda)**（AGPL-3.0-or-later）：参考了五平台聚合形态、跨端界面组织方式，以及 **3.0 新增自定义音源的宿主页沙箱运行时、导入/导出、延迟检测与解析链路**。\n- **[lyswhut](https://github.com/lyswhut) / [LX Music（洛雪音乐）](https://github.com/lyswhut/lx-music-desktop)**：遵循 LX Music 2.0 自定义音源脚本宿主协议规范。\n- **node-qrcode**（MIT License）：二维码登录渲染。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8e4cf3ce.ipa",
+          "size": 6698253,
           "minOSVersion": "17.0"
         }
       ],
@@ -68,12 +450,76 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.72",
-      "versionDate": "2026-12-11T14:49:52Z",
-      "versionDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（#38）。\n- 空降助手：和内置备用地址相同的服务器显示为备用，打开页面时只同步一次（#39）。\n- 直播间的关注按钮改用直播间样式。\n- 听视频开始或继续时，会暂停正在播放的视频、直播和画中画，避免两路声音同时响。\n\n### 修复\n\n- 评论区的 GIF 图片会动了。\n- 从搜索结果进视频，右滑会回到搜索结果，不再回到首页。\n- 弱网下启动检查不再一直转圈、重试不停。\n- iPhone Duo 横放时，视频页的标签胶囊避开了屏幕圆角；放大界面后，首页和动态的页头也会避开状态栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-dcad84f7.ipa",
-      "size": 38264595,
+      "version": "3.6",
+      "versionDate": "2026-12-11T18:14:34Z",
+      "versionDescription": "本版主线：把「私人漫游」做成真正的电台，并把每日推荐与漫游合成一个入口；两个端一起新增「我的」页壁纸与玻璃质感。以下为用户可见的全部变化。\n\n**新增**\n\n1. 私人漫游：五个平台都能开漫游电台，锁屏后长时间连续播放不再断流。\n2. 每日推荐与私人漫游合并为同一个入口，进入时按当前平台取歌；还没形成个人口味时，自动补上该平台的公开榜单。\n3. 合集页常驻收藏、播放、随机三个主按钮，歌单、专辑、下载合集一致。\n4. 下载合集、QQ 歌单、QQ 专辑支持随机播放：从随机一首开始，后续队列也保持随机。\n5. 「我的」页壁纸：竖屏与横屏可分别选图，支持拖动裁切、更换与清除。\n6. 壁纸作用范围可选：只用于「我的」页，或同时铺到其他板块页。\n7. 「我的」页玻璃效果开关：iOS 26 及以上为液态玻璃，其余版本为磨砂。\n8. 探索页顶部新增五平台标签，一键切换网易云、QQ、酷狗、汽水、波点。\n9. 首页快捷入口在内容未加载完或加载失败时也会显示。\n10. 首页「每日推荐」卡片改用本平台配色，并显示当天第一首歌的封面。\n11. 播放页收起操控栏后仍显示歌词，轻点或下滑即可召回操控栏。\n12. 电台播放时，歌词区会说明当前歌词是自动匹配还是手动指定。\n\n**改进**\n\n13. 切歌不再出现无声空白，上一首会持续响到下一首就绪。\n14. 漫游换歌失败会自动重试，也不会把刚听过的歌再塞回来。\n15. 漫游的「不喜欢」只对网易云生效，其他平台不会误报。\n16. 汽水漫游遇到空列表自动重开一轮，继续播放。\n17. 每日推荐和探索页的缓存按账号隔离，切换账号后不会看到上一个账号的内容。\n18. 登录已过期的账号不会再被当成当前账号。\n19. 网易云的推荐与榜单请求可以指定平台，不会再被当前选中的平台顶掉。\n20. 合集 Cover Flow 与普通列表互不影响：横屏封面墙有独立底色，也不再叠加环境色。\n21. 合集页标题不再重复显示，长标题自动缩小保持一行。\n22. QQ 精选页快速切换分类或账号时不再串页、不再闪回旧数据。\n23. 没有歌词条时底部标签栏铺满整行，与安卓端一致。\n24. 空态与失败提示统一为「暂无歌曲」「暂未取得歌单」「暂未取得下一首，请点击下一首重试」。\n25. 安卓端「我的」页的玻璃与壁纸与 iOS 对齐，并支持在应用内选择本地图片。\n\n**下载**\n\n| 平台 | 文件 | 要求 |\n| --- | --- | --- |\n| Android | `Antunes-3.6.apk`（versionCode 36） | Android 10（API 29）及以上 |\n| iOS | `Antunes-3.6.ipa`（构建号 47） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在本仓库 `3.6` 分支（安装包在 `dist/`），上一个发布分支是 `3.5`。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-0fae8187.ipa",
+      "size": 10188558,
       "minOSVersion": "17.0"
+    },
+    {
+      "name": "Legado",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。\n\nLegado 来自 GitHub 开源项目 Aminark/legado-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.22 (Build 37) · 2026-12-11 23:40\n\n小浣熊阅读 0.1.22（构建 37），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读预设支持分别导入日间与夜间自定义背景图片，并可独立设置与重置文字颜色，开启外观联动后可跟随系统自动切换。\n- 修复 iOS 17 等环境下无法选定 JSON 文件导入朗读引擎的问题，增强各类编码与字段格式兼容；微软 Edge 在线朗读扩展至 14 个中文音色（含云扬 `zh-CN-YunyangNeural`）。\n- 修复快速连续点击翻页时偶发动画中断瞬跳的问题（覆盖、滑动、仿真模式）。\n- 修复 iOS 15 退出阅读后底部标签栏消失、批量测试书源崩溃及多处稳定性问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Legado.png",
+      "tintColor": "#LEGADO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.22",
+          "date": "2026-12-11T15:40:30Z",
+          "localizedDescription": "小浣熊阅读 0.1.22（构建 37），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读预设支持分别导入日间与夜间自定义背景图片，并可独立设置与重置文字颜色，开启外观联动后可跟随系统自动切换。\n- 修复 iOS 17 等环境下无法选定 JSON 文件导入朗读引擎的问题，增强各类编码与字段格式兼容；微软 Edge 在线朗读扩展至 14 个中文音色（含云扬 `zh-CN-YunyangNeural`）。\n- 修复快速连续点击翻页时偶发动画中断瞬跳的问题（覆盖、滑动、仿真模式）。\n- 修复 iOS 15 退出阅读后底部标签栏消失、批量测试书源崩溃及多处稳定性问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-3f507aa9.ipa",
+          "size": 30550874,
+          "buildVersion": "37",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.22",
+      "versionDate": "2026-12-11T15:40:30Z",
+      "versionDescription": "小浣熊阅读 0.1.22（构建 37），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读预设支持分别导入日间与夜间自定义背景图片，并可独立设置与重置文字颜色，开启外观联动后可跟随系统自动切换。\n- 修复 iOS 17 等环境下无法选定 JSON 文件导入朗读引擎的问题，增强各类编码与字段格式兼容；微软 Edge 在线朗读扩展至 14 个中文音色（含云扬 `zh-CN-YunyangNeural`）。\n- 修复快速连续点击翻页时偶发动画中断瞬跳的问题（覆盖、滑动、仿真模式）。\n- 修复 iOS 15 退出阅读后底部标签栏消失、批量测试书源崩溃及多处稳定性问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-3f507aa9.ipa",
+      "size": 30550874,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "NextTodo",
+      "bundleIdentifier": "cn.juniexd.nexttodo",
+      "developerName": "JunieXD",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.822 (Build 822) · 2026-12-11 23:33\n\n### 新功能\n\n- 新增鸿蒙版 App，支持 HarmonyOS 5 及以上的手机和平板，用侧载工具安装，提醒写进系统日历，有“接下来”“日程”“一周”“时间轴”“月历”五种桌面卡片。\n- 新增 ARM64 电脑的 Linux 安装包（deb 和 rpm）。\n- 新增 Linux 服务端的安装包，不用 Docker 也能部署服务器。\n- 设置里新增“插件”页，农历、节假日、倒数日、AI 整理、每日汇总、隐私锁等内置功能可以按设备开关。\n- 支持安装社区插件，可以从 GitHub 或文件安装，插件能加面板、页面、小标签、主题和通知，从 GitHub 安装的每天自动更新，也能退回上一个版本。\n- 可以换整套主题：默认、简洁、纸张、玻璃，在“设置 → 外观”里选。\n- 手机和电脑的 App 里可以登录几个账号，在设置里切换。\n- 提醒除了邮件，还能发到 QQ、飞书、钉钉、企业微信群和 Webhook。\n- 邮件提醒有了自己的设置页，可以设每日汇总、只提醒部分文件夹和标签、隐藏内容和免打扰。\n- 日历里可以拖动事项改到别的日子，时间轴里还能拖到别的钟点，或拉长缩短事项块改开始和截止。\n- 时间轴里同一天设了开始和截止时刻的事项从开始画到截止，重叠的放得下时并排显示；月视图写标题时，跨天的事项可以画成横条。\n- 标签可以分组、排顺序，还能设倒数日，带它的事项截止写成还剩几天。\n- “接下来”可以按文件夹分组。\n- 文件夹可以写描述，AI 添加和整理时会参考它。\n- 新增附件页，列出一个文件夹里所有事项的附件；搜索也能按附件的名称找到事项。\n- 文件夹可以设为不在“接下来”中显示。\n- 新增“一串结束前保留在原处”设置：有先后关系的一串事项全部结束前，已完成的留在文件夹里不收起。\n- 完成事项时可以播放音效，在“设置 → 列表和添加”的“完成音效”里选。\n- 手机和电脑的 App 里，提醒没处理时可以每隔 5、10 或 30 分钟再提醒一次（鸿蒙除外）。\n- Mac 和 Windows 上的提醒默认在屏幕角落弹出卡片，不处理就一直在，也不抢正在用的窗口的焦点。\n- 每个小组件可以各自选文件夹和标签；“接下来”小组件可以只列今天或 7 天内截止的，还可以设写不写文件夹、截止写日期还是还剩几天。\n- 快速添加栏能认出标题里的时间，包括用汉字写的，添加前还能设好截止、提醒等。\n- Mac 和 Windows 上也能换 App 图标。\n- 已登录的设备可以改名，没设 PIN 的设备也能远程锁定。\n- 复制一句话发给 agent，它就能自己接入。\n- 在桌面 App 里打开并改过的附件，保存后自动存回。\n- 描述里写的本机文件夹或文件路径，在桌面 App 里点了会在访达或资源管理器里选中。\n- 服务器每天的快照可以上传到网盘，设置里看得到上次快照的时间和位置。\n- 管理员可以在设置里配置发信邮箱，以及是否允许访问内网地址。\n\n### 改进\n\n- 详情页重新排版：文件夹路径在标题上方，设好的截止、提醒等写成小标签，没设的收进“＋”，手机上半开时就看得到描述。\n- 新事项默认排在文件夹的最前，可以在设置里改到最后。\n- 时间改用滚轮选择；自定义重复和提醒的单位改成菜单，“间隔”改叫“频率”。\n- AI 添加会把事项放进合适的文件夹。\n- 默认提醒可以按开始时间算，截止改成有或没有几点时跟着变，agent 新建的事项也带上默认提醒。\n- 可以关掉带“撤销”的提示条，改到改动记录里撤销；快速添加后的提示条也能撤销。\n- 改动记录按今天、昨天、更早分组。\n- 日历的筛选可以关掉重复事项之后的几次和已完成的事项。\n- 日历的周视图和月视图整页都能左右滑动换页。\n- 文件夹页的子文件夹可以就地展开。\n- 描述里的列表可以缩进嵌套，编辑框加上了“完成”按钮。\n- 描述里 obsidian://、weixin:// 这类链接，点了确认后打开对应的 App。\n- “接下来”和日历的筛选、快速添加的目标文件夹各记各的。\n- 手机上弹出键盘和搜索时藏起底部栏。\n- #标签和 @文件夹紧跟在中文后面也能认出。\n- 应用页和用 HTTPS 打开的网页版会自己检查新版本，下载完在空闲时自动刷新，也可以在“关于”里手动检查。\n- 连到电脑的 App 也检查电脑上的版本；App 连接太旧的服务器时提示先升级服务器。\n- GitHub 慢时，App 自动改从 AtomGit 下载更新。\n- 电脑的地址变了，配对过的手机 App 会在局域网里自己找回它。\n- 桌面 App 的主窗口记住位置、大小和是否最大化；Windows 上双击托盘图标打开主窗口。\n- 窄的小组件写短一些的截止时间，不再直接去掉；贴边收起的桌面小组件只在中间露出一小段。\n- Android 的月历小组件也写标在月历上的标签。\n- 补假那天，日历格子里只写“补假”。\n- 修改网盘账号时不再能换网盘种类，换网盘要先停止同步。\n- WebDAV 网盘的文件被锁定时写明原因；模型接口刚连上就断开时自动再试一次；AI 和网盘出错时写明真正的原因。\n- 网页的文件没下载下来时提示原因并能重试，不再白屏。\n- 界面文案改得更简明。\n\n### 修复\n\n- 修复网页版和应用页刷新后仍停在旧版本、添加到主屏幕后不更新的问题。\n- 修复安卓手机上 Chrome、Edge 等浏览器中弹出输入法时整个页面被推上去的问题。\n- 修复 Android 和电脑的 App 没在运行时，在别处完成、删除或改了时间的事项到点仍照旧提醒的问题。\n- 修复 Android 上点“拍照”打开的是照片选择器的问题。\n- 修复快速添加小窗里拍照或选附件时小窗自己关掉的问题。\n- 修复网络不稳时快速添加小窗一直停在“正在保存…”的问题。\n- 修复部分手机上快速添加小窗背后黑屏、关掉后后台多出一个 NextTodo 的问题。\n- 修复月历小组件过了零点前一天仍标着“今天”的问题。\n- 修复部分桌面上 2 格宽的“接下来”小组件没有完成圆圈的问题。\n- 修复系统字号调大后多处文字被截断、底部栏的标签被挤出屏幕的问题。\n- 修复平板横屏时左栏顶部和状态栏重叠，以及菜单伸进状态栏和导航栏下面的问题。\n- 修复手机上日历的标题行在窄屏上挤成两行的问题。\n- 修复日历下面的列表里没有当天截止、已经完成的事项的问题。\n- 修复粘贴 Excel 单元格时变成图片附件的问题。\n- 修复用镜像站或 Docker Hub 部署的服务器在设置里升级时卡住的问题。\n- 修复服务器连不上用自己的证书签发的 AI 接口、网盘和机器人等的问题。\n- 修复 iPhone 主屏幕上第一次打开应用页时断网只显示“Load failed”、不能重试的问题。\n- 修复电脑上侧栏里名字很长的文件夹图标不齐的问题。\n\n---\n\n### New features\n\n- A HarmonyOS app, for phones and tablets on HarmonyOS 5 or later, installed with a sideloading tool, with reminders written into the system calendar and five home screen cards: Next, Agenda, Week, Timeline and Month.\n- Linux installers for ARM64 computers (deb and rpm).\n- Server packages for Linux, to run a server without Docker.\n- A new Plugins page in the settings, where built-in features such as the lunar calendar, holidays, countdown, AI, the daily digest and the privacy lock can be turned on or off for each device.\n- Community plugins can be installed from GitHub or a file; they can add panels, pages, badges, themes and notifications, those from GitHub update themselves daily, and they can be rolled back to the previous version.\n- Whole themes to pick from, Default, Plain, Paper and Glass, in \"Settings → Appearance\".\n- The phone and computer apps can sign in to several accounts and switch between them in the settings.\n- Besides email, reminders can go to QQ, Feishu, DingTalk, WeCom groups and Webhooks.\n- Email reminders have a settings page of their own, with the daily digest, only some folders and tags, hidden content and quiet hou\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
+      "tintColor": "#NEXTTODO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.822",
+          "date": "2026-12-11T15:33:43Z",
+          "localizedDescription": "### 新功能\n\n- 新增鸿蒙版 App，支持 HarmonyOS 5 及以上的手机和平板，用侧载工具安装，提醒写进系统日历，有“接下来”“日程”“一周”“时间轴”“月历”五种桌面卡片。\n- 新增 ARM64 电脑的 Linux 安装包（deb 和 rpm）。\n- 新增 Linux 服务端的安装包，不用 Docker 也能部署服务器。\n- 设置里新增“插件”页，农历、节假日、倒数日、AI 整理、每日汇总、隐私锁等内置功能可以按设备开关。\n- 支持安装社区插件，可以从 GitHub 或文件安装，插件能加面板、页面、小标签、主题和通知，从 GitHub 安装的每天自动更新，也能退回上一个版本。\n- 可以换整套主题：默认、简洁、纸张、玻璃，在“设置 → 外观”里选。\n- 手机和电脑的 App 里可以登录几个账号，在设置里切换。\n- 提醒除了邮件，还能发到 QQ、飞书、钉钉、企业微信群和 Webhook。\n- 邮件提醒有了自己的设置页，可以设每日汇总、只提醒部分文件夹和标签、隐藏内容和免打扰。\n- 日历里可以拖动事项改到别的日子，时间轴里还能拖到别的钟点，或拉长缩短事项块改开始和截止。\n- 时间轴里同一天设了开始和截止时刻的事项从开始画到截止，重叠的放得下时并排显示；月视图写标题时，跨天的事项可以画成横条。\n- 标签可以分组、排顺序，还能设倒数日，带它的事项截止写成还剩几天。\n- “接下来”可以按文件夹分组。\n- 文件夹可以写描述，AI 添加和整理时会参考它。\n- 新增附件页，列出一个文件夹里所有事项的附件；搜索也能按附件的名称找到事项。\n- 文件夹可以设为不在“接下来”中显示。\n- 新增“一串结束前保留在原处”设置：有先后关系的一串事项全部结束前，已完成的留在文件夹里不收起。\n- 完成事项时可以播放音效，在“设置 → 列表和添加”的“完成音效”里选。\n- 手机和电脑的 App 里，提醒没处理时可以每隔 5、10 或 30 分钟再提醒一次（鸿蒙除外）。\n- Mac 和 Windows 上的提醒默认在屏幕角落弹出卡片，不处理就一直在，也不抢正在用的窗口的焦点。\n- 每个小组件可以各自选文件夹和标签；“接下来”小组件可以只列今天或 7 天内截止的，还可以设写不写文件夹、截止写日期还是还剩几天。\n- 快速添加栏能认出标题里的时间，包括用汉字写的，添加前还能设好截止、提醒等。\n- Mac 和 Windows 上也能换 App 图标。\n- 已登录的设备可以改名，没设 PIN 的设备也能远程锁定。\n- 复制一句话发给 agent，它就能自己接入。\n- 在桌面 App 里打开并改过的附件，保存后自动存回。\n- 描述里写的本机文件夹或文件路径，在桌面 App 里点了会在访达或资源管理器里选中。\n- 服务器每天的快照可以上传到网盘，设置里看得到上次快照的时间和位置。\n- 管理员可以在设置里配置发信邮箱，以及是否允许访问内网地址。\n\n### 改进\n\n- 详情页重新排版：文件夹路径在标题上方，设好的截止、提醒等写成小标签，没设的收进“＋”，手机上半开时就看得到描述。\n- 新事项默认排在文件夹的最前，可以在设置里改到最后。\n- 时间改用滚轮选择；自定义重复和提醒的单位改成菜单，“间隔”改叫“频率”。\n- AI 添加会把事项放进合适的文件夹。\n- 默认提醒可以按开始时间算，截止改成有或没有几点时跟着变，agent 新建的事项也带上默认提醒。\n- 可以关掉带“撤销”的提示条，改到改动记录里撤销；快速添加后的提示条也能撤销。\n- 改动记录按今天、昨天、更早分组。\n- 日历的筛选可以关掉重复事项之后的几次和已完成的事项。\n- 日历的周视图和月视图整页都能左右滑动换页。\n- 文件夹页的子文件夹可以就地展开。\n- 描述里的列表可以缩进嵌套，编辑框加上了“完成”按钮。\n- 描述里 obsidian://、weixin:// 这类链接，点了确认后打开对应的 App。\n- “接下来”和日历的筛选、快速添加的目标文件夹各记各的。\n- 手机上弹出键盘和搜索时藏起底部栏。\n- #标签和 @文件夹紧跟在中文后面也能认出。\n- 应用页和用 HTTPS 打开的网页版会自己检查新版本，下载完在空闲时自动刷新，也可以在“关于”里手动检查。\n- 连到电脑的 App 也检查电脑上的版本；App 连接太旧的服务器时提示先升级服务器。\n- GitHub 慢时，App 自动改从 AtomGit 下载更新。\n- 电脑的地址变了，配对过的手机 App 会在局域网里自己找回它。\n- 桌面 App 的主窗口记住位置、大小和是否最大化；Windows 上双击托盘图标打开主窗口。\n- 窄的小组件写短一些的截止时间，不再直接去掉；贴边收起的桌面小组件只在中间露出一小段。\n- Android 的月历小组件也写标在月历上的标签。\n- 补假那天，日历格子里只写“补假”。\n- 修改网盘账号时不再能换网盘种类，换网盘要先停止同步。\n- WebDAV 网盘的文件被锁定时写明原因；模型接口刚连上就断开时自动再试一次；AI 和网盘出错时写明真正的原因。\n- 网页的文件没下载下来时提示原因并能重试，不再白屏。\n- 界面文案改得更简明。\n\n### 修复\n\n- 修复网页版和应用页刷新后仍停在旧版本、添加到主屏幕后不更新的问题。\n- 修复安卓手机上 Chrome、Edge 等浏览器中弹出输入法时整个页面被推上去的问题。\n- 修复 Android 和电脑的 App 没在运行时，在别处完成、删除或改了时间的事项到点仍照旧提醒的问题。\n- 修复 Android 上点“拍照”打开的是照片选择器的问题。\n- 修复快速添加小窗里拍照或选附件时小窗自己关掉的问题。\n- 修复网络不稳时快速添加小窗一直停在“正在保存…”的问题。\n- 修复部分手机上快速添加小窗背后黑屏、关掉后后台多出一个 NextTodo 的问题。\n- 修复月历小组件过了零点前一天仍标着“今天”的问题。\n- 修复部分桌面上 2 格宽的“接下来”小组件没有完成圆圈的问题。\n- 修复系统字号调大后多处文字被截断、底部栏的标签被挤出屏幕的问题。\n- 修复平板横屏时左栏顶部和状态栏重叠，以及菜单伸进状态栏和导航栏下面的问题。\n- 修复手机上日历的标题行在窄屏上挤成两行的问题。\n- 修复日历下面的列表里没有当天截止、已经完成的事项的问题。\n- 修复粘贴 Excel 单元格时变成图片附件的问题。\n- 修复用镜像站或 Docker Hub 部署的服务器在设置里升级时卡住的问题。\n- 修复服务器连不上用自己的证书签发的 AI 接口、网盘和机器人等的问题。\n- 修复 iPhone 主屏幕上第一次打开应用页时断网只显示“Load failed”、不能重试的问题。\n- 修复电脑上侧栏里名字很长的文件夹图标不齐的问题。\n\n---\n\n### New features\n\n- A HarmonyOS app, for phones and tablets on HarmonyOS 5 or later, installed with a sideloading tool, with reminders written into the system calendar and five home screen cards: Next, Agenda, Week, Timeline and Month.\n- Linux installers for ARM64 computers (deb and rpm).\n- Server packages for Linux, to run a server without Docker.\n- A new Plugins page in the settings, where built-in features such as the lunar calendar, holidays, countdown, AI, the daily digest and the privacy lock can be turned on or off for each device.\n- Community plugins can be installed from GitHub or a file; they can add panels, pages, badges, themes and notifications, those from GitHub update themselves daily, and they can be rolled back to the previous version.\n- Whole themes to pick from, Default, Plain, Paper and Glass, in \"Settings → Appearance\".\n- The phone and computer apps can sign in to several accounts and switch between them in the settings.\n- Besides email, reminders can go to QQ, Feishu, DingTalk, WeCom groups and Webhooks.\n- Email reminders have a settings page of their own, with the daily digest, only some folders and tags, hidden content and quiet hou\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-209f19b1.ipa",
+          "size": 11086450,
+          "buildVersion": "822",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.822",
+      "versionDate": "2026-12-11T15:33:43Z",
+      "versionDescription": "### 新功能\n\n- 新增鸿蒙版 App，支持 HarmonyOS 5 及以上的手机和平板，用侧载工具安装，提醒写进系统日历，有“接下来”“日程”“一周”“时间轴”“月历”五种桌面卡片。\n- 新增 ARM64 电脑的 Linux 安装包（deb 和 rpm）。\n- 新增 Linux 服务端的安装包，不用 Docker 也能部署服务器。\n- 设置里新增“插件”页，农历、节假日、倒数日、AI 整理、每日汇总、隐私锁等内置功能可以按设备开关。\n- 支持安装社区插件，可以从 GitHub 或文件安装，插件能加面板、页面、小标签、主题和通知，从 GitHub 安装的每天自动更新，也能退回上一个版本。\n- 可以换整套主题：默认、简洁、纸张、玻璃，在“设置 → 外观”里选。\n- 手机和电脑的 App 里可以登录几个账号，在设置里切换。\n- 提醒除了邮件，还能发到 QQ、飞书、钉钉、企业微信群和 Webhook。\n- 邮件提醒有了自己的设置页，可以设每日汇总、只提醒部分文件夹和标签、隐藏内容和免打扰。\n- 日历里可以拖动事项改到别的日子，时间轴里还能拖到别的钟点，或拉长缩短事项块改开始和截止。\n- 时间轴里同一天设了开始和截止时刻的事项从开始画到截止，重叠的放得下时并排显示；月视图写标题时，跨天的事项可以画成横条。\n- 标签可以分组、排顺序，还能设倒数日，带它的事项截止写成还剩几天。\n- “接下来”可以按文件夹分组。\n- 文件夹可以写描述，AI 添加和整理时会参考它。\n- 新增附件页，列出一个文件夹里所有事项的附件；搜索也能按附件的名称找到事项。\n- 文件夹可以设为不在“接下来”中显示。\n- 新增“一串结束前保留在原处”设置：有先后关系的一串事项全部结束前，已完成的留在文件夹里不收起。\n- 完成事项时可以播放音效，在“设置 → 列表和添加”的“完成音效”里选。\n- 手机和电脑的 App 里，提醒没处理时可以每隔 5、10 或 30 分钟再提醒一次（鸿蒙除外）。\n- Mac 和 Windows 上的提醒默认在屏幕角落弹出卡片，不处理就一直在，也不抢正在用的窗口的焦点。\n- 每个小组件可以各自选文件夹和标签；“接下来”小组件可以只列今天或 7 天内截止的，还可以设写不写文件夹、截止写日期还是还剩几天。\n- 快速添加栏能认出标题里的时间，包括用汉字写的，添加前还能设好截止、提醒等。\n- Mac 和 Windows 上也能换 App 图标。\n- 已登录的设备可以改名，没设 PIN 的设备也能远程锁定。\n- 复制一句话发给 agent，它就能自己接入。\n- 在桌面 App 里打开并改过的附件，保存后自动存回。\n- 描述里写的本机文件夹或文件路径，在桌面 App 里点了会在访达或资源管理器里选中。\n- 服务器每天的快照可以上传到网盘，设置里看得到上次快照的时间和位置。\n- 管理员可以在设置里配置发信邮箱，以及是否允许访问内网地址。\n\n### 改进\n\n- 详情页重新排版：文件夹路径在标题上方，设好的截止、提醒等写成小标签，没设的收进“＋”，手机上半开时就看得到描述。\n- 新事项默认排在文件夹的最前，可以在设置里改到最后。\n- 时间改用滚轮选择；自定义重复和提醒的单位改成菜单，“间隔”改叫“频率”。\n- AI 添加会把事项放进合适的文件夹。\n- 默认提醒可以按开始时间算，截止改成有或没有几点时跟着变，agent 新建的事项也带上默认提醒。\n- 可以关掉带“撤销”的提示条，改到改动记录里撤销；快速添加后的提示条也能撤销。\n- 改动记录按今天、昨天、更早分组。\n- 日历的筛选可以关掉重复事项之后的几次和已完成的事项。\n- 日历的周视图和月视图整页都能左右滑动换页。\n- 文件夹页的子文件夹可以就地展开。\n- 描述里的列表可以缩进嵌套，编辑框加上了“完成”按钮。\n- 描述里 obsidian://、weixin:// 这类链接，点了确认后打开对应的 App。\n- “接下来”和日历的筛选、快速添加的目标文件夹各记各的。\n- 手机上弹出键盘和搜索时藏起底部栏。\n- #标签和 @文件夹紧跟在中文后面也能认出。\n- 应用页和用 HTTPS 打开的网页版会自己检查新版本，下载完在空闲时自动刷新，也可以在“关于”里手动检查。\n- 连到电脑的 App 也检查电脑上的版本；App 连接太旧的服务器时提示先升级服务器。\n- GitHub 慢时，App 自动改从 AtomGit 下载更新。\n- 电脑的地址变了，配对过的手机 App 会在局域网里自己找回它。\n- 桌面 App 的主窗口记住位置、大小和是否最大化；Windows 上双击托盘图标打开主窗口。\n- 窄的小组件写短一些的截止时间，不再直接去掉；贴边收起的桌面小组件只在中间露出一小段。\n- Android 的月历小组件也写标在月历上的标签。\n- 补假那天，日历格子里只写“补假”。\n- 修改网盘账号时不再能换网盘种类，换网盘要先停止同步。\n- WebDAV 网盘的文件被锁定时写明原因；模型接口刚连上就断开时自动再试一次；AI 和网盘出错时写明真正的原因。\n- 网页的文件没下载下来时提示原因并能重试，不再白屏。\n- 界面文案改得更简明。\n\n### 修复\n\n- 修复网页版和应用页刷新后仍停在旧版本、添加到主屏幕后不更新的问题。\n- 修复安卓手机上 Chrome、Edge 等浏览器中弹出输入法时整个页面被推上去的问题。\n- 修复 Android 和电脑的 App 没在运行时，在别处完成、删除或改了时间的事项到点仍照旧提醒的问题。\n- 修复 Android 上点“拍照”打开的是照片选择器的问题。\n- 修复快速添加小窗里拍照或选附件时小窗自己关掉的问题。\n- 修复网络不稳时快速添加小窗一直停在“正在保存…”的问题。\n- 修复部分手机上快速添加小窗背后黑屏、关掉后后台多出一个 NextTodo 的问题。\n- 修复月历小组件过了零点前一天仍标着“今天”的问题。\n- 修复部分桌面上 2 格宽的“接下来”小组件没有完成圆圈的问题。\n- 修复系统字号调大后多处文字被截断、底部栏的标签被挤出屏幕的问题。\n- 修复平板横屏时左栏顶部和状态栏重叠，以及菜单伸进状态栏和导航栏下面的问题。\n- 修复手机上日历的标题行在窄屏上挤成两行的问题。\n- 修复日历下面的列表里没有当天截止、已经完成的事项的问题。\n- 修复粘贴 Excel 单元格时变成图片附件的问题。\n- 修复用镜像站或 Docker Hub 部署的服务器在设置里升级时卡住的问题。\n- 修复服务器连不上用自己的证书签发的 AI 接口、网盘和机器人等的问题。\n- 修复 iPhone 主屏幕上第一次打开应用页时断网只显示“Load failed”、不能重试的问题。\n- 修复电脑上侧栏里名字很长的文件夹图标不齐的问题。\n\n---\n\n### New features\n\n- A HarmonyOS app, for phones and tablets on HarmonyOS 5 or later, installed with a sideloading tool, with reminders written into the system calendar and five home screen cards: Next, Agenda, Week, Timeline and Month.\n- Linux installers for ARM64 computers (deb and rpm).\n- Server packages for Linux, to run a server without Docker.\n- A new Plugins page in the settings, where built-in features such as the lunar calendar, holidays, countdown, AI, the daily digest and the privacy lock can be turned on or off for each device.\n- Community plugins can be installed from GitHub or a file; they can add panels, pages, badges, themes and notifications, those from GitHub update themselves daily, and they can be rolled back to the previous version.\n- Whole themes to pick from, Default, Plain, Paper and Glass, in \"Settings → Appearance\".\n- The phone and computer apps can sign in to several accounts and switch between them in the settings.\n- Besides email, reminders can go to QQ, Feishu, DingTalk, WeCom groups and Webhooks.\n- Email reminders have a settings page of their own, with the daily digest, only some folders and tags, hidden content and quiet hou\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-209f19b1.ipa",
+      "size": 11086450,
+      "minOSVersion": "16.4"
     },
     {
       "name": "Sshairy",
@@ -145,7 +591,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
       "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.3 · 2026-12-11 17:12\n\n1.改进：UI",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
       "tintColor": "#4F7CFF",
       "category": "utilities",
       "screenshots": [],
@@ -208,56 +654,6 @@
       "versionDescription": "1.改进：UI",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a8ef1b84.ipa",
       "size": 68742842,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.22 (Build 23) · 2026-12-11 16:14\n\n### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#E85D75",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.22",
-          "date": "2026-12-11T08:14:46Z",
-          "localizedDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-402a57c5.ipa",
-          "size": 60982156,
-          "buildVersion": "23",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.21",
-          "date": "2026-12-10T11:03:25Z",
-          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-8b0dba58.ipa",
-          "size": 60809009,
-          "buildVersion": "22",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.20",
-          "date": "2026-12-10T07:38:15Z",
-          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm64 包；只有对端架构安装包的 Release 视为不兼容并跳过。\n- Intel 发版任务补齐 `cargo test` 与 `flutter analyze/test` 校验。\n\n#### PC 桌面端播放体验修复\n- 控制栏自动隐藏时同步隐藏鼠标指针；「16:9 影院 / 9:16 竖屏」选择会持久化，重新打开不再重置为竖屏（#105）。\n- 筛选找片列表在打开详情后用有效封面回填，修复红果筛选页海报空白（#105）。\n- 9:16 小窗关闭时记住位置与尺寸，下次按上次状态恢复（#106）。\n- 修复退出应用后系统托盘图标残留到下次悬停才消失（#112）。\n\n#### iOS 播放与听书\n- 长按倍速时自动切集：倍速浮层立即复位并恢复锁定 / 正常速率，页面回收时取消进行中的长按识别（#104）。\n- 插件小说听书接入全端音频仲裁，切后台 / 切页面不再被音乐抢占而停止；听书面板改为全屏呈现（#108）。\n- 书源听书与插件听书接入锁屏 / 控制中心：显示书名、章节、封面与进度，支持播放暂停、上一章 / 下一章与拖动进度；插件 `audioPlay` 的 `format` 映射为 MIME 提示，修复无扩展名 m4a/AAC 卡在 0:00（#109）。\n- AVPlayer 视频按 VOD 设置 12 秒前向缓冲与 `automaticallyWaitsToMinimizeStalling`，直播保持低延迟；听书音频同步启用缓冲（#110）。\n- 更多设置新增「切集集数提示」显示 / 隐藏开关；长按倍速期间保持弹幕可见（#113）。\n\n#### 全端：插件短剧连刷下一季\n- 播完最后一集后，插件短剧同样触发「播完连刷推荐」倒计时；插件未返回 `seasons` 时用同一插件按剧名搜索并按季号挑选下一季，找不到则推荐同插件其它短剧，不再跳转到红果榜单（#102）。\n- Android 端放开 `type=shortdrama` 插件片源的连刷能力；iOS 端补齐同片源多季发现。\n\n#### Android\n- 黄果新 AI CDN 封面（`pic.gwvoos.com` 等）在旧插件未声明 `coverTransform` 时兜底走解密代理，修复短剧海报破图。\n\n---\n- **iOS**：包内版本 1.0.20 build 21（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：419f92effab03ca1274058a5388a2f76a1b52f46\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48489988962",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ce50e40b.ipa",
-          "size": 60749124,
-          "buildVersion": "21",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.22",
-      "versionDate": "2026-12-11T08:14:46Z",
-      "versionDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-402a57c5.ipa",
-      "size": 60982156,
       "minOSVersion": "16.0"
     },
     {
@@ -355,120 +751,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Codex-Mobile-Bridge-3f15339c.ipa",
       "size": 15905235,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.3.0 · 2026-12-11 03:13\n\n抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-10T19:13:44Z",
-          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6ef8ec27.ipa",
-          "size": 22719774
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-10T19:03:26Z",
-          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-45d0a824.ipa",
-          "size": 11056223
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-08T08:26:08Z",
-          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-546285d7.ipa",
-          "size": 22620807
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-08T07:42:45Z",
-          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-723ba423.ipa",
-          "size": 10929187
-        },
-        {
-          "version": "0.10.0",
-          "date": "2026-12-08T00:00:00Z",
-          "localizedDescription": "音多 YinDuo · 音乐本无门户\n多平台音乐聚合播放器：目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。歌词逐字落进鱼池，封面沉在池底随水波折射；半折叠时上半屏封面歌词、下半屏鱼池。\n- 首个公开版本，安装包为未签名 IPA，需要用自己的证书签名\n- 源码已在 GitHub 开源：https://github.com/81199000/YinDuo\n- 演示视频（抖音 · 無為）：https://v.douyin.com/f5C47rVQCFo/",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-2126995c.ipa",
-          "size": 44293066
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.0",
-      "versionDate": "2026-12-10T19:13:44Z",
-      "versionDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6ef8ec27.ipa",
-      "size": 22719774
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.3.0 · 2026-12-11 03:13\n\n抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
-      "tintColor": "#EE3B45",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-10T19:13:44Z",
-          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6ef8ec27.ipa",
-          "size": 22719774
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-10T19:03:26Z",
-          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-45d0a824.ipa",
-          "size": 11056223
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-08T08:26:08Z",
-          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-546285d7.ipa",
-          "size": 22620807
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-08T07:42:45Z",
-          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-723ba423.ipa",
-          "size": 10929187
-        },
-        {
-          "version": "0.10.0",
-          "date": "2026-12-08T00:00:00Z",
-          "localizedDescription": "音多 YinDuo · 音乐本无门户\n多平台音乐聚合播放器：目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。歌词逐字落进鱼池，封面沉在池底随水波折射；半折叠时上半屏封面歌词、下半屏鱼池。\n- 首个公开版本，安装包为未签名 IPA，需要用自己的证书签名\n- 源码已在 GitHub 开源：https://github.com/81199000/YinDuo\n- 演示视频（抖音 · 無為）：https://v.douyin.com/f5C47rVQCFo/",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-2126995c.ipa",
-          "size": 44293066
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.0",
-      "versionDate": "2026-12-10T19:13:44Z",
-      "versionDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6ef8ec27.ipa",
-      "size": 22719774
     },
     {
       "name": "WQ Files",
@@ -576,69 +858,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv3.5 · 2026-12-11 00:10\n\n## 新增\n\n1. 播放时收起操控栏（双端）：听歌 3 秒无操作，进度条、播放键、音量条、底栏一起收起，歌词铺到底；碰歌词或空白立刻恢复。入口在播放页「⋯」→「歌词显示」下面，Android 在设置里。\n2. 歌词对齐（iOS）：「歌词显示」面板新增居左 / 居中 / 居右。\n3. 首页推荐「分组方式」：全屏分组 / 不分组 / 横屏分组。\n4. 完整免责声明页（双端）：关于页新增「查看完整免责声明」。\n5. 关于页新增「交流群」（Telegram）。\n6. 其他平台的推荐歌单可在本机直接打开（iOS）。\n7. 自定义音源「命中即播」（双端）：扫到达标音源当场起播，不等整轮扫描；同曲同档位听过的整曲落盘，下次直接本地起播。\n8. QQ 歌单页新增「随机播放」：整张歌单按随机顺序播放。\n\n## 修改\n\n9. 播放页右滑：横滑不再带动歌词，判定为横向就退出播放页；歌词页左滑翻到评论（iOS）。\n10. 流光歌词改为整条色带跨行连续，横屏三行也接得上（iOS）。\n11. 操控栏收起时歌词随之铺满，可视区高度变化后当前行自动回到正中（双端）。\n12. 「定位当前歌曲」统一挪到导航栏右上角，横屏与各种封面风格一致（iOS）。\n13. 首页各平台块按来源账号或游客身份取数，标题跟着平台名走（iOS）。\n14. 酷狗请求补上 Cookie、DFID 与 Android 参数，修复鉴权失败（iOS）。\n15. 未登录打开公开歌单、单曲链接时改用游客身份重试，不再直接报错（iOS）。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.5",
-          "date": "2026-12-10T16:10:35Z",
-          "localizedDescription": "## 新增\n\n1. 播放时收起操控栏（双端）：听歌 3 秒无操作，进度条、播放键、音量条、底栏一起收起，歌词铺到底；碰歌词或空白立刻恢复。入口在播放页「⋯」→「歌词显示」下面，Android 在设置里。\n2. 歌词对齐（iOS）：「歌词显示」面板新增居左 / 居中 / 居右。\n3. 首页推荐「分组方式」：全屏分组 / 不分组 / 横屏分组。\n4. 完整免责声明页（双端）：关于页新增「查看完整免责声明」。\n5. 关于页新增「交流群」（Telegram）。\n6. 其他平台的推荐歌单可在本机直接打开（iOS）。\n7. 自定义音源「命中即播」（双端）：扫到达标音源当场起播，不等整轮扫描；同曲同档位听过的整曲落盘，下次直接本地起播。\n8. QQ 歌单页新增「随机播放」：整张歌单按随机顺序播放。\n\n## 修改\n\n9. 播放页右滑：横滑不再带动歌词，判定为横向就退出播放页；歌词页左滑翻到评论（iOS）。\n10. 流光歌词改为整条色带跨行连续，横屏三行也接得上（iOS）。\n11. 操控栏收起时歌词随之铺满，可视区高度变化后当前行自动回到正中（双端）。\n12. 「定位当前歌曲」统一挪到导航栏右上角，横屏与各种封面风格一致（iOS）。\n13. 首页各平台块按来源账号或游客身份取数，标题跟着平台名走（iOS）。\n14. 酷狗请求补上 Cookie、DFID 与 Android 参数，修复鉴权失败（iOS）。\n15. 未登录打开公开歌单、单曲链接时改用游客身份重试，不再直接报错（iOS）。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-d26e31f0.ipa",
-          "size": 10081907,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.4",
-          "date": "2026-12-09T21:50:38Z",
-          "localizedDescription": "# Antunes 3.4\n\niOS：`Antunes-3.4.ipa`（构建号 41）　Android：`Antunes-3.4.apk`（versionCode 34，覆盖安装保留登录态）\n\n1. **播放来源拆成两种「自动」**：音质优先——同时问所有来源，先给出当前最高音质的先播；路径优先——按官方 → 其他已登录平台 → 自定义音源逐类尝试，每类内从所选档位逐档下降。\n2. **歌词可自定义**：导入 .ttf / .otf 字体，调字号、颜色（浅色与深色分开）与流光渐变。\n3. **主题色**：新增调色盘与十六进制输入，浅色、深色可分别设置。\n4. **歌单排序**：自建歌单可拖动或用上下按钮调整，只改本机顺序，亦可恢复服务端顺序。\n5. **封面 Cover Flow**：专辑、歌单封面可切换 Cover Flow 视图。\n6. **多平台推荐页**：可只留常用平台，平台标题收纳条可隐藏。\n7. **我的页**：可展示其他已登录账号的歌单。\n8. **登录数据导出 / 导入**：换设备不用逐个平台重新扫码。\n9. **自动续播**：冷启动接着上次进度播，并可设置「主动暂停时不续播」。\n10. **汽水听歌模式**：支持连续电台续播。\n11. **不再降档凑合**：所选档位所有来源都取不到时，继续找达标档位，而不是直接放低一档。\n12. **音质名跟着平台走**：臻品母带 2.0 / 臻品全景声 / 超清母带 / 蝰蛇母带 等，播放面板同时显示所选与实际档位。\n13. **下载如实标注**：记录按文件实际档位显示，不再标着无损、实际是母带。\n14. **自定义音源恢复取流**：取不到时直接显示原因（额度用尽、Key 失效、超时）。\n15. **登录过期可见**：账号被挤下线后在列表标注「（登录过期，请重新登录）」，重新登录即恢复。\n16. **错误提示具体化**：试听片段、下载不完整等情况分别提示，不再只报「播放失败」。\n17. **会员识别**：酷狗概念版会员可正确识别。\n18. **界面收紧**：多平台推荐页之间的空白收窄，切换平台不再出现大片空档。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-38be22e2.ipa",
-          "size": 10024079,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.1",
-          "date": "2026-12-07T19:00:56Z",
-          "localizedDescription": "## Antunes 3.1 更新内容\n\n### 自定义音源与音质\n- **完整高音质保留**：双端解除自定义音源最高只到 Hi-Res 的限制，完整支持并保留脚本声明的「超清母带 / 沉浸环绕声 / 高清臻音」等档位；Android 同步补全 FLAC STREAMINFO 采样率与位深解析。\n- **进度条音质菜单按实际音源切换**：双端点击进度条下方音质按钮时，按当前「播放来源」与实际命中的平台/自定义音源展示真实可用档位，并在列表顶部标注当前来源。\n- **修复 `.js` 文件导入失败**：iOS 改用 UIKit `UIDocumentPickerViewController`（`asCopy` + `NSFileCoordinator` 协同读取），解决 iOS 26+ 无法选中 `.js` 文件问题；Android 修复 Android 10–12 读取兼容性与长选文件超时；双端统一兼容 UTF-8(BOM)/UTF-16/GB18030 编码与混淆脚本识别，并移除剪贴板导入导出入口。\n\n### 播放与界面体验\n- **我喜欢的音乐 · 心动模式**：双端在网易云「我喜欢的音乐」歌单「选择」按钮左侧新增心动模式入口。\n- **播放页菜单精简**：双端将下载按钮移至「歌词来源」下方，播放模式合并收拢；iOS 端移除「音量」与菜单内「喜欢」入口并将「减少推荐」放在播放模式下方；Android 移除「歌词来源 / 播放来源」前缀图标并将勾选放在右侧。\n\n### Android 稳定性修复\n- 修复荣耀（MagicOS）及 Android 10–12 点击登录闪退及多次闪退后无法进 App 的问题（全 WebView 增加 `onRenderProcessGone` 恢复与护眼无模糊回退、KeyStore 跨类锁与异常容错、安全区与广播接收器 API 兼容、`crypto.randomUUID()` 降级兼容）。\n\n### 安装包\n- Android: `Antunes-3.1.apk`（Android 10 / API 29 及以上）\n- iOS: `Antunes-3.1.ipa`（需自签名安装）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-47d17033.ipa",
-          "size": 6738905,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0",
-          "date": "2026-12-06T11:44:48Z",
-          "localizedDescription": "## Antunes 3.0\n\n聚合音乐客户端 · 一处听五家（网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐）· Android / iOS 双端同步发布。\n\n### 3.0 更新内容\n\n- **双端接入自定义音源（LX Music 2.0）**：支持从本地文件、链接、剪贴板导入与导出自定义音源脚本，支持单条启停、延迟检测与多平台解析播放；播放来源支持「自动 / 官方 / 其他已登录平台 / 自定义音源」。\n- **播放页快捷切换播放来源**：双端播放页 `...` 菜单中「歌词来源」上方新增「播放来源」开关，与「设置 → 播放来源」共用同一开关并双向实时同步，切换后从当前进度立即重载播放。\n- **实时音源与音质展示**：进度条下方实时区分「实际音质」「来源平台/音源 + 实际音质」与「本地 + 实际音质」。\n- **Android 体验与视觉优化**：\n  - 设置、存储、账号登录与导入等全部弹窗统一跟随磨砂玻璃背景（含顶部导航区域）；\n  - 放行自定义音源与 CDN 的 HTTP 明文音频请求链路；\n  - 修复酷狗推荐页因骨架屏误缓存导致的卡死问题，并将首页 8 路接口改为并发加载（加载显著提速）；\n  - 修复搜索框按下键盘回车误触发清空搜索栏的问题；\n  - 修复部分安卓机型（WebView < Chromium 111）底栏歌词显示一瞬间后变透明消失、以及渐变封面底部硬截断的问题；\n  - 适配 Android 13–16 预测性返回手势（`OnBackInvokedDispatcher`）与分层返回栈，系统侧滑返回逐级退回上一页而非直接退出应用；\n  - 修复汽水音乐扫码截屏切后台返回后一直停在「等待扫码」的问题，并将五平台全部扫码登录统一为退后台暂停、回前台立即唤醒的防重入轮询。\n\n### 致谢与参考\n\n- **[missuo](https://github.com/missuo) / [kumone](https://github.com/missuo/kumone)** 与 **MOE AI LLC**：上游原版项目作者，Antunes 的 iOS 核心架构、交互设计与绝大部分业务逻辑均源自 kumone。\n- **[youshen2](https://github.com/youshen2) / [MeloX](https://github.com/youshen2/MeloX)**（GPL-3.0）：参考了无损按帧定位播放、七档音质与降档回退提示、以及首页推荐板块槽位设计。\n- **[Wow-CaiCai](https://github.com/Wow-CaiCai) / [Coda](https://github.com/Wow-CaiCai/Coda)**（AGPL-3.0-or-later）：参考了五平台聚合形态、跨端界面组织方式，以及 **3.0 新增自定义音源的宿主页沙箱运行时、导入/导出、延迟检测与解析链路**。\n- **[lyswhut](https://github.com/lyswhut) / [LX Music（洛雪音乐）](https://github.com/lyswhut/lx-music-desktop)**：遵循 LX Music 2.0 自定义音源脚本宿主协议规范。\n- **node-qrcode**（MIT License）：二维码登录渲染。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8e4cf3ce.ipa",
-          "size": 6698253,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.9",
-          "date": "2026-12-06T09:15:41Z",
-          "localizedDescription": "2.9：清除自定义音源、播放来源按账号、跨平台借源修复",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-99b9a8a6.ipa",
-          "size": 6528416,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.5",
-      "versionDate": "2026-12-10T16:10:35Z",
-      "versionDescription": "## 新增\n\n1. 播放时收起操控栏（双端）：听歌 3 秒无操作，进度条、播放键、音量条、底栏一起收起，歌词铺到底；碰歌词或空白立刻恢复。入口在播放页「⋯」→「歌词显示」下面，Android 在设置里。\n2. 歌词对齐（iOS）：「歌词显示」面板新增居左 / 居中 / 居右。\n3. 首页推荐「分组方式」：全屏分组 / 不分组 / 横屏分组。\n4. 完整免责声明页（双端）：关于页新增「查看完整免责声明」。\n5. 关于页新增「交流群」（Telegram）。\n6. 其他平台的推荐歌单可在本机直接打开（iOS）。\n7. 自定义音源「命中即播」（双端）：扫到达标音源当场起播，不等整轮扫描；同曲同档位听过的整曲落盘，下次直接本地起播。\n8. QQ 歌单页新增「随机播放」：整张歌单按随机顺序播放。\n\n## 修改\n\n9. 播放页右滑：横滑不再带动歌词，判定为横向就退出播放页；歌词页左滑翻到评论（iOS）。\n10. 流光歌词改为整条色带跨行连续，横屏三行也接得上（iOS）。\n11. 操控栏收起时歌词随之铺满，可视区高度变化后当前行自动回到正中（双端）。\n12. 「定位当前歌曲」统一挪到导航栏右上角，横屏与各种封面风格一致（iOS）。\n13. 首页各平台块按来源账号或游客身份取数，标题跟着平台名走（iOS）。\n14. 酷狗请求补上 Cookie、DFID 与 Android 参数，修复鉴权失败（iOS）。\n15. 未登录打开公开歌单、单曲链接时改用游客身份重试，不再直接报错（iOS）。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-d26e31f0.ipa",
-      "size": 10081907,
-      "minOSVersion": "17.0"
-    },
-    {
       "name": "PandaTv",
       "bundleIdentifier": "app.panda.ios",
       "developerName": "7788dev",
@@ -701,65 +920,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-8fd4eb18.ipa",
       "size": 6571136,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Surge 6",
-      "bundleIdentifier": "com.nssurge.inc.surge-ios",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "网络调试代理 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4051) · 2026-12-10 21:49\n\n自动同步：Surge 6 6.100.0 (Build 4051)\n\nbug：\n1.第一次安装之后，需要退出一次surge的后台，重新打开。\n2.配置文件切换问题。（因为屏蔽CK同步权限，配置切换有问题。）默认导入的配置是正常的，切换失效。",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
-      "tintColor": "#F5A623",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "6.100.0",
-          "date": "2026-12-10T13:49:52Z",
-          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4051)\n\nbug：\n1.第一次安装之后，需要退出一次surge的后台，重新打开。\n2.配置文件切换问题。（因为屏蔽CK同步权限，配置切换有问题。）默认导入的配置是正常的，切换失效。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-0b2171d8.ipa",
-          "size": 45704411,
-          "buildVersion": "4051",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "6.0.1",
-          "date": "2026-11-23T16:00:37Z",
-          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
-          "size": 52824731,
-          "buildVersion": "4037",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.100.0",
-          "date": "2026-11-14T08:05:22Z",
-          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
-          "size": 44435617,
-          "buildVersion": "4026",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "5.22.1",
-          "date": "2026-09-14T17:00:00Z",
-          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
-          "size": 53203069,
-          "buildVersion": "3838",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.100.0",
-      "versionDate": "2026-12-10T13:49:52Z",
-      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4051)\n\nbug：\n1.第一次安装之后，需要退出一次surge的后台，重新打开。\n2.配置文件切换问题。（因为屏蔽CK同步权限，配置切换有问题。）默认导入的配置是正常的，切换失效。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-0b2171d8.ipa",
-      "size": 45704411,
-      "minOSVersion": "18.0"
     },
     {
       "name": "SideKite",
@@ -1016,38 +1176,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/StikDebug-a7b59cce.ipa",
       "size": 17353262,
       "minOSVersion": "17.4"
-    },
-    {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "swipt-automation",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 112) · 2026-12-10 07:21\n\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and styl\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-09T23:21:50Z",
-          "localizedDescription": "* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and styl\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-          "size": 65667311,
-          "buildVersion": "112",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.0",
-      "versionDate": "2026-12-09T23:21:50Z",
-      "versionDescription": "* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and styl\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-      "size": 65667311,
-      "minOSVersion": "16.4"
     },
     {
       "name": "OpenCode Mobile",
@@ -1429,38 +1557,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "Legado",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。\n\nLegado 来自 GitHub 开源项目 Aminark/legado-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.21 (Build 36) · 2026-12-08 11:01\n\n小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Legado.png",
-      "tintColor": "#LEGADO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.21",
-          "date": "2026-12-08T03:01:08Z",
-          "localizedDescription": "小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-873c2cf7.ipa",
-          "size": 30456190,
-          "buildVersion": "36",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.21",
-      "versionDate": "2026-12-08T03:01:08Z",
-      "versionDescription": "小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-873c2cf7.ipa",
-      "size": 30456190,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "MacroHard Todo",
       "bundleIdentifier": "com.macrohardtodo.app",
       "developerName": "lei-ctyh",
@@ -1748,70 +1844,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.1.0 (Build 18) · 2026-12-06 01:07\n\n## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-05T17:07:24Z",
-          "localizedDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-a7bd721a.ipa",
-          "size": 12394782,
-          "buildVersion": "18",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.1.0",
-      "versionDate": "2026-12-05T17:07:24Z",
-      "versionDescription": "## AltLoad 2.1.0\n\nPick the version you install, nightlies show as nightlies, and pairing files that didn't work now do.\n\n### New\n- **Pick a version.** Advanced Options on the install screen lists every version of the app that runs on your iPhone. A picked version stays on refresh until you choose Latest again.\n- **Logs in Settings.** The log is a box at the bottom of Settings, with Copy, Share, Clear and Report a Problem under it.\n- **Settings › Advanced** holds Certificate Name, Background Keep-Alive and Sources, so Settings is shorter.\n- **Tool logos** in Tools.\n\n### Fixed\n- **Nightlies.** A nightly install shows as the nightly in Your Apps and on the Install screen. Picking Nightly over the regular build, or the other way round, offers Install instead of Refresh.\n- **\"Couldn't read the pairing file: io on plist\".** Pairing files made on a computer without a Wi-Fi address work, a file that can't be used says why, and imported files are checked before they replace a good one.\n- **Codes by text message.** When Apple won't send a text, sign-in starts once more and asks for the code from one of your devices instead of failing.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-a7bd721a.ipa",
-      "size": 12394782,
-      "minOSVersion": "17.4"
-    },
-    {
-      "name": "NextTodo",
-      "bundleIdentifier": "cn.juniexd.nexttodo",
-      "developerName": "JunieXD",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.625 (Build 625) · 2026-12-05 22:12\n\n### 新功能\n\n- 新增 Linux 桌面版。\n- 新增应用页：在浏览器中打开官网下的应用页即可使用，不用装 App，也不用部署服务器，数据存在这个浏览器里，手机上可以添加到主屏幕。\n- 电脑上的本机模式支持“让其他设备连接”，同一网络中的手机、电脑和浏览器用配对码连入并实时同步，手机 App 还可以扫码连接。\n- 新增标签，事项可以跨文件夹分类，“接下来”和日历可以按标签筛选并保存常用的筛选，标签可以设颜色、在月历上标出。\n- 新增英文界面，小组件、通知、命令行、服务器的提示、官网和更新日志也有英文版。\n- 共享的文件夹可以让成员只能看。\n- 日历中也显示共享的文件夹里交给别人的事项，可以按文件夹关闭。\n- 支持用链接把截止日期订阅到其他日历 App，连接服务器时或电脑的本机模式打开“让其他设备连接”时可用。\n- 服务器配好发信邮箱后，支持在提醒到点时同时发送邮件。\n- 新增“复制一份”，照原样复制一个事项。\n- 重复的事项修改日期时可以选择“只改这一次”。\n- 快速添加支持写 @文件夹，直接加到这个文件夹。\n- 新增“倒数日”，打开后截止日期显示为还有几天或逾期几天。\n- 开了隐私锁的网页和桌面 App 可以在其他设备上远程锁定和解锁。\n- 日历的一周可以从周日开始，农历可以关闭。\n- 日历支持标注其他地区的节假日。\n- 手机 App 支持在设置中更换图标。\n- 事项完成后显示从创建到完成的用时。\n- 管理员可以在设置和命令行中查看账号、重设密码和删除账号。\n- 自己部署时，第一个管理员可以在网页或 App 上凭设置码创建。\n- 借网盘同步支持七牛云、阿里云 OSS 和不需要密码的 WebDAV。\n- 借网盘同步可以修改账号，不用停止后重新开启。\n- AI 整理识别过的图片可以选择保留、不保留或由 AI 判断。\n- 桌面 App 没运行时错过的提醒，下次启动时补弹 72 小时以内的。\n- macOS 和 Windows 的桌面小组件拖到屏幕边缘时贴边收起，可以在设置中关闭；还可以置顶。\n- 借网盘同步时，桌面的小窗和小组件可以立即同步。\n- 新增“点击菜单栏图标”（Windows 上为“点击托盘图标”）的设置，可以改为直接打开主窗口。\n- Windows 上以管理员身份运行安装程序可以为所有用户安装。\n- Android 的提醒卡片新增“知道了”。\n- Android 支持用 nexttodo://add 链接和桌面快捷方式打开快速添加。\n- 设置的“关于”中新增“赞助”。\n\n### 改进\n\n- 隐私锁的闲置时间新增 1 小时、不自动锁定和自定义，桌面 App 启动时先锁定。\n- 没设重复的事项详情中也有“重复”一行，写“不重复”，点开即可设置。\n- 日历的月份作为标题，手机上视图收进菜单；电脑上按 Esc 或点空白处收起详情。\n- 日历中的今天写在实心圆里，选中别的日子时可以点“今天”回来；Android 月历小组件翻到别的月份时也有“今天”。\n- AI 整理文件夹时也看子文件夹里的事项。\n- AI 整理加了没到开始时间的事项时，说明它们什么时候出现。\n- AI 整理的事项超过 200 项时，说明只看前 200 项。\n- AI 看不到图片时，提示条可以直接去设置。\n- 密码不再要求至少 8 位。\n- 密码框支持显示密码。\n- 筛选弹窗的各组可以收起，收起时显示选了几项。\n- 本机模式的账号名由“本机”改为“我”。\n- 登录时把网盘地址当成服务器地址的，提示改用“在本机使用”；坚果云身份验证失败时提示使用应用密码。\n- Android 上提醒的通知被系统调低时，设置中提示到点可能不响或不弹出。\n- 点 Android 提醒卡片上的圆圈即可完成事项。\n- Android 的“接下来”和“一周”小组件在颜色已能分出文件夹时省去文件夹名，放得下更多事项。\n- Android 月历小组件的格子放得下时写更多事项，不再最多三行。\n- Android 月历小组件省出高度，4×3 大小也能显示一行标题。\n- Android 的小组件设置中说明如何添加小组件。\n- Android 系统 WebView 版本太旧时说明需要更新，不再白屏。\n- Windows 上第一次开机自启后弹出通知，说明 App 在后台运行。\n- Android 和桌面 App 的安装包更小。\n\n### 修复\n\n- 修复部分 vivo 手机安装 Android 安装包时提示“安装包缺乏开发者证书”的问题。\n- 修复截止设为每周几或公历每月几号时，日期停在没选中的日子上的问题。\n- 修复借网盘同步时，Android 小组件常常没有显示其他设备新加的事项的问题。\n- 修复 Android 小组件刷新遇到不会自行恢复的错误时，下次刷新被推迟几个小时的问题。\n- 修复服务器没有响应时，手机 App 的登录等按钮一直无法点击的问题。\n- 修复 iOS 上已弹出的提醒在事项标题修改后被收回的问题。\n- 修复 AI 整理建议删除的事项在整理后有了变化（例如完成了一次重复事项）时，仍默认删除的问题。\n- 修复应用 AI 的完成建议时，已在别处完成的重复事项又被完成一次的问题。\n- 修复 AI 的回答在代码块后还有文字时读不出的问题。\n- 修复在描述中粘贴图片后马上打字，图片的引用丢失的问题。\n- 修复描述的按钮条挡住编辑框中文字的问题。\n- 修复手机上提示条挡住正在输入的快速添加栏的问题。\n- 修复从“提醒”一行开始滑动事项详情时弹出选项的问题。\n- 修复手机日历开着详情时换到别的一天，详情仍是原来事项的问题。\n- 修复 Android 上调大系统字号后，日历时间轴的钟点显示不全的问题。\n- 修复切换页面时添加栏的按钮闪动的问题。\n- 修复深色模式下打开时先闪一下浅色的问题。\n- 修复切换主题后有时弹出出错提示的问题。\n- 修复 Android 提醒卡片展开“稍后提醒”时上下跳动的问题。\n- 修复 Windows 上屏幕缩放变化后，托盘小窗弹出时大小不对的问题。\n- 修复 Windows 上窗口从隐藏或最小化恢复后，没有立即重新连接和更新提醒的问题。\n- 修复桌面 App 的备份对话框仍按 .db 保存和打开，macOS 上选不了 .tar 备份的问题。\n- 修复在服务端命令行重设密码后，已连接的设备仍继续同步的问题。\n- 修复不带终端运行 create-admin 时误报密码长度不对的问题。\n\n---\n\n### New features\n\n- Added a Linux desktop app.\n- Added the app page: open it on the website to use NextTodo in a browser, without installing an app or deploying a server; the data stays in that browser, and on a phone it can be added to the home screen.\n- Local mode on a computer can \"Let other devices connect\": phones, computers and browsers on the same network connect with a pairing code and sync in real time, and the phone apps can also connect by QR code.\n- Added tags to sort tasks across folders: Next and the calendar can filter by tag and save common filters, and tags can have colors and be marked on the month calendar.\n- Added an English interface; widgets, notifications, the command line, messages from the server, the website and the changelog are in English too.\n- Shared folders can make members view only.\n- The calendar also shows tasks given to others in shared folders, which can be turned off by folder.\n- Due dates can be subscribed to from other calendar apps with a link, when connected to a server or when local mode on a computer lets other devices connect.\n- With a sender email set up on the server, reminders can also be sent by email when they're due.\n- Added \"Duplicate\", which copies a task as it is.\n- Changing the date of a repeating task can apply to \"This time only\".\n- Quick add takes\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
-      "tintColor": "#NEXTTODO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.625",
-          "date": "2026-12-05T14:12:40Z",
-          "localizedDescription": "### 新功能\n\n- 新增 Linux 桌面版。\n- 新增应用页：在浏览器中打开官网下的应用页即可使用，不用装 App，也不用部署服务器，数据存在这个浏览器里，手机上可以添加到主屏幕。\n- 电脑上的本机模式支持“让其他设备连接”，同一网络中的手机、电脑和浏览器用配对码连入并实时同步，手机 App 还可以扫码连接。\n- 新增标签，事项可以跨文件夹分类，“接下来”和日历可以按标签筛选并保存常用的筛选，标签可以设颜色、在月历上标出。\n- 新增英文界面，小组件、通知、命令行、服务器的提示、官网和更新日志也有英文版。\n- 共享的文件夹可以让成员只能看。\n- 日历中也显示共享的文件夹里交给别人的事项，可以按文件夹关闭。\n- 支持用链接把截止日期订阅到其他日历 App，连接服务器时或电脑的本机模式打开“让其他设备连接”时可用。\n- 服务器配好发信邮箱后，支持在提醒到点时同时发送邮件。\n- 新增“复制一份”，照原样复制一个事项。\n- 重复的事项修改日期时可以选择“只改这一次”。\n- 快速添加支持写 @文件夹，直接加到这个文件夹。\n- 新增“倒数日”，打开后截止日期显示为还有几天或逾期几天。\n- 开了隐私锁的网页和桌面 App 可以在其他设备上远程锁定和解锁。\n- 日历的一周可以从周日开始，农历可以关闭。\n- 日历支持标注其他地区的节假日。\n- 手机 App 支持在设置中更换图标。\n- 事项完成后显示从创建到完成的用时。\n- 管理员可以在设置和命令行中查看账号、重设密码和删除账号。\n- 自己部署时，第一个管理员可以在网页或 App 上凭设置码创建。\n- 借网盘同步支持七牛云、阿里云 OSS 和不需要密码的 WebDAV。\n- 借网盘同步可以修改账号，不用停止后重新开启。\n- AI 整理识别过的图片可以选择保留、不保留或由 AI 判断。\n- 桌面 App 没运行时错过的提醒，下次启动时补弹 72 小时以内的。\n- macOS 和 Windows 的桌面小组件拖到屏幕边缘时贴边收起，可以在设置中关闭；还可以置顶。\n- 借网盘同步时，桌面的小窗和小组件可以立即同步。\n- 新增“点击菜单栏图标”（Windows 上为“点击托盘图标”）的设置，可以改为直接打开主窗口。\n- Windows 上以管理员身份运行安装程序可以为所有用户安装。\n- Android 的提醒卡片新增“知道了”。\n- Android 支持用 nexttodo://add 链接和桌面快捷方式打开快速添加。\n- 设置的“关于”中新增“赞助”。\n\n### 改进\n\n- 隐私锁的闲置时间新增 1 小时、不自动锁定和自定义，桌面 App 启动时先锁定。\n- 没设重复的事项详情中也有“重复”一行，写“不重复”，点开即可设置。\n- 日历的月份作为标题，手机上视图收进菜单；电脑上按 Esc 或点空白处收起详情。\n- 日历中的今天写在实心圆里，选中别的日子时可以点“今天”回来；Android 月历小组件翻到别的月份时也有“今天”。\n- AI 整理文件夹时也看子文件夹里的事项。\n- AI 整理加了没到开始时间的事项时，说明它们什么时候出现。\n- AI 整理的事项超过 200 项时，说明只看前 200 项。\n- AI 看不到图片时，提示条可以直接去设置。\n- 密码不再要求至少 8 位。\n- 密码框支持显示密码。\n- 筛选弹窗的各组可以收起，收起时显示选了几项。\n- 本机模式的账号名由“本机”改为“我”。\n- 登录时把网盘地址当成服务器地址的，提示改用“在本机使用”；坚果云身份验证失败时提示使用应用密码。\n- Android 上提醒的通知被系统调低时，设置中提示到点可能不响或不弹出。\n- 点 Android 提醒卡片上的圆圈即可完成事项。\n- Android 的“接下来”和“一周”小组件在颜色已能分出文件夹时省去文件夹名，放得下更多事项。\n- Android 月历小组件的格子放得下时写更多事项，不再最多三行。\n- Android 月历小组件省出高度，4×3 大小也能显示一行标题。\n- Android 的小组件设置中说明如何添加小组件。\n- Android 系统 WebView 版本太旧时说明需要更新，不再白屏。\n- Windows 上第一次开机自启后弹出通知，说明 App 在后台运行。\n- Android 和桌面 App 的安装包更小。\n\n### 修复\n\n- 修复部分 vivo 手机安装 Android 安装包时提示“安装包缺乏开发者证书”的问题。\n- 修复截止设为每周几或公历每月几号时，日期停在没选中的日子上的问题。\n- 修复借网盘同步时，Android 小组件常常没有显示其他设备新加的事项的问题。\n- 修复 Android 小组件刷新遇到不会自行恢复的错误时，下次刷新被推迟几个小时的问题。\n- 修复服务器没有响应时，手机 App 的登录等按钮一直无法点击的问题。\n- 修复 iOS 上已弹出的提醒在事项标题修改后被收回的问题。\n- 修复 AI 整理建议删除的事项在整理后有了变化（例如完成了一次重复事项）时，仍默认删除的问题。\n- 修复应用 AI 的完成建议时，已在别处完成的重复事项又被完成一次的问题。\n- 修复 AI 的回答在代码块后还有文字时读不出的问题。\n- 修复在描述中粘贴图片后马上打字，图片的引用丢失的问题。\n- 修复描述的按钮条挡住编辑框中文字的问题。\n- 修复手机上提示条挡住正在输入的快速添加栏的问题。\n- 修复从“提醒”一行开始滑动事项详情时弹出选项的问题。\n- 修复手机日历开着详情时换到别的一天，详情仍是原来事项的问题。\n- 修复 Android 上调大系统字号后，日历时间轴的钟点显示不全的问题。\n- 修复切换页面时添加栏的按钮闪动的问题。\n- 修复深色模式下打开时先闪一下浅色的问题。\n- 修复切换主题后有时弹出出错提示的问题。\n- 修复 Android 提醒卡片展开“稍后提醒”时上下跳动的问题。\n- 修复 Windows 上屏幕缩放变化后，托盘小窗弹出时大小不对的问题。\n- 修复 Windows 上窗口从隐藏或最小化恢复后，没有立即重新连接和更新提醒的问题。\n- 修复桌面 App 的备份对话框仍按 .db 保存和打开，macOS 上选不了 .tar 备份的问题。\n- 修复在服务端命令行重设密码后，已连接的设备仍继续同步的问题。\n- 修复不带终端运行 create-admin 时误报密码长度不对的问题。\n\n---\n\n### New features\n\n- Added a Linux desktop app.\n- Added the app page: open it on the website to use NextTodo in a browser, without installing an app or deploying a server; the data stays in that browser, and on a phone it can be added to the home screen.\n- Local mode on a computer can \"Let other devices connect\": phones, computers and browsers on the same network connect with a pairing code and sync in real time, and the phone apps can also connect by QR code.\n- Added tags to sort tasks across folders: Next and the calendar can filter by tag and save common filters, and tags can have colors and be marked on the month calendar.\n- Added an English interface; widgets, notifications, the command line, messages from the server, the website and the changelog are in English too.\n- Shared folders can make members view only.\n- The calendar also shows tasks given to others in shared folders, which can be turned off by folder.\n- Due dates can be subscribed to from other calendar apps with a link, when connected to a server or when local mode on a computer lets other devices connect.\n- With a sender email set up on the server, reminders can also be sent by email when they're due.\n- Added \"Duplicate\", which copies a task as it is.\n- Changing the date of a repeating task can apply to \"This time only\".\n- Quick add takes\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-7a99fc95.ipa",
-          "size": 8129378,
-          "buildVersion": "625",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.625",
-      "versionDate": "2026-12-05T14:12:40Z",
-      "versionDescription": "### 新功能\n\n- 新增 Linux 桌面版。\n- 新增应用页：在浏览器中打开官网下的应用页即可使用，不用装 App，也不用部署服务器，数据存在这个浏览器里，手机上可以添加到主屏幕。\n- 电脑上的本机模式支持“让其他设备连接”，同一网络中的手机、电脑和浏览器用配对码连入并实时同步，手机 App 还可以扫码连接。\n- 新增标签，事项可以跨文件夹分类，“接下来”和日历可以按标签筛选并保存常用的筛选，标签可以设颜色、在月历上标出。\n- 新增英文界面，小组件、通知、命令行、服务器的提示、官网和更新日志也有英文版。\n- 共享的文件夹可以让成员只能看。\n- 日历中也显示共享的文件夹里交给别人的事项，可以按文件夹关闭。\n- 支持用链接把截止日期订阅到其他日历 App，连接服务器时或电脑的本机模式打开“让其他设备连接”时可用。\n- 服务器配好发信邮箱后，支持在提醒到点时同时发送邮件。\n- 新增“复制一份”，照原样复制一个事项。\n- 重复的事项修改日期时可以选择“只改这一次”。\n- 快速添加支持写 @文件夹，直接加到这个文件夹。\n- 新增“倒数日”，打开后截止日期显示为还有几天或逾期几天。\n- 开了隐私锁的网页和桌面 App 可以在其他设备上远程锁定和解锁。\n- 日历的一周可以从周日开始，农历可以关闭。\n- 日历支持标注其他地区的节假日。\n- 手机 App 支持在设置中更换图标。\n- 事项完成后显示从创建到完成的用时。\n- 管理员可以在设置和命令行中查看账号、重设密码和删除账号。\n- 自己部署时，第一个管理员可以在网页或 App 上凭设置码创建。\n- 借网盘同步支持七牛云、阿里云 OSS 和不需要密码的 WebDAV。\n- 借网盘同步可以修改账号，不用停止后重新开启。\n- AI 整理识别过的图片可以选择保留、不保留或由 AI 判断。\n- 桌面 App 没运行时错过的提醒，下次启动时补弹 72 小时以内的。\n- macOS 和 Windows 的桌面小组件拖到屏幕边缘时贴边收起，可以在设置中关闭；还可以置顶。\n- 借网盘同步时，桌面的小窗和小组件可以立即同步。\n- 新增“点击菜单栏图标”（Windows 上为“点击托盘图标”）的设置，可以改为直接打开主窗口。\n- Windows 上以管理员身份运行安装程序可以为所有用户安装。\n- Android 的提醒卡片新增“知道了”。\n- Android 支持用 nexttodo://add 链接和桌面快捷方式打开快速添加。\n- 设置的“关于”中新增“赞助”。\n\n### 改进\n\n- 隐私锁的闲置时间新增 1 小时、不自动锁定和自定义，桌面 App 启动时先锁定。\n- 没设重复的事项详情中也有“重复”一行，写“不重复”，点开即可设置。\n- 日历的月份作为标题，手机上视图收进菜单；电脑上按 Esc 或点空白处收起详情。\n- 日历中的今天写在实心圆里，选中别的日子时可以点“今天”回来；Android 月历小组件翻到别的月份时也有“今天”。\n- AI 整理文件夹时也看子文件夹里的事项。\n- AI 整理加了没到开始时间的事项时，说明它们什么时候出现。\n- AI 整理的事项超过 200 项时，说明只看前 200 项。\n- AI 看不到图片时，提示条可以直接去设置。\n- 密码不再要求至少 8 位。\n- 密码框支持显示密码。\n- 筛选弹窗的各组可以收起，收起时显示选了几项。\n- 本机模式的账号名由“本机”改为“我”。\n- 登录时把网盘地址当成服务器地址的，提示改用“在本机使用”；坚果云身份验证失败时提示使用应用密码。\n- Android 上提醒的通知被系统调低时，设置中提示到点可能不响或不弹出。\n- 点 Android 提醒卡片上的圆圈即可完成事项。\n- Android 的“接下来”和“一周”小组件在颜色已能分出文件夹时省去文件夹名，放得下更多事项。\n- Android 月历小组件的格子放得下时写更多事项，不再最多三行。\n- Android 月历小组件省出高度，4×3 大小也能显示一行标题。\n- Android 的小组件设置中说明如何添加小组件。\n- Android 系统 WebView 版本太旧时说明需要更新，不再白屏。\n- Windows 上第一次开机自启后弹出通知，说明 App 在后台运行。\n- Android 和桌面 App 的安装包更小。\n\n### 修复\n\n- 修复部分 vivo 手机安装 Android 安装包时提示“安装包缺乏开发者证书”的问题。\n- 修复截止设为每周几或公历每月几号时，日期停在没选中的日子上的问题。\n- 修复借网盘同步时，Android 小组件常常没有显示其他设备新加的事项的问题。\n- 修复 Android 小组件刷新遇到不会自行恢复的错误时，下次刷新被推迟几个小时的问题。\n- 修复服务器没有响应时，手机 App 的登录等按钮一直无法点击的问题。\n- 修复 iOS 上已弹出的提醒在事项标题修改后被收回的问题。\n- 修复 AI 整理建议删除的事项在整理后有了变化（例如完成了一次重复事项）时，仍默认删除的问题。\n- 修复应用 AI 的完成建议时，已在别处完成的重复事项又被完成一次的问题。\n- 修复 AI 的回答在代码块后还有文字时读不出的问题。\n- 修复在描述中粘贴图片后马上打字，图片的引用丢失的问题。\n- 修复描述的按钮条挡住编辑框中文字的问题。\n- 修复手机上提示条挡住正在输入的快速添加栏的问题。\n- 修复从“提醒”一行开始滑动事项详情时弹出选项的问题。\n- 修复手机日历开着详情时换到别的一天，详情仍是原来事项的问题。\n- 修复 Android 上调大系统字号后，日历时间轴的钟点显示不全的问题。\n- 修复切换页面时添加栏的按钮闪动的问题。\n- 修复深色模式下打开时先闪一下浅色的问题。\n- 修复切换主题后有时弹出出错提示的问题。\n- 修复 Android 提醒卡片展开“稍后提醒”时上下跳动的问题。\n- 修复 Windows 上屏幕缩放变化后，托盘小窗弹出时大小不对的问题。\n- 修复 Windows 上窗口从隐藏或最小化恢复后，没有立即重新连接和更新提醒的问题。\n- 修复桌面 App 的备份对话框仍按 .db 保存和打开，macOS 上选不了 .tar 备份的问题。\n- 修复在服务端命令行重设密码后，已连接的设备仍继续同步的问题。\n- 修复不带终端运行 create-admin 时误报密码长度不对的问题。\n\n---\n\n### New features\n\n- Added a Linux desktop app.\n- Added the app page: open it on the website to use NextTodo in a browser, without installing an app or deploying a server; the data stays in that browser, and on a phone it can be added to the home screen.\n- Local mode on a computer can \"Let other devices connect\": phones, computers and browsers on the same network connect with a pairing code and sync in real time, and the phone apps can also connect by QR code.\n- Added tags to sort tasks across folders: Next and the calendar can filter by tag and save common filters, and tags can have colors and be marked on the month calendar.\n- Added an English interface; widgets, notifications, the command line, messages from the server, the website and the changelog are in English too.\n- Shared folders can make members view only.\n- The calendar also shows tasks given to others in shared folders, which can be turned off by folder.\n- Due dates can be subscribed to from other calendar apps with a link, when connected to a server or when local mode on a computer lets other devices connect.\n- With a sender email set up on the server, reminders can also be sent by email when they're due.\n- Added \"Duplicate\", which copies a task as it is.\n- Changing the date of a repeating task can apply to \"This time only\".\n- Quick add takes\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-7a99fc95.ipa",
-      "size": 8129378,
-      "minOSVersion": "16.4"
-    },
-    {
       "name": "Tonari",
       "bundleIdentifier": "com.leo.tonari.native",
       "developerName": "leorxx11",
@@ -1842,38 +1874,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tonari-d9cf85d8.ipa",
       "size": 17802468,
       "minOSVersion": "26.1"
-    },
-    {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.17 (Build 18) · 2026-12-05 20:19\n\n## CupO-X v1.0.17\n\n### 核心修复与网络升级\n\n1. **搜索结果空白封面根治 & 海报自愈体系** (`362a22d`)\n   - **懒加载占位图与脏 URL 清洗**：新增 `PosterUrlSanitizer`，优先提取 `data-original` / `data-src` / `data-lazy-src` / `data-echo` 等真实封面属性，彻底拦截 `data:image/`、`blank.gif`、`lazy.svg`、`loading.png`、`nopic`、`default.*`、`1x1` 及裸 `/` 等占位图，同步剥离 TVBox 内联 `@Referer`/`@User-Agent` 后缀并解包 `/db.php?url=`。\n   - **微图 / 透明 GIF 运行时防护**：`PosterCard` 解码阶段检测 `<= 16px` 微图（拦截返回 `HTTP 200` 的 `1×1` / `4×8` 透明占位 GIF），绝不再覆盖占位图标显示纯黑空框，并回调上层触发自愈。\n   - **同名封面自动借用 + 豆瓣静默兜底**：搜索流按清洗后片名自动跨站/同站借用高清封面（优先 `doubanio.com` 等高可靠直链），无图条目限流去重异步拉取豆瓣封面回填。\n   - **失活站单次快速熔断**：`PanSiteEngine` 遇到主机级 TLS/DNS/连接错误立即中止余下路由探测，`DohResolver` 在 DoH `NODATA` 时跳过重复轮询，搜索转圈不再被死站拖满 10s 超时。\n\n2. **5G 蜂窝直连 & 全真 HTTPS TLS SNI / `IP_BOUND_IF` TLS 1.3 架构** (`24dcccd`)\n   - **保留 5G/4G 蜂窝 `pdp_ip0` (`100.64.0.0/10`) CGNAT 真 IP**：修复 `discoverPhysicalIpv4Interfaces` 误杀三大运营商蜂窝 CGNAT 地址的问题，物理网卡直连与 Layer 3 兜底（`en0` / `pdp_ip0`）在纯 5G 移动流量下全面生效。\n   - **Layer 2 全真 `https://` TLS SNI 直连**：通过 `HttpClient.connectionFactory` 直拨 DoH IP 并以 `SecureSocket.secure(..., host: uri.host)` 完整保留原域名 SNI 与系统证书校验，彻底告别将 `https://` 降级为 `http://$ip:80`。\n   - **Layer 3 Darwin `IP_BOUND_IF = 25` 原生支持 HTTPS（TLS 1.3 + SNI）**：通过 `DarwinBoundHttp.fetchTls` 在 iOS / macOS 上内核级锁卡穿出 `utun` 隧道并经原生 BoringSSL 完成 TLS 1.3 握手。\n   - **梯子快试 + 物理网卡直连双向容灾**：Fake-IP / VPN 模式下对 HTTPS 站点先快试系统/梯子通道（兼容需代理访问的站点），失败或超时即刻切换 DoH + `pdp_ip0`/`en0` TLS SNI / `IP_BOUND_IF`；7 路 CMS 直连引擎同步接入双向容灾。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码绑定个人网盘。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.17-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.17-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.17-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.17-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.17-android-armeabi_v7a.apk`\n- 校验清单：`SHA256SUMS.txt`",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.17",
-          "date": "2026-12-05T12:19:24Z",
-          "localizedDescription": "## CupO-X v1.0.17\n\n### 核心修复与网络升级\n\n1. **搜索结果空白封面根治 & 海报自愈体系** (`362a22d`)\n   - **懒加载占位图与脏 URL 清洗**：新增 `PosterUrlSanitizer`，优先提取 `data-original` / `data-src` / `data-lazy-src` / `data-echo` 等真实封面属性，彻底拦截 `data:image/`、`blank.gif`、`lazy.svg`、`loading.png`、`nopic`、`default.*`、`1x1` 及裸 `/` 等占位图，同步剥离 TVBox 内联 `@Referer`/`@User-Agent` 后缀并解包 `/db.php?url=`。\n   - **微图 / 透明 GIF 运行时防护**：`PosterCard` 解码阶段检测 `<= 16px` 微图（拦截返回 `HTTP 200` 的 `1×1` / `4×8` 透明占位 GIF），绝不再覆盖占位图标显示纯黑空框，并回调上层触发自愈。\n   - **同名封面自动借用 + 豆瓣静默兜底**：搜索流按清洗后片名自动跨站/同站借用高清封面（优先 `doubanio.com` 等高可靠直链），无图条目限流去重异步拉取豆瓣封面回填。\n   - **失活站单次快速熔断**：`PanSiteEngine` 遇到主机级 TLS/DNS/连接错误立即中止余下路由探测，`DohResolver` 在 DoH `NODATA` 时跳过重复轮询，搜索转圈不再被死站拖满 10s 超时。\n\n2. **5G 蜂窝直连 & 全真 HTTPS TLS SNI / `IP_BOUND_IF` TLS 1.3 架构** (`24dcccd`)\n   - **保留 5G/4G 蜂窝 `pdp_ip0` (`100.64.0.0/10`) CGNAT 真 IP**：修复 `discoverPhysicalIpv4Interfaces` 误杀三大运营商蜂窝 CGNAT 地址的问题，物理网卡直连与 Layer 3 兜底（`en0` / `pdp_ip0`）在纯 5G 移动流量下全面生效。\n   - **Layer 2 全真 `https://` TLS SNI 直连**：通过 `HttpClient.connectionFactory` 直拨 DoH IP 并以 `SecureSocket.secure(..., host: uri.host)` 完整保留原域名 SNI 与系统证书校验，彻底告别将 `https://` 降级为 `http://$ip:80`。\n   - **Layer 3 Darwin `IP_BOUND_IF = 25` 原生支持 HTTPS（TLS 1.3 + SNI）**：通过 `DarwinBoundHttp.fetchTls` 在 iOS / macOS 上内核级锁卡穿出 `utun` 隧道并经原生 BoringSSL 完成 TLS 1.3 握手。\n   - **梯子快试 + 物理网卡直连双向容灾**：Fake-IP / VPN 模式下对 HTTPS 站点先快试系统/梯子通道（兼容需代理访问的站点），失败或超时即刻切换 DoH + `pdp_ip0`/`en0` TLS SNI / `IP_BOUND_IF`；7 路 CMS 直连引擎同步接入双向容灾。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码绑定个人网盘。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.17-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.17-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.17-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.17-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.17-android-armeabi_v7a.apk`\n- 校验清单：`SHA256SUMS.txt`",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-35809464.ipa",
-          "size": 16333540,
-          "buildVersion": "18",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.17",
-      "versionDate": "2026-12-05T12:19:24Z",
-      "versionDescription": "## CupO-X v1.0.17\n\n### 核心修复与网络升级\n\n1. **搜索结果空白封面根治 & 海报自愈体系** (`362a22d`)\n   - **懒加载占位图与脏 URL 清洗**：新增 `PosterUrlSanitizer`，优先提取 `data-original` / `data-src` / `data-lazy-src` / `data-echo` 等真实封面属性，彻底拦截 `data:image/`、`blank.gif`、`lazy.svg`、`loading.png`、`nopic`、`default.*`、`1x1` 及裸 `/` 等占位图，同步剥离 TVBox 内联 `@Referer`/`@User-Agent` 后缀并解包 `/db.php?url=`。\n   - **微图 / 透明 GIF 运行时防护**：`PosterCard` 解码阶段检测 `<= 16px` 微图（拦截返回 `HTTP 200` 的 `1×1` / `4×8` 透明占位 GIF），绝不再覆盖占位图标显示纯黑空框，并回调上层触发自愈。\n   - **同名封面自动借用 + 豆瓣静默兜底**：搜索流按清洗后片名自动跨站/同站借用高清封面（优先 `doubanio.com` 等高可靠直链），无图条目限流去重异步拉取豆瓣封面回填。\n   - **失活站单次快速熔断**：`PanSiteEngine` 遇到主机级 TLS/DNS/连接错误立即中止余下路由探测，`DohResolver` 在 DoH `NODATA` 时跳过重复轮询，搜索转圈不再被死站拖满 10s 超时。\n\n2. **5G 蜂窝直连 & 全真 HTTPS TLS SNI / `IP_BOUND_IF` TLS 1.3 架构** (`24dcccd`)\n   - **保留 5G/4G 蜂窝 `pdp_ip0` (`100.64.0.0/10`) CGNAT 真 IP**：修复 `discoverPhysicalIpv4Interfaces` 误杀三大运营商蜂窝 CGNAT 地址的问题，物理网卡直连与 Layer 3 兜底（`en0` / `pdp_ip0`）在纯 5G 移动流量下全面生效。\n   - **Layer 2 全真 `https://` TLS SNI 直连**：通过 `HttpClient.connectionFactory` 直拨 DoH IP 并以 `SecureSocket.secure(..., host: uri.host)` 完整保留原域名 SNI 与系统证书校验，彻底告别将 `https://` 降级为 `http://$ip:80`。\n   - **Layer 3 Darwin `IP_BOUND_IF = 25` 原生支持 HTTPS（TLS 1.3 + SNI）**：通过 `DarwinBoundHttp.fetchTls` 在 iOS / macOS 上内核级锁卡穿出 `utun` 隧道并经原生 BoringSSL 完成 TLS 1.3 握手。\n   - **梯子快试 + 物理网卡直连双向容灾**：Fake-IP / VPN 模式下对 HTTPS 站点先快试系统/梯子通道（兼容需代理访问的站点），失败或超时即刻切换 DoH + `pdp_ip0`/`en0` TLS SNI / `IP_BOUND_IF`；7 路 CMS 直连引擎同步接入双向容灾。\n\n### 安装包说明\n\n> CupO-X 公开版为纯本地空壳播放器，不包含任何内置影视/直播源或个人账号凭据，安装后可在「设置」导入自定义订阅或扫码绑定个人网盘。\n\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.17-macos-arm64.dmg`\n- **Windows (x64 便携版)**：`CupO-X-v1.0.17-windows-x64.zip`\n- **iOS (无签名 IPA)**：`CupO-X-v1.0.17-ios-unsigned.ipa`\n- **Android 64 位 / TV**：`CupO-X-v1.0.17-android-arm64_v8a.apk`\n- **Android 32 位兼容**：`CupO-X-v1.0.17-android-armeabi_v7a.apk`\n- 校验清单：`SHA256SUMS.txt`",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-35809464.ipa",
-      "size": 16333540,
-      "minOSVersion": "15.0"
     },
     {
       "name": "Legado Tauri",
