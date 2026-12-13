@@ -7,11 +7,543 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "cz.kolbi.wqfiles",
-    "com.epiboly.legado",
-    "com.nssurge.inc.surge-ios"
+    "me.rrmm.douduo",
+    "me.rrmm.hongguo",
+    "local.ipalab.app"
   ],
   "apps": [
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.3-beta · 2026-12-13 20:16\n\nForce Duo 1.3 beta · 让每个 App 都用上 iPhone Duo 全屏效果\n\n通过改写 LaunchServices 缓存，把仍按旧 SDK 编译的 App 强制以 SDK 27.1 运行——未适配折叠屏的 App 不再回退 iPad 布局/黑边，直接获得 iOS 27 的 Duo 全屏外观。\n\n功能\n- 自动扫描已装 App，按「旧 SDK / 已强制 / 原生」分类\n- 单个或批量开关，一键 Apply；关闭即恢复原 SDK\n- 写入前自动备份缓存到 Documents/Backups\n- 应用后需重启手机生效\n- 支持搜索、技术日志、诊断导出\n\n系统支持范围\n- 安装要求：iOS 27.0 及以上\n- 支持到 iOS 27.3 RC（27.3 起走 hotd0g 授权层；旧 worse_query 路径已被苹果在 27.3 beta 2 修复）\n- 注意：本工具依赖系统漏洞，后续 iOS 更新可能使其失效；失效后请等待更新，勿盲目升级系统\n\n包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、原作者 34306",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3-beta",
+          "date": "2026-12-13T12:16:52Z",
+          "localizedDescription": "Force Duo 1.3 beta · 让每个 App 都用上 iPhone Duo 全屏效果\n\n通过改写 LaunchServices 缓存，把仍按旧 SDK 编译的 App 强制以 SDK 27.1 运行——未适配折叠屏的 App 不再回退 iPad 布局/黑边，直接获得 iOS 27 的 Duo 全屏外观。\n\n功能\n- 自动扫描已装 App，按「旧 SDK / 已强制 / 原生」分类\n- 单个或批量开关，一键 Apply；关闭即恢复原 SDK\n- 写入前自动备份缓存到 Documents/Backups\n- 应用后需重启手机生效\n- 支持搜索、技术日志、诊断导出\n\n系统支持范围\n- 安装要求：iOS 27.0 及以上\n- 支持到 iOS 27.3 RC（27.3 起走 hotd0g 授权层；旧 worse_query 路径已被苹果在 27.3 beta 2 修复）\n- 注意：本工具依赖系统漏洞，后续 iOS 更新可能使其失效；失效后请等待更新，勿盲目升级系统\n\n包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-f29477b7.ipa",
+          "size": 465994
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-12T00:00:00Z",
+          "localizedDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-d91b28d1.ipa",
+          "size": 67432680
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-10T19:13:44Z",
+          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6ef8ec27.ipa",
+          "size": 22719774
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-45d0a824.ipa",
+          "size": 11056223
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:08Z",
+          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-546285d7.ipa",
+          "size": 22620807
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-723ba423.ipa",
+          "size": 10929187
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3-beta",
+      "versionDate": "2026-12-13T12:16:52Z",
+      "versionDescription": "Force Duo 1.3 beta · 让每个 App 都用上 iPhone Duo 全屏效果\n\n通过改写 LaunchServices 缓存，把仍按旧 SDK 编译的 App 强制以 SDK 27.1 运行——未适配折叠屏的 App 不再回退 iPad 布局/黑边，直接获得 iOS 27 的 Duo 全屏外观。\n\n功能\n- 自动扫描已装 App，按「旧 SDK / 已强制 / 原生」分类\n- 单个或批量开关，一键 Apply；关闭即恢复原 SDK\n- 写入前自动备份缓存到 Documents/Backups\n- 应用后需重启手机生效\n- 支持搜索、技术日志、诊断导出\n\n系统支持范围\n- 安装要求：iOS 27.0 及以上\n- 支持到 iOS 27.3 RC（27.3 起走 hotd0g 授权层；旧 worse_query 路径已被苹果在 27.3 beta 2 修复）\n- 注意：本工具依赖系统漏洞，后续 iOS 更新可能使其失效；失效后请等待更新，勿盲目升级系统\n\n包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、原作者 34306",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-f29477b7.ipa",
+      "size": 465994
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.3-beta · 2026-12-13 20:16\n\nForce Duo 1.3 beta · 让每个 App 都用上 iPhone Duo 全屏效果\n\n通过改写 LaunchServices 缓存，把仍按旧 SDK 编译的 App 强制以 SDK 27.1 运行——未适配折叠屏的 App 不再回退 iPad 布局/黑边，直接获得 iOS 27 的 Duo 全屏外观。\n\n功能\n- 自动扫描已装 App，按「旧 SDK / 已强制 / 原生」分类\n- 单个或批量开关，一键 Apply；关闭即恢复原 SDK\n- 写入前自动备份缓存到 Documents/Backups\n- 应用后需重启手机生效\n- 支持搜索、技术日志、诊断导出\n\n系统支持范围\n- 安装要求：iOS 27.0 及以上\n- 支持到 iOS 27.3 RC（27.3 起走 hotd0g 授权层；旧 worse_query 路径已被苹果在 27.3 beta 2 修复）\n- 注意：本工具依赖系统漏洞，后续 iOS 更新可能使其失效；失效后请等待更新，勿盲目升级系统\n\n包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、原作者 34306",
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
+      "tintColor": "#EE3B45",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3-beta",
+          "date": "2026-12-13T12:16:52Z",
+          "localizedDescription": "Force Duo 1.3 beta · 让每个 App 都用上 iPhone Duo 全屏效果\n\n通过改写 LaunchServices 缓存，把仍按旧 SDK 编译的 App 强制以 SDK 27.1 运行——未适配折叠屏的 App 不再回退 iPad 布局/黑边，直接获得 iOS 27 的 Duo 全屏外观。\n\n功能\n- 自动扫描已装 App，按「旧 SDK / 已强制 / 原生」分类\n- 单个或批量开关，一键 Apply；关闭即恢复原 SDK\n- 写入前自动备份缓存到 Documents/Backups\n- 应用后需重启手机生效\n- 支持搜索、技术日志、诊断导出\n\n系统支持范围\n- 安装要求：iOS 27.0 及以上\n- 支持到 iOS 27.3 RC（27.3 起走 hotd0g 授权层；旧 worse_query 路径已被苹果在 27.3 beta 2 修复）\n- 注意：本工具依赖系统漏洞，后续 iOS 更新可能使其失效；失效后请等待更新，勿盲目升级系统\n\n包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-f29477b7.ipa",
+          "size": 465994
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-12T00:00:00Z",
+          "localizedDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-d91b28d1.ipa",
+          "size": 67432680
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-10T19:13:44Z",
+          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6ef8ec27.ipa",
+          "size": 22719774
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-45d0a824.ipa",
+          "size": 11056223
+        },
+        {
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:08Z",
+          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-546285d7.ipa",
+          "size": 22620807
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-723ba423.ipa",
+          "size": 10929187
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3-beta",
+      "versionDate": "2026-12-13T12:16:52Z",
+      "versionDescription": "Force Duo 1.3 beta · 让每个 App 都用上 iPhone Duo 全屏效果\n\n通过改写 LaunchServices 缓存，把仍按旧 SDK 编译的 App 强制以 SDK 27.1 运行——未适配折叠屏的 App 不再回退 iPad 布局/黑边，直接获得 iOS 27 的 Duo 全屏外观。\n\n功能\n- 自动扫描已装 App，按「旧 SDK / 已强制 / 原生」分类\n- 单个或批量开关，一键 Apply；关闭即恢复原 SDK\n- 写入前自动备份缓存到 Documents/Backups\n- 应用后需重启手机生效\n- 支持搜索、技术日志、诊断导出\n\n系统支持范围\n- 安装要求：iOS 27.0 及以上\n- 支持到 iOS 27.3 RC（27.3 起走 hotd0g 授权层；旧 worse_query 路径已被苹果在 27.3 beta 2 修复）\n- 注意：本工具依赖系统漏洞，后续 iOS 更新可能使其失效；失效后请等待更新，勿盲目升级系统\n\n包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、原作者 34306",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-f29477b7.ipa",
+      "size": 465994
+    },
+    {
+      "name": "IPA Decrypt",
+      "bundleIdentifier": "local.ipalab.app",
+      "developerName": "Re13orn",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nIPA Decrypt 来自 GitHub 开源项目 Re13orn/IPA-Decrypt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.5 (Build 15) · 2026-12-13 19:23\n\n# IPA Decrypt · macOS 1.2.6 / iOS 1.1.5\n\nThis release adds optional Store-account redaction for decrypted IPA exports and fixes re-decryption when a previous output already exists.\n\n## macOS 1.2.6 (build 18)\n\n- Show an optional **Remove App Store account metadata** checkbox when exporting a decrypted IPA. It remains off by default.\n- Create a separate redacted copy that removes every `SC_Info` directory and clears Apple ID, account-name, purchaser, and downloader fields from `iTunesMetadata.plist`.\n- Preserve the original encrypted IPA, the default decrypted package, application/version metadata, and the separate `_MASReceipt` receipt.\n- Replace an existing decrypted IPA atomically when re-decrypting a job. A failed attempt leaves the previous successful package intact.\n- Expose an existing decrypted package again even if a later re-decrypt attempt failed.\n\n## iOS 1.1.5 (build 15)\n\n- Ask whether to keep or remove account metadata before exporting or sharing a decrypted IPA. Keeping the metadata remains the default path.\n- Remove nested `SC_Info` content and account identifiers only in the explicitly requested redacted copy.\n- Replace existing decrypted output atomically during re-decryption and preserve the previous package until the new one is complete.\n\n## Why\n\nAn IPA downloaded from the App Store normally contains purchaser metadata and FairPlay licenses. Once the tool produces a package intended for sharing or collaboration, users should be able to remove account-identifying data without changing the default behavior.\n\nThe separate re-decryption failure came from writing a new package over an existing file with a non-replacing move. The new flow stages and verifies the complete replacement first, then swaps it into place.\n\n## Validation\n\n- Synthetic tests decrypt an ARMv7 + ARM64 universal IPA into an already-occupied destination and verify replacement.\n- The same tests verify that the normal decrypted package retains `SC_Info` and account metadata while the optional redacted copy removes them.\n- macOS and iOS Release builds, packaged Mac startup/resources, offline Swift tests, Go tests, vet, race tests, dependency locks, and release-input checks pass.\n- GitHub Source checks and the macOS 15 release-candidate workflow pass.\n\n## 中文\n\n本版本为解密 IPA 的导出增加可选脱敏：默认仍导出完整解密包，用户主动选择时才生成移除 `SC_Info` 和账户标识的独立副本。原始加密 IPA、默认解密包及 `_MASReceipt` 保持不变。\n\n同时修复已有解密结果时重新解密失败的问题。新包完成前旧包保持可用，生成成功后再原子替换，避免文件已存在错误。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.6-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.5-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package is unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/IPA-Decrypt.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-13T11:23:51Z",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.6 / iOS 1.1.5\n\nThis release adds optional Store-account redaction for decrypted IPA exports and fixes re-decryption when a previous output already exists.\n\n## macOS 1.2.6 (build 18)\n\n- Show an optional **Remove App Store account metadata** checkbox when exporting a decrypted IPA. It remains off by default.\n- Create a separate redacted copy that removes every `SC_Info` directory and clears Apple ID, account-name, purchaser, and downloader fields from `iTunesMetadata.plist`.\n- Preserve the original encrypted IPA, the default decrypted package, application/version metadata, and the separate `_MASReceipt` receipt.\n- Replace an existing decrypted IPA atomically when re-decrypting a job. A failed attempt leaves the previous successful package intact.\n- Expose an existing decrypted package again even if a later re-decrypt attempt failed.\n\n## iOS 1.1.5 (build 15)\n\n- Ask whether to keep or remove account metadata before exporting or sharing a decrypted IPA. Keeping the metadata remains the default path.\n- Remove nested `SC_Info` content and account identifiers only in the explicitly requested redacted copy.\n- Replace existing decrypted output atomically during re-decryption and preserve the previous package until the new one is complete.\n\n## Why\n\nAn IPA downloaded from the App Store normally contains purchaser metadata and FairPlay licenses. Once the tool produces a package intended for sharing or collaboration, users should be able to remove account-identifying data without changing the default behavior.\n\nThe separate re-decryption failure came from writing a new package over an existing file with a non-replacing move. The new flow stages and verifies the complete replacement first, then swaps it into place.\n\n## Validation\n\n- Synthetic tests decrypt an ARMv7 + ARM64 universal IPA into an already-occupied destination and verify replacement.\n- The same tests verify that the normal decrypted package retains `SC_Info` and account metadata while the optional redacted copy removes them.\n- macOS and iOS Release builds, packaged Mac startup/resources, offline Swift tests, Go tests, vet, race tests, dependency locks, and release-input checks pass.\n- GitHub Source checks and the macOS 15 release-candidate workflow pass.\n\n## 中文\n\n本版本为解密 IPA 的导出增加可选脱敏：默认仍导出完整解密包，用户主动选择时才生成移除 `SC_Info` 和账户标识的独立副本。原始加密 IPA、默认解密包及 `_MASReceipt` 保持不变。\n\n同时修复已有解密结果时重新解密失败的问题。新包完成前旧包保持可用，生成成功后再原子替换，避免文件已存在错误。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.6-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.5-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package is unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.7/IPA-Decrypt-iOS-1.1.5-unsigned.ipa",
+          "size": 100203661,
+          "buildVersion": "15",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.5",
+      "versionDate": "2026-12-13T11:23:51Z",
+      "versionDescription": "# IPA Decrypt · macOS 1.2.6 / iOS 1.1.5\n\nThis release adds optional Store-account redaction for decrypted IPA exports and fixes re-decryption when a previous output already exists.\n\n## macOS 1.2.6 (build 18)\n\n- Show an optional **Remove App Store account metadata** checkbox when exporting a decrypted IPA. It remains off by default.\n- Create a separate redacted copy that removes every `SC_Info` directory and clears Apple ID, account-name, purchaser, and downloader fields from `iTunesMetadata.plist`.\n- Preserve the original encrypted IPA, the default decrypted package, application/version metadata, and the separate `_MASReceipt` receipt.\n- Replace an existing decrypted IPA atomically when re-decrypting a job. A failed attempt leaves the previous successful package intact.\n- Expose an existing decrypted package again even if a later re-decrypt attempt failed.\n\n## iOS 1.1.5 (build 15)\n\n- Ask whether to keep or remove account metadata before exporting or sharing a decrypted IPA. Keeping the metadata remains the default path.\n- Remove nested `SC_Info` content and account identifiers only in the explicitly requested redacted copy.\n- Replace existing decrypted output atomically during re-decryption and preserve the previous package until the new one is complete.\n\n## Why\n\nAn IPA downloaded from the App Store normally contains purchaser metadata and FairPlay licenses. Once the tool produces a package intended for sharing or collaboration, users should be able to remove account-identifying data without changing the default behavior.\n\nThe separate re-decryption failure came from writing a new package over an existing file with a non-replacing move. The new flow stages and verifies the complete replacement first, then swaps it into place.\n\n## Validation\n\n- Synthetic tests decrypt an ARMv7 + ARM64 universal IPA into an already-occupied destination and verify replacement.\n- The same tests verify that the normal decrypted package retains `SC_Info` and account metadata while the optional redacted copy removes them.\n- macOS and iOS Release builds, packaged Mac startup/resources, offline Swift tests, Go tests, vet, race tests, dependency locks, and release-input checks pass.\n- GitHub Source checks and the macOS 15 release-candidate workflow pass.\n\n## 中文\n\n本版本为解密 IPA 的导出增加可选脱敏：默认仍导出完整解密包，用户主动选择时才生成移除 `SC_Info` 和账户标识的独立副本。原始加密 IPA、默认解密包及 `_MASReceipt` 保持不变。\n\n同时修复已有解密结果时重新解密失败的问题。新包完成前旧包保持可用，生成成功后再原子替换，避免文件已存在错误。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.6-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.5-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package is unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.7/IPA-Decrypt-iOS-1.1.5-unsigned.ipa",
+      "size": 100203661,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.0 (Build 20) · 2026-12-13 18:44\n\n## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this on in Settings. AltLoad does everything from Apple first, then waits while you switch to its tunnel. (#33)\n- **Check Loopback.** A button in Settings says whether the tunnel works, who answers it, and what to do when nothing does.\n- **More places to download from.** When a store's source or file doesn't answer, AltLoad tries its other ones.\n\n### altpair\n- **Installs more than AltLoad.** AltStore, SideStore, LiveContainer and others, from its menu or with `--app`.\n- **Works in iSH.** It no longer stops with \"Bad system call\", and it finds the tunnel in WireGuard. (#32)\n- `--pause-vpn` waits while you switch VPNs, and `--no-sign-in` leaves the sign-in out.\n\n### Fixed\n- **Deactivated apps still took a slot.** Deactivating now takes the app off your iPhone. AltLoad saves its data first, and puts it back when you activate it. Data an app shares with others can't be saved, so AltLoad asks before going on. (#31)\n\n### Updating\nYour tunnel from 2.2.0 keeps working in AltLoad. To share one tunnel with SideStore, delete it in WireGuard and add it again in **Settings › VPN**.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-13T10:44:33Z",
+          "localizedDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this on in Settings. AltLoad does everything from Apple first, then waits while you switch to its tunnel. (#33)\n- **Check Loopback.** A button in Settings says whether the tunnel works, who answers it, and what to do when nothing does.\n- **More places to download from.** When a store's source or file doesn't answer, AltLoad tries its other ones.\n\n### altpair\n- **Installs more than AltLoad.** AltStore, SideStore, LiveContainer and others, from its menu or with `--app`.\n- **Works in iSH.** It no longer stops with \"Bad system call\", and it finds the tunnel in WireGuard. (#32)\n- `--pause-vpn` waits while you switch VPNs, and `--no-sign-in` leaves the sign-in out.\n\n### Fixed\n- **Deactivated apps still took a slot.** Deactivating now takes the app off your iPhone. AltLoad saves its data first, and puts it back when you activate it. Data an app shares with others can't be saved, so AltLoad asks before going on. (#31)\n\n### Updating\nYour tunnel from 2.2.0 keeps working in AltLoad. To share one tunnel with SideStore, delete it in WireGuard and add it again in **Settings › VPN**.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-a7c9c1ed.ipa",
+          "size": 12841380,
+          "buildVersion": "20",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.0",
+      "versionDate": "2026-12-13T10:44:33Z",
+      "versionDescription": "## AltLoad 2.3.0\n\nOne tunnel for every app, deactivated apps that really free their slot, and AltStore and SideStore signed in for you.\n\n### New\n- **One tunnel for all your apps.** AltLoad now uses the same WireGuard tunnel as SideStore, so one tunnel works for both, and for apps made for LocalDevVPN.\n- **Sign in once.** AltStore and SideStore get the Apple ID you install them with, so you don't type it again. Apple may still ask for a code once. Turn off **Sign in to … too** to leave that out. No other app gets it.\n- **Pause to switch VPNs.** If you need another VPN to reach Apple, turn this on in Settings. AltLoad does everything from Apple first, then waits while you switch to its tunnel. (#33)\n- **Check Loopback.** A button in Settings says whether the tunnel works, who answers it, and what to do when nothing does.\n- **More places to download from.** When a store's source or file doesn't answer, AltLoad tries its other ones.\n\n### altpair\n- **Installs more than AltLoad.** AltStore, SideStore, LiveContainer and others, from its menu or with `--app`.\n- **Works in iSH.** It no longer stops with \"Bad system call\", and it finds the tunnel in WireGuard. (#32)\n- `--pause-vpn` waits while you switch VPNs, and `--no-sign-in` leaves the sign-in out.\n\n### Fixed\n- **Deactivated apps still took a slot.** Deactivating now takes the app off your iPhone. AltLoad saves its data first, and puts it back when you activate it. Data an app shares with others can't be saved, so AltLoad asks before going on. (#31)\n\n### Updating\nYour tunnel from 2.2.0 keeps working in AltLoad. To share one tunnel with SideStore, delete it in WireGuard and add it again in **Settings › VPN**.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-a7c9c1ed.ipa",
+      "size": 12841380,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "developerName": "LinkPass888",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nCarCanvas 来自 GitHub 开源项目 LinkPass888/CarCanvas，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.1 (Build 9) · 2026-12-13 14:42\n\n### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets you keep one more, up to all 12. At most 6 can stay unlocked; any more are cleared by the system. The header shows the wallpaper total and locked/unlocked counts (red once 6 are unlocked), with Lock All and Unlock All.\n- **Backups tab.** Backups get their own bottom tab (Wallpapers / Backups / Settings) with a total count and Restore All. Long-press a backup for its preview and a Restore button to restore just that one. A backup is saved only the first time a file is read and never overwritten; backups stay even after their wallpaper is deleted.\n- **Respring prompt after clearing.** After clearing the CarPlay wallpaper cache, choose to respring now or later.\n\n#### Changed\n- **Wallpaper layout.** Two-column grid sorted by filename (same prefix together, Light before Dark) with tail-truncated names. Tapping the image no longer replaces; Lock and Replace are equal-width text buttons with normal hit areas. Clear is an X at the preview's bottom-left, shown only after replacing. The applied badge no longer stays, and only dimensions are shown under the filename, not the cache file size.\n- **Backup sorting.** Backups are also sorted by filename, Light before Dark.\n- **Hints and guide.** The wallpaper tab and guide now explain downloading the cache and the locking rules: switch wallpapers in CarPlay first if none appear; the hint hides once all 12 are cached. The clear-cache confirmation now pops from its button.\n- **Vehicle identification removed.** The cache is not split per vehicle; everything is listed together and pairing records are no longer read.\n- **File access via hotd0g.** All file reads and writes go through hotd0g, and connections retry each combination directly instead of probing first.\n- **README cleanup.** Removed old-exploit notes (App Group signing requirement, worse_query credit, vehicle separation).\n\n### 日本語\n\n#### 追加\n- **壁紙キャッシュのロック。** 各壁紙を個別にロックしてシステムの削除を防げます。ロックボタンは赤色で、ロック済みプレビューには赤い鍵バッジが付きます。ロックしない場合、キャッシュできる壁紙ファイルは6つまでです。1つロックするごとに、もう1つ多く保存でき、最大12個すべて保存できます。ロック解除できるのは最大6つまでで、それ以上はシステムに削除されます。上部に壁紙の総数とロック済み／未ロック数が表示され（未ロックが6つで赤色警告）、すべてロック／すべて解除もできます。\n- **バックアップタブ。** バックアップは下部タブ（壁紙／バックアップ／設定）に独立し、総数表示とすべて復元に対応。バックアップを長押しするとプレビューと復元ボタンが表示され、個別に復元できます。バックアップは最初に読み取ったときだけ保存され、上書きされません。壁紙が削除されてもバックアップは残ります。\n- **クリア後のリスプリング確認。** CarPlay 壁紙キャッシュのクリア後、すぐにリスプリングするか後でにするか選べます。\n\n#### 変更\n- **壁紙レイアウト。** 2列グリッドでファイル名順（同じ接頭辞が並び、Light が Dark の前）、ファイル名は末尾省略。画像タップでの置き換えを廃止し、ロック／置き換えの等幅テキストボタン（通常のタップ範囲）に変更。クリアはプレビュー左下の X で、置き換え後のみ表示。「適用済み」バッジは常駐しなくなり、ファイル名の下には寸法のみ表示します。\n- **バックアップの並び順。** バックアップもファイル名順で、Light が Dark の前です。\n- **ヒントとガイド。** 壁紙タブとガイドにキャッシュのダウンロードとロックのルールを追加：表示されない場合は先に CarPlay で壁紙を切り替えてください。12個そろうとヒントは自動で隠れます。キャッシュクリアの確認はボタンから表示されます。\n- **車載機識別の廃止。** キャッシュは車載機ごとに分かれていないため、すべてまとめて表示し、ペアリング記録は読み取らなくなりました。\n- **ファイルアクセスを hotd0g 経由に。** すべてのファイル読み書きが hotd0g 経由になり、接続は事前探査せず各組み合わせを直接再試行します。\n- **README の整理。** 旧脆弱性に関する記述（App Group 署名要件、worse_query への謝辞、車載機の区別）を削除しました。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarCanvas.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-13T06:42:26Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets you keep one more, up to all 12. At most 6 can stay unlocked; any more are cleared by the system. The header shows the wallpaper total and locked/unlocked counts (red once 6 are unlocked), with Lock All and Unlock All.\n- **Backups tab.** Backups get their own bottom tab (Wallpapers / Backups / Settings) with a total count and Restore All. Long-press a backup for its preview and a Restore button to restore just that one. A backup is saved only the first time a file is read and never overwritten; backups stay even after their wallpaper is deleted.\n- **Respring prompt after clearing.** After clearing the CarPlay wallpaper cache, choose to respring now or later.\n\n#### Changed\n- **Wallpaper layout.** Two-column grid sorted by filename (same prefix together, Light before Dark) with tail-truncated names. Tapping the image no longer replaces; Lock and Replace are equal-width text buttons with normal hit areas. Clear is an X at the preview's bottom-left, shown only after replacing. The applied badge no longer stays, and only dimensions are shown under the filename, not the cache file size.\n- **Backup sorting.** Backups are also sorted by filename, Light before Dark.\n- **Hints and guide.** The wallpaper tab and guide now explain downloading the cache and the locking rules: switch wallpapers in CarPlay first if none appear; the hint hides once all 12 are cached. The clear-cache confirmation now pops from its button.\n- **Vehicle identification removed.** The cache is not split per vehicle; everything is listed together and pairing records are no longer read.\n- **File access via hotd0g.** All file reads and writes go through hotd0g, and connections retry each combination directly instead of probing first.\n- **README cleanup.** Removed old-exploit notes (App Group signing requirement, worse_query credit, vehicle separation).\n\n### 日本語\n\n#### 追加\n- **壁紙キャッシュのロック。** 各壁紙を個別にロックしてシステムの削除を防げます。ロックボタンは赤色で、ロック済みプレビューには赤い鍵バッジが付きます。ロックしない場合、キャッシュできる壁紙ファイルは6つまでです。1つロックするごとに、もう1つ多く保存でき、最大12個すべて保存できます。ロック解除できるのは最大6つまでで、それ以上はシステムに削除されます。上部に壁紙の総数とロック済み／未ロック数が表示され（未ロックが6つで赤色警告）、すべてロック／すべて解除もできます。\n- **バックアップタブ。** バックアップは下部タブ（壁紙／バックアップ／設定）に独立し、総数表示とすべて復元に対応。バックアップを長押しするとプレビューと復元ボタンが表示され、個別に復元できます。バックアップは最初に読み取ったときだけ保存され、上書きされません。壁紙が削除されてもバックアップは残ります。\n- **クリア後のリスプリング確認。** CarPlay 壁紙キャッシュのクリア後、すぐにリスプリングするか後でにするか選べます。\n\n#### 変更\n- **壁紙レイアウト。** 2列グリッドでファイル名順（同じ接頭辞が並び、Light が Dark の前）、ファイル名は末尾省略。画像タップでの置き換えを廃止し、ロック／置き換えの等幅テキストボタン（通常のタップ範囲）に変更。クリアはプレビュー左下の X で、置き換え後のみ表示。「適用済み」バッジは常駐しなくなり、ファイル名の下には寸法のみ表示します。\n- **バックアップの並び順。** バックアップもファイル名順で、Light が Dark の前です。\n- **ヒントとガイド。** 壁紙タブとガイドにキャッシュのダウンロードとロックのルールを追加：表示されない場合は先に CarPlay で壁紙を切り替えてください。12個そろうとヒントは自動で隠れます。キャッシュクリアの確認はボタンから表示されます。\n- **車載機識別の廃止。** キャッシュは車載機ごとに分かれていないため、すべてまとめて表示し、ペアリング記録は読み取らなくなりました。\n- **ファイルアクセスを hotd0g 経由に。** すべてのファイル読み書きが hotd0g 経由になり、接続は事前探査せず各組み合わせを直接再試行します。\n- **README の整理。** 旧脆弱性に関する記述（App Group 署名要件、worse_query への謝辞、車載機の区別）を削除しました。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-7c0caf3c.ipa",
+          "size": 853132,
+          "buildVersion": "9",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.1",
+      "versionDate": "2026-12-13T06:42:26Z",
+      "versionDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets you keep one more, up to all 12. At most 6 can stay unlocked; any more are cleared by the system. The header shows the wallpaper total and locked/unlocked counts (red once 6 are unlocked), with Lock All and Unlock All.\n- **Backups tab.** Backups get their own bottom tab (Wallpapers / Backups / Settings) with a total count and Restore All. Long-press a backup for its preview and a Restore button to restore just that one. A backup is saved only the first time a file is read and never overwritten; backups stay even after their wallpaper is deleted.\n- **Respring prompt after clearing.** After clearing the CarPlay wallpaper cache, choose to respring now or later.\n\n#### Changed\n- **Wallpaper layout.** Two-column grid sorted by filename (same prefix together, Light before Dark) with tail-truncated names. Tapping the image no longer replaces; Lock and Replace are equal-width text buttons with normal hit areas. Clear is an X at the preview's bottom-left, shown only after replacing. The applied badge no longer stays, and only dimensions are shown under the filename, not the cache file size.\n- **Backup sorting.** Backups are also sorted by filename, Light before Dark.\n- **Hints and guide.** The wallpaper tab and guide now explain downloading the cache and the locking rules: switch wallpapers in CarPlay first if none appear; the hint hides once all 12 are cached. The clear-cache confirmation now pops from its button.\n- **Vehicle identification removed.** The cache is not split per vehicle; everything is listed together and pairing records are no longer read.\n- **File access via hotd0g.** All file reads and writes go through hotd0g, and connections retry each combination directly instead of probing first.\n- **README cleanup.** Removed old-exploit notes (App Group signing requirement, worse_query credit, vehicle separation).\n\n### 日本語\n\n#### 追加\n- **壁紙キャッシュのロック。** 各壁紙を個別にロックしてシステムの削除を防げます。ロックボタンは赤色で、ロック済みプレビューには赤い鍵バッジが付きます。ロックしない場合、キャッシュできる壁紙ファイルは6つまでです。1つロックするごとに、もう1つ多く保存でき、最大12個すべて保存できます。ロック解除できるのは最大6つまでで、それ以上はシステムに削除されます。上部に壁紙の総数とロック済み／未ロック数が表示され（未ロックが6つで赤色警告）、すべてロック／すべて解除もできます。\n- **バックアップタブ。** バックアップは下部タブ（壁紙／バックアップ／設定）に独立し、総数表示とすべて復元に対応。バックアップを長押しするとプレビューと復元ボタンが表示され、個別に復元できます。バックアップは最初に読み取ったときだけ保存され、上書きされません。壁紙が削除されてもバックアップは残ります。\n- **クリア後のリスプリング確認。** CarPlay 壁紙キャッシュのクリア後、すぐにリスプリングするか後でにするか選べます。\n\n#### 変更\n- **壁紙レイアウト。** 2列グリッドでファイル名順（同じ接頭辞が並び、Light が Dark の前）、ファイル名は末尾省略。画像タップでの置き換えを廃止し、ロック／置き換えの等幅テキストボタン（通常のタップ範囲）に変更。クリアはプレビュー左下の X で、置き換え後のみ表示。「適用済み」バッジは常駐しなくなり、ファイル名の下には寸法のみ表示します。\n- **バックアップの並び順。** バックアップもファイル名順で、Light が Dark の前です。\n- **ヒントとガイド。** 壁紙タブとガイドにキャッシュのダウンロードとロックのルールを追加：表示されない場合は先に CarPlay で壁紙を切り替えてください。12個そろうとヒントは自動で隠れます。キャッシュクリアの確認はボタンから表示されます。\n- **車載機識別の廃止。** キャッシュは車載機ごとに分かれていないため、すべてまとめて表示し、ペアリング記録は読み取らなくなりました。\n- **ファイルアクセスを hotd0g 経由に。** すべてのファイル読み書きが hotd0g 経由になり、接続は事前探査せず各組み合わせを直接再試行します。\n- **README の整理。** 旧脆弱性に関する記述（App Group 署名要件、worse_query への謝辞、車載機の区別）を削除しました。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-7c0caf3c.ipa",
+      "size": 853132,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Surge 6",
+      "bundleIdentifier": "com.nssurge.inc.surge-ios",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "网络调试代理 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4059) · 2026-12-13 14:29\n\n自动同步：Surge 6 6.100.0 (Build 4059)",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.100.0",
+          "date": "2026-12-13T06:29:37Z",
+          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4059)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-b09eadb6.ipa",
+          "size": 56906909,
+          "buildVersion": "4059",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.0.1",
+          "date": "2026-11-23T16:00:37Z",
+          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
+          "size": 52824731,
+          "buildVersion": "4037",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-14T08:05:22Z",
+          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
+          "size": 44435617,
+          "buildVersion": "4026",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "5.22.1",
+          "date": "2026-09-14T17:00:00Z",
+          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
+          "size": 53203069,
+          "buildVersion": "3838",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.100.0",
+      "versionDate": "2026-12-13T06:29:37Z",
+      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4059)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-b09eadb6.ipa",
+      "size": 56906909,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Neutrino",
+      "bundleIdentifier": "io.github.iffix.neutrino",
+      "developerName": "iffiX",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nNeutrino Hub 可在自己的 Windows / macOS / Linux 电脑上一键部署 AI 应用（编码 Agent、聊天机器人与本地模型），并从手机或电脑远程使用。\n\nNeutrino 来自 GitHub 开源项目 iffiX/neutrino，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.1 (Build 0.7.1) · 2026-12-13 13:57\n\n0.7.1 opens the hub's panel from the Android app and gives the clients' buttons one look and one order. A 0.7.0 hub upgrades in place.\n\nchange: in every client a button's colour says what it does: actions in the accent, Details and Configure outlined, Cancel without a border, what removes or ends in red; only a button you cannot press is dimmed\nchange: every row lists Details, Configure, then its actions, with the red one last\nchange: a picked machine on the Terminals page and a switched-on AI chip are drawn in the accent, not green\nchange: Save glows in every dialog\nfix: Panel on Android opens the hub's panel, signed in\nfix: the port dialog's Save on Android and iOS can be pressed only after a change\nfix: the iOS Settings card shows when it holds unsaved changes",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Neutrino.png",
+      "tintColor": "#NEUTRINO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-13T05:57:56Z",
+          "localizedDescription": "0.7.1 opens the hub's panel from the Android app and gives the clients' buttons one look and one order. A 0.7.0 hub upgrades in place.\n\nchange: in every client a button's colour says what it does: actions in the accent, Details and Configure outlined, Cancel without a border, what removes or ends in red; only a button you cannot press is dimmed\nchange: every row lists Details, Configure, then its actions, with the red one last\nchange: a picked machine on the Terminals page and a switched-on AI chip are drawn in the accent, not green\nchange: Save glows in every dialog\nfix: Panel on Android opens the hub's panel, signed in\nfix: the port dialog's Save on Android and iOS can be pressed only after a change\nfix: the iOS Settings card shows when it holds unsaved changes",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-0733cf7a.ipa",
+          "size": 11145031,
+          "buildVersion": "0.7.1",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.7.1",
+      "versionDate": "2026-12-13T05:57:56Z",
+      "versionDescription": "0.7.1 opens the hub's panel from the Android app and gives the clients' buttons one look and one order. A 0.7.0 hub upgrades in place.\n\nchange: in every client a button's colour says what it does: actions in the accent, Details and Configure outlined, Cancel without a border, what removes or ends in red; only a button you cannot press is dimmed\nchange: every row lists Details, Configure, then its actions, with the red one last\nchange: a picked machine on the Terminals page and a switched-on AI chip are drawn in the accent, not green\nchange: Save glows in every dialog\nfix: Panel on Android opens the hub's panel, signed in\nfix: the port dialog's Save on Android and iOS can be pressed only after a change\nfix: the iOS Settings card shows when it holds unsaved changes",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-0733cf7a.ipa",
+      "size": 11145031,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.27 (Build 28) · 2026-12-13 13:18\n\n### 更新内容\n\n- **4K 播放源与代理能力升级（iOS / Android / Desktop）**：\n  - 放行插件 `play()` 返回的公网单播 HTTPS-443 IP CDN 节点（如看剧AI `专享4K-Y`），同时严格保持对内网/回环/链路本地/CGNAT/ULA 及私网 DNS 重绑定的 SSRF 防护。\n  - 修复本地 HLS 代理对 `#EXT-X-BYTERANGE` `.png` 伪装分片吞掉 `Range:` 请求头的问题，确保 `4K海外-官方C` 等字节区间 HLS 流正常返回 `206 Partial Content`。\n- **筛选找片体验升级（iOS / Android / Desktop）**：\n  - iOS 首页支持 `filterPanel` 能力的视频插件（如「看剧AI」「看剧AI · 午夜剧场」）新增可展开内嵌「筛选」面板。\n  - 三端筛选面板的「年份 / 年代」维度升级为原生竖向可滚动下拉菜单（带已选高亮与一键清除）。\n- **插件封面解密与缓存修复（iOS / Android / Desktop）**：\n  - 新增 `xor` + `dataUrl` 封面转换支持（修复「看剧AI · 午夜剧场」异或编码 `.txt` 封面无法加载问题）。\n  - 补充黄果 `hfdqcn.cn` 与通用 `//pic.*/upload_01/` AES 封面解密识别，并修复 `CoverStore` 写入非图片缓存后反复不刷新的问题。\n- **iPhone Duo（折叠屏）与大屏方向适配（iOS）**：\n  - 修复大屏展开态播放器与全局方向策略旋转错乱 90° 的问题，优化横屏播放器安全区与 HUD 布局。\n\n---\n- **iOS**：包内版本 1.0.27 build 28（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.27-android（versionCode 127）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：ed0ff6f56fd67bc9f1777ed327180920157ab00e\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49066757693",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.27",
+          "date": "2026-12-13T05:18:48Z",
+          "localizedDescription": "### 更新内容\n\n- **4K 播放源与代理能力升级（iOS / Android / Desktop）**：\n  - 放行插件 `play()` 返回的公网单播 HTTPS-443 IP CDN 节点（如看剧AI `专享4K-Y`），同时严格保持对内网/回环/链路本地/CGNAT/ULA 及私网 DNS 重绑定的 SSRF 防护。\n  - 修复本地 HLS 代理对 `#EXT-X-BYTERANGE` `.png` 伪装分片吞掉 `Range:` 请求头的问题，确保 `4K海外-官方C` 等字节区间 HLS 流正常返回 `206 Partial Content`。\n- **筛选找片体验升级（iOS / Android / Desktop）**：\n  - iOS 首页支持 `filterPanel` 能力的视频插件（如「看剧AI」「看剧AI · 午夜剧场」）新增可展开内嵌「筛选」面板。\n  - 三端筛选面板的「年份 / 年代」维度升级为原生竖向可滚动下拉菜单（带已选高亮与一键清除）。\n- **插件封面解密与缓存修复（iOS / Android / Desktop）**：\n  - 新增 `xor` + `dataUrl` 封面转换支持（修复「看剧AI · 午夜剧场」异或编码 `.txt` 封面无法加载问题）。\n  - 补充黄果 `hfdqcn.cn` 与通用 `//pic.*/upload_01/` AES 封面解密识别，并修复 `CoverStore` 写入非图片缓存后反复不刷新的问题。\n- **iPhone Duo（折叠屏）与大屏方向适配（iOS）**：\n  - 修复大屏展开态播放器与全局方向策略旋转错乱 90° 的问题，优化横屏播放器安全区与 HUD 布局。\n\n---\n- **iOS**：包内版本 1.0.27 build 28（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.27-android（versionCode 127）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：ed0ff6f56fd67bc9f1777ed327180920157ab00e\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49066757693",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-3a13a519.ipa",
+          "size": 61597025,
+          "buildVersion": "28",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.26",
+          "date": "2026-12-12T10:13:45Z",
+          "localizedDescription": "### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：7c78027457014e75b784c3d24fef4049a5b08c8f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48957941970",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-494af24b.ipa",
+          "size": 61537895,
+          "buildVersion": "27",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.24",
+          "date": "2026-12-12T08:38:30Z",
+          "localizedDescription": "### 更新内容\n\n- **iOS / iPadOS 音乐页面布局全面修复**：\n  - 修复全屏播放页中 `AVRoutePickerView` 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n  - 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n  - 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n- **iOS / iPadOS 音乐同心圆角体系升级**：\n  - 引入 `CodaConcentric` 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 `ConcentricRectangle` 与 `.containerShape`（低版本自动回退至连续曲率圆角）。\n  - 全量统一 iPhone 胶囊迷你播放条（圆形黑胶封面与 56pt 胶囊等距同心）、iPad 停靠条、听歌模式、精选大卡、排行榜、探索榜单/歌单、音乐库分类卡、日推详情与全屏大封面的嵌套圆角。\n- **Android TV 界面净化**：\n  - 移除常驻悬浮在 TV 主屏右下角的「返回手机版」胶囊（避免国产魔改盒子/投影仪误判常驻遮挡），统一保留「我的 → 切换为触屏手机/平板界面」入口并同步更新手机端切换弹窗文案。\n\n---\n- **iOS**：包内版本 1.0.24 build 25（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.24-android（versionCode 124）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：13304fb83d41a09ad60f98bd6ee645e9d5a6b6ee\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48950819943",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-51cbbc3a.ipa",
+          "size": 61539155,
+          "buildVersion": "25",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.27",
+      "versionDate": "2026-12-13T05:18:48Z",
+      "versionDescription": "### 更新内容\n\n- **4K 播放源与代理能力升级（iOS / Android / Desktop）**：\n  - 放行插件 `play()` 返回的公网单播 HTTPS-443 IP CDN 节点（如看剧AI `专享4K-Y`），同时严格保持对内网/回环/链路本地/CGNAT/ULA 及私网 DNS 重绑定的 SSRF 防护。\n  - 修复本地 HLS 代理对 `#EXT-X-BYTERANGE` `.png` 伪装分片吞掉 `Range:` 请求头的问题，确保 `4K海外-官方C` 等字节区间 HLS 流正常返回 `206 Partial Content`。\n- **筛选找片体验升级（iOS / Android / Desktop）**：\n  - iOS 首页支持 `filterPanel` 能力的视频插件（如「看剧AI」「看剧AI · 午夜剧场」）新增可展开内嵌「筛选」面板。\n  - 三端筛选面板的「年份 / 年代」维度升级为原生竖向可滚动下拉菜单（带已选高亮与一键清除）。\n- **插件封面解密与缓存修复（iOS / Android / Desktop）**：\n  - 新增 `xor` + `dataUrl` 封面转换支持（修复「看剧AI · 午夜剧场」异或编码 `.txt` 封面无法加载问题）。\n  - 补充黄果 `hfdqcn.cn` 与通用 `//pic.*/upload_01/` AES 封面解密识别，并修复 `CoverStore` 写入非图片缓存后反复不刷新的问题。\n- **iPhone Duo（折叠屏）与大屏方向适配（iOS）**：\n  - 修复大屏展开态播放器与全局方向策略旋转错乱 90° 的问题，优化横屏播放器安全区与 HUD 布局。\n\n---\n- **iOS**：包内版本 1.0.27 build 28（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.27-android（versionCode 127）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：ed0ff6f56fd67bc9f1777ed327180920157ab00e\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49066757693",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-3a13a519.ipa",
+      "size": 61597025,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "developerName": "CKopoer",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nBiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。\n\nBiliSail 来自 GitHub 开源项目 CKopoer/BiliSail，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3.3 (Build 2) · 2026-12-13 11:14\n\n> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\n\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\n\n**📺 Android TV**\n\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分模拟器与自动化验证，ARM 电视和盒子仍待实机验证。\n\n**🛠️ 播放与弹幕**\n\n- **随机播放** 稍后再看、收藏夹、订阅合集和 UP 主投稿的播放列表可在顺序、倒序和随机之间切换。切换时保留当前视频、进度和分 P 顺序，选集、连播与投屏沿用同一队列顺序。\n- **片段跳过快捷键** 可按 J 跳过当前命中的片头、片尾或空降助手片段。播放器「信息」页可查看对应的时间范围。\n- **起播、切画质与媒体输出** 修复起播等待期间暂停仍可能开始播放、起播前的快进目标被续播位置覆盖等问题。同一分 P 的兼容 SDR 音视频切换画质或音质时可复用播放器。完善 HDR 输出重试、杜比视界回退和 Android 杜比音轨判定，修正 Linux PulseAudio 的 E-AC-3 采样率协商。\n- **点播与直播弹幕** 点播弹幕按播放时间分段连续加载，移除每段和待显示队列的固定条数上限，仍限制缓存和绘制资源。编辑直播弹幕时，移除图片表情会同时清除对应的文字标签。\n\n**💬 浏览与界面**\n\n- **宽屏一体式顶栏** 桌面和平板侧栏布局整合搜索、返回、页面标题和频道。桌面把导航与窗口标题栏合并，工作区标签靠左排列，播放标题居中，Windows 和 Linux 的窗口按钮贴齐顶边。\n- **标签页与返回历史** 单、双标签连续打开媒体时复用播放页，可按访问顺序返回并恢复历史视频的位置和播放状态，历史不再按条数截断。多标签模式可在「设置 → 播放 → 多标签页播放容量」调整播放页上限，默认 16 个，设为 0 即为无限制。\n- **图片查看与后台开销** 图片查看器复用已载入的公开原图，并沿翻页方向预载相邻图片。减少动态列表、隐藏页面和章节进度条的重复布局，内存紧张时回收闲置图片与弹幕缓存，减少批量下载的列表刷新和重复写入。\n\n**👤 账号、私信与收藏**\n\n- **登录与续期** 各平台统一使用扫码、密码和短信登录，移除官网登录入口，已登录会话仍可继续使用。有有效刷新凭据的 App 会话可自动续期，需要重新认证时会提示。\n- **私信与收藏** 有有效 App 会话时，私信列表、正文和发送改用 App 通道；仅有 Web 会话时沿用 Web 通道。减少打开自己创建的收藏夹和读取视频点赞、投币、收藏状态时的重复请求。\n\n**📦 平台与打包**\n\n- **Android 分包** 提供 ARM64 和 ARMv7 安装包，手机、平板和电视按 CPU 架构选用同一套安装包。\n- **Linux DEB 与校验文件** Linux x64 新增 DEB，与 AppImage、Flatpak 一同提供。独立的 SHA-256 校验文件集中到汇总 ZIP 和 Actions 构建产物，Windows 公钥证书仍随安装包分别提供。\n\n完整更新范围：[v1.3.3+0 → v1.3.3+2](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B0...960923fa829f5fe80ff82b277d282c70f818d6d8)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：960923fa829f5fe80ff82b277d282c70f818d6d8\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/49060244706) 中所列的来源构建产物。\n- BiliSail-1.3.3+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.3+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/BiliSail.png",
+      "tintColor": "#BILISAIL",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-13T03:14:56Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\n\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\n\n**📺 Android TV**\n\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分模拟器与自动化验证，ARM 电视和盒子仍待实机验证。\n\n**🛠️ 播放与弹幕**\n\n- **随机播放** 稍后再看、收藏夹、订阅合集和 UP 主投稿的播放列表可在顺序、倒序和随机之间切换。切换时保留当前视频、进度和分 P 顺序，选集、连播与投屏沿用同一队列顺序。\n- **片段跳过快捷键** 可按 J 跳过当前命中的片头、片尾或空降助手片段。播放器「信息」页可查看对应的时间范围。\n- **起播、切画质与媒体输出** 修复起播等待期间暂停仍可能开始播放、起播前的快进目标被续播位置覆盖等问题。同一分 P 的兼容 SDR 音视频切换画质或音质时可复用播放器。完善 HDR 输出重试、杜比视界回退和 Android 杜比音轨判定，修正 Linux PulseAudio 的 E-AC-3 采样率协商。\n- **点播与直播弹幕** 点播弹幕按播放时间分段连续加载，移除每段和待显示队列的固定条数上限，仍限制缓存和绘制资源。编辑直播弹幕时，移除图片表情会同时清除对应的文字标签。\n\n**💬 浏览与界面**\n\n- **宽屏一体式顶栏** 桌面和平板侧栏布局整合搜索、返回、页面标题和频道。桌面把导航与窗口标题栏合并，工作区标签靠左排列，播放标题居中，Windows 和 Linux 的窗口按钮贴齐顶边。\n- **标签页与返回历史** 单、双标签连续打开媒体时复用播放页，可按访问顺序返回并恢复历史视频的位置和播放状态，历史不再按条数截断。多标签模式可在「设置 → 播放 → 多标签页播放容量」调整播放页上限，默认 16 个，设为 0 即为无限制。\n- **图片查看与后台开销** 图片查看器复用已载入的公开原图，并沿翻页方向预载相邻图片。减少动态列表、隐藏页面和章节进度条的重复布局，内存紧张时回收闲置图片与弹幕缓存，减少批量下载的列表刷新和重复写入。\n\n**👤 账号、私信与收藏**\n\n- **登录与续期** 各平台统一使用扫码、密码和短信登录，移除官网登录入口，已登录会话仍可继续使用。有有效刷新凭据的 App 会话可自动续期，需要重新认证时会提示。\n- **私信与收藏** 有有效 App 会话时，私信列表、正文和发送改用 App 通道；仅有 Web 会话时沿用 Web 通道。减少打开自己创建的收藏夹和读取视频点赞、投币、收藏状态时的重复请求。\n\n**📦 平台与打包**\n\n- **Android 分包** 提供 ARM64 和 ARMv7 安装包，手机、平板和电视按 CPU 架构选用同一套安装包。\n- **Linux DEB 与校验文件** Linux x64 新增 DEB，与 AppImage、Flatpak 一同提供。独立的 SHA-256 校验文件集中到汇总 ZIP 和 Actions 构建产物，Windows 公钥证书仍随安装包分别提供。\n\n完整更新范围：[v1.3.3+0 → v1.3.3+2](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B0...960923fa829f5fe80ff82b277d282c70f818d6d8)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：960923fa829f5fe80ff82b277d282c70f818d6d8\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/49060244706) 中所列的来源构建产物。\n- BiliSail-1.3.3+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.3+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-d55e350c.ipa",
+          "size": 48999189,
+          "buildVersion": "2",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.3",
+      "versionDate": "2026-12-13T03:14:56Z",
+      "versionDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\n\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\n\n**📺 Android TV**\n\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分模拟器与自动化验证，ARM 电视和盒子仍待实机验证。\n\n**🛠️ 播放与弹幕**\n\n- **随机播放** 稍后再看、收藏夹、订阅合集和 UP 主投稿的播放列表可在顺序、倒序和随机之间切换。切换时保留当前视频、进度和分 P 顺序，选集、连播与投屏沿用同一队列顺序。\n- **片段跳过快捷键** 可按 J 跳过当前命中的片头、片尾或空降助手片段。播放器「信息」页可查看对应的时间范围。\n- **起播、切画质与媒体输出** 修复起播等待期间暂停仍可能开始播放、起播前的快进目标被续播位置覆盖等问题。同一分 P 的兼容 SDR 音视频切换画质或音质时可复用播放器。完善 HDR 输出重试、杜比视界回退和 Android 杜比音轨判定，修正 Linux PulseAudio 的 E-AC-3 采样率协商。\n- **点播与直播弹幕** 点播弹幕按播放时间分段连续加载，移除每段和待显示队列的固定条数上限，仍限制缓存和绘制资源。编辑直播弹幕时，移除图片表情会同时清除对应的文字标签。\n\n**💬 浏览与界面**\n\n- **宽屏一体式顶栏** 桌面和平板侧栏布局整合搜索、返回、页面标题和频道。桌面把导航与窗口标题栏合并，工作区标签靠左排列，播放标题居中，Windows 和 Linux 的窗口按钮贴齐顶边。\n- **标签页与返回历史** 单、双标签连续打开媒体时复用播放页，可按访问顺序返回并恢复历史视频的位置和播放状态，历史不再按条数截断。多标签模式可在「设置 → 播放 → 多标签页播放容量」调整播放页上限，默认 16 个，设为 0 即为无限制。\n- **图片查看与后台开销** 图片查看器复用已载入的公开原图，并沿翻页方向预载相邻图片。减少动态列表、隐藏页面和章节进度条的重复布局，内存紧张时回收闲置图片与弹幕缓存，减少批量下载的列表刷新和重复写入。\n\n**👤 账号、私信与收藏**\n\n- **登录与续期** 各平台统一使用扫码、密码和短信登录，移除官网登录入口，已登录会话仍可继续使用。有有效刷新凭据的 App 会话可自动续期，需要重新认证时会提示。\n- **私信与收藏** 有有效 App 会话时，私信列表、正文和发送改用 App 通道；仅有 Web 会话时沿用 Web 通道。减少打开自己创建的收藏夹和读取视频点赞、投币、收藏状态时的重复请求。\n\n**📦 平台与打包**\n\n- **Android 分包** 提供 ARM64 和 ARMv7 安装包，手机、平板和电视按 CPU 架构选用同一套安装包。\n- **Linux DEB 与校验文件** Linux x64 新增 DEB，与 AppImage、Flatpak 一同提供。独立的 SHA-256 校验文件集中到汇总 ZIP 和 Actions 构建产物，Windows 公钥证书仍随安装包分别提供。\n\n完整更新范围：[v1.3.3+0 → v1.3.3+2](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B0...960923fa829f5fe80ff82b277d282c70f818d6d8)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：960923fa829f5fe80ff82b277d282c70f818d6d8\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/49060244706) 中所列的来源构建产物。\n- BiliSail-1.3.3+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.3+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-d55e350c.ipa",
+      "size": 48999189,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.player",
+      "developerName": "Minireel",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.10 (Build 0.0.10) · 2026-12-13 10:33\n\n**Android 重发（2026-12-13）** 三个 APK 已更新至 [7eb7be5](https://github.com/Minireel/HGhub/commit/7eb7be5476f9605ad6e433bc510acb092685349e)。进入播放页即隐藏状态栏和导航栏，无需点击全屏按钮。已安装旧版 v0.0.10 的用户请重新下载对应架构的 APK 覆盖安装。其他平台和源码标签保持不变。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* fix(plugins): storeMetadata 写入不取消同键在途刷新并补充单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/149\n* fix(app): 输入法组字期间忽略全局快捷键 by @zpf2234 in https://github.com/Minireel/HGhub/pull/150\n* refactor(plugins): 抽取插件排序纯函数并补充键盘与拖动排序单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/151\n* fix(library): 过滤标准模式下隐藏的成人条目计数与空状态 by @zpf2234 in https://github.com/Minireel/HGhub/pull/152\n* fix(desktop): 修复标题栏异步卸载时的 onResized 监听泄漏 by @zpf2234 in https://github.com/Minireel/HGhub/pull/153\n* fix(plugins): 订阅刷新预选更新时改用 SemVer 版本比较 by @zpf2234 in https://github.com/Minireel/HGhub/pull/154\n* feat(ios): 支持原生强制横屏全屏、隐藏状态栏及左上角退出全屏按钮 by @jarry126 in https://github.com/Minireel/HGhub/pull/148\n* fix(mobile): 横滑定位改用固定秒数并补齐拖动反馈 by @FatBrother1 in https://github.com/Minireel/HGhub/pull/157\n\n## New Contributors\n* @jarry126 made their first contribution in https://github.com/Minireel/HGhub/pull/148\n* @FatBrother1 made their first contribution in https://github.com/Minireel/HGhub/pull/157\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.9...v0.0.10",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.0.10",
+          "date": "2026-12-13T02:33:12Z",
+          "localizedDescription": "**Android 重发（2026-12-13）** 三个 APK 已更新至 [7eb7be5](https://github.com/Minireel/HGhub/commit/7eb7be5476f9605ad6e433bc510acb092685349e)。进入播放页即隐藏状态栏和导航栏，无需点击全屏按钮。已安装旧版 v0.0.10 的用户请重新下载对应架构的 APK 覆盖安装。其他平台和源码标签保持不变。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* fix(plugins): storeMetadata 写入不取消同键在途刷新并补充单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/149\n* fix(app): 输入法组字期间忽略全局快捷键 by @zpf2234 in https://github.com/Minireel/HGhub/pull/150\n* refactor(plugins): 抽取插件排序纯函数并补充键盘与拖动排序单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/151\n* fix(library): 过滤标准模式下隐藏的成人条目计数与空状态 by @zpf2234 in https://github.com/Minireel/HGhub/pull/152\n* fix(desktop): 修复标题栏异步卸载时的 onResized 监听泄漏 by @zpf2234 in https://github.com/Minireel/HGhub/pull/153\n* fix(plugins): 订阅刷新预选更新时改用 SemVer 版本比较 by @zpf2234 in https://github.com/Minireel/HGhub/pull/154\n* feat(ios): 支持原生强制横屏全屏、隐藏状态栏及左上角退出全屏按钮 by @jarry126 in https://github.com/Minireel/HGhub/pull/148\n* fix(mobile): 横滑定位改用固定秒数并补齐拖动反馈 by @FatBrother1 in https://github.com/Minireel/HGhub/pull/157\n\n## New Contributors\n* @jarry126 made their first contribution in https://github.com/Minireel/HGhub/pull/148\n* @FatBrother1 made their first contribution in https://github.com/Minireel/HGhub/pull/157\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.9...v0.0.10",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-fd87e893.ipa",
+          "size": 5920154,
+          "buildVersion": "0.0.10",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.10",
+      "versionDate": "2026-12-13T02:33:12Z",
+      "versionDescription": "**Android 重发（2026-12-13）** 三个 APK 已更新至 [7eb7be5](https://github.com/Minireel/HGhub/commit/7eb7be5476f9605ad6e433bc510acb092685349e)。进入播放页即隐藏状态栏和导航栏，无需点击全屏按钮。已安装旧版 v0.0.10 的用户请重新下载对应架构的 APK 覆盖安装。其他平台和源码标签保持不变。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* fix(plugins): storeMetadata 写入不取消同键在途刷新并补充单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/149\n* fix(app): 输入法组字期间忽略全局快捷键 by @zpf2234 in https://github.com/Minireel/HGhub/pull/150\n* refactor(plugins): 抽取插件排序纯函数并补充键盘与拖动排序单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/151\n* fix(library): 过滤标准模式下隐藏的成人条目计数与空状态 by @zpf2234 in https://github.com/Minireel/HGhub/pull/152\n* fix(desktop): 修复标题栏异步卸载时的 onResized 监听泄漏 by @zpf2234 in https://github.com/Minireel/HGhub/pull/153\n* fix(plugins): 订阅刷新预选更新时改用 SemVer 版本比较 by @zpf2234 in https://github.com/Minireel/HGhub/pull/154\n* feat(ios): 支持原生强制横屏全屏、隐藏状态栏及左上角退出全屏按钮 by @jarry126 in https://github.com/Minireel/HGhub/pull/148\n* fix(mobile): 横滑定位改用固定秒数并补齐拖动反馈 by @FatBrother1 in https://github.com/Minireel/HGhub/pull/157\n\n## New Contributors\n* @jarry126 made their first contribution in https://github.com/Minireel/HGhub/pull/148\n* @FatBrother1 made their first contribution in https://github.com/Minireel/HGhub/pull/157\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.9...v0.0.10",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-fd87e893.ipa",
+      "size": 5920154,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "swipt-automation",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 114) · 2026-12-13 09:25\n\n* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen st\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-13T01:25:43Z",
+          "localizedDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen st\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+          "size": 65666672,
+          "buildVersion": "114",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-13T01:25:43Z",
+      "versionDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen st\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
+      "size": 65666672,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.4 · 2026-12-13 08:14\n\n# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\n3.下载：继续完善 多线程 下载",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.1.4",
+          "date": "2026-12-13T00:14:50Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\n3.下载：继续完善 多线程 下载",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-496b8fcd.ipa",
+          "size": 74743214,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.3",
+          "date": "2026-12-11T09:12:42Z",
+          "localizedDescription": "1.改进：UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a8ef1b84.ipa",
+          "size": 68742842,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.2",
+          "date": "2026-12-11T05:29:57Z",
+          "localizedDescription": "1.整体：改进底层设计，参考TG iOS源代码\n\n2.下载页：改进UI\n\n3.签名页：改进UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-be35520a.ipa",
+          "size": 68500358,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.1",
+          "date": "2026-12-09T19:56:09Z",
+          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\n\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\n\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-dc396c04.ipa",
+          "size": 68125948,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2026-12-08T18:20:17Z",
+          "localizedDescription": "1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-2013af40.ipa",
+          "size": 68041200,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.0.9",
+          "date": "2026-12-06T21:52:34Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
+          "size": 67997673,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.1.4",
+      "versionDate": "2026-12-13T00:14:50Z",
+      "versionDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\n3.下载：继续完善 多线程 下载",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-496b8fcd.ipa",
+      "size": 74743214,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
@@ -84,97 +616,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-6d35d22e.ipa",
       "size": 31960557,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Surge 6",
-      "bundleIdentifier": "com.nssurge.inc.surge-ios",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "网络调试代理 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4058) · 2026-12-12 23:17\n\n自动同步：Surge 6 6.100.0 (Build 4058)",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
-      "tintColor": "#F5A623",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "6.100.0",
-          "date": "2026-12-12T15:17:39Z",
-          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4058)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-6b4e9c87.ipa",
-          "size": 56185996,
-          "buildVersion": "4058",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.0.1",
-          "date": "2026-11-23T16:00:37Z",
-          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
-          "size": 52824731,
-          "buildVersion": "4037",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.100.0",
-          "date": "2026-11-14T08:05:22Z",
-          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
-          "size": 44435617,
-          "buildVersion": "4026",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "5.22.1",
-          "date": "2026-09-14T17:00:00Z",
-          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
-          "size": 53203069,
-          "buildVersion": "3838",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.100.0",
-      "versionDate": "2026-12-12T15:17:39Z",
-      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4058)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-6b4e9c87.ipa",
-      "size": 56185996,
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "CarCanvas",
-      "bundleIdentifier": "com.carcanvas.wq",
-      "developerName": "LinkPass888",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nCarCanvas 来自 GitHub 开源项目 LinkPass888/CarCanvas，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.0 (Build 8) · 2026-12-12 22:59\n\n### 简体中文\n\n#### 新增\n- **裁剪双指缩放。** 裁剪页可双指捏合缩放照片（1–5 倍），双击复位；拖动跟手，下滑不再带出弹窗，裁剪页改为全屏打开。\n\n#### 变更\n- **更换漏洞利用。** 改用 hotd0g，系统版本要求变更为 iOS 16.0–27.3 RC，之后的版本不拦截。\n- **界面改版。** 壁纸改为整行大图预览卡片，带待应用／已应用状态角标，点图即可替换；恢复、清空按钮等宽并排。设置页每行带图标，指南页改为五张等宽步骤卡片，主题色统一为蓝色。\n- **图标重绘。** 保留原背景，车前脸图案重画，浅色／深色两版。\n- **裁剪页排版。** 顶部收紧把空间还给裁剪区，8 个比例选项两行排满、不用横滑。\n\n感谢 hotd0g。\n\n### English\n\n#### Added\n- **Pinch to zoom in crop.** Pinch to zoom the photo (1–5×), double-tap to reset; dragging tracks your finger, panning down no longer pulls the sheet, and the crop page now opens full-screen.\n\n#### Changed\n- **New exploit.** Switched to hotd0g; the system requirement is now iOS 16.0–27.3 RC; later versions are not blocked.\n- **Interface redesign.** Wallpapers are full-width preview cards with pending/applied badges; tap a preview to replace it. Restore and Clear sit side by side at equal width. Settings rows gained icons, the guide is five equal-width step cards, and the accent color is unified blue.\n- **Redrawn icon.** Same background, redrawn car front, in light and dark versions.\n- **Crop layout.** A tighter top section gives the crop area more room, and all 8 ratio options fit in two rows without scrolling.\n\nThanks to hotd0g.\n\n### 日本語\n\n#### 追加\n- **切り抜きのピンチズーム。** 写真をピンチで拡大縮小（1–5倍）でき、ダブルタップでリセット。下方向のドラッグでシートが引っ張られることもなくなり、切り抜き画面は全画面表示になりました。\n\n#### 変更\n- **エクスプロイトを変更。** hotd0g に切り替え、対応システムは iOS 16.0–27.3 RC になりました。それ以降のバージョンもブロックされません。\n- **インターフェイス刷新。** 壁紙は全幅プレビューカードになり、保留中／適用済みバッジ付き。プレビューをタップで置換でき、復元とクリアは等幅で並びます。設定の各行にアイコンが付き、ガイドは等幅の5枚ステップカードに、アクセントカラーは青に統一。\n- **アイコン再描画。** 背景はそのまま、車の正面を描き直し。ライト／ダーク両対応。\n- **切り抜きレイアウト。** 上部を詰めて切り抜き領域を広げ、8つの比率オプションは横スクロールなしで2行に収まります。\n\nhotd0g に感謝します。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarCanvas.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.0",
-          "date": "2026-12-12T14:59:17Z",
-          "localizedDescription": "### 简体中文\n\n#### 新增\n- **裁剪双指缩放。** 裁剪页可双指捏合缩放照片（1–5 倍），双击复位；拖动跟手，下滑不再带出弹窗，裁剪页改为全屏打开。\n\n#### 变更\n- **更换漏洞利用。** 改用 hotd0g，系统版本要求变更为 iOS 16.0–27.3 RC，之后的版本不拦截。\n- **界面改版。** 壁纸改为整行大图预览卡片，带待应用／已应用状态角标，点图即可替换；恢复、清空按钮等宽并排。设置页每行带图标，指南页改为五张等宽步骤卡片，主题色统一为蓝色。\n- **图标重绘。** 保留原背景，车前脸图案重画，浅色／深色两版。\n- **裁剪页排版。** 顶部收紧把空间还给裁剪区，8 个比例选项两行排满、不用横滑。\n\n感谢 hotd0g。\n\n### English\n\n#### Added\n- **Pinch to zoom in crop.** Pinch to zoom the photo (1–5×), double-tap to reset; dragging tracks your finger, panning down no longer pulls the sheet, and the crop page now opens full-screen.\n\n#### Changed\n- **New exploit.** Switched to hotd0g; the system requirement is now iOS 16.0–27.3 RC; later versions are not blocked.\n- **Interface redesign.** Wallpapers are full-width preview cards with pending/applied badges; tap a preview to replace it. Restore and Clear sit side by side at equal width. Settings rows gained icons, the guide is five equal-width step cards, and the accent color is unified blue.\n- **Redrawn icon.** Same background, redrawn car front, in light and dark versions.\n- **Crop layout.** A tighter top section gives the crop area more room, and all 8 ratio options fit in two rows without scrolling.\n\nThanks to hotd0g.\n\n### 日本語\n\n#### 追加\n- **切り抜きのピンチズーム。** 写真をピンチで拡大縮小（1–5倍）でき、ダブルタップでリセット。下方向のドラッグでシートが引っ張られることもなくなり、切り抜き画面は全画面表示になりました。\n\n#### 変更\n- **エクスプロイトを変更。** hotd0g に切り替え、対応システムは iOS 16.0–27.3 RC になりました。それ以降のバージョンもブロックされません。\n- **インターフェイス刷新。** 壁紙は全幅プレビューカードになり、保留中／適用済みバッジ付き。プレビューをタップで置換でき、復元とクリアは等幅で並びます。設定の各行にアイコンが付き、ガイドは等幅の5枚ステップカードに、アクセントカラーは青に統一。\n- **アイコン再描画。** 背景はそのまま、車の正面を描き直し。ライト／ダーク両対応。\n- **切り抜きレイアウト。** 上部を詰めて切り抜き領域を広げ、8つの比率オプションは横スクロールなしで2行に収まります。\n\nhotd0g に感謝します。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-fdbd6b87.ipa",
-          "size": 824336,
-          "buildVersion": "8",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.0",
-      "versionDate": "2026-12-12T14:59:17Z",
-      "versionDescription": "### 简体中文\n\n#### 新增\n- **裁剪双指缩放。** 裁剪页可双指捏合缩放照片（1–5 倍），双击复位；拖动跟手，下滑不再带出弹窗，裁剪页改为全屏打开。\n\n#### 变更\n- **更换漏洞利用。** 改用 hotd0g，系统版本要求变更为 iOS 16.0–27.3 RC，之后的版本不拦截。\n- **界面改版。** 壁纸改为整行大图预览卡片，带待应用／已应用状态角标，点图即可替换；恢复、清空按钮等宽并排。设置页每行带图标，指南页改为五张等宽步骤卡片，主题色统一为蓝色。\n- **图标重绘。** 保留原背景，车前脸图案重画，浅色／深色两版。\n- **裁剪页排版。** 顶部收紧把空间还给裁剪区，8 个比例选项两行排满、不用横滑。\n\n感谢 hotd0g。\n\n### English\n\n#### Added\n- **Pinch to zoom in crop.** Pinch to zoom the photo (1–5×), double-tap to reset; dragging tracks your finger, panning down no longer pulls the sheet, and the crop page now opens full-screen.\n\n#### Changed\n- **New exploit.** Switched to hotd0g; the system requirement is now iOS 16.0–27.3 RC; later versions are not blocked.\n- **Interface redesign.** Wallpapers are full-width preview cards with pending/applied badges; tap a preview to replace it. Restore and Clear sit side by side at equal width. Settings rows gained icons, the guide is five equal-width step cards, and the accent color is unified blue.\n- **Redrawn icon.** Same background, redrawn car front, in light and dark versions.\n- **Crop layout.** A tighter top section gives the crop area more room, and all 8 ratio options fit in two rows without scrolling.\n\nThanks to hotd0g.\n\n### 日本語\n\n#### 追加\n- **切り抜きのピンチズーム。** 写真をピンチで拡大縮小（1–5倍）でき、ダブルタップでリセット。下方向のドラッグでシートが引っ張られることもなくなり、切り抜き画面は全画面表示になりました。\n\n#### 変更\n- **エクスプロイトを変更。** hotd0g に切り替え、対応システムは iOS 16.0–27.3 RC になりました。それ以降のバージョンもブロックされません。\n- **インターフェイス刷新。** 壁紙は全幅プレビューカードになり、保留中／適用済みバッジ付き。プレビューをタップで置換でき、復元とクリアは等幅で並びます。設定の各行にアイコンが付き、ガイドは等幅の5枚ステップカードに、アクセントカラーは青に統一。\n- **アイコン再描画。** 背景はそのまま、車の正面を描き直し。ライト／ダーク両対応。\n- **切り抜きレイアウト。** 上部を詰めて切り抜き領域を広げ、8つの比率オプションは横スクロールなしで2行に収まります。\n\nhotd0g に感謝します。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-fdbd6b87.ipa",
-      "size": 824336,
-      "minOSVersion": "26.0"
     },
     {
       "name": "PixAP",
@@ -346,56 +787,6 @@
       "minOSVersion": "26.0"
     },
     {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.26 (Build 27) · 2026-12-12 18:13\n\n### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：7c78027457014e75b784c3d24fef4049a5b08c8f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48957941970",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#E85D75",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.26",
-          "date": "2026-12-12T10:13:45Z",
-          "localizedDescription": "### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：7c78027457014e75b784c3d24fef4049a5b08c8f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48957941970",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-494af24b.ipa",
-          "size": 61537895,
-          "buildVersion": "27",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.24",
-          "date": "2026-12-12T08:38:30Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS / iPadOS 音乐页面布局全面修复**：\n  - 修复全屏播放页中 `AVRoutePickerView` 未约束尺寸导致纵向撑开 336pt、下半屏大面积空白的问题，补齐系统胶囊音量条并重排封面、进度条、播控与底部工具栏比例。\n  - 重构「音乐库」（新增 2×2 分类网格、空态引导卡片与最近听过曲目列表）、「典藏 Cover Flow」（居中对称展开、加大主唱片尺寸并新增底部缩略图联动条）及「探索」（热门榜单横向方卡 + 精选歌单双列网格），消除各子页底部大段留白。\n  - 修复浅色模式下「听歌模式」黑盒违和感、顶部吸顶栏文字半裁切、底部渐变遮罩高度不足导致卡片穿透底栏/迷你条上肩的问题，以及 iPad 热歌榜重复副标题与右侧细边残留。\n- **iOS / iPadOS 音乐同心圆角体系升级**：\n  - 引入 `CodaConcentric` 几何约束（外圆角 = 内圆角 + 内边距）并接入 iOS 26 原生 `ConcentricRectangle` 与 `.containerShape`（低版本自动回退至连续曲率圆角）。\n  - 全量统一 iPhone 胶囊迷你播放条（圆形黑胶封面与 56pt 胶囊等距同心）、iPad 停靠条、听歌模式、精选大卡、排行榜、探索榜单/歌单、音乐库分类卡、日推详情与全屏大封面的嵌套圆角。\n- **Android TV 界面净化**：\n  - 移除常驻悬浮在 TV 主屏右下角的「返回手机版」胶囊（避免国产魔改盒子/投影仪误判常驻遮挡），统一保留「我的 → 切换为触屏手机/平板界面」入口并同步更新手机端切换弹窗文案。\n\n---\n- **iOS**：包内版本 1.0.24 build 25（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.24-android（versionCode 124）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：13304fb83d41a09ad60f98bd6ee645e9d5a6b6ee\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48950819943",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-51cbbc3a.ipa",
-          "size": 61539155,
-          "buildVersion": "25",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.23",
-          "date": "2026-12-12T06:49:42Z",
-          "localizedDescription": "### 更新内容\n\n- **音乐板块界面与多端布局升级**：融合极简动效设计与 iDuanJu 全局调色板，重构 iOS / iPadOS 与 PC 桌面端音乐首页、顶栏胶囊导航、心情分类网格及迷你/全屏播放器布局，消除 iPad / macOS 双侧边栏拥挤问题。\n- **在线歌单搜索全端接入（#130）**：在插件规范新增可选 `searchPlaylists` 能力，iOS、Android 与 PC 桌面端同步支持在线歌单搜索与歌单详情浏览。\n- **PC 桌面端 HEIC / HEIF 封面转码兼容**：本地媒体代理自动识别 HEIC / HEIF 及字节动态封面并转为 PNG 输出，解决不支持 HEIC 解码的电脑系统封面无法显示的问题。\n- **弹幕大字号、7 档速度与移动端防掉帧优化**：\n  - 全端扩展弹幕字号上限与快捷预设（iOS / iPadOS 最高 `240% / 38pt`，Android 手机/平板/TV 最高 `250% / 40sp`，PC 桌面端 `12–52px` 且解除 `280px` 弹幕区域高度硬上限），统一提供 7 档滚动速度（超慢至飞速）。\n  - Android TV 新增遥控器专属「弹幕设置」侧边面板（支持实时预览）与「我的 → 电视弹幕偏好」全局入口。\n  - iOS 重构为原生 `CADisplayLink`（60/120Hz ProMotion）+ `CALayer` 对象池 + `CGImage` 精灵缓存渲染；Android 引入 `ImageBitmap` 精灵缓存、VSync 单调插值时钟与后台线程排布；PC 桌面端改用 `ValueNotifier` 直驱重绘与 `TextPainter` 缓存，显著减少掉帧卡顿。\n- **iOS 隐私锁与细节修复（#126）**：修复后台重锁后「继续观看」列表未立即刷新隐藏的问题。\n\n---\n- **iOS**：包内版本 1.0.23 build 24（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.23-android（versionCode 123）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4481075f726f271e0c8454e1d4c2f1641150c2c\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48940725680",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ca1b6d2c.ipa",
-          "size": 61310730,
-          "buildVersion": "24",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.26",
-      "versionDate": "2026-12-12T10:13:45Z",
-      "versionDescription": "### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：7c78027457014e75b784c3d24fef4049a5b08c8f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48957941970",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-494af24b.ipa",
-      "size": 61537895,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "Swift C001APK",
       "bundleIdentifier": "app.asxw.s001.ios",
       "developerName": "AsrielXuwu",
@@ -491,38 +882,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "BiliSail",
-      "bundleIdentifier": "dev.bilisail.bilisail",
-      "developerName": "CKopoer",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nBiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。\n\nBiliSail 来自 GitHub 开源项目 CKopoer/BiliSail，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3.3 (Build 0) · 2026-12-12 16:27\n\n> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+0 · 合集批量下载与点播恢复 ⛵**\n\n本次汇总自 1.3.2+9 以来的更新。下载时可以跨同一合集选择多个视频和分 P，下载完成后可以按作品浏览。点播新增过期地址刷新，并改善反复卡在缓冲时的换线。\n\n**⬇️ 下载与离线播放**\n\n- **合集批量下载** 在下载弹窗中可一次勾选同一合集的多个投稿，也可以展开多 P 投稿逐项选择。弹窗定位到当前分 P，默认只选中这一 P。其他投稿缺少分 P 信息时，可点「加载分 P」后继续选择。\n- **已完成按作品归组** 下载中心的「已完成」按合集、剧集季和多 P 投稿归组。打开作品即可按原顺序查看已下载的内容，也可以按合集名、投稿标题或分集名搜索。\n- **在线观看入口** 每个已下载版本都可以离线播放，也可以点「在线观看」直接打开对应的在线分 P 或剧集。\n\n**🛠️ 播放与交互修复**\n\n- **点播地址过期恢复** 播放中断时，如果音视频地址即将过期或媒体请求被明确拒绝，会重新获取当前分 P 或剧集的播放地址，尝试从中断处续播，并沿用原有画质、音质和倍速。每次中断最多自动恢复一次，播放稳定推进后，后续独立中断可以再次恢复。\n- **反复缓冲时切换线路** 点播多次卡在缓冲且可播放缓存持续没有增长时，会尝试切换到可用的备用线路。短暂断流仍由播放器自行重试。\n- **滚动弹幕** 修复拖动进度条后滚动弹幕可能在同一行重叠或追尾的问题。\n- **合集长标题** 鼠标悬停在播放页合集列表里被截断的标题上，可查看完整视频标题。\n\n**📖 项目文档**\n\n- **项目首页** 精简功能和下载说明，新增桌面首页、桌面播放和 Android 播放截图。\n\n完整更新范围：[v1.3.2+9 → v1.3.3+0](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B9...452abefd8239d1de5573339bd7f58e1ea970fae1)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：452abefd8239d1de5573339bd7f58e1ea970fae1\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48952184055) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.3+0-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/BiliSail.png",
-      "tintColor": "#BILISAIL",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.3.3",
-          "date": "2026-12-12T08:27:10Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+0 · 合集批量下载与点播恢复 ⛵**\n\n本次汇总自 1.3.2+9 以来的更新。下载时可以跨同一合集选择多个视频和分 P，下载完成后可以按作品浏览。点播新增过期地址刷新，并改善反复卡在缓冲时的换线。\n\n**⬇️ 下载与离线播放**\n\n- **合集批量下载** 在下载弹窗中可一次勾选同一合集的多个投稿，也可以展开多 P 投稿逐项选择。弹窗定位到当前分 P，默认只选中这一 P。其他投稿缺少分 P 信息时，可点「加载分 P」后继续选择。\n- **已完成按作品归组** 下载中心的「已完成」按合集、剧集季和多 P 投稿归组。打开作品即可按原顺序查看已下载的内容，也可以按合集名、投稿标题或分集名搜索。\n- **在线观看入口** 每个已下载版本都可以离线播放，也可以点「在线观看」直接打开对应的在线分 P 或剧集。\n\n**🛠️ 播放与交互修复**\n\n- **点播地址过期恢复** 播放中断时，如果音视频地址即将过期或媒体请求被明确拒绝，会重新获取当前分 P 或剧集的播放地址，尝试从中断处续播，并沿用原有画质、音质和倍速。每次中断最多自动恢复一次，播放稳定推进后，后续独立中断可以再次恢复。\n- **反复缓冲时切换线路** 点播多次卡在缓冲且可播放缓存持续没有增长时，会尝试切换到可用的备用线路。短暂断流仍由播放器自行重试。\n- **滚动弹幕** 修复拖动进度条后滚动弹幕可能在同一行重叠或追尾的问题。\n- **合集长标题** 鼠标悬停在播放页合集列表里被截断的标题上，可查看完整视频标题。\n\n**📖 项目文档**\n\n- **项目首页** 精简功能和下载说明，新增桌面首页、桌面播放和 Android 播放截图。\n\n完整更新范围：[v1.3.2+9 → v1.3.3+0](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B9...452abefd8239d1de5573339bd7f58e1ea970fae1)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：452abefd8239d1de5573339bd7f58e1ea970fae1\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48952184055) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.3+0-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-1f4bae32.ipa",
-          "size": 48794934,
-          "buildVersion": "0",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.3.3",
-      "versionDate": "2026-12-12T08:27:10Z",
-      "versionDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+0 · 合集批量下载与点播恢复 ⛵**\n\n本次汇总自 1.3.2+9 以来的更新。下载时可以跨同一合集选择多个视频和分 P，下载完成后可以按作品浏览。点播新增过期地址刷新，并改善反复卡在缓冲时的换线。\n\n**⬇️ 下载与离线播放**\n\n- **合集批量下载** 在下载弹窗中可一次勾选同一合集的多个投稿，也可以展开多 P 投稿逐项选择。弹窗定位到当前分 P，默认只选中这一 P。其他投稿缺少分 P 信息时，可点「加载分 P」后继续选择。\n- **已完成按作品归组** 下载中心的「已完成」按合集、剧集季和多 P 投稿归组。打开作品即可按原顺序查看已下载的内容，也可以按合集名、投稿标题或分集名搜索。\n- **在线观看入口** 每个已下载版本都可以离线播放，也可以点「在线观看」直接打开对应的在线分 P 或剧集。\n\n**🛠️ 播放与交互修复**\n\n- **点播地址过期恢复** 播放中断时，如果音视频地址即将过期或媒体请求被明确拒绝，会重新获取当前分 P 或剧集的播放地址，尝试从中断处续播，并沿用原有画质、音质和倍速。每次中断最多自动恢复一次，播放稳定推进后，后续独立中断可以再次恢复。\n- **反复缓冲时切换线路** 点播多次卡在缓冲且可播放缓存持续没有增长时，会尝试切换到可用的备用线路。短暂断流仍由播放器自行重试。\n- **滚动弹幕** 修复拖动进度条后滚动弹幕可能在同一行重叠或追尾的问题。\n- **合集长标题** 鼠标悬停在播放页合集列表里被截断的标题上，可查看完整视频标题。\n\n**📖 项目文档**\n\n- **项目首页** 精简功能和下载说明，新增桌面首页、桌面播放和 Android 播放截图。\n\n完整更新范围：[v1.3.2+9 → v1.3.3+0](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B9...452abefd8239d1de5573339bd7f58e1ea970fae1)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：452abefd8239d1de5573339bd7f58e1ea970fae1\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48952184055) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.3+0-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-1f4bae32.ipa",
-      "size": 48794934,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "轻哩 LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
@@ -584,184 +943,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d5d7e22a.ipa",
       "size": 38807774,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "Swipt",
-      "bundleIdentifier": "io.nekohasekai.swipt",
-      "developerName": "swipt-automation",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSwipt 来自 GitHub 开源项目 swipt-automation/swipt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.0 (Build 113) · 2026-12-12 10:51\n\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Swipt.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-12T02:51:05Z",
-          "localizedDescription": "* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-          "size": 65661856,
-          "buildVersion": "113",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.0",
-      "versionDate": "2026-12-12T02:51:05Z",
-      "versionDescription": "* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swipt-ce581942.ipa",
-      "size": 65661856,
-      "minOSVersion": "16.4"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.1 · 2026-12-12 08:00\n\n音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-12T00:00:00Z",
-          "localizedDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-d91b28d1.ipa",
-          "size": 67432680
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-10T19:13:44Z",
-          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6ef8ec27.ipa",
-          "size": 22719774
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-10T19:03:26Z",
-          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-45d0a824.ipa",
-          "size": 11056223
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-08T08:26:08Z",
-          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-546285d7.ipa",
-          "size": 22620807
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-08T07:42:45Z",
-          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-723ba423.ipa",
-          "size": 10929187
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.1",
-      "versionDate": "2026-12-12T00:00:00Z",
-      "versionDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-d91b28d1.ipa",
-      "size": 67432680
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.1 · 2026-12-12 08:00\n\n音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
-      "tintColor": "#EE3B45",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-12T00:00:00Z",
-          "localizedDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-d91b28d1.ipa",
-          "size": 67432680
-        },
-        {
-          "version": "2.3.0",
-          "date": "2026-12-10T19:13:44Z",
-          "localizedDescription": "抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为未签名 IPA，需要自行签名安装。\n\n感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 @linmuxuan 的提交（#105、#108），谢谢！\n\n画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6ef8ec27.ipa",
-          "size": 22719774
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-10T19:03:26Z",
-          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-45d0a824.ipa",
-          "size": 11056223
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-08T08:26:08Z",
-          "localizedDescription": "抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为未签名 IPA，需要自行签名安装。\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n手势\n- 双指滑动：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n…完整说明见发行版页面",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-546285d7.ipa",
-          "size": 22620807
-        },
-        {
-          "version": "1.2.0",
-          "date": "2026-12-08T07:42:45Z",
-          "localizedDescription": "果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：81199000/YinDuo。\n- ▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户\n\n播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-723ba423.ipa",
-          "size": 10929187
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.1",
-      "versionDate": "2026-12-12T00:00:00Z",
-      "versionDescription": "音多 2.1\n- 没会员听不了的歌，胶囊照实提示「无会员 / 需购买 / 无版权 / 登录过期」，提醒去官方 App 开通；音多不破解任何平台会员\n- 设置 › 播放 新增「自动切换其他平台播放」：开着时本家放不了自动借别家音源并在胶囊注明，关掉只用本家音源\n- 登录失效弹窗提醒，点「重新登录」直达该平台登录\n- 省电模式：鱼池和歌词限 30 帧、停水声与波纹；系统低电量模式自动开启\n- 车载蓝牙歌词：车机歌名位置逐句显示当前歌词（设置 › 歌词）\n- 胶囊长文字滚动显示，不再撑变形；直板机竖屏面板展开限制在 2/3 屏\n- 灵动岛只保留系统正在播放，不再双封面\n- 底层重构为可插拔播放核心，修复若干稳定性问题\n- 源码开源：https://github.com/81199000/YinDuo",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-d91b28d1.ipa",
-      "size": 67432680
-    },
-    {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.2.0 (Build 19) · 2026-12-12 04:08\n\n## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-11T20:08:04Z",
-          "localizedDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-f25d963f.ipa",
-          "size": 12655110,
-          "buildVersion": "19",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2.0",
-      "versionDate": "2026-12-11T20:08:04Z",
-      "versionDescription": "## AltLoad 2.2.0\n\nLocalDevVPN left the App Store, so AltLoad now works with WireGuard, and a step-by-step guide sets it up for you.\n\n### New\n- **No more LocalDevVPN.** AltLoad adds its own tunnel to the free WireGuard app and answers it on your iPhone. Only the address your iPhone uses to reach itself goes through it, so your browsing never does.\n- **Works with other apps.** SideStore, StikDebug and other apps made for LocalDevVPN can use the same tunnel. Turn on **Work for other apps** in VPN Options.\n- **First steps.** A new install shows you how to pair your iPhone and turn on the VPN, one step at a time, with pictures and a button that reads each step aloud.\n- **Deactivate and activate apps.** Free up one of your app slots without losing the app or its data, then activate it again when you need it. (#30)\n- **Use a certificate you already have.** Sign with one another app or a computer tool made on your Apple ID, from a .p12 or just its private key, instead of revoking it.\n- **More sources.** AltLoad reads more source formats, so more app lists can be added.\n- **A lighter look.** The app to install is picked from a menu with icons, and the version to install is shown right above Advanced Options.\n\n### Fixed\n- **Connecting to the wrong port.** AltLoad no longer mistakes its own AltServer for your iPhone's pairing service. (#28)\n- **Apple's \"503\" when installing several apps.** AltLoad signs in once for a run of installs, and tells you when Apple is busy. (#29)\n\n### Updating\nOpen **Settings › VPN** and follow the three steps. You can delete LocalDevVPN after that.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-f25d963f.ipa",
-      "size": 12655110,
-      "minOSVersion": "17.4"
     },
     {
       "name": "Antunes",
@@ -921,109 +1102,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-41802242.ipa",
       "size": 22098051,
       "minOSVersion": "14.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.3 · 2026-12-11 17:12\n\n1.改进：UI",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.1.3",
-          "date": "2026-12-11T09:12:42Z",
-          "localizedDescription": "1.改进：UI",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a8ef1b84.ipa",
-          "size": 68742842,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.2",
-          "date": "2026-12-11T05:29:57Z",
-          "localizedDescription": "1.整体：改进底层设计，参考TG iOS源代码\n\n2.下载页：改进UI\n\n3.签名页：改进UI",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-be35520a.ipa",
-          "size": 68500358,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.1",
-          "date": "2026-12-09T19:56:09Z",
-          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\n\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\n\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-dc396c04.ipa",
-          "size": 68125948,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:17Z",
-          "localizedDescription": "1.改进：进入和弹出灵动岛UI效果\n2.改进：签名页-签名历史，多选",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-2013af40.ipa",
-          "size": 68041200,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.9",
-          "date": "2026-12-06T21:52:34Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：下载页-下载任务-下载曲线UI",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-70792d34.ipa",
-          "size": 67997673,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:05:54Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.修改：ADIKit 工具链",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-d6e97f29.ipa",
-          "size": 67946056,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.1.3",
-      "versionDate": "2026-12-11T09:12:42Z",
-      "versionDescription": "1.改进：UI",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a8ef1b84.ipa",
-      "size": 68742842,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "HGhub",
-      "bundleIdentifier": "com.hghub.player",
-      "developerName": "Minireel",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.9 (Build 0.0.9) · 2026-12-11 11:16\n\n# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.0.9",
-          "date": "2026-12-11T03:16:48Z",
-          "localizedDescription": "# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-75da7091.ipa",
-          "size": 5917863,
-          "buildVersion": "0.0.9",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.0.9",
-      "versionDate": "2026-12-11T03:16:48Z",
-      "versionDescription": "# HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n\n## 新增与优化\n\n- **观看状态**：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n- **播放更顺**：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n- **播放器键盘操作**：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n- **插件与更新体验**：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n\n## 修复\n\n- **Android 底部栏适配**：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n- 修复播放中切换线路后残留旧解析器服务器的问题。\n- 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n- 修复 HPP URL 修改 `host` / `port` 时端口处理不符合 WHATWG 语义的问题。\n\n## 验证范围\n\n- `pnpm build`：类型检查、单元测试和前端构建通过。\n- Android x86_64 Debug APK 已在 `127.0.0.1:5555` 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n- Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-75da7091.ipa",
-      "size": 5917863,
-      "minOSVersion": "15.0"
     },
     {
       "name": "Codex Mobile Bridge",
@@ -1314,38 +1392,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "Neutrino",
-      "bundleIdentifier": "io.github.iffix.neutrino",
-      "developerName": "iffiX",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nNeutrino Hub 可在自己的 Windows / macOS / Linux 电脑上一键部署 AI 应用（编码 Agent、聊天机器人与本地模型），并从手机或电脑远程使用。\n\nNeutrino 来自 GitHub 开源项目 iffiX/neutrino，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.0 (Build 0.7.0) · 2026-12-10 16:30\n\n0.7.0 adds nine coding agents, a switch per AI tool, and a Details page for each hub in the clients. A 0.6.4 hub upgrades in place.\n\nfeature: new apps: Copilot CLI, Gemini CLI, pi, Antigravity CLI, Kimi Code, Grok Build, MiniMax Code, CodeBuddy Code and Qoder CLI\nfeature: Kimi Code and CodeBuddy Code open in the browser for each account\nfeature: AI tools: one switch per tool for 19 coding agents, in the panel and in every client, each on the hub's AI gateway\nfeature: apps can update themselves; on by default for coding agents\nfeature: each hub in the clients has Details: today's usage by feature, app and way in, each way in's state, and a speed test you can export\nfeature: each hub in the clients has Configure: which ways in to use, and the virtual network to connect at start\nfeature: the desktop and Android clients update themselves from Settings\nfeature: remote desktop works on Wayland and at the login screen with no one to approve it (RustDesk 1.5.5)\nchange: apps are grouped in 12 categories, as on the website\nchange: a hub's connection shows only on the Hubs page and the hub's Details\nchange: every dialog has one look, with Cancel and Save at the bottom right\nfix: a clock set forward or back on the hub or a device no longer breaks opening apps or the connection\nfix: DeepSeek Harness installs plugins and previews office files on Windows\nfix: DeepSeek Harness keeps a model's image option when the AI gateway is switched off and on\nfix: switching AI tools on Windows takes seconds instead of minutes\nfix: a first install on a busy Windows system no longer fails its check\nfix: Ollama downloads from SourceForge again\nfix: a client takes the best way in when two answer almost together, and no longer shows a slow way in as silent\nfix: the desktop client's Export JSON opens in the Downloads folder",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Neutrino.png",
-      "tintColor": "#NEUTRINO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.7.0",
-          "date": "2026-12-10T08:30:00Z",
-          "localizedDescription": "0.7.0 adds nine coding agents, a switch per AI tool, and a Details page for each hub in the clients. A 0.6.4 hub upgrades in place.\n\nfeature: new apps: Copilot CLI, Gemini CLI, pi, Antigravity CLI, Kimi Code, Grok Build, MiniMax Code, CodeBuddy Code and Qoder CLI\nfeature: Kimi Code and CodeBuddy Code open in the browser for each account\nfeature: AI tools: one switch per tool for 19 coding agents, in the panel and in every client, each on the hub's AI gateway\nfeature: apps can update themselves; on by default for coding agents\nfeature: each hub in the clients has Details: today's usage by feature, app and way in, each way in's state, and a speed test you can export\nfeature: each hub in the clients has Configure: which ways in to use, and the virtual network to connect at start\nfeature: the desktop and Android clients update themselves from Settings\nfeature: remote desktop works on Wayland and at the login screen with no one to approve it (RustDesk 1.5.5)\nchange: apps are grouped in 12 categories, as on the website\nchange: a hub's connection shows only on the Hubs page and the hub's Details\nchange: every dialog has one look, with Cancel and Save at the bottom right\nfix: a clock set forward or back on the hub or a device no longer breaks opening apps or the connection\nfix: DeepSeek Harness installs plugins and previews office files on Windows\nfix: DeepSeek Harness keeps a model's image option when the AI gateway is switched off and on\nfix: switching AI tools on Windows takes seconds instead of minutes\nfix: a first install on a busy Windows system no longer fails its check\nfix: Ollama downloads from SourceForge again\nfix: a client takes the best way in when two answer almost together, and no longer shows a slow way in as silent\nfix: the desktop client's Export JSON opens in the Downloads folder",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-f877bea1.ipa",
-          "size": 11137570,
-          "buildVersion": "0.7.0",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.7.0",
-      "versionDate": "2026-12-10T08:30:00Z",
-      "versionDescription": "0.7.0 adds nine coding agents, a switch per AI tool, and a Details page for each hub in the clients. A 0.6.4 hub upgrades in place.\n\nfeature: new apps: Copilot CLI, Gemini CLI, pi, Antigravity CLI, Kimi Code, Grok Build, MiniMax Code, CodeBuddy Code and Qoder CLI\nfeature: Kimi Code and CodeBuddy Code open in the browser for each account\nfeature: AI tools: one switch per tool for 19 coding agents, in the panel and in every client, each on the hub's AI gateway\nfeature: apps can update themselves; on by default for coding agents\nfeature: each hub in the clients has Details: today's usage by feature, app and way in, each way in's state, and a speed test you can export\nfeature: each hub in the clients has Configure: which ways in to use, and the virtual network to connect at start\nfeature: the desktop and Android clients update themselves from Settings\nfeature: remote desktop works on Wayland and at the login screen with no one to approve it (RustDesk 1.5.5)\nchange: apps are grouped in 12 categories, as on the website\nchange: a hub's connection shows only on the Hubs page and the hub's Details\nchange: every dialog has one look, with Cancel and Save at the bottom right\nfix: a clock set forward or back on the hub or a device no longer breaks opening apps or the connection\nfix: DeepSeek Harness installs plugins and previews office files on Windows\nfix: DeepSeek Harness keeps a model's image option when the AI gateway is switched off and on\nfix: switching AI tools on Windows takes seconds instead of minutes\nfix: a first install on a busy Windows system no longer fails its check\nfix: Ollama downloads from SourceForge again\nfix: a client takes the best way in when two answer almost together, and no longer shows a slow way in as silent\nfix: the desktop client's Export JSON opens in the Downloads folder",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-f877bea1.ipa",
-      "size": 11137570,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "Codex Pocket iOS",
       "bundleIdentifier": "dev.codexpocket.ios",
       "developerName": "znjhahaha",
@@ -1554,38 +1600,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DropDrawer-566969ae.ipa",
       "size": 10720704,
       "minOSVersion": "16.2"
-    },
-    {
-      "name": "IPA Decrypt",
-      "bundleIdentifier": "local.ipalab.app",
-      "developerName": "Re13orn",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nIPA Decrypt 来自 GitHub 开源项目 Re13orn/IPA-Decrypt，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.3 (Build 13) · 2026-12-09 16:58\n\n# IPA Decrypt · macOS 1.2.4 / iOS 1.1.3\n\nThis release fixes the contradictory “license required” and “license already exists” state shown when retrying a free App Store download.\n\n## macOS 1.2.4 (build 16)\n\n- Treat Apple `5002 / license-exists` during license acquisition as a successful reusable entitlement instead of an error.\n- Continue from a historical license-required failure into download preparation without leaving an error alert on screen.\n- Preserve the existing behavior for genuinely missing licenses and `license-conflict` responses.\n- Add a focused regression for the three license states.\n\n## iOS 1.1.3 (build 13)\n\n- Apply the same `license-exists` handling to the iOS acquisition and retry flow.\n- Continue the original failed download after Apple confirms that the current account already owns the app.\n- Keep Chinese and English feedback aligned with the actual outcome.\n\n## Why\n\nThe original failed record correctly stored the earlier `license required` response. A later acquisition request, however, returned Apple `5002`, indicating that the license existed by then. The app previously surfaced those two states together. The revised flow accepts the newer, authoritative response and continues the retry.\n\n## Validation\n\n- `bash scripts/test.sh`\n- 975 English translations with localization coverage and dynamic template checks\n- macOS Release build and launch smoke test\n- iOS device Release and simulator builds\n- GitHub Source checks passed on commit `5145646`\n\n## 中文\n\n本版本修复免费 App 下载重试时同时出现“没有授权”和“已经拥有许可证”的矛盾状态。Apple 返回 `5002 / license-exists` 时，现在会视为许可证已可复用并继续原下载。真正缺少许可证以及许可证冲突仍按错误处理。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.4-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.3-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package remains unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/IPA-Decrypt.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.1.3",
-          "date": "2026-12-09T08:58:41Z",
-          "localizedDescription": "# IPA Decrypt · macOS 1.2.4 / iOS 1.1.3\n\nThis release fixes the contradictory “license required” and “license already exists” state shown when retrying a free App Store download.\n\n## macOS 1.2.4 (build 16)\n\n- Treat Apple `5002 / license-exists` during license acquisition as a successful reusable entitlement instead of an error.\n- Continue from a historical license-required failure into download preparation without leaving an error alert on screen.\n- Preserve the existing behavior for genuinely missing licenses and `license-conflict` responses.\n- Add a focused regression for the three license states.\n\n## iOS 1.1.3 (build 13)\n\n- Apply the same `license-exists` handling to the iOS acquisition and retry flow.\n- Continue the original failed download after Apple confirms that the current account already owns the app.\n- Keep Chinese and English feedback aligned with the actual outcome.\n\n## Why\n\nThe original failed record correctly stored the earlier `license required` response. A later acquisition request, however, returned Apple `5002`, indicating that the license existed by then. The app previously surfaced those two states together. The revised flow accepts the newer, authoritative response and continues the retry.\n\n## Validation\n\n- `bash scripts/test.sh`\n- 975 English translations with localization coverage and dynamic template checks\n- macOS Release build and launch smoke test\n- iOS device Release and simulator builds\n- GitHub Source checks passed on commit `5145646`\n\n## 中文\n\n本版本修复免费 App 下载重试时同时出现“没有授权”和“已经拥有许可证”的矛盾状态。Apple 返回 `5002 / license-exists` 时，现在会视为许可证已可复用并继续原下载。真正缺少许可证以及许可证冲突仍按错误处理。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.4-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.3-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package remains unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
-          "size": 100154929,
-          "buildVersion": "13",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.1.3",
-      "versionDate": "2026-12-09T08:58:41Z",
-      "versionDescription": "# IPA Decrypt · macOS 1.2.4 / iOS 1.1.3\n\nThis release fixes the contradictory “license required” and “license already exists” state shown when retrying a free App Store download.\n\n## macOS 1.2.4 (build 16)\n\n- Treat Apple `5002 / license-exists` during license acquisition as a successful reusable entitlement instead of an error.\n- Continue from a historical license-required failure into download preparation without leaving an error alert on screen.\n- Preserve the existing behavior for genuinely missing licenses and `license-conflict` responses.\n- Add a focused regression for the three license states.\n\n## iOS 1.1.3 (build 13)\n\n- Apply the same `license-exists` handling to the iOS acquisition and retry flow.\n- Continue the original failed download after Apple confirms that the current account already owns the app.\n- Keep Chinese and English feedback aligned with the actual outcome.\n\n## Why\n\nThe original failed record correctly stored the earlier `license required` response. A later acquisition request, however, returned Apple `5002`, indicating that the license existed by then. The app previously surfaced those two states together. The revised flow accepts the newer, authoritative response and continues the retry.\n\n## Validation\n\n- `bash scripts/test.sh`\n- 975 English translations with localization coverage and dynamic template checks\n- macOS Release build and launch smoke test\n- iOS device Release and simulator builds\n- GitHub Source checks passed on commit `5145646`\n\n## 中文\n\n本版本修复免费 App 下载重试时同时出现“没有授权”和“已经拥有许可证”的矛盾状态。Apple 返回 `5002 / license-exists` 时，现在会视为许可证已可复用并继续原下载。真正缺少许可证以及许可证冲突仍按错误处理。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.4-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.3-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package remains unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
-      "size": 100154929,
-      "minOSVersion": "16.0"
     },
     {
       "name": "JoyComic",
