@@ -8,8 +8,8 @@
   "tintColor": "#5B8DEF",
   "featuredApps": [
     "app.getopencode.mobile",
-    "cz.kolbi.wqfiles",
-    "com.ldjx.accountmanager"
+    "com.pxx917144686.App",
+    "cz.kolbi.wqfiles"
   ],
   "apps": [
     {
@@ -17,19 +17,19 @@
       "bundleIdentifier": "app.getopencode.mobile",
       "developerName": "alvarolorentedev",
       "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.193 (Build 193) · 2026-12-17 02:00\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.192...v1.0.193",
+      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.194 (Build 194) · 2026-12-17 03:38\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.193...v1.0.194",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
       "tintColor": "#5B8DEF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "1.0.193",
-          "date": "2026-12-16T18:00:44Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.192...v1.0.193",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2fd372e6.ipa",
-          "size": 58822808,
-          "buildVersion": "193",
+          "version": "1.0.194",
+          "date": "2026-12-16T19:38:37Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.193...v1.0.194",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-30852324.ipa",
+          "size": 58851726,
+          "buildVersion": "194",
           "minOSVersion": "16.4"
         }
       ],
@@ -37,12 +37,83 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.193",
-      "versionDate": "2026-12-16T18:00:44Z",
-      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.192...v1.0.193",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2fd372e6.ipa",
-      "size": 58822808,
+      "version": "1.0.194",
+      "versionDate": "2026-12-16T19:38:37Z",
+      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.193...v1.0.194",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-30852324.ipa",
+      "size": 58851726,
       "minOSVersion": "16.4"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.0 · 2026-12-17 03:16\n\n1.修改：修改一些内容",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:16:55Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
+          "size": 75200140,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.9",
+          "date": "2026-12-15T19:07:56Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0e644649.ipa",
+          "size": 75021634,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.8",
+          "date": "2026-12-15T01:49:05Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-cd00c6c9.ipa",
+          "size": 74982730,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.7",
+          "date": "2026-12-14T20:21:47Z",
+          "localizedDescription": "1.新增：1～2个功能",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f3dd982d.ipa",
+          "size": 74997979,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.6",
+          "date": "2026-12-14T01:25:13Z",
+          "localizedDescription": "1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\n2.修改：一些细节",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-02b229f4.ipa",
+          "size": 74832004,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.5",
+          "date": "2026-12-13T16:31:22Z",
+          "localizedDescription": "1.改进：下载页-下载任务卡片-关于脱壳内容\n2.修复：改动一点代码，解决一下修改导致的bug",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-95960736.ipa",
+          "size": 74804412,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.2.0",
+      "versionDate": "2026-12-16T19:16:55Z",
+      "versionDescription": "1.修改：修改一些内容",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
+      "size": 75200140,
+      "minOSVersion": "16.0"
     },
     {
       "name": "WQ Files",
@@ -822,77 +893,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-0a41b0df.ipa",
       "size": 3654064,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.1.9 · 2026-12-16 03:07\n\n1.修改：修改一些内容",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:07:56Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0e644649.ipa",
-          "size": 75021634,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.8",
-          "date": "2026-12-15T01:49:05Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-cd00c6c9.ipa",
-          "size": 74982730,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.7",
-          "date": "2026-12-14T20:21:47Z",
-          "localizedDescription": "1.新增：1～2个功能",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f3dd982d.ipa",
-          "size": 74997979,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:25:13Z",
-          "localizedDescription": "1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\n2.修改：一些细节",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-02b229f4.ipa",
-          "size": 74832004,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.5",
-          "date": "2026-12-13T16:31:22Z",
-          "localizedDescription": "1.改进：下载页-下载任务卡片-关于脱壳内容\n2.修复：改动一点代码，解决一下修改导致的bug",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-95960736.ipa",
-          "size": 74804412,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.4",
-          "date": "2026-12-13T00:14:50Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\n\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\n3.下载：继续完善 多线程 下载",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-496b8fcd.ipa",
-          "size": 74743214,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.1.9",
-      "versionDate": "2026-12-15T19:07:56Z",
-      "versionDescription": "1.修改：修改一些内容",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0e644649.ipa",
-      "size": 75021634,
-      "minOSVersion": "16.0"
     },
     {
       "name": "Legado",
