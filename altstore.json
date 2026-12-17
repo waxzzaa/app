@@ -7,17 +7,81 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "cz.kolbi.wqfiles",
-    "ai.vibex.mobile",
-    "com.pxx917144686.App"
+    "com.cupo.x",
+    "app.getopencode.mobile",
+    "cz.kolbi.wqfiles"
   ],
   "apps": [
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.29 (Build 30) · 2026-12-18 01:57\n\n## 更新亮点\n\n- **TVBox 多仓订阅与五端一键切仓**：新增单层（`urls`）与双层（`storeHouse`）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；\n- **零配置无感局域网历史续播同步**：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\n- **全端性能与流畅度优化**：修复代理首块失败悬挂与普通视频重复杜比探测，长剧集标签渲染大幅提速，优化播放页高频进度局部刷新、首页 6 Tab 按需挂载、聚合搜索并发控流及海报解码内存占用。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.29",
+          "date": "2026-12-17T17:57:43Z",
+          "localizedDescription": "## 更新亮点\n\n- **TVBox 多仓订阅与五端一键切仓**：新增单层（`urls`）与双层（`storeHouse`）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；\n- **零配置无感局域网历史续播同步**：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\n- **全端性能与流畅度优化**：修复代理首块失败悬挂与普通视频重复杜比探测，长剧集标签渲染大幅提速，优化播放页高频进度局部刷新、首页 6 Tab 按需挂载、聚合搜索并发控流及海报解码内存占用。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-5f307327.ipa",
+          "size": 16857642,
+          "buildVersion": "30",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.29",
+      "versionDate": "2026-12-17T17:57:43Z",
+      "versionDescription": "## 更新亮点\n\n- **TVBox 多仓订阅与五端一键切仓**：新增单层（`urls`）与双层（`storeHouse`）多仓订阅支持及全平台一键切仓，兼容中文域名（IDN）、常见密文与图片伪装配置，并在纯直播仓切换时自动保留原有点播列表；\n- **零配置无感局域网历史续播同步**：同网段设备自动发现、增量合并与软删除同步观看历史和续播进度，默认开启可在设置页开关，仅同步观看进度不传任何账号与凭据；\n- **全端性能与流畅度优化**：修复代理首块失败悬挂与普通视频重复杜比探测，长剧集标签渲染大幅提速，优化播放页高频进度局部刷新、首页 6 Tab 按需挂载、聚合搜索并发控流及海报解码内存占用。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-5f307327.ipa",
+      "size": 16857642,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.getopencode.mobile",
+      "developerName": "alvarolorentedev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.196 (Build 196) · 2026-12-18 01:31\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.195...v1.0.196",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.196",
+          "date": "2026-12-17T17:31:41Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.195...v1.0.196",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-65d6e433.ipa",
+          "size": 58867992,
+          "buildVersion": "196",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.196",
+      "versionDate": "2026-12-17T17:31:41Z",
+      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.195...v1.0.196",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-65d6e433.ipa",
+      "size": 58867992,
+      "minOSVersion": "16.4"
+    },
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "iOS 26/27 文件管理与缓存清理工具",
-      "localizedDescription": "📖 应用介绍\n\nWQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和系统容器。\n\n注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.9.74 (Build 140) · 2026-12-17 22:26\n\n自动同步：WQ Files 0.9.74 (Build 140)\n\nTest build for #113: **Delete Crash Logs** now also cleans the folder that Settings › Analytics Data lists on iOS 27.2.\n\nOn iOS 27.2, crash reports are saved in the osanalytics system group (`Library/Logs/DiagnosticReports`), not in `/private/var/mobile/Library/Logs/CrashReporter`. WQ Files looked for a different folder there, so those reports were never deleted.\n\nThis is 0.9.74 (140) built from commit 9e16e74. Settings › About shows `9e16e74`. Install it over 0.9.74.\n\n测试版本（#113）：在 iOS 27.2 上，**删除崩溃日志** 现在也会清理\"设置 › 分析数据\"里列出的文件夹。安装后在 设置 › 关于 里应显示 `9e16e74`。",
+      "localizedDescription": "📖 应用介绍\n\nWQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和系统容器。\n\n注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.9.74 (Build 140) · 2026-12-18 01:25\n\n自动同步：WQ Files 0.9.74 (Build 140)\n\nTest build for #114: choose how many results a search collects.\n\nIn a search's **⋯** menu, **Search Limit** offers **1,000** (the default, as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. A higher limit also searches through more items, and No Limit removes both limits. Very large folders with No Limit can take a long time and use a lot of memory.\n\nThis is 0.9.74 (140) built from commit d3bf91e. Settings › About shows `d3bf91e`. Install it over 0.9.74.",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "#0A84FF",
       "category": "utilities",
@@ -25,10 +89,10 @@
       "versions": [
         {
           "version": "0.9.74",
-          "date": "2026-12-17T14:26:07Z",
-          "localizedDescription": "自动同步：WQ Files 0.9.74 (Build 140)\n\nTest build for #113: **Delete Crash Logs** now also cleans the folder that Settings › Analytics Data lists on iOS 27.2.\n\nOn iOS 27.2, crash reports are saved in the osanalytics system group (`Library/Logs/DiagnosticReports`), not in `/private/var/mobile/Library/Logs/CrashReporter`. WQ Files looked for a different folder there, so those reports were never deleted.\n\nThis is 0.9.74 (140) built from commit 9e16e74. Settings › About shows `9e16e74`. Install it over 0.9.74.\n\n测试版本（#113）：在 iOS 27.2 上，**删除崩溃日志** 现在也会清理\"设置 › 分析数据\"里列出的文件夹。安装后在 设置 › 关于 里应显示 `9e16e74`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-5afd7b3e.ipa",
-          "size": 4034215,
+          "date": "2026-12-17T17:25:57Z",
+          "localizedDescription": "自动同步：WQ Files 0.9.74 (Build 140)\n\nTest build for #114: choose how many results a search collects.\n\nIn a search's **⋯** menu, **Search Limit** offers **1,000** (the default, as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. A higher limit also searches through more items, and No Limit removes both limits. Very large folders with No Limit can take a long time and use a lot of memory.\n\nThis is 0.9.74 (140) built from commit d3bf91e. Settings › About shows `d3bf91e`. Install it over 0.9.74.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-f32782f3.ipa",
+          "size": 4040482,
           "buildVersion": "140",
           "minOSVersion": "15.0"
         },
@@ -47,11 +111,106 @@
         "privacy": {}
       },
       "version": "0.9.74",
-      "versionDate": "2026-12-17T14:26:07Z",
-      "versionDescription": "自动同步：WQ Files 0.9.74 (Build 140)\n\nTest build for #113: **Delete Crash Logs** now also cleans the folder that Settings › Analytics Data lists on iOS 27.2.\n\nOn iOS 27.2, crash reports are saved in the osanalytics system group (`Library/Logs/DiagnosticReports`), not in `/private/var/mobile/Library/Logs/CrashReporter`. WQ Files looked for a different folder there, so those reports were never deleted.\n\nThis is 0.9.74 (140) built from commit 9e16e74. Settings › About shows `9e16e74`. Install it over 0.9.74.\n\n测试版本（#113）：在 iOS 27.2 上，**删除崩溃日志** 现在也会清理\"设置 › 分析数据\"里列出的文件夹。安装后在 设置 › 关于 里应显示 `9e16e74`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-5afd7b3e.ipa",
-      "size": 4034215,
+      "versionDate": "2026-12-17T17:25:57Z",
+      "versionDescription": "自动同步：WQ Files 0.9.74 (Build 140)\n\nTest build for #114: choose how many results a search collects.\n\nIn a search's **⋯** menu, **Search Limit** offers **1,000** (the default, as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. A higher limit also searches through more items, and No Limit removes both limits. Very large folders with No Limit can take a long time and use a lot of memory.\n\nThis is 0.9.74 (140) built from commit d3bf91e. Settings › About shows `d3bf91e`. Install it over 0.9.74.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-f32782f3.ipa",
+      "size": 4040482,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv4.2 · 2026-12-18 01:04\n\nAntunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n## 一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。\n7. 新增 Safari 风格底栏选项：iOS 26 可选原生底栏与迷你播放条，默认保持原样。\n\n## 二、优化与修复\n\n8. 双端统一板块管理行高和间距。\n9. 缩小底栏歌词开关与下方板块的间距，保留分隔效果。\n10. 板块切换改用左右平移动画，减少闪烁。\n11. Android 同时稳定了缓冲期间的播放状态，暂停键和封面不会因缓冲被误判为暂停而变化。\n12. 歌曲加入歌单成功后立即刷新当前歌单、列表和收藏状态。\n13. 取消无版权歌曲置灰和点击限制，依次尝试可用来源，全部失败后再提示。\n14. 更新双端底栏图标样式，漫游入口采用新波纹造型。\n15. 精简推荐页设置：各板块默认展示，不再逐项开关；平台顺序和分组统一收进推荐页板块，未设置时默认横屏分组。\n16. 修复 QQ 音乐 SQ 下载被误判损坏、重复下载后降为 HQ 的问题，排除有损音源冒充无损；下载列表显示实际验证音质和下载目标档位。\n17. 修复 iOS 汽水音乐资料异常时头像、我喜欢的音乐和创建的歌单偶发消失的问题。\n18. 修复从搜索结果打开部分 QQ 音乐公开歌单异常的问题。\n19. 优化 iOS 全平台收藏页按钮布局，随机播放不再被挤成两行。\n20. 避免切换模式时触发整个窗口的过渡动画。\n21. 新歌曲加载期间保留原有界面和背景色，避免瞬间切回默认背景。\n22. 优化连续快速切换模式时的界面稳定性。\n23. 优化 Safari 底栏首次播放时的页面重建问题。\n24. 优化两套底栏的粗、细图标。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.2.ipa` | 4.2（构建号 59） | iOS 17 及以上 |\n| Android | `Antunes-4.2.apk` | 4.2（versionCode 42） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.2` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.1`。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "4.2",
+          "date": "2026-12-17T17:04:02Z",
+          "localizedDescription": "Antunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n## 一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。\n7. 新增 Safari 风格底栏选项：iOS 26 可选原生底栏与迷你播放条，默认保持原样。\n\n## 二、优化与修复\n\n8. 双端统一板块管理行高和间距。\n9. 缩小底栏歌词开关与下方板块的间距，保留分隔效果。\n10. 板块切换改用左右平移动画，减少闪烁。\n11. Android 同时稳定了缓冲期间的播放状态，暂停键和封面不会因缓冲被误判为暂停而变化。\n12. 歌曲加入歌单成功后立即刷新当前歌单、列表和收藏状态。\n13. 取消无版权歌曲置灰和点击限制，依次尝试可用来源，全部失败后再提示。\n14. 更新双端底栏图标样式，漫游入口采用新波纹造型。\n15. 精简推荐页设置：各板块默认展示，不再逐项开关；平台顺序和分组统一收进推荐页板块，未设置时默认横屏分组。\n16. 修复 QQ 音乐 SQ 下载被误判损坏、重复下载后降为 HQ 的问题，排除有损音源冒充无损；下载列表显示实际验证音质和下载目标档位。\n17. 修复 iOS 汽水音乐资料异常时头像、我喜欢的音乐和创建的歌单偶发消失的问题。\n18. 修复从搜索结果打开部分 QQ 音乐公开歌单异常的问题。\n19. 优化 iOS 全平台收藏页按钮布局，随机播放不再被挤成两行。\n20. 避免切换模式时触发整个窗口的过渡动画。\n21. 新歌曲加载期间保留原有界面和背景色，避免瞬间切回默认背景。\n22. 优化连续快速切换模式时的界面稳定性。\n23. 优化 Safari 底栏首次播放时的页面重建问题。\n24. 优化两套底栏的粗、细图标。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.2.ipa` | 4.2（构建号 59） | iOS 17 及以上 |\n| Android | `Antunes-4.2.apk` | 4.2（versionCode 42） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.2` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.1`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-396b019d.ipa",
+          "size": 12208469,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.1",
+          "date": "2026-12-16T12:56:06Z",
+          "localizedDescription": "Antunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n## 一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n## 二、代码精简\n\n- 清理 6 个无效函数及其相关代码。\n- 合并重复的歌单操作逻辑。\n- 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n- 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n- 拆分播放器模型、播放引擎事件和进度条组件。\n- 保留历史播放器回退实现。\n\n## 三、功能与体验\n\n1. 新增全平台收藏，汇总所有已登录账号的收藏歌曲，可查看全部或单独账号，支持搜索、播放全部、随机播放与刷新；单账号加载失败不影响其他账号。\n2. 全平台收藏可移入创建的歌单并排序，也可移回本地聚合。\n3. 新增播放器底部常用功能管理，默认播放器可从 10 项功能中选择 2–5 项并调整顺序；Apple Music 播放器保持原生布局。\n4. 新增平台主题色开关，关闭后界面统一使用黑白主色。\n5. 新增播放来源说明，设置中可查看各来源的播放路径与适用说明。\n6. 每日推荐支持下拉刷新，可强制获取最新内容，失败时保留原有列表并提示。\n7. Apple Music 风格播放器底部新增播放方式按钮，可切换随机播放、列表循环和单曲循环。\n8. Apple Music 风格播放器及部分横屏播放页的歌名、歌手、专辑与链接文本过长时横向滚动显示；默认播放器歌词页顶部保持 4.0 的单行样式。\n9. Android 歌曲长按菜单重新分组，整合播放、下一首播放、下载、收藏、歌单、评论、专辑、歌手与复制链接等操作。\n10. Apple Music 风格播放器点击封面改为切换歌词显示。\n11. 重做 iOS Apple Music 风格播放器歌词滚动，支持逐行跟随、手动滑动浏览，并在拖动进度后同步定位。\n12. 优化 iOS 播放页超长歌词句子的显示，避免单行溢出。\n13. Apple Music 风格播放器歌词改用系统字体，与 Coda 风格保持一致。\n14. 修正 Android 播放进度条与音量条填充宽度显示不准确的问题。\n15. 修复酷狗音乐部分歌曲评论取不到或评论错位的问题。\n16. 优化歌单选择弹窗尺寸，并调整 Android Apple Music 播放器评论面板样式。\n17. 优化「我的」页：喜欢歌曲显示数量，搜索入口常驻，歌单补充平台来源标注。\n18. 优化 iOS 歌单与专辑详情页底部留白，减少多余空档。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.1.ipa` | 4.1（构建号 58） | iOS 17 及以上 |\n| Android | `Antunes-4.1.apk` | 4.1（versionCode 41） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.1` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.0`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-283bcb7c.ipa",
+          "size": 12082116,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.0",
+          "date": "2026-12-15T16:10:59Z",
+          "localizedDescription": "这一版把「五家」真正连成一套：搜索默认聚合五平台并去重，本地歌单能把不同平台的歌混在一起排；播放器新增 Apple Music 风格样式，收藏与加歌单可以跨平台完成。设置搜索、应用内更新，以及一批平台音质与播放修复也一起到位，双端同步。\n\n1. 新增设置搜索，快速查找功能。\n2. 新增五平台聚合搜索，合并并去重搜索结果。\n3. 新增本地聚合歌单，支持跨平台混合歌曲、自定义封面和简介、移入创建的歌单并排序；iOS 支持通过 iCloud 同步。\n4. 新增 Apple Music 风格播放器，可在设置中开启，默认关闭。\n5. 新增「允许与其他应用同时播放」开关。\n6. 新增双端更新检查和安装包下载。\n7. 支持跨平台收藏和添加歌曲到歌单，遇到多个匹配结果时可手动选择。\n8. 双端搜索默认使用聚合模式。\n9. 优化歌手页布局，采用渐变封面柔光风格。\n10. 优化播放器底部按钮大小，iOS 使用原生液态玻璃背景并适配背景明暗。\n11. 优化 Apple Music 风格播放器，歌词页控制区可自动收起，顶部按钮外观与 Coda 对齐。\n12. 优化播放器手势，移除右滑评论区，减少左滑退出时误触歌词跳转。\n13. 优化静态封面播放动画，动态封面加载期间显示进度。\n14. 优化部分平台、歌单和播放器的封面画质。\n15. 漫游页支持与推荐、精选页同步壁纸。\n16. 修复 QQ 音乐每日推荐与官方数据不一致的问题。\n17. 修复网易云音乐会员无法获取超清母带等高音质的问题。\n18. 修复酷狗音乐评论区无内容的问题。\n19. 修复部分自定义音源歌曲无法播放并被跳过的问题。\n20. 修复汽水音乐登录时安全验证组件不可用的问题。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.0.ipa` | 4.0（构建号 55） | iOS 17 及以上 |\n| Android | `Antunes-4.0.apk` | 4.0（versionCode 40） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.0` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.9`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-c4ce8859.ipa",
+          "size": 11845071,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.9",
+          "date": "2026-12-14T17:45:21Z",
+          "localizedDescription": "这一版给播放页加上会动的封面，也把设置拆得更细：音质按网络分档、界面文字整体可调；评论区能切到别的平台，热搜也按平台分开；登录方式补上网页与短信。双端同步。\n\n1. 动态封面（双端）：设置里开启后，播放页大封面按歌名、歌手与专辑匹配合成视频动态播放；iOS 系统支持时锁屏与控制中心也显示动态封面。默认关闭。\n2. Wi‑Fi 与移动数据音质分开设置（双端）：两档分别选择，切换网络自动套用对应档位。\n3. 全局字体大小（双端）：85%–135% 等比例缩放界面文字，歌词字号仍由歌词设置单独控制。\n4. 评论区跨平台查看（双端）：播放页评论区可按当前歌曲切换到其他平台对应歌曲的评论区，点赞仍仅支持网易云。\n5. 分平台热搜（双端）：搜索页新增热门搜索，网易云、QQ、酷狗、汽水、波点各自切换，显示封面与歌手，点词直接搜索。\n6. 听歌排行与最近播放合并本地记录（双端）：账号不可用或平台未返回时仍能看到本机记录；听歌排行新支持汽水、波点。\n7. 登录方式补齐（双端）：网易云与 QQ 支持网页登录；QQ、酷狗、汽水支持短信登录并接入平台安全验证；扫码与 Cookie 登录保留。\n8. 歌单页改进（iOS）：支持歌单内查找与横屏浏览，滚动与横竖屏切换更稳定。\n9. 歌词视图记忆（双端）：播放页歌词的打开 / 收起状态会保存，重启后保持上次的封面或歌词视图。\n10. 其它：自定义音源下载保留脚本声明的音质档位并如实显示；动态封面缓存纳入存储明细，清理图片缓存时一并清理；「我的」页入口按平台可用功能显示。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-3.9.ipa` | 3.9（构建号 52） | iOS 17 及以上 |\n| Android | `Antunes-3.9.apk` | 3.9（versionCode 39） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `3.9` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.8`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-0eee913f.ipa",
+          "size": 11420868,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.8",
+          "date": "2026-12-13T15:42:16Z",
+          "localizedDescription": "这一版把「听感」往前推了一步：两首歌之间不再有硬切口，播放页的背景也让封面自己动起来；顺手把歌词配色、存储明细和曲目跳转这些常用但零碎的地方补齐，双端同步。\n\n1. 自动混音（双端）：一首歌快结束时下一首自动接上，首尾淡化衔接，中间不留空。\n2. 混音可以细调（iOS 更全）：智能混音或固定淡化、淡化时长与曲线、节拍匹配，都在设置里的「自动混音」。\n3. 混音兜底（双端）：剩余 20 秒就开始缓冲下一首，拖动进度条同样生效；下一首暂时没有可用音源时自动试下下首；单曲循环和定时结束不做混音。\n4. 播放页背景流光（双端）：封面缓慢流动，替换原先那块静态底色，可在播放页菜单随时开关；Android 端还会跟着音乐律动。\n5. 曲目直达专辑与歌手（双端）：点播放页封面直接进专辑，曲目菜单里也多了「专辑」「歌手」，QQ、酷狗、汽水、波点都落到各自的页面。\n6. 歌词新增「使用自定义配色」总开关（双端）：iOS 这版第一次能改歌词颜色与流光字体，Android 之前已有的配色也并到这个开关下。\n7. 存储空间的歌曲缓存把自定义音源的音频与索引也算进来，不再漏算（双端）。\n8. 应用占用可以展开看明细，哪一块占地方一目了然（双端）。\n9. 清除歌曲缓存前先弹确认，并说明正在使用的音频会保留，不会误伤已下载歌曲、歌词和账号（双端）。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-3.8.ipa` | 3.8（构建号 49） | iOS 17 及以上 |\n| Android | `Antunes-3.8.apk` | 3.8（versionCode 38） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `3.8` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.6`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-772ffd98.ipa",
+          "size": 11115722,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.2",
+      "versionDate": "2026-12-17T17:04:02Z",
+      "versionDescription": "Antunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n## 一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。\n7. 新增 Safari 风格底栏选项：iOS 26 可选原生底栏与迷你播放条，默认保持原样。\n\n## 二、优化与修复\n\n8. 双端统一板块管理行高和间距。\n9. 缩小底栏歌词开关与下方板块的间距，保留分隔效果。\n10. 板块切换改用左右平移动画，减少闪烁。\n11. Android 同时稳定了缓冲期间的播放状态，暂停键和封面不会因缓冲被误判为暂停而变化。\n12. 歌曲加入歌单成功后立即刷新当前歌单、列表和收藏状态。\n13. 取消无版权歌曲置灰和点击限制，依次尝试可用来源，全部失败后再提示。\n14. 更新双端底栏图标样式，漫游入口采用新波纹造型。\n15. 精简推荐页设置：各板块默认展示，不再逐项开关；平台顺序和分组统一收进推荐页板块，未设置时默认横屏分组。\n16. 修复 QQ 音乐 SQ 下载被误判损坏、重复下载后降为 HQ 的问题，排除有损音源冒充无损；下载列表显示实际验证音质和下载目标档位。\n17. 修复 iOS 汽水音乐资料异常时头像、我喜欢的音乐和创建的歌单偶发消失的问题。\n18. 修复从搜索结果打开部分 QQ 音乐公开歌单异常的问题。\n19. 优化 iOS 全平台收藏页按钮布局，随机播放不再被挤成两行。\n20. 避免切换模式时触发整个窗口的过渡动画。\n21. 新歌曲加载期间保留原有界面和背景色，避免瞬间切回默认背景。\n22. 优化连续快速切换模式时的界面稳定性。\n23. 优化 Safari 底栏首次播放时的页面重建问题。\n24. 优化两套底栏的粗、细图标。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.2.ipa` | 4.2（构建号 59） | iOS 17 及以上 |\n| Android | `Antunes-4.2.apk` | 4.2（versionCode 42） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.2` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.1`。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-396b019d.ipa",
+      "size": 12208469,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "NextTodo",
+      "bundleIdentifier": "cn.juniexd.nexttodo",
+      "developerName": "JunieXD",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.1010 (Build 1010) · 2026-12-18 00:42\n\n### 新功能\n\n#### 事项\n\n- 新增“改期”：在事项菜单、滑动和批量操作里，一步把截止改到今天、明天、下周一或选定的日子。\n- 待办的重复事项可以暂停，暂停期间不进“接下来”和日历，也不提醒，恢复后接着重复，截止已过的从今天算下一次。\n- 打开“设置 → 外观”里的“显示描述”后，列表里的事项在标题下面显示描述的第一行。\n- 新增内置插件“回顾”，打开后“已完成”页可以按日、周、月、季、年或自选的日子，列出这段时间完成了什么，以及其中到期、现在还逾期的事项。\n- 桌面 App 可以把电脑上的文件和文件夹链接进描述；在 Mac 和 Windows 上，文件夹也可以从访达或资源管理器直接拖进来。\n- 电脑上可以把“接下来”“已完成”和搜索结果里的事项拖到左栏的文件夹里。\n\n#### 接下来\n\n- “接下来”里也能批量操作。\n\n#### 文件夹和标签\n\n- 文件夹里的事项可以按截止、开始或创建时间排列。\n\n#### 提醒\n\n- Android 新增“持续响铃”“常驻通知”和“闹钟模式”，提醒可以一直响到处理，一键清除通知时保留，也能按系统闹钟排定得更准时。\n- App 图标上可以显示要做的事项数，在“设置 → 提醒”的“图标上的数字”里选（Android 只在华为、荣耀的桌面上）。\n\n#### 小组件和小窗\n\n- 电脑上的小窗可以置顶，打开详情、改期等操作都在小窗里完成，不再跳到主窗口。\n- 桌面小组件里点事项，直接在小组件里打开详情（小组件太小时仍在主窗口打开）。\n- 桌面小组件可以关掉快速添加栏，也可以开启点击穿透，只用来看。\n\n#### 插件\n\n- 插件接口升到 1.3。\n- 插件可以有自己的文件夹，由插件决定用户能不能看、能不能改，以及其中的事项出现在哪些地方。\n- 插件可以读到更多数据，撤销改动，管理附件、设置和共享，也可以只限在部分文件夹里读写。\n- 插件可以开自己的对话框、在这台设备上存数据、调用用户配置的 AI 模型，还能使用选文件、剪贴板、分享、震动和保持亮屏。\n- 插件的通知在 Android、Mac 和 Windows 上可以弹出提醒卡片，在 Android、iOS 的通知和 Mac、Windows 的卡片上可以带按钮，在 Mac 和 Windows 上还能到点打开主窗口；插件也能在电脑的小窗里放面板。\n- 插件的小标签可以放在标题后面，可以用来筛选事项、给文件夹里的事项排序；插件还能在日历上加标记。\n- 插件可以登录别的网站的账号、读取备份，也可以取得大致位置。\n- 主题插件可以换主题色、背景、字体、事项行、按钮、图标、音效和动效，还能给用户留几个选项。\n- 插件的页面可以隐藏和排序，手机上底部栏的插件一项点开是页面的网格。\n- 社区插件列表显示分类、制作者、下载量和星标，可以按分类筛选，截图可以左右翻看。\n- 可以单独关掉某个插件的自动更新。\n- 开发者模式里改了插件的主题，几秒内就能看到。\n\n#### AI 和 agent\n\n- 新增“AI 重新添加”：忘了点 ✦ 加成普通事项的一段话，可以交给 AI 重新整理。\n- agent 可以调用插件提供的动作，也能用 recap 工具取得一段时间的回顾。\n- agent 和插件可以删除、恢复某一次完成记录，也可以撤销最近一次完成。\n\n#### 账号和同步\n\n- 可以修改用户名。\n- 已登录的设备可以写备注；90 天没用过的登录自动失效，也可以一次退出其他所有设备。\n\n#### App\n\n- Mac 和 Windows 的 App 切回来时能认出剪贴板里带时间的文字，问要不要添加；Android 上选中文字后可以“添加到 NextTodo”。\n\n### 改进\n\n#### 事项\n\n- 截止、开始和提醒合成一个“日期和提醒”弹窗，一次设好。\n- 事项菜单顶上一排常用操作的图标。\n- 快速添加能认出“半小时后”“3 天后”这类相对时间，以及月底、年底、下月初、明年初。\n- 一大段文字直接添加时，取前 200 字作标题，全文放进描述。\n- 勾上事项时对勾画出、标题划掉，停留一会儿再收起。\n- 今天已完成的重复事项标题变淡。\n- 重复的“几号”里，31 号写成“最后一天”。\n- 电脑上拖事项到左栏的文件夹时，拖着的那一行跟着过去。\n- 无痕窗口里存不了附件时，提示改用普通窗口。\n\n#### 日历\n\n- 已结束的事项用文件夹颜色的淡色底。\n- 月历格子里先排没结束的事项，电脑上点“+N”看那天的全部事项。\n- 日历的添加栏写出选中的那天离今天几天。\n- 日历里“已逾期”一组可以收起。\n- 日历订阅和 Android、鸿蒙的系统日历里，开始和截止在同一天、开始的钟点早于截止的事项，从开始写到截止。\n\n#### 文件夹和标签\n\n- 文件夹菜单顶上一排常用操作的图标，其余收进“更多”。\n\n#### 提醒\n\n- 在一台设备上点了“知道了”或稍后提醒，其他设备一起处理。\n- 稍后提醒加上“明天 09:00”。\n- Android 13 及以上不用再手动允许准时提醒。\n- 鸿蒙上的提醒也能未处理时再次提醒。\n- 电脑上同时到点的提醒卡片叠在一起显示，可以在设置里关掉“叠放卡片”。\n\n#### 小组件和小窗\n\n- 小组件、通知和提醒卡片跟着主题换颜色；选了纸张主题时，Android 的小组件和提醒卡片也换成衬线字体。\n- 月历小组件也画跨天的横条。\n- 小组件也显示插件的小标签和日历上的标记。\n- Android 小组件也按标签的倒数日写截止。\n- 从小窗或提醒打开主窗口时，清掉主窗口里的搜索。\n- Android 上刷新小组件不再拖慢 App 启动。\n\n#### 插件\n\n- 插件页面里的组件跟着主题变，玻璃主题下卡片磨砂，按钮和行有按下的反馈。\n- “添加插件”页显示插件的图标，分批列出，分类改成下拉选择并写出数量。\n- 社区列表里插件的介绍只显示一行。\n- 插件要求的版本比这台设备上的 NextTodo 新时，写明须先更新 NextTodo。\n- 启用有设置的插件后，提示去设置。\n- 连外面的文件夹一起压缩的插件包也能安装。\n\n#### 外观\n\n- 换上区别更明显的图标，同一个意思各处用同一个图标。\n- 主题、主题色、事项用文件夹的颜色和时间轴视图改为各设备自己设，手机和电脑可以用不同的主题。\n- 完成音效“叮”改成清脆的两声。\n- Android 和鸿蒙上玻璃主题的列表滑动更流畅。\n- 窄一些的电脑窗口也用电脑的布局，详情盖在中栏上。\n\n#### AI 和 agent\n\n- agent 一次添加了几项时，提示条的“查看”打开新添加的事项。\n- AI 接口超时时提示“接口超时，请稍后重试”。\n- 服务器没设加密密钥时，在 AI 配置的保存位置下写明原因。\n- 在 Windows 上双击命令行工具时说明它是什么，不再一闪而过。\n\n#### 账号和同步\n\n- App 连不上服务器时说清是不是证书的问题。\n- 连不上电脑时提示检查防火墙。\n- 服务器版本较旧、保存不了新的设置时，提示升级服务器，不再显示英文原话。\n\n#### App\n\n- App 内更新时显示下载进度。\n- 手机上的 App 固定竖屏（鸿蒙跟随桌面的设置），平板照常可以横过来。\n- 更新日志按方面分组，在“关于”里一次看一个版本。\n- Windows 上的 App 占用的内存更少。\n- 手机上快速添加栏、卡片和悬浮底部栏左右对齐。\n\n#### 服务器\n\n- QQ 机器人的分享链接改为选填。\n\n### 修复\n\n#### 事项\n\n- 修复按周几、几号或法定工作日重复、从完成那天算的事项，提前勾掉时截止不动、像没勾上的问题。\n- 修复手机上长按拿起事项时，手指稍一抖就换位置或滚走的问题。\n- 修复手机上弹窗滑入时背景先滚动一下的问题。\n\n#### 日历\n\n- 修复日历里今天圆圈中的数字不居中的问题。\n\n#### 提醒\n\n- 修复 Android 上登录失效后，排着的提醒仍会弹出的问题。\n- 修复电脑上的提醒卡片里，稍后提醒选“自定义”时报错的问题。\n- 修复 Android 上关掉“弹窗提醒”后，已经弹出的卡片不收起的问题。\n\n#### 小组件和小窗\n\n- 修复 Mac 上贴在菜单栏下面的桌面小组件反复收起又弹出的问题。\n- 修复贴边收起的桌面小组件展开时，内容晚几秒才出现的问题。\n- 修复从小窗打开选文件框时小窗收起的问题。\n- 修复 Android 小组件在登录失效或退出后仍显示旧列表的问题。\n\n#### 插件\n\n- 修复 Android 上从最近任务划掉 App，或桌面 App、鸿蒙正常退出后，下次打开误报插件未能正常运行的问题。\n- 修复事项移出共享文件夹后再删除时，文件夹的成员仍能得知它的插件小标签被删除的问题。\n\n#### 外观\n\n- 修复旧版 WebView 上淡色标签显示成实心色块的问题。\n- 修复旧版 WebView 上玻璃主题底部栏的透镜显示成实心一块的问题。\n- 修复设置里“自启动和省电”等说明被截成一行的问题。\n\n#### 账号和同步\n\n- 修复切换到另一台服务器的账号时，Android 和 iOS 可能把登录令牌发给另一台服务器的问题。\n- 修复接口地址已带存储桶名（如腾讯云 COS）时，借网盘同步连不上的问题。\n\n#### App\n\n- 修复用 HTTP 打开网页版时页面出错的问题。\n- 修复手机上双指捏合被当成横滑，以及 Android 和鸿蒙上会放大整个页面的问题。\n\n#### 服务器\n\n- 修复经反向代理访问、代理改了 Host 时，网页登录后马上提示“登录已失效”的问题。\n\n---\n\n### New feat\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
+      "tintColor": "#NEXTTODO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.1010",
+          "date": "2026-12-17T16:42:08Z",
+          "localizedDescription": "### 新功能\n\n#### 事项\n\n- 新增“改期”：在事项菜单、滑动和批量操作里，一步把截止改到今天、明天、下周一或选定的日子。\n- 待办的重复事项可以暂停，暂停期间不进“接下来”和日历，也不提醒，恢复后接着重复，截止已过的从今天算下一次。\n- 打开“设置 → 外观”里的“显示描述”后，列表里的事项在标题下面显示描述的第一行。\n- 新增内置插件“回顾”，打开后“已完成”页可以按日、周、月、季、年或自选的日子，列出这段时间完成了什么，以及其中到期、现在还逾期的事项。\n- 桌面 App 可以把电脑上的文件和文件夹链接进描述；在 Mac 和 Windows 上，文件夹也可以从访达或资源管理器直接拖进来。\n- 电脑上可以把“接下来”“已完成”和搜索结果里的事项拖到左栏的文件夹里。\n\n#### 接下来\n\n- “接下来”里也能批量操作。\n\n#### 文件夹和标签\n\n- 文件夹里的事项可以按截止、开始或创建时间排列。\n\n#### 提醒\n\n- Android 新增“持续响铃”“常驻通知”和“闹钟模式”，提醒可以一直响到处理，一键清除通知时保留，也能按系统闹钟排定得更准时。\n- App 图标上可以显示要做的事项数，在“设置 → 提醒”的“图标上的数字”里选（Android 只在华为、荣耀的桌面上）。\n\n#### 小组件和小窗\n\n- 电脑上的小窗可以置顶，打开详情、改期等操作都在小窗里完成，不再跳到主窗口。\n- 桌面小组件里点事项，直接在小组件里打开详情（小组件太小时仍在主窗口打开）。\n- 桌面小组件可以关掉快速添加栏，也可以开启点击穿透，只用来看。\n\n#### 插件\n\n- 插件接口升到 1.3。\n- 插件可以有自己的文件夹，由插件决定用户能不能看、能不能改，以及其中的事项出现在哪些地方。\n- 插件可以读到更多数据，撤销改动，管理附件、设置和共享，也可以只限在部分文件夹里读写。\n- 插件可以开自己的对话框、在这台设备上存数据、调用用户配置的 AI 模型，还能使用选文件、剪贴板、分享、震动和保持亮屏。\n- 插件的通知在 Android、Mac 和 Windows 上可以弹出提醒卡片，在 Android、iOS 的通知和 Mac、Windows 的卡片上可以带按钮，在 Mac 和 Windows 上还能到点打开主窗口；插件也能在电脑的小窗里放面板。\n- 插件的小标签可以放在标题后面，可以用来筛选事项、给文件夹里的事项排序；插件还能在日历上加标记。\n- 插件可以登录别的网站的账号、读取备份，也可以取得大致位置。\n- 主题插件可以换主题色、背景、字体、事项行、按钮、图标、音效和动效，还能给用户留几个选项。\n- 插件的页面可以隐藏和排序，手机上底部栏的插件一项点开是页面的网格。\n- 社区插件列表显示分类、制作者、下载量和星标，可以按分类筛选，截图可以左右翻看。\n- 可以单独关掉某个插件的自动更新。\n- 开发者模式里改了插件的主题，几秒内就能看到。\n\n#### AI 和 agent\n\n- 新增“AI 重新添加”：忘了点 ✦ 加成普通事项的一段话，可以交给 AI 重新整理。\n- agent 可以调用插件提供的动作，也能用 recap 工具取得一段时间的回顾。\n- agent 和插件可以删除、恢复某一次完成记录，也可以撤销最近一次完成。\n\n#### 账号和同步\n\n- 可以修改用户名。\n- 已登录的设备可以写备注；90 天没用过的登录自动失效，也可以一次退出其他所有设备。\n\n#### App\n\n- Mac 和 Windows 的 App 切回来时能认出剪贴板里带时间的文字，问要不要添加；Android 上选中文字后可以“添加到 NextTodo”。\n\n### 改进\n\n#### 事项\n\n- 截止、开始和提醒合成一个“日期和提醒”弹窗，一次设好。\n- 事项菜单顶上一排常用操作的图标。\n- 快速添加能认出“半小时后”“3 天后”这类相对时间，以及月底、年底、下月初、明年初。\n- 一大段文字直接添加时，取前 200 字作标题，全文放进描述。\n- 勾上事项时对勾画出、标题划掉，停留一会儿再收起。\n- 今天已完成的重复事项标题变淡。\n- 重复的“几号”里，31 号写成“最后一天”。\n- 电脑上拖事项到左栏的文件夹时，拖着的那一行跟着过去。\n- 无痕窗口里存不了附件时，提示改用普通窗口。\n\n#### 日历\n\n- 已结束的事项用文件夹颜色的淡色底。\n- 月历格子里先排没结束的事项，电脑上点“+N”看那天的全部事项。\n- 日历的添加栏写出选中的那天离今天几天。\n- 日历里“已逾期”一组可以收起。\n- 日历订阅和 Android、鸿蒙的系统日历里，开始和截止在同一天、开始的钟点早于截止的事项，从开始写到截止。\n\n#### 文件夹和标签\n\n- 文件夹菜单顶上一排常用操作的图标，其余收进“更多”。\n\n#### 提醒\n\n- 在一台设备上点了“知道了”或稍后提醒，其他设备一起处理。\n- 稍后提醒加上“明天 09:00”。\n- Android 13 及以上不用再手动允许准时提醒。\n- 鸿蒙上的提醒也能未处理时再次提醒。\n- 电脑上同时到点的提醒卡片叠在一起显示，可以在设置里关掉“叠放卡片”。\n\n#### 小组件和小窗\n\n- 小组件、通知和提醒卡片跟着主题换颜色；选了纸张主题时，Android 的小组件和提醒卡片也换成衬线字体。\n- 月历小组件也画跨天的横条。\n- 小组件也显示插件的小标签和日历上的标记。\n- Android 小组件也按标签的倒数日写截止。\n- 从小窗或提醒打开主窗口时，清掉主窗口里的搜索。\n- Android 上刷新小组件不再拖慢 App 启动。\n\n#### 插件\n\n- 插件页面里的组件跟着主题变，玻璃主题下卡片磨砂，按钮和行有按下的反馈。\n- “添加插件”页显示插件的图标，分批列出，分类改成下拉选择并写出数量。\n- 社区列表里插件的介绍只显示一行。\n- 插件要求的版本比这台设备上的 NextTodo 新时，写明须先更新 NextTodo。\n- 启用有设置的插件后，提示去设置。\n- 连外面的文件夹一起压缩的插件包也能安装。\n\n#### 外观\n\n- 换上区别更明显的图标，同一个意思各处用同一个图标。\n- 主题、主题色、事项用文件夹的颜色和时间轴视图改为各设备自己设，手机和电脑可以用不同的主题。\n- 完成音效“叮”改成清脆的两声。\n- Android 和鸿蒙上玻璃主题的列表滑动更流畅。\n- 窄一些的电脑窗口也用电脑的布局，详情盖在中栏上。\n\n#### AI 和 agent\n\n- agent 一次添加了几项时，提示条的“查看”打开新添加的事项。\n- AI 接口超时时提示“接口超时，请稍后重试”。\n- 服务器没设加密密钥时，在 AI 配置的保存位置下写明原因。\n- 在 Windows 上双击命令行工具时说明它是什么，不再一闪而过。\n\n#### 账号和同步\n\n- App 连不上服务器时说清是不是证书的问题。\n- 连不上电脑时提示检查防火墙。\n- 服务器版本较旧、保存不了新的设置时，提示升级服务器，不再显示英文原话。\n\n#### App\n\n- App 内更新时显示下载进度。\n- 手机上的 App 固定竖屏（鸿蒙跟随桌面的设置），平板照常可以横过来。\n- 更新日志按方面分组，在“关于”里一次看一个版本。\n- Windows 上的 App 占用的内存更少。\n- 手机上快速添加栏、卡片和悬浮底部栏左右对齐。\n\n#### 服务器\n\n- QQ 机器人的分享链接改为选填。\n\n### 修复\n\n#### 事项\n\n- 修复按周几、几号或法定工作日重复、从完成那天算的事项，提前勾掉时截止不动、像没勾上的问题。\n- 修复手机上长按拿起事项时，手指稍一抖就换位置或滚走的问题。\n- 修复手机上弹窗滑入时背景先滚动一下的问题。\n\n#### 日历\n\n- 修复日历里今天圆圈中的数字不居中的问题。\n\n#### 提醒\n\n- 修复 Android 上登录失效后，排着的提醒仍会弹出的问题。\n- 修复电脑上的提醒卡片里，稍后提醒选“自定义”时报错的问题。\n- 修复 Android 上关掉“弹窗提醒”后，已经弹出的卡片不收起的问题。\n\n#### 小组件和小窗\n\n- 修复 Mac 上贴在菜单栏下面的桌面小组件反复收起又弹出的问题。\n- 修复贴边收起的桌面小组件展开时，内容晚几秒才出现的问题。\n- 修复从小窗打开选文件框时小窗收起的问题。\n- 修复 Android 小组件在登录失效或退出后仍显示旧列表的问题。\n\n#### 插件\n\n- 修复 Android 上从最近任务划掉 App，或桌面 App、鸿蒙正常退出后，下次打开误报插件未能正常运行的问题。\n- 修复事项移出共享文件夹后再删除时，文件夹的成员仍能得知它的插件小标签被删除的问题。\n\n#### 外观\n\n- 修复旧版 WebView 上淡色标签显示成实心色块的问题。\n- 修复旧版 WebView 上玻璃主题底部栏的透镜显示成实心一块的问题。\n- 修复设置里“自启动和省电”等说明被截成一行的问题。\n\n#### 账号和同步\n\n- 修复切换到另一台服务器的账号时，Android 和 iOS 可能把登录令牌发给另一台服务器的问题。\n- 修复接口地址已带存储桶名（如腾讯云 COS）时，借网盘同步连不上的问题。\n\n#### App\n\n- 修复用 HTTP 打开网页版时页面出错的问题。\n- 修复手机上双指捏合被当成横滑，以及 Android 和鸿蒙上会放大整个页面的问题。\n\n#### 服务器\n\n- 修复经反向代理访问、代理改了 Host 时，网页登录后马上提示“登录已失效”的问题。\n\n---\n\n### New feat\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-4706d69c.ipa",
+          "size": 11860765,
+          "buildVersion": "1010",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.1010",
+      "versionDate": "2026-12-17T16:42:08Z",
+      "versionDescription": "### 新功能\n\n#### 事项\n\n- 新增“改期”：在事项菜单、滑动和批量操作里，一步把截止改到今天、明天、下周一或选定的日子。\n- 待办的重复事项可以暂停，暂停期间不进“接下来”和日历，也不提醒，恢复后接着重复，截止已过的从今天算下一次。\n- 打开“设置 → 外观”里的“显示描述”后，列表里的事项在标题下面显示描述的第一行。\n- 新增内置插件“回顾”，打开后“已完成”页可以按日、周、月、季、年或自选的日子，列出这段时间完成了什么，以及其中到期、现在还逾期的事项。\n- 桌面 App 可以把电脑上的文件和文件夹链接进描述；在 Mac 和 Windows 上，文件夹也可以从访达或资源管理器直接拖进来。\n- 电脑上可以把“接下来”“已完成”和搜索结果里的事项拖到左栏的文件夹里。\n\n#### 接下来\n\n- “接下来”里也能批量操作。\n\n#### 文件夹和标签\n\n- 文件夹里的事项可以按截止、开始或创建时间排列。\n\n#### 提醒\n\n- Android 新增“持续响铃”“常驻通知”和“闹钟模式”，提醒可以一直响到处理，一键清除通知时保留，也能按系统闹钟排定得更准时。\n- App 图标上可以显示要做的事项数，在“设置 → 提醒”的“图标上的数字”里选（Android 只在华为、荣耀的桌面上）。\n\n#### 小组件和小窗\n\n- 电脑上的小窗可以置顶，打开详情、改期等操作都在小窗里完成，不再跳到主窗口。\n- 桌面小组件里点事项，直接在小组件里打开详情（小组件太小时仍在主窗口打开）。\n- 桌面小组件可以关掉快速添加栏，也可以开启点击穿透，只用来看。\n\n#### 插件\n\n- 插件接口升到 1.3。\n- 插件可以有自己的文件夹，由插件决定用户能不能看、能不能改，以及其中的事项出现在哪些地方。\n- 插件可以读到更多数据，撤销改动，管理附件、设置和共享，也可以只限在部分文件夹里读写。\n- 插件可以开自己的对话框、在这台设备上存数据、调用用户配置的 AI 模型，还能使用选文件、剪贴板、分享、震动和保持亮屏。\n- 插件的通知在 Android、Mac 和 Windows 上可以弹出提醒卡片，在 Android、iOS 的通知和 Mac、Windows 的卡片上可以带按钮，在 Mac 和 Windows 上还能到点打开主窗口；插件也能在电脑的小窗里放面板。\n- 插件的小标签可以放在标题后面，可以用来筛选事项、给文件夹里的事项排序；插件还能在日历上加标记。\n- 插件可以登录别的网站的账号、读取备份，也可以取得大致位置。\n- 主题插件可以换主题色、背景、字体、事项行、按钮、图标、音效和动效，还能给用户留几个选项。\n- 插件的页面可以隐藏和排序，手机上底部栏的插件一项点开是页面的网格。\n- 社区插件列表显示分类、制作者、下载量和星标，可以按分类筛选，截图可以左右翻看。\n- 可以单独关掉某个插件的自动更新。\n- 开发者模式里改了插件的主题，几秒内就能看到。\n\n#### AI 和 agent\n\n- 新增“AI 重新添加”：忘了点 ✦ 加成普通事项的一段话，可以交给 AI 重新整理。\n- agent 可以调用插件提供的动作，也能用 recap 工具取得一段时间的回顾。\n- agent 和插件可以删除、恢复某一次完成记录，也可以撤销最近一次完成。\n\n#### 账号和同步\n\n- 可以修改用户名。\n- 已登录的设备可以写备注；90 天没用过的登录自动失效，也可以一次退出其他所有设备。\n\n#### App\n\n- Mac 和 Windows 的 App 切回来时能认出剪贴板里带时间的文字，问要不要添加；Android 上选中文字后可以“添加到 NextTodo”。\n\n### 改进\n\n#### 事项\n\n- 截止、开始和提醒合成一个“日期和提醒”弹窗，一次设好。\n- 事项菜单顶上一排常用操作的图标。\n- 快速添加能认出“半小时后”“3 天后”这类相对时间，以及月底、年底、下月初、明年初。\n- 一大段文字直接添加时，取前 200 字作标题，全文放进描述。\n- 勾上事项时对勾画出、标题划掉，停留一会儿再收起。\n- 今天已完成的重复事项标题变淡。\n- 重复的“几号”里，31 号写成“最后一天”。\n- 电脑上拖事项到左栏的文件夹时，拖着的那一行跟着过去。\n- 无痕窗口里存不了附件时，提示改用普通窗口。\n\n#### 日历\n\n- 已结束的事项用文件夹颜色的淡色底。\n- 月历格子里先排没结束的事项，电脑上点“+N”看那天的全部事项。\n- 日历的添加栏写出选中的那天离今天几天。\n- 日历里“已逾期”一组可以收起。\n- 日历订阅和 Android、鸿蒙的系统日历里，开始和截止在同一天、开始的钟点早于截止的事项，从开始写到截止。\n\n#### 文件夹和标签\n\n- 文件夹菜单顶上一排常用操作的图标，其余收进“更多”。\n\n#### 提醒\n\n- 在一台设备上点了“知道了”或稍后提醒，其他设备一起处理。\n- 稍后提醒加上“明天 09:00”。\n- Android 13 及以上不用再手动允许准时提醒。\n- 鸿蒙上的提醒也能未处理时再次提醒。\n- 电脑上同时到点的提醒卡片叠在一起显示，可以在设置里关掉“叠放卡片”。\n\n#### 小组件和小窗\n\n- 小组件、通知和提醒卡片跟着主题换颜色；选了纸张主题时，Android 的小组件和提醒卡片也换成衬线字体。\n- 月历小组件也画跨天的横条。\n- 小组件也显示插件的小标签和日历上的标记。\n- Android 小组件也按标签的倒数日写截止。\n- 从小窗或提醒打开主窗口时，清掉主窗口里的搜索。\n- Android 上刷新小组件不再拖慢 App 启动。\n\n#### 插件\n\n- 插件页面里的组件跟着主题变，玻璃主题下卡片磨砂，按钮和行有按下的反馈。\n- “添加插件”页显示插件的图标，分批列出，分类改成下拉选择并写出数量。\n- 社区列表里插件的介绍只显示一行。\n- 插件要求的版本比这台设备上的 NextTodo 新时，写明须先更新 NextTodo。\n- 启用有设置的插件后，提示去设置。\n- 连外面的文件夹一起压缩的插件包也能安装。\n\n#### 外观\n\n- 换上区别更明显的图标，同一个意思各处用同一个图标。\n- 主题、主题色、事项用文件夹的颜色和时间轴视图改为各设备自己设，手机和电脑可以用不同的主题。\n- 完成音效“叮”改成清脆的两声。\n- Android 和鸿蒙上玻璃主题的列表滑动更流畅。\n- 窄一些的电脑窗口也用电脑的布局，详情盖在中栏上。\n\n#### AI 和 agent\n\n- agent 一次添加了几项时，提示条的“查看”打开新添加的事项。\n- AI 接口超时时提示“接口超时，请稍后重试”。\n- 服务器没设加密密钥时，在 AI 配置的保存位置下写明原因。\n- 在 Windows 上双击命令行工具时说明它是什么，不再一闪而过。\n\n#### 账号和同步\n\n- App 连不上服务器时说清是不是证书的问题。\n- 连不上电脑时提示检查防火墙。\n- 服务器版本较旧、保存不了新的设置时，提示升级服务器，不再显示英文原话。\n\n#### App\n\n- App 内更新时显示下载进度。\n- 手机上的 App 固定竖屏（鸿蒙跟随桌面的设置），平板照常可以横过来。\n- 更新日志按方面分组，在“关于”里一次看一个版本。\n- Windows 上的 App 占用的内存更少。\n- 手机上快速添加栏、卡片和悬浮底部栏左右对齐。\n\n#### 服务器\n\n- QQ 机器人的分享链接改为选填。\n\n### 修复\n\n#### 事项\n\n- 修复按周几、几号或法定工作日重复、从完成那天算的事项，提前勾掉时截止不动、像没勾上的问题。\n- 修复手机上长按拿起事项时，手指稍一抖就换位置或滚走的问题。\n- 修复手机上弹窗滑入时背景先滚动一下的问题。\n\n#### 日历\n\n- 修复日历里今天圆圈中的数字不居中的问题。\n\n#### 提醒\n\n- 修复 Android 上登录失效后，排着的提醒仍会弹出的问题。\n- 修复电脑上的提醒卡片里，稍后提醒选“自定义”时报错的问题。\n- 修复 Android 上关掉“弹窗提醒”后，已经弹出的卡片不收起的问题。\n\n#### 小组件和小窗\n\n- 修复 Mac 上贴在菜单栏下面的桌面小组件反复收起又弹出的问题。\n- 修复贴边收起的桌面小组件展开时，内容晚几秒才出现的问题。\n- 修复从小窗打开选文件框时小窗收起的问题。\n- 修复 Android 小组件在登录失效或退出后仍显示旧列表的问题。\n\n#### 插件\n\n- 修复 Android 上从最近任务划掉 App，或桌面 App、鸿蒙正常退出后，下次打开误报插件未能正常运行的问题。\n- 修复事项移出共享文件夹后再删除时，文件夹的成员仍能得知它的插件小标签被删除的问题。\n\n#### 外观\n\n- 修复旧版 WebView 上淡色标签显示成实心色块的问题。\n- 修复旧版 WebView 上玻璃主题底部栏的透镜显示成实心一块的问题。\n- 修复设置里“自启动和省电”等说明被截成一行的问题。\n\n#### 账号和同步\n\n- 修复切换到另一台服务器的账号时，Android 和 iOS 可能把登录令牌发给另一台服务器的问题。\n- 修复接口地址已带存储桶名（如腾讯云 COS）时，借网盘同步连不上的问题。\n\n#### App\n\n- 修复用 HTTP 打开网页版时页面出错的问题。\n- 修复手机上双指捏合被当成横滑，以及 Android 和鸿蒙上会放大整个页面的问题。\n\n#### 服务器\n\n- 修复经反向代理访问、代理改了 Host 时，网页登录后马上提示“登录已失效”的问题。\n\n---\n\n### New feat\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-4706d69c.ipa",
+      "size": 11860765,
+      "minOSVersion": "16.4"
     },
     {
       "name": "Vibex",
@@ -91,7 +250,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
       "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.1 · 2026-12-17 20:58\n\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
       "tintColor": "#4F7CFF",
       "category": "utilities",
       "screenshots": [],
@@ -349,38 +508,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "OpenCode Mobile",
-      "bundleIdentifier": "app.getopencode.mobile",
-      "developerName": "alvarolorentedev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.195 (Build 195) · 2026-12-17 18:23\n\n## What's Changed\n* Refine mobile chat and conversation discovery by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/173\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.194...v1.0.195",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.195",
-          "date": "2026-12-17T10:23:55Z",
-          "localizedDescription": "## What's Changed\n* Refine mobile chat and conversation discovery by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/173\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.194...v1.0.195",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-777727bd.ipa",
-          "size": 58864272,
-          "buildVersion": "195",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.195",
-      "versionDate": "2026-12-17T10:23:55Z",
-      "versionDescription": "## What's Changed\n* Refine mobile chat and conversation discovery by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/173\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.194...v1.0.195",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-777727bd.ipa",
-      "size": 58864272,
-      "minOSVersion": "16.4"
-    },
-    {
       "name": "Venera Next",
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
@@ -443,38 +570,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-edf509a3.ipa",
       "size": 11170202,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.28 (Build 29) · 2026-12-16 21:58\n\n## 更新亮点\n\n- **夸克 / UC 非会员原画满速引擎升级**：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；\n- **串行 `__puus` 会话锁定与原画优先兜底**：消除 `file/download` 与 `v2/play` 并发 Cookie 覆盖竞态并清理冗余 `Origin` 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.28",
-          "date": "2026-12-16T13:58:01Z",
-          "localizedDescription": "## 更新亮点\n\n- **夸克 / UC 非会员原画满速引擎升级**：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；\n- **串行 `__puus` 会话锁定与原画优先兜底**：消除 `file/download` 与 `v2/play` 并发 Cookie 覆盖竞态并清理冗余 `Origin` 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-236964ea.ipa",
-          "size": 16750764,
-          "buildVersion": "29",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.28",
-      "versionDate": "2026-12-16T13:58:01Z",
-      "versionDescription": "## 更新亮点\n\n- **夸克 / UC 非会员原画满速引擎升级**：改用 32 路桌面 / 24 路移动（晚高峰 19–23 点自动 16 路）× 64 KB 短突发分片策略，配合 AIMD 429 冷却保护与 DoH 多边缘 IP 轮询分散连接，显著提升非会员原画下载聚合速率；\n- **串行 `__puus` 会话锁定与原画优先兜底**：消除 `file/download` 与 `v2/play` 并发 Cookie 覆盖竞态并清理冗余 `Origin` 头，恢复非会员优先原画起播（遇真限速卡顿或 429 仍自动无缝切入可用转码流，真 VIP 4K 零重试秒开）。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-236964ea.ipa",
-      "size": 16750764,
-      "minOSVersion": "15.0"
     },
     {
       "name": "知乎--",
@@ -548,69 +643,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DropDrawer-83cbebb5.ipa",
       "size": 13303075,
       "minOSVersion": "16.2"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv4.1 · 2026-12-16 20:56\n\nAntunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n## 一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n## 二、代码精简\n\n- 清理 6 个无效函数及其相关代码。\n- 合并重复的歌单操作逻辑。\n- 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n- 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n- 拆分播放器模型、播放引擎事件和进度条组件。\n- 保留历史播放器回退实现。\n\n## 三、功能与体验\n\n1. 新增全平台收藏，汇总所有已登录账号的收藏歌曲，可查看全部或单独账号，支持搜索、播放全部、随机播放与刷新；单账号加载失败不影响其他账号。\n2. 全平台收藏可移入创建的歌单并排序，也可移回本地聚合。\n3. 新增播放器底部常用功能管理，默认播放器可从 10 项功能中选择 2–5 项并调整顺序；Apple Music 播放器保持原生布局。\n4. 新增平台主题色开关，关闭后界面统一使用黑白主色。\n5. 新增播放来源说明，设置中可查看各来源的播放路径与适用说明。\n6. 每日推荐支持下拉刷新，可强制获取最新内容，失败时保留原有列表并提示。\n7. Apple Music 风格播放器底部新增播放方式按钮，可切换随机播放、列表循环和单曲循环。\n8. Apple Music 风格播放器及部分横屏播放页的歌名、歌手、专辑与链接文本过长时横向滚动显示；默认播放器歌词页顶部保持 4.0 的单行样式。\n9. Android 歌曲长按菜单重新分组，整合播放、下一首播放、下载、收藏、歌单、评论、专辑、歌手与复制链接等操作。\n10. Apple Music 风格播放器点击封面改为切换歌词显示。\n11. 重做 iOS Apple Music 风格播放器歌词滚动，支持逐行跟随、手动滑动浏览，并在拖动进度后同步定位。\n12. 优化 iOS 播放页超长歌词句子的显示，避免单行溢出。\n13. Apple Music 风格播放器歌词改用系统字体，与 Coda 风格保持一致。\n14. 修正 Android 播放进度条与音量条填充宽度显示不准确的问题。\n15. 修复酷狗音乐部分歌曲评论取不到或评论错位的问题。\n16. 优化歌单选择弹窗尺寸，并调整 Android Apple Music 播放器评论面板样式。\n17. 优化「我的」页：喜欢歌曲显示数量，搜索入口常驻，歌单补充平台来源标注。\n18. 优化 iOS 歌单与专辑详情页底部留白，减少多余空档。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.1.ipa` | 4.1（构建号 58） | iOS 17 及以上 |\n| Android | `Antunes-4.1.apk` | 4.1（versionCode 41） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.1` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.0`。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "4.1",
-          "date": "2026-12-16T12:56:06Z",
-          "localizedDescription": "Antunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n## 一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n## 二、代码精简\n\n- 清理 6 个无效函数及其相关代码。\n- 合并重复的歌单操作逻辑。\n- 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n- 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n- 拆分播放器模型、播放引擎事件和进度条组件。\n- 保留历史播放器回退实现。\n\n## 三、功能与体验\n\n1. 新增全平台收藏，汇总所有已登录账号的收藏歌曲，可查看全部或单独账号，支持搜索、播放全部、随机播放与刷新；单账号加载失败不影响其他账号。\n2. 全平台收藏可移入创建的歌单并排序，也可移回本地聚合。\n3. 新增播放器底部常用功能管理，默认播放器可从 10 项功能中选择 2–5 项并调整顺序；Apple Music 播放器保持原生布局。\n4. 新增平台主题色开关，关闭后界面统一使用黑白主色。\n5. 新增播放来源说明，设置中可查看各来源的播放路径与适用说明。\n6. 每日推荐支持下拉刷新，可强制获取最新内容，失败时保留原有列表并提示。\n7. Apple Music 风格播放器底部新增播放方式按钮，可切换随机播放、列表循环和单曲循环。\n8. Apple Music 风格播放器及部分横屏播放页的歌名、歌手、专辑与链接文本过长时横向滚动显示；默认播放器歌词页顶部保持 4.0 的单行样式。\n9. Android 歌曲长按菜单重新分组，整合播放、下一首播放、下载、收藏、歌单、评论、专辑、歌手与复制链接等操作。\n10. Apple Music 风格播放器点击封面改为切换歌词显示。\n11. 重做 iOS Apple Music 风格播放器歌词滚动，支持逐行跟随、手动滑动浏览，并在拖动进度后同步定位。\n12. 优化 iOS 播放页超长歌词句子的显示，避免单行溢出。\n13. Apple Music 风格播放器歌词改用系统字体，与 Coda 风格保持一致。\n14. 修正 Android 播放进度条与音量条填充宽度显示不准确的问题。\n15. 修复酷狗音乐部分歌曲评论取不到或评论错位的问题。\n16. 优化歌单选择弹窗尺寸，并调整 Android Apple Music 播放器评论面板样式。\n17. 优化「我的」页：喜欢歌曲显示数量，搜索入口常驻，歌单补充平台来源标注。\n18. 优化 iOS 歌单与专辑详情页底部留白，减少多余空档。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.1.ipa` | 4.1（构建号 58） | iOS 17 及以上 |\n| Android | `Antunes-4.1.apk` | 4.1（versionCode 41） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.1` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.0`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-283bcb7c.ipa",
-          "size": 12082116,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.0",
-          "date": "2026-12-15T16:10:59Z",
-          "localizedDescription": "这一版把「五家」真正连成一套：搜索默认聚合五平台并去重，本地歌单能把不同平台的歌混在一起排；播放器新增 Apple Music 风格样式，收藏与加歌单可以跨平台完成。设置搜索、应用内更新，以及一批平台音质与播放修复也一起到位，双端同步。\n\n1. 新增设置搜索，快速查找功能。\n2. 新增五平台聚合搜索，合并并去重搜索结果。\n3. 新增本地聚合歌单，支持跨平台混合歌曲、自定义封面和简介、移入创建的歌单并排序；iOS 支持通过 iCloud 同步。\n4. 新增 Apple Music 风格播放器，可在设置中开启，默认关闭。\n5. 新增「允许与其他应用同时播放」开关。\n6. 新增双端更新检查和安装包下载。\n7. 支持跨平台收藏和添加歌曲到歌单，遇到多个匹配结果时可手动选择。\n8. 双端搜索默认使用聚合模式。\n9. 优化歌手页布局，采用渐变封面柔光风格。\n10. 优化播放器底部按钮大小，iOS 使用原生液态玻璃背景并适配背景明暗。\n11. 优化 Apple Music 风格播放器，歌词页控制区可自动收起，顶部按钮外观与 Coda 对齐。\n12. 优化播放器手势，移除右滑评论区，减少左滑退出时误触歌词跳转。\n13. 优化静态封面播放动画，动态封面加载期间显示进度。\n14. 优化部分平台、歌单和播放器的封面画质。\n15. 漫游页支持与推荐、精选页同步壁纸。\n16. 修复 QQ 音乐每日推荐与官方数据不一致的问题。\n17. 修复网易云音乐会员无法获取超清母带等高音质的问题。\n18. 修复酷狗音乐评论区无内容的问题。\n19. 修复部分自定义音源歌曲无法播放并被跳过的问题。\n20. 修复汽水音乐登录时安全验证组件不可用的问题。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.0.ipa` | 4.0（构建号 55） | iOS 17 及以上 |\n| Android | `Antunes-4.0.apk` | 4.0（versionCode 40） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.0` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.9`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-c4ce8859.ipa",
-          "size": 11845071,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.9",
-          "date": "2026-12-14T17:45:21Z",
-          "localizedDescription": "这一版给播放页加上会动的封面，也把设置拆得更细：音质按网络分档、界面文字整体可调；评论区能切到别的平台，热搜也按平台分开；登录方式补上网页与短信。双端同步。\n\n1. 动态封面（双端）：设置里开启后，播放页大封面按歌名、歌手与专辑匹配合成视频动态播放；iOS 系统支持时锁屏与控制中心也显示动态封面。默认关闭。\n2. Wi‑Fi 与移动数据音质分开设置（双端）：两档分别选择，切换网络自动套用对应档位。\n3. 全局字体大小（双端）：85%–135% 等比例缩放界面文字，歌词字号仍由歌词设置单独控制。\n4. 评论区跨平台查看（双端）：播放页评论区可按当前歌曲切换到其他平台对应歌曲的评论区，点赞仍仅支持网易云。\n5. 分平台热搜（双端）：搜索页新增热门搜索，网易云、QQ、酷狗、汽水、波点各自切换，显示封面与歌手，点词直接搜索。\n6. 听歌排行与最近播放合并本地记录（双端）：账号不可用或平台未返回时仍能看到本机记录；听歌排行新支持汽水、波点。\n7. 登录方式补齐（双端）：网易云与 QQ 支持网页登录；QQ、酷狗、汽水支持短信登录并接入平台安全验证；扫码与 Cookie 登录保留。\n8. 歌单页改进（iOS）：支持歌单内查找与横屏浏览，滚动与横竖屏切换更稳定。\n9. 歌词视图记忆（双端）：播放页歌词的打开 / 收起状态会保存，重启后保持上次的封面或歌词视图。\n10. 其它：自定义音源下载保留脚本声明的音质档位并如实显示；动态封面缓存纳入存储明细，清理图片缓存时一并清理；「我的」页入口按平台可用功能显示。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-3.9.ipa` | 3.9（构建号 52） | iOS 17 及以上 |\n| Android | `Antunes-3.9.apk` | 3.9（versionCode 39） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `3.9` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.8`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-0eee913f.ipa",
-          "size": 11420868,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.8",
-          "date": "2026-12-13T15:42:16Z",
-          "localizedDescription": "这一版把「听感」往前推了一步：两首歌之间不再有硬切口，播放页的背景也让封面自己动起来；顺手把歌词配色、存储明细和曲目跳转这些常用但零碎的地方补齐，双端同步。\n\n1. 自动混音（双端）：一首歌快结束时下一首自动接上，首尾淡化衔接，中间不留空。\n2. 混音可以细调（iOS 更全）：智能混音或固定淡化、淡化时长与曲线、节拍匹配，都在设置里的「自动混音」。\n3. 混音兜底（双端）：剩余 20 秒就开始缓冲下一首，拖动进度条同样生效；下一首暂时没有可用音源时自动试下下首；单曲循环和定时结束不做混音。\n4. 播放页背景流光（双端）：封面缓慢流动，替换原先那块静态底色，可在播放页菜单随时开关；Android 端还会跟着音乐律动。\n5. 曲目直达专辑与歌手（双端）：点播放页封面直接进专辑，曲目菜单里也多了「专辑」「歌手」，QQ、酷狗、汽水、波点都落到各自的页面。\n6. 歌词新增「使用自定义配色」总开关（双端）：iOS 这版第一次能改歌词颜色与流光字体，Android 之前已有的配色也并到这个开关下。\n7. 存储空间的歌曲缓存把自定义音源的音频与索引也算进来，不再漏算（双端）。\n8. 应用占用可以展开看明细，哪一块占地方一目了然（双端）。\n9. 清除歌曲缓存前先弹确认，并说明正在使用的音频会保留，不会误伤已下载歌曲、歌词和账号（双端）。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-3.8.ipa` | 3.8（构建号 49） | iOS 17 及以上 |\n| Android | `Antunes-3.8.apk` | 3.8（versionCode 38） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `3.8` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.6`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-772ffd98.ipa",
-          "size": 11115722,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.6",
-          "date": "2026-12-11T18:14:34Z",
-          "localizedDescription": "本版主线：把「私人漫游」做成真正的电台，并把每日推荐与漫游合成一个入口；两个端一起新增「我的」页壁纸与玻璃质感。以下为用户可见的全部变化。\n\n**新增**\n\n1. 私人漫游：五个平台都能开漫游电台，锁屏后长时间连续播放不再断流。\n2. 每日推荐与私人漫游合并为同一个入口，进入时按当前平台取歌；还没形成个人口味时，自动补上该平台的公开榜单。\n3. 合集页常驻收藏、播放、随机三个主按钮，歌单、专辑、下载合集一致。\n4. 下载合集、QQ 歌单、QQ 专辑支持随机播放：从随机一首开始，后续队列也保持随机。\n5. 「我的」页壁纸：竖屏与横屏可分别选图，支持拖动裁切、更换与清除。\n6. 壁纸作用范围可选：只用于「我的」页，或同时铺到其他板块页。\n7. 「我的」页玻璃效果开关：iOS 26 及以上为液态玻璃，其余版本为磨砂。\n8. 探索页顶部新增五平台标签，一键切换网易云、QQ、酷狗、汽水、波点。\n9. 首页快捷入口在内容未加载完或加载失败时也会显示。\n10. 首页「每日推荐」卡片改用本平台配色，并显示当天第一首歌的封面。\n11. 播放页收起操控栏后仍显示歌词，轻点或下滑即可召回操控栏。\n12. 电台播放时，歌词区会说明当前歌词是自动匹配还是手动指定。\n\n**改进**\n\n13. 切歌不再出现无声空白，上一首会持续响到下一首就绪。\n14. 漫游换歌失败会自动重试，也不会把刚听过的歌再塞回来。\n15. 漫游的「不喜欢」只对网易云生效，其他平台不会误报。\n16. 汽水漫游遇到空列表自动重开一轮，继续播放。\n17. 每日推荐和探索页的缓存按账号隔离，切换账号后不会看到上一个账号的内容。\n18. 登录已过期的账号不会再被当成当前账号。\n19. 网易云的推荐与榜单请求可以指定平台，不会再被当前选中的平台顶掉。\n20. 合集 Cover Flow 与普通列表互不影响：横屏封面墙有独立底色，也不再叠加环境色。\n21. 合集页标题不再重复显示，长标题自动缩小保持一行。\n22. QQ 精选页快速切换分类或账号时不再串页、不再闪回旧数据。\n23. 没有歌词条时底部标签栏铺满整行，与安卓端一致。\n24. 空态与失败提示统一为「暂无歌曲」「暂未取得歌单」「暂未取得下一首，请点击下一首重试」。\n25. 安卓端「我的」页的玻璃与壁纸与 iOS 对齐，并支持在应用内选择本地图片。\n\n**下载**\n\n| 平台 | 文件 | 要求 |\n| --- | --- | --- |\n| Android | `Antunes-3.6.apk`（versionCode 36） | Android 10（API 29）及以上 |\n| iOS | `Antunes-3.6.ipa`（构建号 47） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在本仓库 `3.6` 分支（安装包在 `dist/`），上一个发布分支是 `3.5`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-0fae8187.ipa",
-          "size": 10188558,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.1",
-      "versionDate": "2026-12-16T12:56:06Z",
-      "versionDescription": "Antunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n## 一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n## 二、代码精简\n\n- 清理 6 个无效函数及其相关代码。\n- 合并重复的歌单操作逻辑。\n- 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n- 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n- 拆分播放器模型、播放引擎事件和进度条组件。\n- 保留历史播放器回退实现。\n\n## 三、功能与体验\n\n1. 新增全平台收藏，汇总所有已登录账号的收藏歌曲，可查看全部或单独账号，支持搜索、播放全部、随机播放与刷新；单账号加载失败不影响其他账号。\n2. 全平台收藏可移入创建的歌单并排序，也可移回本地聚合。\n3. 新增播放器底部常用功能管理，默认播放器可从 10 项功能中选择 2–5 项并调整顺序；Apple Music 播放器保持原生布局。\n4. 新增平台主题色开关，关闭后界面统一使用黑白主色。\n5. 新增播放来源说明，设置中可查看各来源的播放路径与适用说明。\n6. 每日推荐支持下拉刷新，可强制获取最新内容，失败时保留原有列表并提示。\n7. Apple Music 风格播放器底部新增播放方式按钮，可切换随机播放、列表循环和单曲循环。\n8. Apple Music 风格播放器及部分横屏播放页的歌名、歌手、专辑与链接文本过长时横向滚动显示；默认播放器歌词页顶部保持 4.0 的单行样式。\n9. Android 歌曲长按菜单重新分组，整合播放、下一首播放、下载、收藏、歌单、评论、专辑、歌手与复制链接等操作。\n10. Apple Music 风格播放器点击封面改为切换歌词显示。\n11. 重做 iOS Apple Music 风格播放器歌词滚动，支持逐行跟随、手动滑动浏览，并在拖动进度后同步定位。\n12. 优化 iOS 播放页超长歌词句子的显示，避免单行溢出。\n13. Apple Music 风格播放器歌词改用系统字体，与 Coda 风格保持一致。\n14. 修正 Android 播放进度条与音量条填充宽度显示不准确的问题。\n15. 修复酷狗音乐部分歌曲评论取不到或评论错位的问题。\n16. 优化歌单选择弹窗尺寸，并调整 Android Apple Music 播放器评论面板样式。\n17. 优化「我的」页：喜欢歌曲显示数量，搜索入口常驻，歌单补充平台来源标注。\n18. 优化 iOS 歌单与专辑详情页底部留白，减少多余空档。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.1.ipa` | 4.1（构建号 58） | iOS 17 及以上 |\n| Android | `Antunes-4.1.apk` | 4.1（versionCode 41） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.1` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.0`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-283bcb7c.ipa",
-      "size": 12082116,
-      "minOSVersion": "17.0"
     },
     {
       "name": "i短剧",
@@ -1758,38 +1790,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Swift-C001APK-701addcf.ipa",
       "size": 10450528,
       "minOSVersion": "26.0"
-    },
-    {
-      "name": "NextTodo",
-      "bundleIdentifier": "cn.juniexd.nexttodo",
-      "developerName": "JunieXD",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.822 (Build 822) · 2026-12-11 23:33\n\n### 新功能\n\n- 新增鸿蒙版 App，支持 HarmonyOS 5 及以上的手机和平板，用侧载工具安装，提醒写进系统日历，有“接下来”“日程”“一周”“时间轴”“月历”五种桌面卡片。\n- 新增 ARM64 电脑的 Linux 安装包（deb 和 rpm）。\n- 新增 Linux 服务端的安装包，不用 Docker 也能部署服务器。\n- 设置里新增“插件”页，农历、节假日、倒数日、AI 整理、每日汇总、隐私锁等内置功能可以按设备开关。\n- 支持安装社区插件，可以从 GitHub 或文件安装，插件能加面板、页面、小标签、主题和通知，从 GitHub 安装的每天自动更新，也能退回上一个版本。\n- 可以换整套主题：默认、简洁、纸张、玻璃，在“设置 → 外观”里选。\n- 手机和电脑的 App 里可以登录几个账号，在设置里切换。\n- 提醒除了邮件，还能发到 QQ、飞书、钉钉、企业微信群和 Webhook。\n- 邮件提醒有了自己的设置页，可以设每日汇总、只提醒部分文件夹和标签、隐藏内容和免打扰。\n- 日历里可以拖动事项改到别的日子，时间轴里还能拖到别的钟点，或拉长缩短事项块改开始和截止。\n- 时间轴里同一天设了开始和截止时刻的事项从开始画到截止，重叠的放得下时并排显示；月视图写标题时，跨天的事项可以画成横条。\n- 标签可以分组、排顺序，还能设倒数日，带它的事项截止写成还剩几天。\n- “接下来”可以按文件夹分组。\n- 文件夹可以写描述，AI 添加和整理时会参考它。\n- 新增附件页，列出一个文件夹里所有事项的附件；搜索也能按附件的名称找到事项。\n- 文件夹可以设为不在“接下来”中显示。\n- 新增“一串结束前保留在原处”设置：有先后关系的一串事项全部结束前，已完成的留在文件夹里不收起。\n- 完成事项时可以播放音效，在“设置 → 列表和添加”的“完成音效”里选。\n- 手机和电脑的 App 里，提醒没处理时可以每隔 5、10 或 30 分钟再提醒一次（鸿蒙除外）。\n- Mac 和 Windows 上的提醒默认在屏幕角落弹出卡片，不处理就一直在，也不抢正在用的窗口的焦点。\n- 每个小组件可以各自选文件夹和标签；“接下来”小组件可以只列今天或 7 天内截止的，还可以设写不写文件夹、截止写日期还是还剩几天。\n- 快速添加栏能认出标题里的时间，包括用汉字写的，添加前还能设好截止、提醒等。\n- Mac 和 Windows 上也能换 App 图标。\n- 已登录的设备可以改名，没设 PIN 的设备也能远程锁定。\n- 复制一句话发给 agent，它就能自己接入。\n- 在桌面 App 里打开并改过的附件，保存后自动存回。\n- 描述里写的本机文件夹或文件路径，在桌面 App 里点了会在访达或资源管理器里选中。\n- 服务器每天的快照可以上传到网盘，设置里看得到上次快照的时间和位置。\n- 管理员可以在设置里配置发信邮箱，以及是否允许访问内网地址。\n\n### 改进\n\n- 详情页重新排版：文件夹路径在标题上方，设好的截止、提醒等写成小标签，没设的收进“＋”，手机上半开时就看得到描述。\n- 新事项默认排在文件夹的最前，可以在设置里改到最后。\n- 时间改用滚轮选择；自定义重复和提醒的单位改成菜单，“间隔”改叫“频率”。\n- AI 添加会把事项放进合适的文件夹。\n- 默认提醒可以按开始时间算，截止改成有或没有几点时跟着变，agent 新建的事项也带上默认提醒。\n- 可以关掉带“撤销”的提示条，改到改动记录里撤销；快速添加后的提示条也能撤销。\n- 改动记录按今天、昨天、更早分组。\n- 日历的筛选可以关掉重复事项之后的几次和已完成的事项。\n- 日历的周视图和月视图整页都能左右滑动换页。\n- 文件夹页的子文件夹可以就地展开。\n- 描述里的列表可以缩进嵌套，编辑框加上了“完成”按钮。\n- 描述里 obsidian://、weixin:// 这类链接，点了确认后打开对应的 App。\n- “接下来”和日历的筛选、快速添加的目标文件夹各记各的。\n- 手机上弹出键盘和搜索时藏起底部栏。\n- #标签和 @文件夹紧跟在中文后面也能认出。\n- 应用页和用 HTTPS 打开的网页版会自己检查新版本，下载完在空闲时自动刷新，也可以在“关于”里手动检查。\n- 连到电脑的 App 也检查电脑上的版本；App 连接太旧的服务器时提示先升级服务器。\n- GitHub 慢时，App 自动改从 AtomGit 下载更新。\n- 电脑的地址变了，配对过的手机 App 会在局域网里自己找回它。\n- 桌面 App 的主窗口记住位置、大小和是否最大化；Windows 上双击托盘图标打开主窗口。\n- 窄的小组件写短一些的截止时间，不再直接去掉；贴边收起的桌面小组件只在中间露出一小段。\n- Android 的月历小组件也写标在月历上的标签。\n- 补假那天，日历格子里只写“补假”。\n- 修改网盘账号时不再能换网盘种类，换网盘要先停止同步。\n- WebDAV 网盘的文件被锁定时写明原因；模型接口刚连上就断开时自动再试一次；AI 和网盘出错时写明真正的原因。\n- 网页的文件没下载下来时提示原因并能重试，不再白屏。\n- 界面文案改得更简明。\n\n### 修复\n\n- 修复网页版和应用页刷新后仍停在旧版本、添加到主屏幕后不更新的问题。\n- 修复安卓手机上 Chrome、Edge 等浏览器中弹出输入法时整个页面被推上去的问题。\n- 修复 Android 和电脑的 App 没在运行时，在别处完成、删除或改了时间的事项到点仍照旧提醒的问题。\n- 修复 Android 上点“拍照”打开的是照片选择器的问题。\n- 修复快速添加小窗里拍照或选附件时小窗自己关掉的问题。\n- 修复网络不稳时快速添加小窗一直停在“正在保存…”的问题。\n- 修复部分手机上快速添加小窗背后黑屏、关掉后后台多出一个 NextTodo 的问题。\n- 修复月历小组件过了零点前一天仍标着“今天”的问题。\n- 修复部分桌面上 2 格宽的“接下来”小组件没有完成圆圈的问题。\n- 修复系统字号调大后多处文字被截断、底部栏的标签被挤出屏幕的问题。\n- 修复平板横屏时左栏顶部和状态栏重叠，以及菜单伸进状态栏和导航栏下面的问题。\n- 修复手机上日历的标题行在窄屏上挤成两行的问题。\n- 修复日历下面的列表里没有当天截止、已经完成的事项的问题。\n- 修复粘贴 Excel 单元格时变成图片附件的问题。\n- 修复用镜像站或 Docker Hub 部署的服务器在设置里升级时卡住的问题。\n- 修复服务器连不上用自己的证书签发的 AI 接口、网盘和机器人等的问题。\n- 修复 iPhone 主屏幕上第一次打开应用页时断网只显示“Load failed”、不能重试的问题。\n- 修复电脑上侧栏里名字很长的文件夹图标不齐的问题。\n\n---\n\n### New features\n\n- A HarmonyOS app, for phones and tablets on HarmonyOS 5 or later, installed with a sideloading tool, with reminders written into the system calendar and five home screen cards: Next, Agenda, Week, Timeline and Month.\n- Linux installers for ARM64 computers (deb and rpm).\n- Server packages for Linux, to run a server without Docker.\n- A new Plugins page in the settings, where built-in features such as the lunar calendar, holidays, countdown, AI, the daily digest and the privacy lock can be turned on or off for each device.\n- Community plugins can be installed from GitHub or a file; they can add panels, pages, badges, themes and notifications, those from GitHub update themselves daily, and they can be rolled back to the previous version.\n- Whole themes to pick from, Default, Plain, Paper and Glass, in \"Settings → Appearance\".\n- The phone and computer apps can sign in to several accounts and switch between them in the settings.\n- Besides email, reminders can go to QQ, Feishu, DingTalk, WeCom groups and Webhooks.\n- Email reminders have a settings page of their own, with the daily digest, only some folders and tags, hidden content and quiet hou\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
-      "tintColor": "#NEXTTODO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.822",
-          "date": "2026-12-11T15:33:43Z",
-          "localizedDescription": "### 新功能\n\n- 新增鸿蒙版 App，支持 HarmonyOS 5 及以上的手机和平板，用侧载工具安装，提醒写进系统日历，有“接下来”“日程”“一周”“时间轴”“月历”五种桌面卡片。\n- 新增 ARM64 电脑的 Linux 安装包（deb 和 rpm）。\n- 新增 Linux 服务端的安装包，不用 Docker 也能部署服务器。\n- 设置里新增“插件”页，农历、节假日、倒数日、AI 整理、每日汇总、隐私锁等内置功能可以按设备开关。\n- 支持安装社区插件，可以从 GitHub 或文件安装，插件能加面板、页面、小标签、主题和通知，从 GitHub 安装的每天自动更新，也能退回上一个版本。\n- 可以换整套主题：默认、简洁、纸张、玻璃，在“设置 → 外观”里选。\n- 手机和电脑的 App 里可以登录几个账号，在设置里切换。\n- 提醒除了邮件，还能发到 QQ、飞书、钉钉、企业微信群和 Webhook。\n- 邮件提醒有了自己的设置页，可以设每日汇总、只提醒部分文件夹和标签、隐藏内容和免打扰。\n- 日历里可以拖动事项改到别的日子，时间轴里还能拖到别的钟点，或拉长缩短事项块改开始和截止。\n- 时间轴里同一天设了开始和截止时刻的事项从开始画到截止，重叠的放得下时并排显示；月视图写标题时，跨天的事项可以画成横条。\n- 标签可以分组、排顺序，还能设倒数日，带它的事项截止写成还剩几天。\n- “接下来”可以按文件夹分组。\n- 文件夹可以写描述，AI 添加和整理时会参考它。\n- 新增附件页，列出一个文件夹里所有事项的附件；搜索也能按附件的名称找到事项。\n- 文件夹可以设为不在“接下来”中显示。\n- 新增“一串结束前保留在原处”设置：有先后关系的一串事项全部结束前，已完成的留在文件夹里不收起。\n- 完成事项时可以播放音效，在“设置 → 列表和添加”的“完成音效”里选。\n- 手机和电脑的 App 里，提醒没处理时可以每隔 5、10 或 30 分钟再提醒一次（鸿蒙除外）。\n- Mac 和 Windows 上的提醒默认在屏幕角落弹出卡片，不处理就一直在，也不抢正在用的窗口的焦点。\n- 每个小组件可以各自选文件夹和标签；“接下来”小组件可以只列今天或 7 天内截止的，还可以设写不写文件夹、截止写日期还是还剩几天。\n- 快速添加栏能认出标题里的时间，包括用汉字写的，添加前还能设好截止、提醒等。\n- Mac 和 Windows 上也能换 App 图标。\n- 已登录的设备可以改名，没设 PIN 的设备也能远程锁定。\n- 复制一句话发给 agent，它就能自己接入。\n- 在桌面 App 里打开并改过的附件，保存后自动存回。\n- 描述里写的本机文件夹或文件路径，在桌面 App 里点了会在访达或资源管理器里选中。\n- 服务器每天的快照可以上传到网盘，设置里看得到上次快照的时间和位置。\n- 管理员可以在设置里配置发信邮箱，以及是否允许访问内网地址。\n\n### 改进\n\n- 详情页重新排版：文件夹路径在标题上方，设好的截止、提醒等写成小标签，没设的收进“＋”，手机上半开时就看得到描述。\n- 新事项默认排在文件夹的最前，可以在设置里改到最后。\n- 时间改用滚轮选择；自定义重复和提醒的单位改成菜单，“间隔”改叫“频率”。\n- AI 添加会把事项放进合适的文件夹。\n- 默认提醒可以按开始时间算，截止改成有或没有几点时跟着变，agent 新建的事项也带上默认提醒。\n- 可以关掉带“撤销”的提示条，改到改动记录里撤销；快速添加后的提示条也能撤销。\n- 改动记录按今天、昨天、更早分组。\n- 日历的筛选可以关掉重复事项之后的几次和已完成的事项。\n- 日历的周视图和月视图整页都能左右滑动换页。\n- 文件夹页的子文件夹可以就地展开。\n- 描述里的列表可以缩进嵌套，编辑框加上了“完成”按钮。\n- 描述里 obsidian://、weixin:// 这类链接，点了确认后打开对应的 App。\n- “接下来”和日历的筛选、快速添加的目标文件夹各记各的。\n- 手机上弹出键盘和搜索时藏起底部栏。\n- #标签和 @文件夹紧跟在中文后面也能认出。\n- 应用页和用 HTTPS 打开的网页版会自己检查新版本，下载完在空闲时自动刷新，也可以在“关于”里手动检查。\n- 连到电脑的 App 也检查电脑上的版本；App 连接太旧的服务器时提示先升级服务器。\n- GitHub 慢时，App 自动改从 AtomGit 下载更新。\n- 电脑的地址变了，配对过的手机 App 会在局域网里自己找回它。\n- 桌面 App 的主窗口记住位置、大小和是否最大化；Windows 上双击托盘图标打开主窗口。\n- 窄的小组件写短一些的截止时间，不再直接去掉；贴边收起的桌面小组件只在中间露出一小段。\n- Android 的月历小组件也写标在月历上的标签。\n- 补假那天，日历格子里只写“补假”。\n- 修改网盘账号时不再能换网盘种类，换网盘要先停止同步。\n- WebDAV 网盘的文件被锁定时写明原因；模型接口刚连上就断开时自动再试一次；AI 和网盘出错时写明真正的原因。\n- 网页的文件没下载下来时提示原因并能重试，不再白屏。\n- 界面文案改得更简明。\n\n### 修复\n\n- 修复网页版和应用页刷新后仍停在旧版本、添加到主屏幕后不更新的问题。\n- 修复安卓手机上 Chrome、Edge 等浏览器中弹出输入法时整个页面被推上去的问题。\n- 修复 Android 和电脑的 App 没在运行时，在别处完成、删除或改了时间的事项到点仍照旧提醒的问题。\n- 修复 Android 上点“拍照”打开的是照片选择器的问题。\n- 修复快速添加小窗里拍照或选附件时小窗自己关掉的问题。\n- 修复网络不稳时快速添加小窗一直停在“正在保存…”的问题。\n- 修复部分手机上快速添加小窗背后黑屏、关掉后后台多出一个 NextTodo 的问题。\n- 修复月历小组件过了零点前一天仍标着“今天”的问题。\n- 修复部分桌面上 2 格宽的“接下来”小组件没有完成圆圈的问题。\n- 修复系统字号调大后多处文字被截断、底部栏的标签被挤出屏幕的问题。\n- 修复平板横屏时左栏顶部和状态栏重叠，以及菜单伸进状态栏和导航栏下面的问题。\n- 修复手机上日历的标题行在窄屏上挤成两行的问题。\n- 修复日历下面的列表里没有当天截止、已经完成的事项的问题。\n- 修复粘贴 Excel 单元格时变成图片附件的问题。\n- 修复用镜像站或 Docker Hub 部署的服务器在设置里升级时卡住的问题。\n- 修复服务器连不上用自己的证书签发的 AI 接口、网盘和机器人等的问题。\n- 修复 iPhone 主屏幕上第一次打开应用页时断网只显示“Load failed”、不能重试的问题。\n- 修复电脑上侧栏里名字很长的文件夹图标不齐的问题。\n\n---\n\n### New features\n\n- A HarmonyOS app, for phones and tablets on HarmonyOS 5 or later, installed with a sideloading tool, with reminders written into the system calendar and five home screen cards: Next, Agenda, Week, Timeline and Month.\n- Linux installers for ARM64 computers (deb and rpm).\n- Server packages for Linux, to run a server without Docker.\n- A new Plugins page in the settings, where built-in features such as the lunar calendar, holidays, countdown, AI, the daily digest and the privacy lock can be turned on or off for each device.\n- Community plugins can be installed from GitHub or a file; they can add panels, pages, badges, themes and notifications, those from GitHub update themselves daily, and they can be rolled back to the previous version.\n- Whole themes to pick from, Default, Plain, Paper and Glass, in \"Settings → Appearance\".\n- The phone and computer apps can sign in to several accounts and switch between them in the settings.\n- Besides email, reminders can go to QQ, Feishu, DingTalk, WeCom groups and Webhooks.\n- Email reminders have a settings page of their own, with the daily digest, only some folders and tags, hidden content and quiet hou\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-209f19b1.ipa",
-          "size": 11086450,
-          "buildVersion": "822",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.822",
-      "versionDate": "2026-12-11T15:33:43Z",
-      "versionDescription": "### 新功能\n\n- 新增鸿蒙版 App，支持 HarmonyOS 5 及以上的手机和平板，用侧载工具安装，提醒写进系统日历，有“接下来”“日程”“一周”“时间轴”“月历”五种桌面卡片。\n- 新增 ARM64 电脑的 Linux 安装包（deb 和 rpm）。\n- 新增 Linux 服务端的安装包，不用 Docker 也能部署服务器。\n- 设置里新增“插件”页，农历、节假日、倒数日、AI 整理、每日汇总、隐私锁等内置功能可以按设备开关。\n- 支持安装社区插件，可以从 GitHub 或文件安装，插件能加面板、页面、小标签、主题和通知，从 GitHub 安装的每天自动更新，也能退回上一个版本。\n- 可以换整套主题：默认、简洁、纸张、玻璃，在“设置 → 外观”里选。\n- 手机和电脑的 App 里可以登录几个账号，在设置里切换。\n- 提醒除了邮件，还能发到 QQ、飞书、钉钉、企业微信群和 Webhook。\n- 邮件提醒有了自己的设置页，可以设每日汇总、只提醒部分文件夹和标签、隐藏内容和免打扰。\n- 日历里可以拖动事项改到别的日子，时间轴里还能拖到别的钟点，或拉长缩短事项块改开始和截止。\n- 时间轴里同一天设了开始和截止时刻的事项从开始画到截止，重叠的放得下时并排显示；月视图写标题时，跨天的事项可以画成横条。\n- 标签可以分组、排顺序，还能设倒数日，带它的事项截止写成还剩几天。\n- “接下来”可以按文件夹分组。\n- 文件夹可以写描述，AI 添加和整理时会参考它。\n- 新增附件页，列出一个文件夹里所有事项的附件；搜索也能按附件的名称找到事项。\n- 文件夹可以设为不在“接下来”中显示。\n- 新增“一串结束前保留在原处”设置：有先后关系的一串事项全部结束前，已完成的留在文件夹里不收起。\n- 完成事项时可以播放音效，在“设置 → 列表和添加”的“完成音效”里选。\n- 手机和电脑的 App 里，提醒没处理时可以每隔 5、10 或 30 分钟再提醒一次（鸿蒙除外）。\n- Mac 和 Windows 上的提醒默认在屏幕角落弹出卡片，不处理就一直在，也不抢正在用的窗口的焦点。\n- 每个小组件可以各自选文件夹和标签；“接下来”小组件可以只列今天或 7 天内截止的，还可以设写不写文件夹、截止写日期还是还剩几天。\n- 快速添加栏能认出标题里的时间，包括用汉字写的，添加前还能设好截止、提醒等。\n- Mac 和 Windows 上也能换 App 图标。\n- 已登录的设备可以改名，没设 PIN 的设备也能远程锁定。\n- 复制一句话发给 agent，它就能自己接入。\n- 在桌面 App 里打开并改过的附件，保存后自动存回。\n- 描述里写的本机文件夹或文件路径，在桌面 App 里点了会在访达或资源管理器里选中。\n- 服务器每天的快照可以上传到网盘，设置里看得到上次快照的时间和位置。\n- 管理员可以在设置里配置发信邮箱，以及是否允许访问内网地址。\n\n### 改进\n\n- 详情页重新排版：文件夹路径在标题上方，设好的截止、提醒等写成小标签，没设的收进“＋”，手机上半开时就看得到描述。\n- 新事项默认排在文件夹的最前，可以在设置里改到最后。\n- 时间改用滚轮选择；自定义重复和提醒的单位改成菜单，“间隔”改叫“频率”。\n- AI 添加会把事项放进合适的文件夹。\n- 默认提醒可以按开始时间算，截止改成有或没有几点时跟着变，agent 新建的事项也带上默认提醒。\n- 可以关掉带“撤销”的提示条，改到改动记录里撤销；快速添加后的提示条也能撤销。\n- 改动记录按今天、昨天、更早分组。\n- 日历的筛选可以关掉重复事项之后的几次和已完成的事项。\n- 日历的周视图和月视图整页都能左右滑动换页。\n- 文件夹页的子文件夹可以就地展开。\n- 描述里的列表可以缩进嵌套，编辑框加上了“完成”按钮。\n- 描述里 obsidian://、weixin:// 这类链接，点了确认后打开对应的 App。\n- “接下来”和日历的筛选、快速添加的目标文件夹各记各的。\n- 手机上弹出键盘和搜索时藏起底部栏。\n- #标签和 @文件夹紧跟在中文后面也能认出。\n- 应用页和用 HTTPS 打开的网页版会自己检查新版本，下载完在空闲时自动刷新，也可以在“关于”里手动检查。\n- 连到电脑的 App 也检查电脑上的版本；App 连接太旧的服务器时提示先升级服务器。\n- GitHub 慢时，App 自动改从 AtomGit 下载更新。\n- 电脑的地址变了，配对过的手机 App 会在局域网里自己找回它。\n- 桌面 App 的主窗口记住位置、大小和是否最大化；Windows 上双击托盘图标打开主窗口。\n- 窄的小组件写短一些的截止时间，不再直接去掉；贴边收起的桌面小组件只在中间露出一小段。\n- Android 的月历小组件也写标在月历上的标签。\n- 补假那天，日历格子里只写“补假”。\n- 修改网盘账号时不再能换网盘种类，换网盘要先停止同步。\n- WebDAV 网盘的文件被锁定时写明原因；模型接口刚连上就断开时自动再试一次；AI 和网盘出错时写明真正的原因。\n- 网页的文件没下载下来时提示原因并能重试，不再白屏。\n- 界面文案改得更简明。\n\n### 修复\n\n- 修复网页版和应用页刷新后仍停在旧版本、添加到主屏幕后不更新的问题。\n- 修复安卓手机上 Chrome、Edge 等浏览器中弹出输入法时整个页面被推上去的问题。\n- 修复 Android 和电脑的 App 没在运行时，在别处完成、删除或改了时间的事项到点仍照旧提醒的问题。\n- 修复 Android 上点“拍照”打开的是照片选择器的问题。\n- 修复快速添加小窗里拍照或选附件时小窗自己关掉的问题。\n- 修复网络不稳时快速添加小窗一直停在“正在保存…”的问题。\n- 修复部分手机上快速添加小窗背后黑屏、关掉后后台多出一个 NextTodo 的问题。\n- 修复月历小组件过了零点前一天仍标着“今天”的问题。\n- 修复部分桌面上 2 格宽的“接下来”小组件没有完成圆圈的问题。\n- 修复系统字号调大后多处文字被截断、底部栏的标签被挤出屏幕的问题。\n- 修复平板横屏时左栏顶部和状态栏重叠，以及菜单伸进状态栏和导航栏下面的问题。\n- 修复手机上日历的标题行在窄屏上挤成两行的问题。\n- 修复日历下面的列表里没有当天截止、已经完成的事项的问题。\n- 修复粘贴 Excel 单元格时变成图片附件的问题。\n- 修复用镜像站或 Docker Hub 部署的服务器在设置里升级时卡住的问题。\n- 修复服务器连不上用自己的证书签发的 AI 接口、网盘和机器人等的问题。\n- 修复 iPhone 主屏幕上第一次打开应用页时断网只显示“Load failed”、不能重试的问题。\n- 修复电脑上侧栏里名字很长的文件夹图标不齐的问题。\n\n---\n\n### New features\n\n- A HarmonyOS app, for phones and tablets on HarmonyOS 5 or later, installed with a sideloading tool, with reminders written into the system calendar and five home screen cards: Next, Agenda, Week, Timeline and Month.\n- Linux installers for ARM64 computers (deb and rpm).\n- Server packages for Linux, to run a server without Docker.\n- A new Plugins page in the settings, where built-in features such as the lunar calendar, holidays, countdown, AI, the daily digest and the privacy lock can be turned on or off for each device.\n- Community plugins can be installed from GitHub or a file; they can add panels, pages, badges, themes and notifications, those from GitHub update themselves daily, and they can be rolled back to the previous version.\n- Whole themes to pick from, Default, Plain, Paper and Glass, in \"Settings → Appearance\".\n- The phone and computer apps can sign in to several accounts and switch between them in the settings.\n- Besides email, reminders can go to QQ, Feishu, DingTalk, WeCom groups and Webhooks.\n- Email reminders have a settings page of their own, with the daily digest, only some folders and tags, hidden content and quiet hou\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-209f19b1.ipa",
-      "size": 11086450,
-      "minOSVersion": "16.4"
     },
     {
       "name": "Codex Mobile Bridge",
