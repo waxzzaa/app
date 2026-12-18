@@ -7,11 +7,365 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "app.getopencode.mobile",
-    "com.cupo.x",
-    "cz.kolbi.wqfiles"
+    "com.github.cyrilpeng.veneranext",
+    "com.ldjx.accountmanager",
+    "com.epiboly.legado"
   ],
   "apps": [
+    {
+      "name": "Venera Next",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nVenera Next 是跨平台漫画阅读器，支持本地漫画、WebDAV 与第三方网络漫画源，覆盖 Android、iOS、Windows、Linux、macOS 与鸿蒙。\n\nVenera Next 来自 GitHub 开源项目 CyrilPeng/Venera-Next，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.20.2 (Build 259) · 2026-12-18 12:49\n\n### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Venera-Next.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.20.2",
+          "date": "2026-12-18T04:49:45Z",
+          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-4880e9d5.ipa",
+          "size": 22168163,
+          "buildVersion": "259",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.20.2",
+      "versionDate": "2026-12-18T04:49:45Z",
+      "versionDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-4880e9d5.ipa",
+      "size": 22168163,
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "DieHao",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.3 (Build 0.9.3) · 2026-12-18 12:37\n\n- release: v0.9.3",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
+      "tintColor": "#DIEHAO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.3",
+          "date": "2026-12-18T04:37:59Z",
+          "localizedDescription": "- release: v0.9.3",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-d6b30d9f.ipa",
+          "size": 17250283,
+          "buildVersion": "0.9.3",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.3",
+      "versionDate": "2026-12-18T04:37:59Z",
+      "versionDescription": "- release: v0.9.3",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-d6b30d9f.ipa",
+      "size": 17250283,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Legado",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。\n\nLegado 来自 GitHub 开源项目 Aminark/legado-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.26 (Build 41) · 2026-12-18 11:51\n\n小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Legado.png",
+      "tintColor": "#LEGADO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.26",
+          "date": "2026-12-18T03:51:51Z",
+          "localizedDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-879bed73.ipa",
+          "size": 32155485,
+          "buildVersion": "41",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.26",
+      "versionDate": "2026-12-18T03:51:51Z",
+      "versionDescription": "小浣熊阅读 0.1.26（构建 41），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复朗读定时停止超时仍继续播放的问题：朗读中修改按时间/按章节定时立即生效，改用墙钟截止时间防止后台与锁屏倒计时漂移，并在阅读器朗读工具栏新增定时状态显示与快捷设置。\n- 快速连续点击或使用外设翻页时平滑加速翻页动画（覆盖、滑动、仿真模式），不再丢弃动画期间的后续点击。\n- 强化 iOS / iPadOS 15 兼容层对弹窗退出阶段的防护，避免外观与设置面板点击「完成」时退出动画被打断。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-879bed73.ipa",
+      "size": 32155485,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.2 · 2026-12-18 08:45\n\n1.新增：新增一些交互动画",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:45:42Z",
+          "localizedDescription": "1.新增：新增一些交互动画",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f1a2ef9e.ipa",
+          "size": 75436904,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:58:27Z",
+          "localizedDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
+          "size": 75207197,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:16:55Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
+          "size": 75200140,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.9",
+          "date": "2026-12-15T19:07:56Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0e644649.ipa",
+          "size": 75021634,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.8",
+          "date": "2026-12-15T01:49:05Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-cd00c6c9.ipa",
+          "size": 74982730,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.1.7",
+          "date": "2026-12-14T20:21:47Z",
+          "localizedDescription": "1.新增：1～2个功能",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f3dd982d.ipa",
+          "size": 74997979,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.2.2",
+      "versionDate": "2026-12-18T00:45:42Z",
+      "versionDescription": "1.新增：新增一些交互动画",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f1a2ef9e.ipa",
+      "size": 75436904,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Surge 6",
+      "bundleIdentifier": "com.nssurge.inc.surge-ios",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "网络调试代理 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4065) · 2026-12-18 08:07\n\n自动同步：Surge 6 6.100.0 (Build 4065)",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.100.0",
+          "date": "2026-12-18T00:07:36Z",
+          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4065)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-350de09e.ipa",
+          "size": 56919337,
+          "buildVersion": "4065",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.0.1",
+          "date": "2026-11-23T16:00:37Z",
+          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
+          "size": 52824731,
+          "buildVersion": "4037",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-14T08:05:22Z",
+          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
+          "size": 44435617,
+          "buildVersion": "4026",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "5.22.1",
+          "date": "2026-09-14T17:00:00Z",
+          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
+          "size": 53203069,
+          "buildVersion": "3838",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.100.0",
+      "versionDate": "2026-12-18T00:07:36Z",
+      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4065)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-350de09e.ipa",
+      "size": 56919337,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.3 · 2026-12-18 08:00\n\n音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-18T00:00:00Z",
+          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-61029b06.ipa",
+          "size": 67719796
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-17T12:13:42Z",
+          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-b23d0ef6.ipa",
+          "size": 11224717
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-16T05:03:28Z",
+          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n- 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n- 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n- 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n- 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n- 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n- 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n- 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n- 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n- 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复\n- 我的：切换账号后，作品和喜欢按新账号重新拉取\n- 点灵动岛回顶时，不再跳到还没起播的黑视频\n- 概念模式：横屏时弹幕键自动避开灵动岛\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-89f88cce.ipa",
+          "size": 22993980
+        },
+        {
+          "version": "3.0.3",
+          "date": "2026-12-15T07:51:54Z",
+          "localizedDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-dac59651.ipa",
+          "size": 22953725
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-be1c499b.ipa",
+          "size": 534724
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-45d0a824.ipa",
+          "size": 11056223
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3",
+      "versionDate": "2026-12-18T00:00:00Z",
+      "versionDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-61029b06.ipa",
+      "size": 67719796
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv2.3 · 2026-12-18 08:00\n\n音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
+      "tintColor": "#EE3B45",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-18T00:00:00Z",
+          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-61029b06.ipa",
+          "size": 67719796
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-17T12:13:42Z",
+          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-b23d0ef6.ipa",
+          "size": 11224717
+        },
+        {
+          "version": "3.0.4",
+          "date": "2026-12-16T05:03:28Z",
+          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n- 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n- 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n- 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n- 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n- 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n- 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n- 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n- 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n- 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复\n- 我的：切换账号后，作品和喜欢按新账号重新拉取\n- 点灵动岛回顶时，不再跳到还没起播的黑视频\n- 概念模式：横屏时弹幕键自动避开灵动岛\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-89f88cce.ipa",
+          "size": 22993980
+        },
+        {
+          "version": "3.0.3",
+          "date": "2026-12-15T07:51:54Z",
+          "localizedDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-dac59651.ipa",
+          "size": 22953725
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-be1c499b.ipa",
+          "size": 534724
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-10T19:03:26Z",
+          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-45d0a824.ipa",
+          "size": 11056223
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3",
+      "versionDate": "2026-12-18T00:00:00Z",
+      "versionDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-61029b06.ipa",
+      "size": 67719796
+    },
     {
       "name": "OpenCode Mobile",
       "bundleIdentifier": "app.getopencode.mobile",
@@ -245,237 +599,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.1 · 2026-12-17 20:58\n\n1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.2.1",
-          "date": "2026-12-17T12:58:27Z",
-          "localizedDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
-          "size": 75207197,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:16:55Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
-          "size": 75200140,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:07:56Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0e644649.ipa",
-          "size": 75021634,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.8",
-          "date": "2026-12-15T01:49:05Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-cd00c6c9.ipa",
-          "size": 74982730,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.7",
-          "date": "2026-12-14T20:21:47Z",
-          "localizedDescription": "1.新增：1～2个功能",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f3dd982d.ipa",
-          "size": 74997979,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:25:13Z",
-          "localizedDescription": "1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\n2.修改：一些细节",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-02b229f4.ipa",
-          "size": 74832004,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.2.1",
-      "versionDate": "2026-12-17T12:58:27Z",
-      "versionDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
-      "size": 75207197,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.3.1 · 2026-12-17 20:13\n\n果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T12:13:42Z",
-          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-b23d0ef6.ipa",
-          "size": 11224717
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-16T05:03:28Z",
-          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n- 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n- 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n- 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n- 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n- 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n- 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n- 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n- 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n- 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复\n- 我的：切换账号后，作品和喜欢按新账号重新拉取\n- 点灵动岛回顶时，不再跳到还没起播的黑视频\n- 概念模式：横屏时弹幕键自动避开灵动岛\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-89f88cce.ipa",
-          "size": 22993980
-        },
-        {
-          "version": "3.0.3",
-          "date": "2026-12-15T07:51:54Z",
-          "localizedDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-dac59651.ipa",
-          "size": 22953725
-        },
-        {
-          "version": "2.2",
-          "date": "2026-12-15T00:00:00Z",
-          "localizedDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-0c8c0a71.ipa",
-          "size": 67620373
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-13T17:56:08Z",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-be1c499b.ipa",
-          "size": 534724
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-10T19:03:26Z",
-          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-45d0a824.ipa",
-          "size": 11056223
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.3.1",
-      "versionDate": "2026-12-17T12:13:42Z",
-      "versionDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-b23d0ef6.ipa",
-      "size": 11224717
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.3.1 · 2026-12-17 20:13\n\n果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
-      "tintColor": "#EE3B45",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T12:13:42Z",
-          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-b23d0ef6.ipa",
-          "size": 11224717
-        },
-        {
-          "version": "3.0.4",
-          "date": "2026-12-16T05:03:28Z",
-          "localizedDescription": "DouDuo 3.0.4\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 概念模式：「更多」里加「锁横屏」，竖屏时点一下转成横屏并锁住；横屏右下角常驻解锁按钮，解锁后跟系统自动横竖屏\n- 概念模式：导航胶囊中间三格可自定义（设置 → 导航胶囊图标），推荐和更多固定；默认改为 搜索 / 信息 / 我的，直播挪进「更多」\n- 搜索：点搜索时按正在看的视频猜一个词，灰字显示在搜索框里，直接点搜索就搜它，也可以自己输入；评论区不再显示相关搜索\n- 概念模式：横屏收起导航胶囊时，播放进度画到灵动岛一圈\n- 设置：新增「省电帧率」开关，划视频的收尾动画最多 60 帧，省电少发热\n\n优化\n- 播放：当前视频也走边下边播，下载跟着播放进度走，不再一口气拉满整条\n- 播放：当前视频缓冲快见底时，预加载的下一条先让路，长视频播几秒就卡的情况更少\n- 播放：弹幕降到 60 帧、文字图改后台预画；画面没放大时视频直接上屏，更省电\n- 启动：读剪贴板分享链接挪到后台，打开时不再卡一秒\n- 储存空间：缓存上限默认 1GB，超了先清网页缓存，再清已下好的视频\n\n修复\n- 我的：切换账号后，作品和喜欢按新账号重新拉取\n- 点灵动岛回顶时，不再跳到还没起播的黑视频\n- 概念模式：横屏时弹幕键自动避开灵动岛\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-89f88cce.ipa",
-          "size": 22993980
-        },
-        {
-          "version": "3.0.3",
-          "date": "2026-12-15T07:51:54Z",
-          "localizedDescription": "DouDuo 3.0.3\n\n包为未签名 IPA，需要自行签名安装。\n\n新功能\n- 设置：Duo 外屏时间电池显示与内外屏菜单对齐开关\n- 续火花/直播：改后台网页代发与官网双击点赞\n- 转发：点发送即关面板，后台网页代发后提示\n- 转发：原生选好友，后台网页分享框代发\n\n修复\n- Duo：胶囊挪动量放在忽略安全区之前，免挪过头\n- Duo：概念胶囊按极简按钮列算法对齐状态列\n- Duo：右缘胶囊对齐改读系统遮挡区并记录位置\n- Duo：展开横放右缘胶囊对齐系统状态列\n- 私信：关原生发私信，转发和发文字改回网页\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-dac59651.ipa",
-          "size": 22953725
-        },
-        {
-          "version": "2.2",
-          "date": "2026-12-15T00:00:00Z",
-          "localizedDescription": "音多 2.2\n- 菜单 Tab 条移到面板下方，手指好够；大屏下限宽居中\n- 外屏展开的菜单不再遮住摄像头\n- 所有二级页支持右滑返回（设置分类页、待播清单、评论页、歌曲菜单子页），拖进度条不受影响；返回时不会误触播放歌曲\n- 设置 › 播放 新增「打开时自动播放」开关；关掉后打开 App 只显示上次的歌，点播放才出声\n- 折叠屏歌词句间不再整块空白，下一句提前顶上来\n- 减弱动态效果下，CD 架也能左右滑动浏览专辑\n- 窄屏下收藏、评论格自动收缩，下载键始终完整显示\n- 歌单导出界面重做：先勾选要导的内容，融合推荐置顶，按平台分类，导出完成前明确提示「还差保存文件」\n- 歌单导入提速：8 路并发搜索、跨歌单去重、歌名模糊匹配（去版本括号、拆多歌手、繁转简）\n- 同步改用导出 / 导入文件中转，不再依赖 iCloud，自签音多也能用\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-0c8c0a71.ipa",
-          "size": 67620373
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-13T17:56:08Z",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-be1c499b.ipa",
-          "size": 534724
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-12-10T19:03:26Z",
-          "localizedDescription": "果多 1.3.0 · 画中画连播 · 横屏按钮 · 缓存上限\n\n播放\n- 画中画小窗里切集不再弹出播放键，整季放完自己停。\n- 播放页「更多」里新增横屏 / 竖屏切换按钮，iPhone Duo 上点横屏会锁定，点竖屏恢复。\n- 边下边播缓冲见底后自动接着放，并提示「缓冲中」。\n- 从后台切回来不再整屏黑。\n- 只剩 ByteVC2 清晰度的剧，自动换官网片源，能正常播放。\n- 播放核心升级到绿果 1.2.4。\n\n追剧与设置\n- 首页「我的追剧」海报显示已看到第几集。\n- 缓存管理新增播放缓存上限，可以限制大小或关闭。\n- 我的页打开更快，缓存扫描不再卡。\n\n通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n关于\n- 「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n验证\n作者在 iPhone Duo 上真机验证过：画中画连播切集、横屏锁定与恢复、绿果核心 1.2.4 起播。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-45d0a824.ipa",
-          "size": 11056223
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.3.1",
-      "versionDate": "2026-12-17T12:13:42Z",
-      "versionDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-b23d0ef6.ipa",
-      "size": 11224717
-    },
-    {
-      "name": "DieHao",
-      "bundleIdentifier": "com.ldjx.accountmanager",
-      "developerName": "ldjx7",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.1 (Build 0.9.1) · 2026-12-17 19:27\n\n- release: v0.9.1",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
-      "tintColor": "#DIEHAO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.1",
-          "date": "2026-12-17T11:27:12Z",
-          "localizedDescription": "- release: v0.9.1",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-80928c5e.ipa",
-          "size": 23949318,
-          "buildVersion": "0.9.1",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.1",
-      "versionDate": "2026-12-17T11:27:12Z",
-      "versionDescription": "- release: v0.9.1",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-80928c5e.ipa",
-      "size": 23949318,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
@@ -506,38 +629,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-2163a08e.ipa",
       "size": 48892563,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Venera Next",
-      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
-      "developerName": "CyrilPeng",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nVenera Next 是跨平台漫画阅读器，支持本地漫画、WebDAV 与第三方网络漫画源，覆盖 Android、iOS、Windows、Linux、macOS 与鸿蒙。\n\nVenera Next 来自 GitHub 开源项目 CyrilPeng/Venera-Next，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.20.1 (Build 258) · 2026-12-17 15:19\n\n### 新增\n\n- 桌面阅读器按空格或 Page Down 前进，按 Shift + 空格或 Page Up 返回上一页或上一屏。按 M 可开关阅读菜单，点击菜单里的键盘图标可查看当前模式的快捷键（#252）。\n- 瀑布流阅读新增「显示章节交界提示」开关，默认开启。关闭后仅保留小幅间距，继续跨章阅读（#267）。\n- 评论支持漫画源声明的默认折叠发布选项和自定义展开提示，详情评论、章节评论及回复均可使用；未支持的源保持原来的界面（#269）。\n- 漫画源可为单条评论提供「评论操作」菜单，例如删除自己的评论或举报；可用操作由源按实际权限提供，原有点赞、投票和回复入口继续保留（#270）。\n\n### 改进\n\n- 统一评论输入与操作体验，发送期间继续编辑的草稿会保留；较长的操作确认说明可滚动查看，适配手机横屏和大字号。\n\n### 修复\n\n- 修复 TV 版遥控器无法进入主界面左侧导航栏的问题。移到内容区左边缘后按左键即可进入侧栏，按右键可回到内容区上次选中的位置。窄屏下也会跳过已隐藏的收藏夹列表（#275）。\n- 修复同步备份中含有同标识的重复漫画源脚本时，可能提示「key(...) already exists」并无法导入新漫画及阅读进度的问题；优先沿用此前生效的脚本。\n- 修复纵向连续和瀑布流点按翻页可能跳过长图未读内容的问题。点按和音量键按可视区域推进并保留重叠，最后一张长图也能继续向下读完（#268）。\n- 修复源脚本在取消加载后报错时反复无法退出阅读器、Windows 应用也无法正常关闭的问题，已有阅读进度继续保存（#262）。\n- 启动更新提醒等待身份验证完成和主界面就绪后显示，避免弹窗被遮挡或在解锁时消失；未显示的提醒不计入每日次数（#263）。\n- 更新说明只展示版本变更，移除重复的鸿蒙安装指南链接，减少旧版应用更新预览中的长地址。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Venera-Next.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.20.1",
-          "date": "2026-12-17T07:19:17Z",
-          "localizedDescription": "### 新增\n\n- 桌面阅读器按空格或 Page Down 前进，按 Shift + 空格或 Page Up 返回上一页或上一屏。按 M 可开关阅读菜单，点击菜单里的键盘图标可查看当前模式的快捷键（#252）。\n- 瀑布流阅读新增「显示章节交界提示」开关，默认开启。关闭后仅保留小幅间距，继续跨章阅读（#267）。\n- 评论支持漫画源声明的默认折叠发布选项和自定义展开提示，详情评论、章节评论及回复均可使用；未支持的源保持原来的界面（#269）。\n- 漫画源可为单条评论提供「评论操作」菜单，例如删除自己的评论或举报；可用操作由源按实际权限提供，原有点赞、投票和回复入口继续保留（#270）。\n\n### 改进\n\n- 统一评论输入与操作体验，发送期间继续编辑的草稿会保留；较长的操作确认说明可滚动查看，适配手机横屏和大字号。\n\n### 修复\n\n- 修复 TV 版遥控器无法进入主界面左侧导航栏的问题。移到内容区左边缘后按左键即可进入侧栏，按右键可回到内容区上次选中的位置。窄屏下也会跳过已隐藏的收藏夹列表（#275）。\n- 修复同步备份中含有同标识的重复漫画源脚本时，可能提示「key(...) already exists」并无法导入新漫画及阅读进度的问题；优先沿用此前生效的脚本。\n- 修复纵向连续和瀑布流点按翻页可能跳过长图未读内容的问题。点按和音量键按可视区域推进并保留重叠，最后一张长图也能继续向下读完（#268）。\n- 修复源脚本在取消加载后报错时反复无法退出阅读器、Windows 应用也无法正常关闭的问题，已有阅读进度继续保存（#262）。\n- 启动更新提醒等待身份验证完成和主界面就绪后显示，避免弹窗被遮挡或在解锁时消失；未显示的提醒不计入每日次数（#263）。\n- 更新说明只展示版本变更，移除重复的鸿蒙安装指南链接，减少旧版应用更新预览中的长地址。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-ce728565.ipa",
-          "size": 22140462,
-          "buildVersion": "258",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.20.1",
-      "versionDate": "2026-12-17T07:19:17Z",
-      "versionDescription": "### 新增\n\n- 桌面阅读器按空格或 Page Down 前进，按 Shift + 空格或 Page Up 返回上一页或上一屏。按 M 可开关阅读菜单，点击菜单里的键盘图标可查看当前模式的快捷键（#252）。\n- 瀑布流阅读新增「显示章节交界提示」开关，默认开启。关闭后仅保留小幅间距，继续跨章阅读（#267）。\n- 评论支持漫画源声明的默认折叠发布选项和自定义展开提示，详情评论、章节评论及回复均可使用；未支持的源保持原来的界面（#269）。\n- 漫画源可为单条评论提供「评论操作」菜单，例如删除自己的评论或举报；可用操作由源按实际权限提供，原有点赞、投票和回复入口继续保留（#270）。\n\n### 改进\n\n- 统一评论输入与操作体验，发送期间继续编辑的草稿会保留；较长的操作确认说明可滚动查看，适配手机横屏和大字号。\n\n### 修复\n\n- 修复 TV 版遥控器无法进入主界面左侧导航栏的问题。移到内容区左边缘后按左键即可进入侧栏，按右键可回到内容区上次选中的位置。窄屏下也会跳过已隐藏的收藏夹列表（#275）。\n- 修复同步备份中含有同标识的重复漫画源脚本时，可能提示「key(...) already exists」并无法导入新漫画及阅读进度的问题；优先沿用此前生效的脚本。\n- 修复纵向连续和瀑布流点按翻页可能跳过长图未读内容的问题。点按和音量键按可视区域推进并保留重叠，最后一张长图也能继续向下读完（#268）。\n- 修复源脚本在取消加载后报错时反复无法退出阅读器、Windows 应用也无法正常关闭的问题，已有阅读进度继续保存（#262）。\n- 启动更新提醒等待身份验证完成和主界面就绪后显示，避免弹窗被遮挡或在解锁时消失；未显示的提醒不计入每日次数（#263）。\n- 更新说明只展示版本变更，移除重复的鸿蒙安装指南链接，减少旧版应用更新预览中的长地址。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Venera-Next-ce728565.ipa",
-      "size": 22140462,
-      "minOSVersion": "14.0"
     },
     {
       "name": "Neutrino",
@@ -1015,38 +1106,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "Legado",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。\n\nLegado 来自 GitHub 开源项目 Aminark/legado-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.25 (Build 40) · 2026-12-16 00:45\n\n小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Legado.png",
-      "tintColor": "#LEGADO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.25",
-          "date": "2026-12-15T16:45:49Z",
-          "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-e1fb5b4b.ipa",
-          "size": 32118834,
-          "buildVersion": "40",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.25",
-      "versionDate": "2026-12-15T16:45:49Z",
-      "versionDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-e1fb5b4b.ipa",
-      "size": 32118834,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "DSH Tether",
       "bundleIdentifier": "cc.zexa.dshtether",
       "developerName": "zexadev",
@@ -1109,65 +1168,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-f1c7b0c1.ipa",
       "size": 6662811,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Surge 6",
-      "bundleIdentifier": "com.nssurge.inc.surge-ios",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "网络调试代理 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4059) · 2026-12-15 11:32\n\n自动同步：Surge 6 6.100.0 (Build 4059)",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
-      "tintColor": "#F5A623",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "6.100.0",
-          "date": "2026-12-15T03:32:44Z",
-          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4059)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-db73a036.ipa",
-          "size": 56907825,
-          "buildVersion": "4059",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.0.1",
-          "date": "2026-11-23T16:00:37Z",
-          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
-          "size": 52824731,
-          "buildVersion": "4037",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.100.0",
-          "date": "2026-11-14T08:05:22Z",
-          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
-          "size": 44435617,
-          "buildVersion": "4026",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "5.22.1",
-          "date": "2026-09-14T17:00:00Z",
-          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
-          "size": 53203069,
-          "buildVersion": "3838",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.100.0",
-      "versionDate": "2026-12-15T03:32:44Z",
-      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4059)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-db73a036.ipa",
-      "size": 56907825,
-      "minOSVersion": "17.0"
     },
     {
       "name": "JoyComic",
