@@ -7,11 +7,43 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
+    "com.zhosix.sidekite",
     "app.panda.ios",
-    "io.github.iffix.neutrino",
-    "app.getopencode.mobile"
+    "io.github.iffix.neutrino"
   ],
   "apps": [
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSideKite 来自 GitHub 开源项目 zhosix/sidekite，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.2.8 (Build 20261219) · 2026-12-19 06:47\n\n## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/SideKite.png",
+      "tintColor": "#SIDEKITE",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.2.8",
+          "date": "2026-12-18T22:47:19Z",
+          "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
+          "size": 61747465,
+          "buildVersion": "20261219",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.2.8",
+      "versionDate": "2026-12-18T22:47:19Z",
+      "versionDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+      "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/sidekite/releases/download/v2.2.8/SideKite_2.2.8.ipa",
+      "size": 61747465,
+      "minOSVersion": "17.0"
+    },
     {
       "name": "PandaTv",
       "bundleIdentifier": "app.panda.ios",
@@ -251,38 +283,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
       "size": 75418082,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "SideKite",
-      "bundleIdentifier": "com.zhosix.sidekite",
-      "developerName": "zhosix",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSideKite 来自 GitHub 开源项目 zhosix/sidekite，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.2.7 (Build 20261218) · 2026-12-18 21:32\n\n## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/SideKite.png",
-      "tintColor": "#SIDEKITE",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.2.7",
-          "date": "2026-12-18T13:32:34Z",
-          "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-627de2a6.ipa",
-          "size": 61455090,
-          "buildVersion": "20261218",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.2.7",
-      "versionDate": "2026-12-18T13:32:34Z",
-      "versionDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-627de2a6.ipa",
-      "size": 61455090,
-      "minOSVersion": "17.0"
     },
     {
       "name": "Poki",
