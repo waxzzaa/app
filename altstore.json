@@ -7,11 +7,203 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "app.antunes.ios",
-    "com.apex.apexduanju",
-    "com.mirazbakis.altload"
+    "com.duke486.pixez.ipad",
+    "dev.sshairy.sshairy",
+    "app.getopencode.mobile"
   ],
   "apps": [
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.4.3 (Build 575) · 2026-12-20 01:36\n\n## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.4.3",
+          "date": "2026-12-19T17:36:32Z",
+          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-fabd94fa.ipa",
+          "size": 17129605,
+          "buildVersion": "575",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.4.3",
+      "versionDate": "2026-12-19T17:36:32Z",
+      "versionDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-fabd94fa.ipa",
+      "size": 17129605,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Sshairy",
+      "bundleIdentifier": "dev.sshairy.sshairy",
+      "developerName": "Marchen-orz",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nSshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。\n\nSshairy 来自 GitHub 开源项目 Marchen-orz/Sshairy，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.5.0 (Build 41) · 2026-12-20 00:44\n\n# Sshairy 0.5.0\n\n<!-- zh -->\n新增鸿蒙实验版，Sshairy 覆盖六个平台。AI 支持配置多家供应商，各项功能可以分别选用不同的模型。\n\n## HarmonyOS（实验）\n\n- 新增 HarmonyOS 5.0.5 及以上（API 17）移动端，与 Android、iOS 共用触控工作区和主机信任流程（`7f35729`）。\n- 接入系统扫码配对、文件选择、指纹或人脸解锁，切到后台时可申请一次限时延迟挂起（`a248580`）。\n- 发布页提供未签名 ARM64 HAP，需用自己的证书签名后安装。尚未完成真机验证（`d905b71`、`e69ad4c`）。\n\n## AI 供应商\n\n- 可添加、编辑和删除多家供应商，每家单独保存地址、协议、API Key 和模型参数。提供 OpenAI、Anthropic、DeepSeek、Ollama 预设，原有配置自动迁移（`13f10a5`、`8f3e2a7`）。\n- 默认 Airy、审批、行内任务和 AI 补全可以分别选用不同供应商的模型（`13f10a5`）。\n- 模型选择器左栏为供应商，右栏为可搜索的模型列表，窄窗口下供应商移到顶部。可按供应商收藏常用模型并置顶（`13f10a5`、`8f3e2a7`）。\n- 删除供应商时，使用它的功能会自动切换到剩余的默认模型。删除最后一家后，相关 AI 功能自动关闭（`8f3e2a7`）。\n- 对话中途切换到其他供应商时，旧对话仍可阅读，新消息在新会话中继续，未发送的草稿会保留（`13f10a5`）。\n- 对话底栏左侧为附件和模型，右侧为上下文、审批等级和发送。模型名称过长时从开头省略（`8f3e2a7`）。\n\n## 系统监控\n\n- GPU 监控显示占用每张显卡的用户、进程和显存（`6b38287`）。\n- 进程窗口可在全部进程、全部显卡和单张显卡之间切换，跨卡进程按 PID 合计显存（`a8aedde`）。\n\n## 修复\n\n- 非最大化窗口下，窗口边缘和分栏调宽不再遮挡滚动条（`b029bf4`）。\n- 新增主机或修改密码、密钥时，不再撤销其他主机的 MCP 授权（`c2730c1`）。\n- 调整进程表格列宽后，分隔线不再持续高亮（`3287e0b`）。\n- 主机菜单的「复制标签」更正为「复制主机」（`430b2de`）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.4.4 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.4.4...v0.5.0)\n<!-- /zh -->\n\n<!-- en -->\nAdds an experimental HarmonyOS build, bringing Sshairy to six platforms. Configure several AI providers and pick a different model for each feature.\n\n## HarmonyOS (experimental)\n\n- New mobile app for HarmonyOS 5.0.5 and later (API 17), sharing the touch workspace and host trust flow with Android and iOS (`7f35729`).\n- Pair by scanning a QR code with the system scanner, pick files with the system picker, unlock with fingerprint or face, and request a short background grace period before suspension (`a248580`).\n- Releases include an unsigned ARM64 HAP that you sign with your own certificate before installing. Not yet tested on devices (`d905b71`, `e69ad4c`).\n\n## AI providers\n\n- Add, edit and remove several providers, each with its own endpoint, protocol, API key and model settings. Presets cover OpenAI, Anthropic, DeepSeek and Ollama, and existing settings migrate automatically (`13f10a5`, `8f3e2a7`).\n- Default Airy, approvals, inline tasks and AI completion can each use a model from a different provider (`13f10a5`).\n- The model picker lists providers on the left and searchable models on the right, with providers moving to the top in narrow windows. Star models to pin them within their provider (`13f10a5`, `8f3e2a7`).\n- Removing a provider switches the features that used it to a remaining default model. Removing the last one turns the related AI features off (`8f3e2a7`).\n- Switching providers mid-conversation keeps the old conversation readable and continues in a new session, keeping any unsent draft (`13f10a5`).\n- The chat toolbar puts attachments and the model on the left, and context, approval level and send on the right. Long model names are truncated from the start (`8f3e2a7`).\n\n## Monitoring\n\n- GPU monitoring shows the users, processes and VRAM on each card (`6b38287`).\n- The process view switches between all processes, all GPUs and a single card, summing VRAM per PID across cards (`a8aedde`).\n\n## Fixes\n\n- Window resize edges and pane dividers no longer cover scrollbars when the window is not maximized (`b029bf4`).\n- Adding a host or changing a password or key no longer revokes MCP authorization for other hosts (`c2730c1`).\n- Process table dividers no longer stay highlighted after resizing a column (`3287e0b`).\n- The host menu now says Duplicate host instead of the tab wording (`430b2de`).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Sshairy.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-12-19T16:44:08Z",
+          "localizedDescription": "# Sshairy 0.5.0\n\n<!-- zh -->\n新增鸿蒙实验版，Sshairy 覆盖六个平台。AI 支持配置多家供应商，各项功能可以分别选用不同的模型。\n\n## HarmonyOS（实验）\n\n- 新增 HarmonyOS 5.0.5 及以上（API 17）移动端，与 Android、iOS 共用触控工作区和主机信任流程（`7f35729`）。\n- 接入系统扫码配对、文件选择、指纹或人脸解锁，切到后台时可申请一次限时延迟挂起（`a248580`）。\n- 发布页提供未签名 ARM64 HAP，需用自己的证书签名后安装。尚未完成真机验证（`d905b71`、`e69ad4c`）。\n\n## AI 供应商\n\n- 可添加、编辑和删除多家供应商，每家单独保存地址、协议、API Key 和模型参数。提供 OpenAI、Anthropic、DeepSeek、Ollama 预设，原有配置自动迁移（`13f10a5`、`8f3e2a7`）。\n- 默认 Airy、审批、行内任务和 AI 补全可以分别选用不同供应商的模型（`13f10a5`）。\n- 模型选择器左栏为供应商，右栏为可搜索的模型列表，窄窗口下供应商移到顶部。可按供应商收藏常用模型并置顶（`13f10a5`、`8f3e2a7`）。\n- 删除供应商时，使用它的功能会自动切换到剩余的默认模型。删除最后一家后，相关 AI 功能自动关闭（`8f3e2a7`）。\n- 对话中途切换到其他供应商时，旧对话仍可阅读，新消息在新会话中继续，未发送的草稿会保留（`13f10a5`）。\n- 对话底栏左侧为附件和模型，右侧为上下文、审批等级和发送。模型名称过长时从开头省略（`8f3e2a7`）。\n\n## 系统监控\n\n- GPU 监控显示占用每张显卡的用户、进程和显存（`6b38287`）。\n- 进程窗口可在全部进程、全部显卡和单张显卡之间切换，跨卡进程按 PID 合计显存（`a8aedde`）。\n\n## 修复\n\n- 非最大化窗口下，窗口边缘和分栏调宽不再遮挡滚动条（`b029bf4`）。\n- 新增主机或修改密码、密钥时，不再撤销其他主机的 MCP 授权（`c2730c1`）。\n- 调整进程表格列宽后，分隔线不再持续高亮（`3287e0b`）。\n- 主机菜单的「复制标签」更正为「复制主机」（`430b2de`）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.4.4 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.4.4...v0.5.0)\n<!-- /zh -->\n\n<!-- en -->\nAdds an experimental HarmonyOS build, bringing Sshairy to six platforms. Configure several AI providers and pick a different model for each feature.\n\n## HarmonyOS (experimental)\n\n- New mobile app for HarmonyOS 5.0.5 and later (API 17), sharing the touch workspace and host trust flow with Android and iOS (`7f35729`).\n- Pair by scanning a QR code with the system scanner, pick files with the system picker, unlock with fingerprint or face, and request a short background grace period before suspension (`a248580`).\n- Releases include an unsigned ARM64 HAP that you sign with your own certificate before installing. Not yet tested on devices (`d905b71`, `e69ad4c`).\n\n## AI providers\n\n- Add, edit and remove several providers, each with its own endpoint, protocol, API key and model settings. Presets cover OpenAI, Anthropic, DeepSeek and Ollama, and existing settings migrate automatically (`13f10a5`, `8f3e2a7`).\n- Default Airy, approvals, inline tasks and AI completion can each use a model from a different provider (`13f10a5`).\n- The model picker lists providers on the left and searchable models on the right, with providers moving to the top in narrow windows. Star models to pin them within their provider (`13f10a5`, `8f3e2a7`).\n- Removing a provider switches the features that used it to a remaining default model. Removing the last one turns the related AI features off (`8f3e2a7`).\n- Switching providers mid-conversation keeps the old conversation readable and continues in a new session, keeping any unsent draft (`13f10a5`).\n- The chat toolbar puts attachments and the model on the left, and context, approval level and send on the right. Long model names are truncated from the start (`8f3e2a7`).\n\n## Monitoring\n\n- GPU monitoring shows the users, processes and VRAM on each card (`6b38287`).\n- The process view switches between all processes, all GPUs and a single card, summing VRAM per PID across cards (`a8aedde`).\n\n## Fixes\n\n- Window resize edges and pane dividers no longer cover scrollbars when the window is not maximized (`b029bf4`).\n- Adding a host or changing a password or key no longer revokes MCP authorization for other hosts (`c2730c1`).\n- Process table dividers no longer stay highlighted after resizing a column (`3287e0b`).\n- The host menu now says Duplicate host instead of the tab wording (`430b2de`).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-a862b1b2.ipa",
+          "size": 25256964,
+          "buildVersion": "41",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.5.0",
+      "versionDate": "2026-12-19T16:44:08Z",
+      "versionDescription": "# Sshairy 0.5.0\n\n<!-- zh -->\n新增鸿蒙实验版，Sshairy 覆盖六个平台。AI 支持配置多家供应商，各项功能可以分别选用不同的模型。\n\n## HarmonyOS（实验）\n\n- 新增 HarmonyOS 5.0.5 及以上（API 17）移动端，与 Android、iOS 共用触控工作区和主机信任流程（`7f35729`）。\n- 接入系统扫码配对、文件选择、指纹或人脸解锁，切到后台时可申请一次限时延迟挂起（`a248580`）。\n- 发布页提供未签名 ARM64 HAP，需用自己的证书签名后安装。尚未完成真机验证（`d905b71`、`e69ad4c`）。\n\n## AI 供应商\n\n- 可添加、编辑和删除多家供应商，每家单独保存地址、协议、API Key 和模型参数。提供 OpenAI、Anthropic、DeepSeek、Ollama 预设，原有配置自动迁移（`13f10a5`、`8f3e2a7`）。\n- 默认 Airy、审批、行内任务和 AI 补全可以分别选用不同供应商的模型（`13f10a5`）。\n- 模型选择器左栏为供应商，右栏为可搜索的模型列表，窄窗口下供应商移到顶部。可按供应商收藏常用模型并置顶（`13f10a5`、`8f3e2a7`）。\n- 删除供应商时，使用它的功能会自动切换到剩余的默认模型。删除最后一家后，相关 AI 功能自动关闭（`8f3e2a7`）。\n- 对话中途切换到其他供应商时，旧对话仍可阅读，新消息在新会话中继续，未发送的草稿会保留（`13f10a5`）。\n- 对话底栏左侧为附件和模型，右侧为上下文、审批等级和发送。模型名称过长时从开头省略（`8f3e2a7`）。\n\n## 系统监控\n\n- GPU 监控显示占用每张显卡的用户、进程和显存（`6b38287`）。\n- 进程窗口可在全部进程、全部显卡和单张显卡之间切换，跨卡进程按 PID 合计显存（`a8aedde`）。\n\n## 修复\n\n- 非最大化窗口下，窗口边缘和分栏调宽不再遮挡滚动条（`b029bf4`）。\n- 新增主机或修改密码、密钥时，不再撤销其他主机的 MCP 授权（`c2730c1`）。\n- 调整进程表格列宽后，分隔线不再持续高亮（`3287e0b`）。\n- 主机菜单的「复制标签」更正为「复制主机」（`430b2de`）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.4.4 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.4.4...v0.5.0)\n<!-- /zh -->\n\n<!-- en -->\nAdds an experimental HarmonyOS build, bringing Sshairy to six platforms. Configure several AI providers and pick a different model for each feature.\n\n## HarmonyOS (experimental)\n\n- New mobile app for HarmonyOS 5.0.5 and later (API 17), sharing the touch workspace and host trust flow with Android and iOS (`7f35729`).\n- Pair by scanning a QR code with the system scanner, pick files with the system picker, unlock with fingerprint or face, and request a short background grace period before suspension (`a248580`).\n- Releases include an unsigned ARM64 HAP that you sign with your own certificate before installing. Not yet tested on devices (`d905b71`, `e69ad4c`).\n\n## AI providers\n\n- Add, edit and remove several providers, each with its own endpoint, protocol, API key and model settings. Presets cover OpenAI, Anthropic, DeepSeek and Ollama, and existing settings migrate automatically (`13f10a5`, `8f3e2a7`).\n- Default Airy, approvals, inline tasks and AI completion can each use a model from a different provider (`13f10a5`).\n- The model picker lists providers on the left and searchable models on the right, with providers moving to the top in narrow windows. Star models to pin them within their provider (`13f10a5`, `8f3e2a7`).\n- Removing a provider switches the features that used it to a remaining default model. Removing the last one turns the related AI features off (`8f3e2a7`).\n- Switching providers mid-conversation keeps the old conversation readable and continues in a new session, keeping any unsent draft (`13f10a5`).\n- The chat toolbar puts attachments and the model on the left, and context, approval level and send on the right. Long model names are truncated from the start (`8f3e2a7`).\n\n## Monitoring\n\n- GPU monitoring shows the users, processes and VRAM on each card (`6b38287`).\n- The process view switches between all processes, all GPUs and a single card, summing VRAM per PID across cards (`a8aedde`).\n\n## Fixes\n\n- Window resize edges and pane dividers no longer cover scrollbars when the window is not maximized (`b029bf4`).\n- Adding a host or changing a password or key no longer revokes MCP authorization for other hosts (`c2730c1`).\n- Process table dividers no longer stay highlighted after resizing a column (`3287e0b`).\n- The host menu now says Duplicate host instead of the tab wording (`430b2de`).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-a862b1b2.ipa",
+      "size": 25256964,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.getopencode.mobile",
+      "developerName": "alvarolorentedev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.203 (Build 203) · 2026-12-19 23:38\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.202...v1.0.203",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.203",
+          "date": "2026-12-19T15:38:16Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.202...v1.0.203",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2a1a976a.ipa",
+          "size": 59003235,
+          "buildVersion": "203",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.203",
+      "versionDate": "2026-12-19T15:38:16Z",
+      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.202...v1.0.203",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2a1a976a.ipa",
+      "size": 59003235,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "DieHao",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.5 (Build 0.9.5) · 2026-12-19 23:05\n\n- release: v0.9.5",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
+      "tintColor": "#DIEHAO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.5",
+          "date": "2026-12-19T15:05:09Z",
+          "localizedDescription": "- release: v0.9.5",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-1ee603af.ipa",
+          "size": 22652906,
+          "buildVersion": "0.9.5",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.5",
+      "versionDate": "2026-12-19T15:05:09Z",
+      "versionDescription": "- release: v0.9.5",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-1ee603af.ipa",
+      "size": 22652906,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nRegitela 来自 GitHub 开源项目 ichitaso/Regitela，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.1 (Build 1) · 2026-12-19 22:19\n\n- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\n- Minor fixes",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Regitela.png",
+      "tintColor": "#REGITELA",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-19T14:19:36Z",
+          "localizedDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\n- Minor fixes",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-6e587a34.ipa",
+          "size": 4147230,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.1",
+      "versionDate": "2026-12-19T14:19:36Z",
+      "versionDescription": "- Mach-O viewer: CPU, platform and minimum OS, code signature, entitlements, linked libraries and segments for executables and dylibs\n- Extract tar, gz, bz2, xz, deb and other archives, not just zip\n- Minor fixes",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-6e587a34.ipa",
+      "size": 4147230,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Regram",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nRegram 是基于 Telegram iOS 源码的第三方 Telegram 客户端，支持消息过滤、AI 翻译和语音转文字等增强功能。\n\nRegram 来自 GitHub 开源项目 RegramDev/Regram-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv13.5 (Build 34673) · 2026-12-19 22:01\n\n## 更新内容\n\n### 新功能与模型更新\n\n- **ReSieve 升级至 1.6.0**：\n  - 更新为 `2026-12-19.1` 模型权重（判定阈值 `0.96`，最大转换误差 `0.001088`，Core ML SHA-256 `07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7`），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- **Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）**：\n  - 上线官方 AltStore / SideStore v2 软件源：`https://reza.vki.im/source.json`（一键导入页 `https://reza.vki.im`），在 **设置 → Reza Pro → 管理与工具 → Reza 更新** 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（`https://reza.vki.im/update/latest.json`）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- **不活跃群组与频道一键清理（#61）**：\n  - 新增 **设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理**（支持全局设置搜索与深链 `tg://rg/settings?page=inactiveChats`）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置**服务端核验**（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- **受保护会话强制转发（#60）**：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- **ReSieve 批量标为正常与脱敏训练数据集导出（#58、#61）**：\n  - 过滤记录页多选工具栏新增「批量标为正常」（可选仅此消息 / 当前会话 / 全局相似），单行左滑新增快速「标为正常」。\n  - 新增「导出脱敏训练数据集」，在本地自动将网址、邮箱、`@提及` 与长数字脱敏并重映射字符区间偏移，分享前弹出脱敏内容预览供人工确认。\n\n### 问题修复\n\n- **默认发消息格式（#60）**：修复发送图片、视频、文件、音频附件时说明文字未套用「默认发送格式」的问题（避开代码块、引用、自定义表情与 `/命令`，不影响编辑旧消息）。\n- **侧载版提现按钮（#60）**：将非内购的 TON 提现与 Stars 统计/提现入口与 StoreKit IAP 限制解耦，侧载环境保留提现功能。\n- **ChatList v2 左滑串组（#60）**：开启分页视图裁剪边界，并在切换分组或横滑手势开始时自动收起已展开的侧滑操作栏。\n- **群聊天滚到底部气泡重叠（#62）**：在 `CoreVirtualListView` 重叠滚动与即时跳转时及时清理残留 `carouselExitOverlay`、补齐 CA 提前结束回调并收紧预加载边距。\n- **群聊未读回应 ❤️ 按钮无反应（#60）**：修复 `min` 增量更新丢失 `isUnseen`、论坛未存消息 `threadId` 归一化、连点取消查询与过期角标自清理。\n- **本地评级角标错位（#60）**：修复资料页本地评级角标首次显示或重现时错位到左上角的问题，同步 `SettingsScreen` 状态快照并修复设置页输入框焦点。\n- **截图水印去 Regram 品牌（#60）**：移除全部 9 套含 Regram 字样的旧水印，仅保留探头橘猫（Reza）与知秋（Zhiqiu）。\n- **本地会员服务端校验冲突（#60）**：将账号上限、自定义表情发送/面板、语音转文字试用、多回应、大字幕上限、富文本发送、消息特效与整聊翻译切回真实会员判断，保留纯本地装扮。\n- **下载 / 上传偶尔卡死（#60）**：修复 Rust worker 会话遇 `PROTOCOL_ERROR_ANSWER_LOST` 槽位挂死、分片上传 5 秒超时活锁、并发分片过高、关闭加速误关 FetchV2、V1 下载/刷新引用挂起与 MtProtoKit CDN 死锁。\n- **数据存储体积膨胀（#55）**：修复 `Postbox` 磁盘占用计算误用 `st_blocks * st_blksize`（APFS 4096 字节）导致 `_partial` 未完整下载文件体积膨胀 8 倍的问题，改为标准 `st_blocks * 512`。\n- **ReSieve 纠错与样本管理（#58、#59、#60）**：新增 URL / `@提及` / 数字归一化模板与字符 3-gram 相似度保护，支持显式范围下带文案媒体传播；修复全局纠错顺序非确定性、警示词误屏蔽语义模型预测、`confirmPending` 遗留 `.trim` 不确定标签、语义缓存命中漏录及列表预览缓存 epoch 失效。\n\n## 从旧版升级\n\n- `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34673.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34673.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（93/93）、`run-bridge-checks.py`、`run-chat-list-checks.py`、`run-restart-checks.py`、`SettingsCatalogTests`、`UpdateReleaseTests`、`UpdateCacheTests`、`run-background-download-checks.py`、`run-settings-runtime-checks.py`、`check-reza-branding.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 `b34672` 逐项一致。\n- 源码提交：`40da2a3238`（PR #63，Closes #55, #60, #61, #62）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34673.ipa` | 133439467 | `980bc0aa41fba5a5f1c3d1ed1038ac5cbc89d9e2faaca8ccef4ecefa835222f9` |",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#REGRAM",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-19T14:01:37Z",
+          "localizedDescription": "## 更新内容\n\n### 新功能与模型更新\n\n- **ReSieve 升级至 1.6.0**：\n  - 更新为 `2026-12-19.1` 模型权重（判定阈值 `0.96`，最大转换误差 `0.001088`，Core ML SHA-256 `07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7`），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- **Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）**：\n  - 上线官方 AltStore / SideStore v2 软件源：`https://reza.vki.im/source.json`（一键导入页 `https://reza.vki.im`），在 **设置 → Reza Pro → 管理与工具 → Reza 更新** 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（`https://reza.vki.im/update/latest.json`）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- **不活跃群组与频道一键清理（#61）**：\n  - 新增 **设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理**（支持全局设置搜索与深链 `tg://rg/settings?page=inactiveChats`）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置**服务端核验**（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- **受保护会话强制转发（#60）**：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- **ReSieve 批量标为正常与脱敏训练数据集导出（#58、#61）**：\n  - 过滤记录页多选工具栏新增「批量标为正常」（可选仅此消息 / 当前会话 / 全局相似），单行左滑新增快速「标为正常」。\n  - 新增「导出脱敏训练数据集」，在本地自动将网址、邮箱、`@提及` 与长数字脱敏并重映射字符区间偏移，分享前弹出脱敏内容预览供人工确认。\n\n### 问题修复\n\n- **默认发消息格式（#60）**：修复发送图片、视频、文件、音频附件时说明文字未套用「默认发送格式」的问题（避开代码块、引用、自定义表情与 `/命令`，不影响编辑旧消息）。\n- **侧载版提现按钮（#60）**：将非内购的 TON 提现与 Stars 统计/提现入口与 StoreKit IAP 限制解耦，侧载环境保留提现功能。\n- **ChatList v2 左滑串组（#60）**：开启分页视图裁剪边界，并在切换分组或横滑手势开始时自动收起已展开的侧滑操作栏。\n- **群聊天滚到底部气泡重叠（#62）**：在 `CoreVirtualListView` 重叠滚动与即时跳转时及时清理残留 `carouselExitOverlay`、补齐 CA 提前结束回调并收紧预加载边距。\n- **群聊未读回应 ❤️ 按钮无反应（#60）**：修复 `min` 增量更新丢失 `isUnseen`、论坛未存消息 `threadId` 归一化、连点取消查询与过期角标自清理。\n- **本地评级角标错位（#60）**：修复资料页本地评级角标首次显示或重现时错位到左上角的问题，同步 `SettingsScreen` 状态快照并修复设置页输入框焦点。\n- **截图水印去 Regram 品牌（#60）**：移除全部 9 套含 Regram 字样的旧水印，仅保留探头橘猫（Reza）与知秋（Zhiqiu）。\n- **本地会员服务端校验冲突（#60）**：将账号上限、自定义表情发送/面板、语音转文字试用、多回应、大字幕上限、富文本发送、消息特效与整聊翻译切回真实会员判断，保留纯本地装扮。\n- **下载 / 上传偶尔卡死（#60）**：修复 Rust worker 会话遇 `PROTOCOL_ERROR_ANSWER_LOST` 槽位挂死、分片上传 5 秒超时活锁、并发分片过高、关闭加速误关 FetchV2、V1 下载/刷新引用挂起与 MtProtoKit CDN 死锁。\n- **数据存储体积膨胀（#55）**：修复 `Postbox` 磁盘占用计算误用 `st_blocks * st_blksize`（APFS 4096 字节）导致 `_partial` 未完整下载文件体积膨胀 8 倍的问题，改为标准 `st_blocks * 512`。\n- **ReSieve 纠错与样本管理（#58、#59、#60）**：新增 URL / `@提及` / 数字归一化模板与字符 3-gram 相似度保护，支持显式范围下带文案媒体传播；修复全局纠错顺序非确定性、警示词误屏蔽语义模型预测、`confirmPending` 遗留 `.trim` 不确定标签、语义缓存命中漏录及列表预览缓存 epoch 失效。\n\n## 从旧版升级\n\n- `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34673.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34673.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（93/93）、`run-bridge-checks.py`、`run-chat-list-checks.py`、`run-restart-checks.py`、`SettingsCatalogTests`、`UpdateReleaseTests`、`UpdateCacheTests`、`run-background-download-checks.py`、`run-settings-runtime-checks.py`、`check-reza-branding.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 `b34672` 逐项一致。\n- 源码提交：`40da2a3238`（PR #63，Closes #55, #60, #61, #62）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34673.ipa` | 133439467 | `980bc0aa41fba5a5f1c3d1ed1038ac5cbc89d9e2faaca8ccef4ecefa835222f9` |",
+          "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
+          "size": 133439467,
+          "buildVersion": "34673",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "13.5",
+      "versionDate": "2026-12-19T14:01:37Z",
+      "versionDescription": "## 更新内容\n\n### 新功能与模型更新\n\n- **ReSieve 升级至 1.6.0**：\n  - 更新为 `2026-12-19.1` 模型权重（判定阈值 `0.96`，最大转换误差 `0.001088`，Core ML SHA-256 `07a2f5a873ccce02cf904def25d1e62c7bd40c4fce38ee95cf32bdb32896a1c7`），显著收敛入群验证、欢迎消息、新闻来源标注、开源分享与去广告讨论等高频误杀。\n- **Cloudflare AltStore / SideStore 软件源与自动更新备用源（#61）**：\n  - 上线官方 AltStore / SideStore v2 软件源：`https://reza.vki.im/source.json`（一键导入页 `https://reza.vki.im`），在 **设置 → Reza Pro → 管理与工具 → Reza 更新** 页面提供「添加到 AltStore / SideStore 源」与「复制源地址」入口。\n  - 当 GitHub API 触发 403/429 限流或网络不可达时，应用内更新器自动回退至 Cloudflare 备用源（`https://reza.vki.im/update/latest.json`）及镜像下载，全程保持完整字节大小与 SHA-256 校验。\n- **不活跃群组与频道一键清理（#61）**：\n  - 新增 **设置 → Reza Pro → 管理与工具 → 不活跃群组与频道清理**（支持全局设置搜索与深链 `tg://rg/settings?page=inactiveChats`）。\n  - 支持按 30/90/180/365 天、群组/频道与归档筛选，内置**服务端核验**（分批只读核对真实最新消息时间、未读数与成员状态）、点击直达会话检查、安全全选与批量退出；退出本人创建的群组或频道时绝不会全员解散。\n- **受保护会话强制转发（#60）**：\n  - 开启「允许保存受保护内容」后，禁止转发频道/群聊的长按菜单与多选底栏提供「强制转发」与「保存到收藏夹」。\n  - 在本地拉取并克隆媒体到新本地资源，保留相册分组、格式实体、剧透与文字说明并以全新消息重发（严格排除阅后即焚私密媒体）。\n- **ReSieve 批量标为正常与脱敏训练数据集导出（#58、#61）**：\n  - 过滤记录页多选工具栏新增「批量标为正常」（可选仅此消息 / 当前会话 / 全局相似），单行左滑新增快速「标为正常」。\n  - 新增「导出脱敏训练数据集」，在本地自动将网址、邮箱、`@提及` 与长数字脱敏并重映射字符区间偏移，分享前弹出脱敏内容预览供人工确认。\n\n### 问题修复\n\n- **默认发消息格式（#60）**：修复发送图片、视频、文件、音频附件时说明文字未套用「默认发送格式」的问题（避开代码块、引用、自定义表情与 `/命令`，不影响编辑旧消息）。\n- **侧载版提现按钮（#60）**：将非内购的 TON 提现与 Stars 统计/提现入口与 StoreKit IAP 限制解耦，侧载环境保留提现功能。\n- **ChatList v2 左滑串组（#60）**：开启分页视图裁剪边界，并在切换分组或横滑手势开始时自动收起已展开的侧滑操作栏。\n- **群聊天滚到底部气泡重叠（#62）**：在 `CoreVirtualListView` 重叠滚动与即时跳转时及时清理残留 `carouselExitOverlay`、补齐 CA 提前结束回调并收紧预加载边距。\n- **群聊未读回应 ❤️ 按钮无反应（#60）**：修复 `min` 增量更新丢失 `isUnseen`、论坛未存消息 `threadId` 归一化、连点取消查询与过期角标自清理。\n- **本地评级角标错位（#60）**：修复资料页本地评级角标首次显示或重现时错位到左上角的问题，同步 `SettingsScreen` 状态快照并修复设置页输入框焦点。\n- **截图水印去 Regram 品牌（#60）**：移除全部 9 套含 Regram 字样的旧水印，仅保留探头橘猫（Reza）与知秋（Zhiqiu）。\n- **本地会员服务端校验冲突（#60）**：将账号上限、自定义表情发送/面板、语音转文字试用、多回应、大字幕上限、富文本发送、消息特效与整聊翻译切回真实会员判断，保留纯本地装扮。\n- **下载 / 上传偶尔卡死（#60）**：修复 Rust worker 会话遇 `PROTOCOL_ERROR_ANSWER_LOST` 槽位挂死、分片上传 5 秒超时活锁、并发分片过高、关闭加速误关 FetchV2、V1 下载/刷新引用挂起与 MtProtoKit CDN 死锁。\n- **数据存储体积膨胀（#55）**：修复 `Postbox` 磁盘占用计算误用 `st_blocks * st_blksize`（APFS 4096 字节）导致 `_partial` 未完整下载文件体积膨胀 8 倍的问题，改为标准 `st_blocks * 512`。\n- **ReSieve 纠错与样本管理（#58、#59、#60）**：新增 URL / `@提及` / 数字归一化模板与字符 3-gram 相似度保护，支持显式范围下带文案媒体传播；修复全局纠错顺序非确定性、警示词误屏蔽语义模型预测、`confirmPending` 遗留 `.trim` 不确定标签、语义缓存命中漏录及列表预览缓存 epoch 失效。\n\n## 从旧版升级\n\n- `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34673.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34673.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（93/93）、`run-bridge-checks.py`、`run-chat-list-checks.py`、`run-restart-checks.py`、`SettingsCatalogTests`、`UpdateReleaseTests`、`UpdateCacheTests`、`run-background-download-checks.py`、`run-settings-runtime-checks.py`、`check-reza-branding.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 `b34672` 逐项一致。\n- 源码提交：`40da2a3238`（PR #63，Closes #55, #60, #61, #62）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34673.ipa` | 133439467 | `980bc0aa41fba5a5f1c3d1ed1038ac5cbc89d9e2faaca8ccef4ecefa835222f9` |",
+      "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
+      "size": 133439467,
+      "minOSVersion": "15.0"
+    },
     {
       "name": "Antunes",
       "bundleIdentifier": "app.antunes.ios",
@@ -435,38 +627,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "OpenCode Mobile",
-      "bundleIdentifier": "app.getopencode.mobile",
-      "developerName": "alvarolorentedev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.202 (Build 202) · 2026-12-19 03:37\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.201...v1.0.202",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.202",
-          "date": "2026-12-18T19:37:39Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.201...v1.0.202",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-4b5b70f0.ipa",
-          "size": 59001530,
-          "buildVersion": "202",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.202",
-      "versionDate": "2026-12-18T19:37:39Z",
-      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.201...v1.0.202",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-4b5b70f0.ipa",
-      "size": 59001530,
-      "minOSVersion": "16.4"
-    },
-    {
       "name": "BiliSail",
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
@@ -588,38 +748,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
       "size": 156220183,
       "minOSVersion": "18.0"
-    },
-    {
-      "name": "DieHao",
-      "bundleIdentifier": "com.ldjx.accountmanager",
-      "developerName": "ldjx7",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.4 (Build 0.9.4) · 2026-12-18 15:01\n\n- fix(android): convert Array<String> to List<String> for LegacyCookieVault\n- release: v0.9.4",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
-      "tintColor": "#DIEHAO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.4",
-          "date": "2026-12-18T07:01:56Z",
-          "localizedDescription": "- fix(android): convert Array<String> to List<String> for LegacyCookieVault\n- release: v0.9.4",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-09bd7663.ipa",
-          "size": 23500870,
-          "buildVersion": "0.9.4",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.4",
-      "versionDate": "2026-12-18T07:01:56Z",
-      "versionDescription": "- fix(android): convert Array<String> to List<String> for LegacyCookieVault\n- release: v0.9.4",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-09bd7663.ipa",
-      "size": 23500870,
-      "minOSVersion": "16.0"
     },
     {
       "name": "MacroHard Todo",
@@ -1075,38 +1203,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "Sshairy",
-      "bundleIdentifier": "dev.sshairy.sshairy",
-      "developerName": "Marchen-orz",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nSshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。\n\nSshairy 来自 GitHub 开源项目 Marchen-orz/Sshairy，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.4.4 (Build 40) · 2026-12-16 17:11\n\n# Sshairy 0.4.4\n\n<!-- zh -->\n修复 macOS 上 Airy 光标显示错位和终端方向键导航问题。手机端可切换界面风格，侧边面板可拖动收起。\n\n## macOS\n\n- Airy 输入框的光标和选区高亮恢复正常，不再停在行尾。终端连接或刷新状态时不再抢走正在编辑的输入框焦点（#19）。\n- 在 shell 提示符下，`⌥←` / `⌥→` 按词移动，`⌘←` / `⌘→` 跳到行首或行尾，不再插入 `;3D` 之类的字符。逐词采纳灰字补全改为 `⌃⌘→`（#18）。\n\n## 外观\n\n- 手机端「我的」页可实时切换晴空、积云和凝露，导航、卡片、底部弹窗和终端按键栏都随风格调整。\n- 侧边面板拖过一半即可收起，拖回来会重新展开。凝露标签页加了阴影，积云、凝露和手机端的输入框统一为凹入样式。\n- 隐私遮罩改为磨砂效果，完全盖住底下的字符。手机端切换隐私模式更流畅。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n\n[查看自 v0.4.3 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.4.3...v0.4.4)\n<!-- /zh -->\n\n<!-- en -->\nFixes the Airy caret and terminal arrow-key navigation on macOS. Switch interface styles on your phone and drag side panels closed.\n\n## macOS\n\n- The Airy caret and selection highlight follow the text again instead of staying at the end of the line. Terminal connection and status updates no longer take focus from the field you are editing (#19).\n- At a shell prompt, `⌥←` / `⌥→` move by word and `⌘←` / `⌘→` jump to the start or end of the line instead of inserting text such as `;3D`. Accepting one word of a suggestion moves to `⌃⌘→` (#18).\n\n## Appearance\n\n- Switch between Clear, Cumulus and Dew live from the Me tab on your phone. Navigation, cards, bottom sheets and the terminal key bar follow the style.\n- Drag a side panel past halfway to close it, or back to reopen it. Dew tabs gain shadows, and text fields share the same inset look in Cumulus, Dew and on mobile.\n- The privacy mask is now frosted and fully hides the characters underneath. Toggling privacy mode on mobile is smoother.\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0 and later has separate `arm64-v8a`, `armeabi-v7a`, and `x86_64` APKs signed with the existing preview certificate, so they install over earlier versions\n- iOS has an unsigned IPA that you sign yourself before installing\n\n[View all commits since v0.4.3](https://github.com/Marchen-orz/sshairy/compare/v0.4.3...v0.4.4)\n<!-- /en -->",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Sshairy.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.4.4",
-          "date": "2026-12-16T09:11:53Z",
-          "localizedDescription": "# Sshairy 0.4.4\n\n<!-- zh -->\n修复 macOS 上 Airy 光标显示错位和终端方向键导航问题。手机端可切换界面风格，侧边面板可拖动收起。\n\n## macOS\n\n- Airy 输入框的光标和选区高亮恢复正常，不再停在行尾。终端连接或刷新状态时不再抢走正在编辑的输入框焦点（#19）。\n- 在 shell 提示符下，`⌥←` / `⌥→` 按词移动，`⌘←` / `⌘→` 跳到行首或行尾，不再插入 `;3D` 之类的字符。逐词采纳灰字补全改为 `⌃⌘→`（#18）。\n\n## 外观\n\n- 手机端「我的」页可实时切换晴空、积云和凝露，导航、卡片、底部弹窗和终端按键栏都随风格调整。\n- 侧边面板拖过一半即可收起，拖回来会重新展开。凝露标签页加了阴影，积云、凝露和手机端的输入框统一为凹入样式。\n- 隐私遮罩改为磨砂效果，完全盖住底下的字符。手机端切换隐私模式更流畅。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n\n[查看自 v0.4.3 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.4.3...v0.4.4)\n<!-- /zh -->\n\n<!-- en -->\nFixes the Airy caret and terminal arrow-key navigation on macOS. Switch interface styles on your phone and drag side panels closed.\n\n## macOS\n\n- The Airy caret and selection highlight follow the text again instead of staying at the end of the line. Terminal connection and status updates no longer take focus from the field you are editing (#19).\n- At a shell prompt, `⌥←` / `⌥→` move by word and `⌘←` / `⌘→` jump to the start or end of the line instead of inserting text such as `;3D`. Accepting one word of a suggestion moves to `⌃⌘→` (#18).\n\n## Appearance\n\n- Switch between Clear, Cumulus and Dew live from the Me tab on your phone. Navigation, cards, bottom sheets and the terminal key bar follow the style.\n- Drag a side panel past halfway to close it, or back to reopen it. Dew tabs gain shadows, and text fields share the same inset look in Cumulus, Dew and on mobile.\n- The privacy mask is now frosted and fully hides the characters underneath. Toggling privacy mode on mobile is smoother.\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0 and later has separate `arm64-v8a`, `armeabi-v7a`, and `x86_64` APKs signed with the existing preview certificate, so they install over earlier versions\n- iOS has an unsigned IPA that you sign yourself before installing\n\n[View all commits since v0.4.3](https://github.com/Marchen-orz/sshairy/compare/v0.4.3...v0.4.4)\n<!-- /en -->",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-d5c4af28.ipa",
-          "size": 25217055,
-          "buildVersion": "40",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.4.4",
-      "versionDate": "2026-12-16T09:11:53Z",
-      "versionDescription": "# Sshairy 0.4.4\n\n<!-- zh -->\n修复 macOS 上 Airy 光标显示错位和终端方向键导航问题。手机端可切换界面风格，侧边面板可拖动收起。\n\n## macOS\n\n- Airy 输入框的光标和选区高亮恢复正常，不再停在行尾。终端连接或刷新状态时不再抢走正在编辑的输入框焦点（#19）。\n- 在 shell 提示符下，`⌥←` / `⌥→` 按词移动，`⌘←` / `⌘→` 跳到行首或行尾，不再插入 `;3D` 之类的字符。逐词采纳灰字补全改为 `⌃⌘→`（#18）。\n\n## 外观\n\n- 手机端「我的」页可实时切换晴空、积云和凝露，导航、卡片、底部弹窗和终端按键栏都随风格调整。\n- 侧边面板拖过一半即可收起，拖回来会重新展开。凝露标签页加了阴影，积云、凝露和手机端的输入框统一为凹入样式。\n- 隐私遮罩改为磨砂效果，完全盖住底下的字符。手机端切换隐私模式更流畅。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n\n[查看自 v0.4.3 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.4.3...v0.4.4)\n<!-- /zh -->\n\n<!-- en -->\nFixes the Airy caret and terminal arrow-key navigation on macOS. Switch interface styles on your phone and drag side panels closed.\n\n## macOS\n\n- The Airy caret and selection highlight follow the text again instead of staying at the end of the line. Terminal connection and status updates no longer take focus from the field you are editing (#19).\n- At a shell prompt, `⌥←` / `⌥→` move by word and `⌘←` / `⌘→` jump to the start or end of the line instead of inserting text such as `;3D`. Accepting one word of a suggestion moves to `⌃⌘→` (#18).\n\n## Appearance\n\n- Switch between Clear, Cumulus and Dew live from the Me tab on your phone. Navigation, cards, bottom sheets and the terminal key bar follow the style.\n- Drag a side panel past halfway to close it, or back to reopen it. Dew tabs gain shadows, and text fields share the same inset look in Cumulus, Dew and on mobile.\n- The privacy mask is now frosted and fully hides the characters underneath. Toggling privacy mode on mobile is smoother.\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0 and later has separate `arm64-v8a`, `armeabi-v7a`, and `x86_64` APKs signed with the existing preview certificate, so they install over earlier versions\n- iOS has an unsigned IPA that you sign yourself before installing\n\n[View all commits since v0.4.3](https://github.com/Marchen-orz/sshairy/compare/v0.4.3...v0.4.4)\n<!-- /en -->",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-d5c4af28.ipa",
-      "size": 25217055,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "CarCanvas",
       "bundleIdentifier": "com.carcanvas.wq",
       "developerName": "LinkPass888",
@@ -1500,70 +1596,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.4.1 (Build 573) · 2026-12-14 21:43\n\n## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.4.1",
-          "date": "2026-12-14T13:43:04Z",
-          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-a76ec8d2.ipa",
-          "size": 16942510,
-          "buildVersion": "573",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.4.1",
-      "versionDate": "2026-12-14T13:43:04Z",
-      "versionDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-a76ec8d2.ipa",
-      "size": 16942510,
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "Regram",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "developerName": "RegramDev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nRegram 是基于 Telegram iOS 源码的第三方 Telegram 客户端，支持消息过滤、AI 翻译和语音转文字等增强功能。\n\nRegram 来自 GitHub 开源项目 RegramDev/Regram-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv13.5 (Build 34672) · 2026-12-14 19:35\n\n## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`、`holeLater`、`anchorIndex` 及过滤统计），防止 `listView.opaqueTransactionState` 停滞。\n  - `.FillHole` 补洞期间不再挂载异步过滤刷新与 ReSieve 预处理，修复补洞 location ID 冲突并保留有界窗口扩张；限制双向导航窗口扩张上限并将 ReSieve `.historyView` 缓存容量提升至 `1024`。\n  - 修复高卡片同时触达上下边缘及 `laterId == nil` 时向上翻页被拉回最新端或死锁的问题，支持边缘再次拖动时重新触发分页。\n- **ReSieve 10,000 条上限死锁、去重与卡顿修复（#48、#49）**：\n  - 达到 10,000 条样本上限时（自动收集或手动纠错保存），自动按时间轮换清理最早的「待确认」记录，**绝不自动删除已确认纠错**；仅当全部 10,000 条均为已确认记录时才提示容量已满。\n  - 同一会话内重复命中的相同文本/按钮自动合并去重并递增命中次数（列表展示 `×N`），不再重复生成大量文件。\n  - 过滤记录页改为内存增量更新（保存、删除、左滑确认、批量确认及开关切换均不再全量重载磁盘 10,000 条文件），消除点击确认时的明显卡顿。\n\n### 功能改进\n- **ReSieve 批量管理、纠错范围与按会话记录控制（#48、#49）**：\n  - 记录管理区固定在记录列表上方，新增「全部 / 待确认 / 已确认」实时计数筛选、「一键清理全部待确认（保留已确认）」、左滑快速确认/删除，以及编辑模式下的「全选 / 取消全选」、「批量确认所选待确认」与「删除所选」。\n  - 纠错编辑页新增「纠错生效范围」选择：**仅此消息 / 当前会话 / 全局相似**（局部优先于全局，修改范围或删除记录立即撤销）。\n  - 单会话设置新增独立的「记录 ReSieve 样本」开关（关闭后保持正常过滤但不再保存待确认记录）及「完全豁免此会话（不过滤不记录）」一键开关。\n- **关键词 / 正则过滤规则管理（#48）**：\n  - 新增可选规则「名称 / 备注」（支持添加、列表展示与独立双字段编辑）。\n  - 菜单新增带二次确认的「清空全部规则」；导入规则时若本地已有规则，弹出选择「合并到现有规则」或「覆盖全部现有规则」。\n- **用户资料页双向联系人标识（#50）**：\n  - 基于 `mutualContact` 状态在其他普通用户资料页展示双向联系人标识（排除本人、机器人、已注销账号与官方支持号）：Profile v2 头部名称旁展示紧凑双向箭头徽标与点击说明提示，Profile v2 信息卡与旧版资料页均展示「双向联系人」条目。\n  - **设置 → 资料页**新增「显示双向联系人标识」开关（默认开启，支持全局设置搜索与备份恢复）。\n- **资料页 Reza Pro 一级菜单整合（#51）**：\n  - 将群聊/频道/用户资料页的本地备注、隐藏成员消息、成员发言特别提醒、隐藏此发送者、完全豁免此会话、关键词过滤、ReSieve、记录 ReSieve 样本、ReSieve 过滤记录与单会话防撤回收拢为单个一级入口 **「Reza Pro」**（右侧显示备注或已设置项数量摘要），点击进入原生二级设置页。\n\n## 从旧版升级\n\n- **b34671 / b34670 / b34669 / b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34672.ipa`，沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34672.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.2（`27B52`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（91/91）、`MessageFilterTests`、`SettingsCatalogTests`、`PasscodeCore` App Group 校验及 `run-settings-runtime-checks.py`、`run-bridge-checks.py`、`run-chat-list-checks.py`、`run-restart-checks.py`、`run-store-latency-checks.py`、`run-anti-revoke-checks.py`、`run-group-remark-search-checks.py`、`run-profile-navigation-color-checks.py`、`run-group-member-ui-checks.py`、`run-phone-display-checks.py`、`test_versioning.py` 与 `package.py` 全量校验通过。本版**尚未做实机覆盖安装测试**。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 `b34671` 逐项一致。\n- 源码提交：`4b33797c38f6d18a12801824caa86d0bd943e08b`（PR #52，Closes #48, #49, #50, #51）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34672.ipa` | 133504751 | `537b8314d0ed72589c93dcc8cb11ccdfaa715ba88e6430aea6d1186acf4d7f13` |",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#REGRAM",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "13.5",
-          "date": "2026-12-14T11:35:55Z",
-          "localizedDescription": "## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`、`holeLater`、`anchorIndex` 及过滤统计），防止 `listView.opaqueTransactionState` 停滞。\n  - `.FillHole` 补洞期间不再挂载异步过滤刷新与 ReSieve 预处理，修复补洞 location ID 冲突并保留有界窗口扩张；限制双向导航窗口扩张上限并将 ReSieve `.historyView` 缓存容量提升至 `1024`。\n  - 修复高卡片同时触达上下边缘及 `laterId == nil` 时向上翻页被拉回最新端或死锁的问题，支持边缘再次拖动时重新触发分页。\n- **ReSieve 10,000 条上限死锁、去重与卡顿修复（#48、#49）**：\n  - 达到 10,000 条样本上限时（自动收集或手动纠错保存），自动按时间轮换清理最早的「待确认」记录，**绝不自动删除已确认纠错**；仅当全部 10,000 条均为已确认记录时才提示容量已满。\n  - 同一会话内重复命中的相同文本/按钮自动合并去重并递增命中次数（列表展示 `×N`），不再重复生成大量文件。\n  - 过滤记录页改为内存增量更新（保存、删除、左滑确认、批量确认及开关切换均不再全量重载磁盘 10,000 条文件），消除点击确认时的明显卡顿。\n\n### 功能改进\n- **ReSieve 批量管理、纠错范围与按会话记录控制（#48、#49）**：\n  - 记录管理区固定在记录列表上方，新增「全部 / 待确认 / 已确认」实时计数筛选、「一键清理全部待确认（保留已确认）」、左滑快速确认/删除，以及编辑模式下的「全选 / 取消全选」、「批量确认所选待确认」与「删除所选」。\n  - 纠错编辑页新增「纠错生效范围」选择：**仅此消息 / 当前会话 / 全局相似**（局部优先于全局，修改范围或删除记录立即撤销）。\n  - 单会话设置新增独立的「记录 ReSieve 样本」开关（关闭后保持正常过滤但不再保存待确认记录）及「完全豁免此会话（不过滤不记录）」一键开关。\n- **关键词 / 正则过滤规则管理（#48）**：\n  - 新增可选规则「名称 / 备注」（支持添加、列表展示与独立双字段编辑）。\n  - 菜单新增带二次确认的「清空全部规则」；导入规则时若本地已有规则，弹出选择「合并到现有规则」或「覆盖全部现有规则」。\n- **用户资料页双向联系人标识（#50）**：\n  - 基于 `mutualContact` 状态在其他普通用户资料页展示双向联系人标识（排除本人、机器人、已注销账号与官方支持号）：Profile v2 头部名称旁展示紧凑双向箭头徽标与点击说明提示，Profile v2 信息卡与旧版资料页均展示「双向联系人」条目。\n  - **设置 → 资料页**新增「显示双向联系人标识」开关（默认开启，支持全局设置搜索与备份恢复）。\n- **资料页 Reza Pro 一级菜单整合（#51）**：\n  - 将群聊/频道/用户资料页的本地备注、隐藏成员消息、成员发言特别提醒、隐藏此发送者、完全豁免此会话、关键词过滤、ReSieve、记录 ReSieve 样本、ReSieve 过滤记录与单会话防撤回收拢为单个一级入口 **「Reza Pro」**（右侧显示备注或已设置项数量摘要），点击进入原生二级设置页。\n\n## 从旧版升级\n\n- **b34671 / b34670 / b34669 / b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34672.ipa`，沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34672.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.2（`27B52`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（91/91）、`MessageFilterTests`、`SettingsCatalogTests`、`PasscodeCore` App Group 校验及 `run-settings-runtime-checks.py`、`run-bridge-checks.py`、`run-chat-list-checks.py`、`run-restart-checks.py`、`run-store-latency-checks.py`、`run-anti-revoke-checks.py`、`run-group-remark-search-checks.py`、`run-profile-navigation-color-checks.py`、`run-group-member-ui-checks.py`、`run-phone-display-checks.py`、`test_versioning.py` 与 `package.py` 全量校验通过。本版**尚未做实机覆盖安装测试**。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 `b34671` 逐项一致。\n- 源码提交：`4b33797c38f6d18a12801824caa86d0bd943e08b`（PR #52，Closes #48, #49, #50, #51）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34672.ipa` | 133504751 | `537b8314d0ed72589c93dcc8cb11ccdfaa715ba88e6430aea6d1186acf4d7f13` |",
-          "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
-          "size": 133504751,
-          "buildVersion": "34672",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "13.5",
-      "versionDate": "2026-12-14T11:35:55Z",
-      "versionDescription": "## 更新内容\n\n### 问题修复\n- **重签 / 企业签包启动闪退**：\n  - 放宽 iOS 侧 `PasscodeEnvironment.configure` 对已授权 App Group 标识符的校验（允许不带 `\"group.\"` 前缀的非空已授权标识），并在 `RGAppGroupIdentifier` 中过滤空 Bundle ID 与空授权候选，修复重签/企业签包冷启动即触发 `invalidAppGroupIdentifier` 崩溃的问题。\n- **频道开启 ReSieve 向上翻页卡死（#48）**：\n  - 使用显式过滤刷新标记与 `beforeNext` 追踪的 overlay 版本替代竞态刷新 token，收紧纯过滤刷新的跳过条件（核对 `locationInput`、`isLoading`、`earlierId`、`laterId`、`holeEarlier`、`holeLater`、`anchorIndex` 及过滤统计），防止 `listView.opaqueTransactionState` 停滞。\n  - `.FillHole` 补洞期间不再挂载异步过滤刷新与 ReSieve 预处理，修复补洞 location ID 冲突并保留有界窗口扩张；限制双向导航窗口扩张上限并将 ReSieve `.historyView` 缓存容量提升至 `1024`。\n  - 修复高卡片同时触达上下边缘及 `laterId == nil` 时向上翻页被拉回最新端或死锁的问题，支持边缘再次拖动时重新触发分页。\n- **ReSieve 10,000 条上限死锁、去重与卡顿修复（#48、#49）**：\n  - 达到 10,000 条样本上限时（自动收集或手动纠错保存），自动按时间轮换清理最早的「待确认」记录，**绝不自动删除已确认纠错**；仅当全部 10,000 条均为已确认记录时才提示容量已满。\n  - 同一会话内重复命中的相同文本/按钮自动合并去重并递增命中次数（列表展示 `×N`），不再重复生成大量文件。\n  - 过滤记录页改为内存增量更新（保存、删除、左滑确认、批量确认及开关切换均不再全量重载磁盘 10,000 条文件），消除点击确认时的明显卡顿。\n\n### 功能改进\n- **ReSieve 批量管理、纠错范围与按会话记录控制（#48、#49）**：\n  - 记录管理区固定在记录列表上方，新增「全部 / 待确认 / 已确认」实时计数筛选、「一键清理全部待确认（保留已确认）」、左滑快速确认/删除，以及编辑模式下的「全选 / 取消全选」、「批量确认所选待确认」与「删除所选」。\n  - 纠错编辑页新增「纠错生效范围」选择：**仅此消息 / 当前会话 / 全局相似**（局部优先于全局，修改范围或删除记录立即撤销）。\n  - 单会话设置新增独立的「记录 ReSieve 样本」开关（关闭后保持正常过滤但不再保存待确认记录）及「完全豁免此会话（不过滤不记录）」一键开关。\n- **关键词 / 正则过滤规则管理（#48）**：\n  - 新增可选规则「名称 / 备注」（支持添加、列表展示与独立双字段编辑）。\n  - 菜单新增带二次确认的「清空全部规则」；导入规则时若本地已有规则，弹出选择「合并到现有规则」或「覆盖全部现有规则」。\n- **用户资料页双向联系人标识（#50）**：\n  - 基于 `mutualContact` 状态在其他普通用户资料页展示双向联系人标识（排除本人、机器人、已注销账号与官方支持号）：Profile v2 头部名称旁展示紧凑双向箭头徽标与点击说明提示，Profile v2 信息卡与旧版资料页均展示「双向联系人」条目。\n  - **设置 → 资料页**新增「显示双向联系人标识」开关（默认开启，支持全局设置搜索与备份恢复）。\n- **资料页 Reza Pro 一级菜单整合（#51）**：\n  - 将群聊/频道/用户资料页的本地备注、隐藏成员消息、成员发言特别提醒、隐藏此发送者、完全豁免此会话、关键词过滤、ReSieve、记录 ReSieve 样本、ReSieve 过滤记录与单会话防撤回收拢为单个一级入口 **「Reza Pro」**（右侧显示备注或已设置项数量摘要），点击进入原生二级设置页。\n\n## 从旧版升级\n\n- **b34671 / b34670 / b34669 / b34668 / b34667 / b34666** 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，也可下载下方 `Reza-13.5-b34672.ipa`，沿用原安装方式覆盖安装。\n- **b34665 及更早版本**请下载下方 `Reza-13.5-b34672.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.2（`27B52`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64 Release` 构建（含 13 份匹配 dSYM）；`RGAdFilterTests`（91/91）、`MessageFilterTests`、`SettingsCatalogTests`、`PasscodeCore` App Group 校验及 `run-settings-runtime-checks.py`、`run-bridge-checks.py`、`run-chat-list-checks.py`、`run-restart-checks.py`、`run-store-latency-checks.py`、`run-anti-revoke-checks.py`、`run-group-remark-search-checks.py`、`run-profile-navigation-color-checks.py`、`run-group-member-ui-checks.py`、`run-phone-display-checks.py`、`test_versioning.py` 与 `package.py` 全量校验通过。本版**尚未做实机覆盖安装测试**。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes 和全部 entitlements 与 `b34671` 逐项一致。\n- 源码提交：`4b33797c38f6d18a12801824caa86d0bd943e08b`（PR #52，Closes #48, #49, #50, #51）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34672.ipa` | 133504751 | `537b8314d0ed72589c93dcc8cb11ccdfaa715ba88e6430aea6d1186acf4d7f13` |",
-      "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
-      "size": 133504751,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "HGhub",
       "bundleIdentifier": "com.hghub.player",
       "developerName": "Minireel",
@@ -1665,38 +1697,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/iap2loc-0a927195.ipa",
       "size": 4484945,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Regitela",
-      "bundleIdentifier": "com.ichitaso.regitela",
-      "developerName": "ichitaso",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nRegitela 来自 GitHub 开源项目 ichitaso/Regitela，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.0 (Build 1) · 2026-12-14 05:36\n\n## What's New in 1.1.0\n\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\n- **File viewers**: files open in a viewer that fits them - text editor, hex, property list editor, read-only SQLite browser or Quick Look - and the overflow menu switches the viewer and shows a file's info.\n- Localized into 17 languages.\n\nInstall the IPA with iLoader or AltStore Classic.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Regitela.png",
-      "tintColor": "#REGITELA",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-13T21:36:42Z",
-          "localizedDescription": "## What's New in 1.1.0\n\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\n- **File viewers**: files open in a viewer that fits them - text editor, hex, property list editor, read-only SQLite browser or Quick Look - and the overflow menu switches the viewer and shows a file's info.\n- Localized into 17 languages.\n\nInstall the IPA with iLoader or AltStore Classic.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-03afb271.ipa",
-          "size": 4098466,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.1.0",
-      "versionDate": "2026-12-13T21:36:42Z",
-      "versionDescription": "## What's New in 1.1.0\n\n- **Call Recording Tone**: a new tweak that replaces the tones iOS plays when call recording starts and stops with silence of the same length. It works sideloaded on iOS 26 and 27 through the hotd0g sandbox escape, and on jailbroken devices (call recording itself needs iOS 18.1). iOS 27 sideloaded and jailbreak are tested; iOS 26 sideloaded is not tested yet. The silenced tones are locked so iOS can't rebuild them on a restart; the originals are backed up and can be restored. Some places require everyone on a call to be told it is recorded - use this only where that's allowed.\n- **Browse the mobile home**: sideloaded on iOS 26 and 27 you can open /var/mobile's Containers, Media and Library, reached read-write through the hotd0g sandbox escape, even when iCloud Drive is off. App containers are listed by name in the Containers section. iOS 27 is tested; iOS 26 sideloaded is not tested yet.\n- **File viewers**: files open in a viewer that fits them - text editor, hex, property list editor, read-only SQLite browser or Quick Look - and the overflow menu switches the viewer and shows a file's info.\n- Localized into 17 languages.\n\nInstall the IPA with iLoader or AltStore Classic.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-03afb271.ipa",
-      "size": 4098466,
-      "minOSVersion": "17.0"
     },
     {
       "name": "ForceDuo",
