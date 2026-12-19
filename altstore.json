@@ -7,11 +7,75 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.duke486.pixez.ipad",
-    "dev.sshairy.sshairy",
-    "app.getopencode.mobile"
+    "app.panda.ios",
+    "com.mirazbakis.altload",
+    "com.duke486.pixez.ipad"
   ],
   "apps": [
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.14 (Build 21) · 2026-12-20 03:44\n\n## 本次更新亮点（桌面 1.2.15 / Android 1.2.14 / iOS 1.2.14 / TV 1.2.10）\n\n### 手机与平板\n\n- **浏览与搜索**　调整首页推荐、继续观看、频道海报和搜索结果的间距与字号，统一按钮、弹层、加载和错误状态。修复部分 Android 设备上海报中间出现横线、搜索按钮紧挨和播放图标偏移的问题。\n- **播放与返回**　重新排布竖屏和横屏控件，修复线路、画质、倍速菜单重叠或缺少样式的问题。补全演职员头像，进入人物作品页后隐藏底部导航。按返回键先收起当前菜单，再回到上一页。\n- **Android 兼容性**　修复旧版 WebView 打开线路管理时报错的问题。高密度窄屏手机的界面最多缩小 6%，窗口与页面使用不透明底色。\n\n### 搜索与播放\n\n- **拼音全拼**　用电视遥控器输入 `LBXX` 或 `labixiaoxin` 都能找到《蜡笔小新》。完整匹配优先，支持多音字、数字和长片名。手机、平板和桌面同步支持。[#39](https://github.com/7788dev/PandaTv/issues/39)\n- **记住手选线路**　同一次运行中，换集、重试和重新进入同一作品时沿用手选线路。手选线路缺集时可重试、换线或恢复「自动选择」。只有一条线路也能打开菜单，其他结果会陆续补齐，TV 保留遥控器焦点。[#43](https://github.com/7788dev/PandaTv/issues/43)\n- **剧集匹配**　同一作品在不同站点被标为电视剧或动漫时，结合片名、年份、地区和分集判断。修复《假面骑士V3》等作品在有完整分集时仍提示找不到片源的问题。[#44](https://github.com/7788dev/PandaTv/issues/44)\n- **弹幕**　调整滚动和固定弹幕的轨道，减少遮挡。修复缓冲时弹幕继续移动、手动匹配显示旧结果等问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.15/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.15-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.15-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.15-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.15-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.15-linux-amd64.deb` | `sudo apt install ./Panda-1.2.15-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.14.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.14-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50527226209)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50529303685) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50530333107) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 447 项单元测试、24 项发布工具测试、43 项桌面离线回归和 152 项移动端回归。另有 18 项移动端用例按平台跳过。Android 手机与平板通过 28 项单元测试，TV 通过 315 项。iPhone 和 iPad 通过模拟器测试。\n- 在华为 GLK-AL00 和 vivo V2123A 上分轮检查布局与交互。桌面和移动端共用的匹配逻辑与 TV 端分别用非凡的真实目录核对《假面骑士V3》，均识别出第 1 至 52 集。验证范围为分集目录。\n\n**完整提交对比** [v1.2.14…v1.2.15](https://github.com/7788dev/PandaTv/compare/v1.2.14...v1.2.15)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.14",
+          "date": "2026-12-19T19:44:47Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.15 / Android 1.2.14 / iOS 1.2.14 / TV 1.2.10）\n\n### 手机与平板\n\n- **浏览与搜索**　调整首页推荐、继续观看、频道海报和搜索结果的间距与字号，统一按钮、弹层、加载和错误状态。修复部分 Android 设备上海报中间出现横线、搜索按钮紧挨和播放图标偏移的问题。\n- **播放与返回**　重新排布竖屏和横屏控件，修复线路、画质、倍速菜单重叠或缺少样式的问题。补全演职员头像，进入人物作品页后隐藏底部导航。按返回键先收起当前菜单，再回到上一页。\n- **Android 兼容性**　修复旧版 WebView 打开线路管理时报错的问题。高密度窄屏手机的界面最多缩小 6%，窗口与页面使用不透明底色。\n\n### 搜索与播放\n\n- **拼音全拼**　用电视遥控器输入 `LBXX` 或 `labixiaoxin` 都能找到《蜡笔小新》。完整匹配优先，支持多音字、数字和长片名。手机、平板和桌面同步支持。[#39](https://github.com/7788dev/PandaTv/issues/39)\n- **记住手选线路**　同一次运行中，换集、重试和重新进入同一作品时沿用手选线路。手选线路缺集时可重试、换线或恢复「自动选择」。只有一条线路也能打开菜单，其他结果会陆续补齐，TV 保留遥控器焦点。[#43](https://github.com/7788dev/PandaTv/issues/43)\n- **剧集匹配**　同一作品在不同站点被标为电视剧或动漫时，结合片名、年份、地区和分集判断。修复《假面骑士V3》等作品在有完整分集时仍提示找不到片源的问题。[#44](https://github.com/7788dev/PandaTv/issues/44)\n- **弹幕**　调整滚动和固定弹幕的轨道，减少遮挡。修复缓冲时弹幕继续移动、手动匹配显示旧结果等问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.15/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.15-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.15-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.15-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.15-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.15-linux-amd64.deb` | `sudo apt install ./Panda-1.2.15-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.14.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.14-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50527226209)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50529303685) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50530333107) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 447 项单元测试、24 项发布工具测试、43 项桌面离线回归和 152 项移动端回归。另有 18 项移动端用例按平台跳过。Android 手机与平板通过 28 项单元测试，TV 通过 315 项。iPhone 和 iPad 通过模拟器测试。\n- 在华为 GLK-AL00 和 vivo V2123A 上分轮检查布局与交互。桌面和移动端共用的匹配逻辑与 TV 端分别用非凡的真实目录核对《假面骑士V3》，均识别出第 1 至 52 集。验证范围为分集目录。\n\n**完整提交对比** [v1.2.14…v1.2.15](https://github.com/7788dev/PandaTv/compare/v1.2.14...v1.2.15)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-588a1329.ipa",
+          "size": 3821237,
+          "buildVersion": "21",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.14",
+      "versionDate": "2026-12-19T19:44:47Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.15 / Android 1.2.14 / iOS 1.2.14 / TV 1.2.10）\n\n### 手机与平板\n\n- **浏览与搜索**　调整首页推荐、继续观看、频道海报和搜索结果的间距与字号，统一按钮、弹层、加载和错误状态。修复部分 Android 设备上海报中间出现横线、搜索按钮紧挨和播放图标偏移的问题。\n- **播放与返回**　重新排布竖屏和横屏控件，修复线路、画质、倍速菜单重叠或缺少样式的问题。补全演职员头像，进入人物作品页后隐藏底部导航。按返回键先收起当前菜单，再回到上一页。\n- **Android 兼容性**　修复旧版 WebView 打开线路管理时报错的问题。高密度窄屏手机的界面最多缩小 6%，窗口与页面使用不透明底色。\n\n### 搜索与播放\n\n- **拼音全拼**　用电视遥控器输入 `LBXX` 或 `labixiaoxin` 都能找到《蜡笔小新》。完整匹配优先，支持多音字、数字和长片名。手机、平板和桌面同步支持。[#39](https://github.com/7788dev/PandaTv/issues/39)\n- **记住手选线路**　同一次运行中，换集、重试和重新进入同一作品时沿用手选线路。手选线路缺集时可重试、换线或恢复「自动选择」。只有一条线路也能打开菜单，其他结果会陆续补齐，TV 保留遥控器焦点。[#43](https://github.com/7788dev/PandaTv/issues/43)\n- **剧集匹配**　同一作品在不同站点被标为电视剧或动漫时，结合片名、年份、地区和分集判断。修复《假面骑士V3》等作品在有完整分集时仍提示找不到片源的问题。[#44](https://github.com/7788dev/PandaTv/issues/44)\n- **弹幕**　调整滚动和固定弹幕的轨道，减少遮挡。修复缓冲时弹幕继续移动、手动匹配显示旧结果等问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.15/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.15-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.15-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.15-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.15-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.15-linux-amd64.deb` | `sudo apt install ./Panda-1.2.15-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.14.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.14-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50527226209)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50529303685) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50530333107) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 447 项单元测试、24 项发布工具测试、43 项桌面离线回归和 152 项移动端回归。另有 18 项移动端用例按平台跳过。Android 手机与平板通过 28 项单元测试，TV 通过 315 项。iPhone 和 iPad 通过模拟器测试。\n- 在华为 GLK-AL00 和 vivo V2123A 上分轮检查布局与交互。桌面和移动端共用的匹配逻辑与 TV 端分别用非凡的真实目录核对《假面骑士V3》，均识别出第 1 至 52 集。验证范围为分集目录。\n\n**完整提交对比** [v1.2.14…v1.2.15](https://github.com/7788dev/PandaTv/compare/v1.2.14...v1.2.15)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-588a1329.ipa",
+      "size": 3821237,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.7.0 (Build 26) · 2026-12-20 02:54\n\n## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.7.0",
+          "date": "2026-12-19T18:54:07Z",
+          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-604a251a.ipa",
+          "size": 13782775,
+          "buildVersion": "26",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.7.0",
+      "versionDate": "2026-12-19T18:54:07Z",
+      "versionDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-604a251a.ipa",
+      "size": 13782775,
+      "minOSVersion": "17.4"
+    },
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
@@ -300,38 +364,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.6.0 (Build 25) · 2026-12-19 13:55\n\n## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-19T05:55:11Z",
-          "localizedDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-ce5990ad.ipa",
-          "size": 13624072,
-          "buildVersion": "25",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.6.0",
-      "versionDate": "2026-12-19T05:55:11Z",
-      "versionDescription": "## AltLoad 2.6.0\n\nThree new languages, and a fix for the Install screen on iOS 17.\n\n### New\n- **Vietnamese, Indonesian and Traditional Chinese.** AltLoad is now in 14 languages. Pick yours in Settings › Language.\n- **Nothing left in English.** The newer texts are now translated in German, French, Italian, Russian, Simplified Chinese, Spanish, Portuguese (Brazil), Japanese and Korean too.\n- **altpair 3.0 is out of beta.** Install AltLoad with your own Apple ID from a-Shell, no computer needed: [altload.org/altpair](https://altload.org/altpair/).\n\n### Fixed\n- **The Install screen could stop scrolling on iOS 17** after AltLoad was closed and opened again. This should fix it; if it still happens, tell us in #38. On iOS 17, Refresh is now in the + menu instead of pulling down. (#38)\n\nFound a translation that sounds wrong? Open an issue and tell us.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-ce5990ad.ipa",
-      "size": 13624072,
-      "minOSVersion": "17.4"
-    },
-    {
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -593,38 +625,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-2d040e84.ipa",
       "size": 61747465,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "PandaTv",
-      "bundleIdentifier": "app.panda.ios",
-      "developerName": "7788dev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.13 (Build 20) · 2026-12-19 03:55\n\n## 本次更新亮点（桌面 1.2.14 / Android 1.2.13 / iOS 1.2.13 / TV 1.2.9）\n\n### 线路与播放\n\n- **优先播放「爱看」**　自动选线优先使用内置 DRPY「爱看」。没有匹配、缺集或播放失败时，自动尝试内置第三方等已启用片源。手动指定的线路优先，内置线路可单独停用。移除「冬片」。\n- **自己制作 DRPY 线路**　复制 [README 中的 Agent 提示词](https://github.com/7788dev/PandaTv/blob/v1.2.14/README.md#让-ai-agent-生成线路)，附上目标站点网址，让 Agent 生成单站 JSON。桌面、手机和平板可上传文件或填写远程配置地址；TV 用手机扫码上传。仅导入来源可信的配置。[#38](https://github.com/7788dev/PandaTv/issues/38)\n- **选集与切线**　先显示已找到的集数，后续结果陆续补齐。选集旁显示可用集数和已知总集数，区分连载与完结；总数不明时不猜测。修复同站线路被合并、手动切换长时间无响应的问题。[#37](https://github.com/7788dev/PandaTv/issues/37)\n\n### Android TV\n\n- **直播渲染方式**　如果换台后画面比例异常，可在「设置 → 显示与声音 → 直播渲染方式」切换到 TextureView，不影响点播。[#41](https://github.com/7788dev/PandaTv/issues/41)\n- **弹幕与菜单**　使用 DanmakuFlameMaster 渲染弹幕，调整排布和同步；修复进入网盘管理时顶部菜单遮挡内容的问题。\n- **网盘线路**　保留扫码管理时按插件授权的方式。登录和退出后刷新线路及选集，避免将普通直链或站点标识中的数字误判为网盘资源。[#36](https://github.com/7788dev/PandaTv/issues/36)\n\n### 手机与平板\n\n- **Android 插件与网盘**　确认插件前可核对来源和 SHA-256。确认运行不等于允许访问网盘，按插件单独授权或撤销。插件变更或不再支持某网盘时仍可退出账号。[#36](https://github.com/7788dev/PandaTv/issues/36)\n- **旧版 WebView**　修复部分 Android 7 平板因缺少 `AbortController` 而无法使用的问题。[#35](https://github.com/7788dev/PandaTv/issues/35)\n- **Fake-IP 网络**　修复 Android TVBox 插件请求对路由器 Fake-IP 域名解析结果的误拦截，保留对直接填写的保留地址和私网目标的限制。[#40](https://github.com/7788dev/PandaTv/issues/40)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.14/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.14-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.14-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。若首次启动被拦截，参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.14-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.14-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.14-linux-amd64.deb` | `sudo apt install ./Panda-1.2.14-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.13.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.13-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.9.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50361986483)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50364520504) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50367691816) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 433 项单元测试、24 项发布工具测试、43 项桌面离线回归及 143 项移动端回归。另有 17 项移动端用例因平台不适用跳过。\n- Android 手机与 TV 通过单元测试、兼容性检查和打包；iPhone、iPad 通过模拟器测试。旧版 WebView 和 Fake-IP 由回归用例覆盖，未在反馈中的华为 M3、乐视电视或同款代理路由器上复测。\n\n**完整提交对比** [v1.2.13…v1.2.14](https://github.com/7788dev/PandaTv/compare/v1.2.13...v1.2.14)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.13",
-          "date": "2026-12-18T19:55:29Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.14 / Android 1.2.13 / iOS 1.2.13 / TV 1.2.9）\n\n### 线路与播放\n\n- **优先播放「爱看」**　自动选线优先使用内置 DRPY「爱看」。没有匹配、缺集或播放失败时，自动尝试内置第三方等已启用片源。手动指定的线路优先，内置线路可单独停用。移除「冬片」。\n- **自己制作 DRPY 线路**　复制 [README 中的 Agent 提示词](https://github.com/7788dev/PandaTv/blob/v1.2.14/README.md#让-ai-agent-生成线路)，附上目标站点网址，让 Agent 生成单站 JSON。桌面、手机和平板可上传文件或填写远程配置地址；TV 用手机扫码上传。仅导入来源可信的配置。[#38](https://github.com/7788dev/PandaTv/issues/38)\n- **选集与切线**　先显示已找到的集数，后续结果陆续补齐。选集旁显示可用集数和已知总集数，区分连载与完结；总数不明时不猜测。修复同站线路被合并、手动切换长时间无响应的问题。[#37](https://github.com/7788dev/PandaTv/issues/37)\n\n### Android TV\n\n- **直播渲染方式**　如果换台后画面比例异常，可在「设置 → 显示与声音 → 直播渲染方式」切换到 TextureView，不影响点播。[#41](https://github.com/7788dev/PandaTv/issues/41)\n- **弹幕与菜单**　使用 DanmakuFlameMaster 渲染弹幕，调整排布和同步；修复进入网盘管理时顶部菜单遮挡内容的问题。\n- **网盘线路**　保留扫码管理时按插件授权的方式。登录和退出后刷新线路及选集，避免将普通直链或站点标识中的数字误判为网盘资源。[#36](https://github.com/7788dev/PandaTv/issues/36)\n\n### 手机与平板\n\n- **Android 插件与网盘**　确认插件前可核对来源和 SHA-256。确认运行不等于允许访问网盘，按插件单独授权或撤销。插件变更或不再支持某网盘时仍可退出账号。[#36](https://github.com/7788dev/PandaTv/issues/36)\n- **旧版 WebView**　修复部分 Android 7 平板因缺少 `AbortController` 而无法使用的问题。[#35](https://github.com/7788dev/PandaTv/issues/35)\n- **Fake-IP 网络**　修复 Android TVBox 插件请求对路由器 Fake-IP 域名解析结果的误拦截，保留对直接填写的保留地址和私网目标的限制。[#40](https://github.com/7788dev/PandaTv/issues/40)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.14/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.14-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.14-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。若首次启动被拦截，参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.14-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.14-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.14-linux-amd64.deb` | `sudo apt install ./Panda-1.2.14-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.13.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.13-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.9.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50361986483)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50364520504) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50367691816) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 433 项单元测试、24 项发布工具测试、43 项桌面离线回归及 143 项移动端回归。另有 17 项移动端用例因平台不适用跳过。\n- Android 手机与 TV 通过单元测试、兼容性检查和打包；iPhone、iPad 通过模拟器测试。旧版 WebView 和 Fake-IP 由回归用例覆盖，未在反馈中的华为 M3、乐视电视或同款代理路由器上复测。\n\n**完整提交对比** [v1.2.13…v1.2.14](https://github.com/7788dev/PandaTv/compare/v1.2.13...v1.2.14)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-9f6ffd0a.ipa",
-          "size": 3781826,
-          "buildVersion": "20",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.13",
-      "versionDate": "2026-12-18T19:55:29Z",
-      "versionDescription": "## 本次更新亮点（桌面 1.2.14 / Android 1.2.13 / iOS 1.2.13 / TV 1.2.9）\n\n### 线路与播放\n\n- **优先播放「爱看」**　自动选线优先使用内置 DRPY「爱看」。没有匹配、缺集或播放失败时，自动尝试内置第三方等已启用片源。手动指定的线路优先，内置线路可单独停用。移除「冬片」。\n- **自己制作 DRPY 线路**　复制 [README 中的 Agent 提示词](https://github.com/7788dev/PandaTv/blob/v1.2.14/README.md#让-ai-agent-生成线路)，附上目标站点网址，让 Agent 生成单站 JSON。桌面、手机和平板可上传文件或填写远程配置地址；TV 用手机扫码上传。仅导入来源可信的配置。[#38](https://github.com/7788dev/PandaTv/issues/38)\n- **选集与切线**　先显示已找到的集数，后续结果陆续补齐。选集旁显示可用集数和已知总集数，区分连载与完结；总数不明时不猜测。修复同站线路被合并、手动切换长时间无响应的问题。[#37](https://github.com/7788dev/PandaTv/issues/37)\n\n### Android TV\n\n- **直播渲染方式**　如果换台后画面比例异常，可在「设置 → 显示与声音 → 直播渲染方式」切换到 TextureView，不影响点播。[#41](https://github.com/7788dev/PandaTv/issues/41)\n- **弹幕与菜单**　使用 DanmakuFlameMaster 渲染弹幕，调整排布和同步；修复进入网盘管理时顶部菜单遮挡内容的问题。\n- **网盘线路**　保留扫码管理时按插件授权的方式。登录和退出后刷新线路及选集，避免将普通直链或站点标识中的数字误判为网盘资源。[#36](https://github.com/7788dev/PandaTv/issues/36)\n\n### 手机与平板\n\n- **Android 插件与网盘**　确认插件前可核对来源和 SHA-256。确认运行不等于允许访问网盘，按插件单独授权或撤销。插件变更或不再支持某网盘时仍可退出账号。[#36](https://github.com/7788dev/PandaTv/issues/36)\n- **旧版 WebView**　修复部分 Android 7 平板因缺少 `AbortController` 而无法使用的问题。[#35](https://github.com/7788dev/PandaTv/issues/35)\n- **Fake-IP 网络**　修复 Android TVBox 插件请求对路由器 Fake-IP 域名解析结果的误拦截，保留对直接填写的保留地址和私网目标的限制。[#40](https://github.com/7788dev/PandaTv/issues/40)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.14/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.14-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.14-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。若首次启动被拦截，参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.14-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.14-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.14-linux-amd64.deb` | `sudo apt install ./Panda-1.2.14-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.13.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.13-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.9.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50361986483)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50364520504) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50367691816) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 433 项单元测试、24 项发布工具测试、43 项桌面离线回归及 143 项移动端回归。另有 17 项移动端用例因平台不适用跳过。\n- Android 手机与 TV 通过单元测试、兼容性检查和打包；iPhone、iPad 通过模拟器测试。旧版 WebView 和 Fake-IP 由回归用例覆盖，未在反馈中的华为 M3、乐视电视或同款代理路由器上复测。\n\n**完整提交对比** [v1.2.13…v1.2.14](https://github.com/7788dev/PandaTv/compare/v1.2.13...v1.2.14)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-9f6ffd0a.ipa",
-      "size": 3781826,
-      "minOSVersion": "15.0"
     },
     {
       "name": "BiliSail",
