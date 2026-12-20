@@ -7,17 +7,256 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.mirazbakis.altload",
-    "com.hanlinzhou.SameDeviceCarPlayPoC",
-    "nz.zheha.poki"
+    "com.duke486.pixez.ipad",
+    "com.ldjx.accountmanager",
+    "app.antunes.ios"
   ],
   "apps": [
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.4.4 (Build 576) · 2026-12-21 01:26\n\n## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly\n\n### macOS (Limited Support)\n- Officially introducing the Mac edition (`PixAP-macOS.dmg`), currently experimental in beta with limited support\n- Includes desktop window resizing, menu bar integration, keyboard/mouse viewing and novel paging, and Finder folder saving, with ongoing improvements ahead",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.4.4",
+          "date": "2026-12-20T17:26:01Z",
+          "localizedDescription": "## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly\n\n### macOS (Limited Support)\n- Officially introducing the Mac edition (`PixAP-macOS.dmg`), currently experimental in beta with limited support\n- Includes desktop window resizing, menu bar integration, keyboard/mouse viewing and novel paging, and Finder folder saving, with ongoing improvements ahead",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-4cfe5e7e.ipa",
+          "size": 17240268,
+          "buildVersion": "576",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.4.4",
+      "versionDate": "2026-12-20T17:26:01Z",
+      "versionDescription": "## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly\n\n### macOS (Limited Support)\n- Officially introducing the Mac edition (`PixAP-macOS.dmg`), currently experimental in beta with limited support\n- Includes desktop window resizing, menu bar integration, keyboard/mouse viewing and novel paging, and Finder folder saving, with ongoing improvements ahead",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-4cfe5e7e.ipa",
+      "size": 17240268,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "DieHao",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.6 (Build 0.9.6) · 2026-12-21 01:24\n\n- release: v0.9.6\n- chore: update community QR labels to group 3 and author QQ/WeChat\n- chore: update community QR codes to group 3 and author QQ",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
+      "tintColor": "#DIEHAO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.6",
+          "date": "2026-12-20T17:24:08Z",
+          "localizedDescription": "- release: v0.9.6\n- chore: update community QR labels to group 3 and author QQ/WeChat\n- chore: update community QR codes to group 3 and author QQ",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-82487b00.ipa",
+          "size": 23068308,
+          "buildVersion": "0.9.6",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.6",
+      "versionDate": "2026-12-20T17:24:08Z",
+      "versionDescription": "- release: v0.9.6\n- chore: update community QR labels to group 3 and author QQ/WeChat\n- chore: update community QR codes to group 3 and author QQ",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-82487b00.ipa",
+      "size": 23068308,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv4.5 · 2026-12-21 00:40\n\nAntunes 4.5 主要更新：新增双播放器底栏，主副播放器各自拥有独立歌单，支持同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换；新增支持原画质导入、静音循环播放和横竖屏分别设置的视频壁纸；Android Auto 车载浏览与播放控制上线，Android 端还新增 Safari 底栏与竖式底栏，五种底栏风格可自由切换；iOS 新增 CarPlay 独立开关，授权版本可开启车载功能。同步优化全局滚动流畅度及设置页、搜索和长歌单的性能，完善横屏播放器的歌词布局、下拉退出与按钮配色，并修复 iOS 自建玻璃与 Android 锁屏播放器的多项问题。\n\n## 一、新增功能\n\n1. **双播放器底栏**：支持独立歌单、同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换。\n2. **视频壁纸**：支持原画质导入、静音循环播放，横屏与竖屏可分别设置。\n3. **Android Auto**：支持在车载端浏览歌单及播放控制。\n4. **五种底栏风格（Android）**：新增 Safari 底栏与竖式底栏，支持五种底栏风格自由切换。\n5. **本地聚合长按删除**：支持长按删除自建歌单。\n6. **CarPlay 独立开关（iOS）**：新增 CarPlay 独立开关，授权版本可开启车载功能。\n\n## 二、优化与修复\n\n7. **滚动流畅度**：优化全局滚动体验，减少页面切换卡顿、掉帧及动画丢失。\n8. **页面加载与滚动性能**：优化设置页、搜索页及长歌单的加载与滚动性能。\n9. **横屏歌词布局**：横屏播放器歌词固定居左并上下铺满，竖屏歌词设置保持独立、不受影响。\n10. **横屏下拉退出**：恢复横屏播放器顶部下拉退出功能。\n11. **横屏按钮配色**：横屏播放器右上角按钮的选中背景及图标颜色随封面自适应。\n12. **竖式底栏交互**：切换板块后保持展开状态。\n13. **锁屏全屏封面（iOS）**：优化缓存与切歌过渡，减少空白占位。\n14. **锁屏播放器兼容性（Android）**：改善部分设备进度条及播放控制按钮缺失的问题。\n15. **自建玻璃播放器配色（iOS）**：修正播放器底部控件的深浅配色。\n16. **评论区闪烁修复（iOS）**：修复自建玻璃模式下长按评论出现闪烁的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.5.apk` | 4.5（versionCode 45） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.5.ipa` | 4.5（build 62） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.5` 分支，上一个发布分支是 `4.4`。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "4.5",
+          "date": "2026-12-20T16:40:17Z",
+          "localizedDescription": "Antunes 4.5 主要更新：新增双播放器底栏，主副播放器各自拥有独立歌单，支持同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换；新增支持原画质导入、静音循环播放和横竖屏分别设置的视频壁纸；Android Auto 车载浏览与播放控制上线，Android 端还新增 Safari 底栏与竖式底栏，五种底栏风格可自由切换；iOS 新增 CarPlay 独立开关，授权版本可开启车载功能。同步优化全局滚动流畅度及设置页、搜索和长歌单的性能，完善横屏播放器的歌词布局、下拉退出与按钮配色，并修复 iOS 自建玻璃与 Android 锁屏播放器的多项问题。\n\n## 一、新增功能\n\n1. **双播放器底栏**：支持独立歌单、同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换。\n2. **视频壁纸**：支持原画质导入、静音循环播放，横屏与竖屏可分别设置。\n3. **Android Auto**：支持在车载端浏览歌单及播放控制。\n4. **五种底栏风格（Android）**：新增 Safari 底栏与竖式底栏，支持五种底栏风格自由切换。\n5. **本地聚合长按删除**：支持长按删除自建歌单。\n6. **CarPlay 独立开关（iOS）**：新增 CarPlay 独立开关，授权版本可开启车载功能。\n\n## 二、优化与修复\n\n7. **滚动流畅度**：优化全局滚动体验，减少页面切换卡顿、掉帧及动画丢失。\n8. **页面加载与滚动性能**：优化设置页、搜索页及长歌单的加载与滚动性能。\n9. **横屏歌词布局**：横屏播放器歌词固定居左并上下铺满，竖屏歌词设置保持独立、不受影响。\n10. **横屏下拉退出**：恢复横屏播放器顶部下拉退出功能。\n11. **横屏按钮配色**：横屏播放器右上角按钮的选中背景及图标颜色随封面自适应。\n12. **竖式底栏交互**：切换板块后保持展开状态。\n13. **锁屏全屏封面（iOS）**：优化缓存与切歌过渡，减少空白占位。\n14. **锁屏播放器兼容性（Android）**：改善部分设备进度条及播放控制按钮缺失的问题。\n15. **自建玻璃播放器配色（iOS）**：修正播放器底部控件的深浅配色。\n16. **评论区闪烁修复（iOS）**：修复自建玻璃模式下长按评论出现闪烁的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.5.apk` | 4.5（versionCode 45） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.5.ipa` | 4.5（build 62） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.5` 分支，上一个发布分支是 `4.4`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8568fc8a.ipa",
+          "size": 12599017,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.4",
+          "date": "2026-12-19T10:54:03Z",
+          "localizedDescription": "Antunes 4.4 主要更新：iOS 新增可全局启用的 Anyu 自建玻璃与磨砂强度调节，搜索栏、长按菜单、弹层和关闭按钮统一玻璃质感；双端横屏播放页焕新为双栏布局，封面边框即可查看并拖动播放进度。iOS 同时支持管理其他已保存账号的歌单、按账号保存搜索历史、关闭系统播放器歌词，自定义音源列表也会在数量较多时折叠收纳。搜索封面匹配、QQ 音乐封面补全、锁屏动态封面准备、竖式底栏识别、触控反馈覆盖、设置记忆与多账号歌单稳定性同步改进。\n\n## 一、新增功能\n\n1. **自建玻璃外观（iOS）**：支持全局启用 Anyu 风格磨砂玻璃并调节磨砂强度；搜索栏、长按操作菜单、弹层和关闭按钮统一适配自建玻璃。\n2. **横屏播放页焕新（iOS / Android）**：采用全新双栏布局，封面边框进度条可直接拖动或点按跳转；支持歌词、评论、待播清单切换、星标收藏及自定义底部按钮，旋转屏幕时保持竖屏面板状态，并支持横屏下滑关闭。\n3. **多账号歌单管理（iOS）**：可直接打开并管理其他已保存账号创建的歌单，支持移除歌单及「我喜欢的音乐」中的歌曲。\n4. **搜索历史（iOS）**：按账号独立保存最近搜索，自动记录并支持单条删除、清空。\n5. **系统播放器歌词开关（iOS）**：可在「设置 → 播放器」关闭锁屏和控制中心歌词，改为显示歌名与歌手。\n6. **自定义音源收纳**：导入 3 个及以上音源时默认折叠，按需展开列表。\n\n## 二、优化与修复\n\n7. **搜索与封面更准确**：优化热搜、歌手、专辑封面的匹配；热搜中的歌手条目改为头像展示且不会误触发播放；QQ 音乐封面缺失时自动补全。\n8. **锁屏动态封面（iOS）**：提前准备 iOS 26 锁屏动态封面预览，减少切歌时封面闪烁。\n9. **竖式底栏（iOS）**：触发按钮显示当前板块图标，支持点按展开、长按切换账号，并修复部分机型横屏误判。\n10. **触控反馈（iOS）**：扩大反馈覆盖范围，横屏控制、歌词点按、封面流、迷你播放条及下载/歌单操作均有触感反馈。\n11. **设置体验（iOS）**：记住设置分组的展开状态与浏览位置。\n12. **多账号歌单稳定性**：修复其他账号歌单缓存、喜欢状态及移除歌曲异常，移除前校验来源与曲目，避免误删或删错。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.4.apk` | 4.4（versionCode 44） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.4.ipa` | 4.4（build 61） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.4` 分支，上一个发布分支是 `4.3`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-f352258a.ipa",
+          "size": 12488536,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.3",
+          "date": "2026-12-18T08:12:55Z",
+          "localizedDescription": "Antunes 4.3 双端同步更新。这一版让曲库真正跟着你走：断网也能查看已登录账号的资料、喜欢与歌单，打开已缓存的歌单，已下载的歌曲可以直接离线播放，恢复联网后自动刷新。点歌也更快：热搜里能匹配到同名歌曲的关键词可以直接播放，横屏每日推荐可选 Cover Flow 封面流；iOS 新增可展开、收起的竖式底栏，长按即可切换账号，Apple Music 风格播放页支持播放时自动收起操控栏。同时优化了高档音源下载、离线播放状态与歌单内搜索，修复滚动歌名点击热区和存储统计等问题。\n\n## 一、新增功能\n\n1. **离线曲库（iOS / Android）**：断网也能查看已登录账号的资料、喜欢和创建或收藏的歌单，并打开已缓存的歌单；已下载的歌曲可在离线歌单中直接查看和播放，恢复联网后自动刷新。\n2. **竖式底栏（iOS）**：在「底栏风格」中选择竖式底栏。轻点右下角圆钮可展开或收起竖排板块，长按圆钮可快速切换账号；板块较多时可滚动查看。\n3. **热搜榜单直接点歌（iOS / Android）**：能匹配到同名歌曲的热搜关键词会显示播放按钮，点一下即可播放；歌手、话题类热搜仍进入搜索，也可长按或通过菜单选择「搜索关键词」。\n4. **每日推荐横屏封面流（iOS / Android）**：封面样式选择 Cover Flow 后，横屏查看每日推荐会显示可滑动的封面流，支持点封面播放、随机播放和刷新。\n5. **Apple Music 风格播放页支持自动收起操控栏（iOS）**：开启「播放时收起操控栏」后，播放中会自动隐藏操控栏；轻点原操控区域即可唤回，不会误触歌词。\n\n## 二、优化与修复\n\n6. **离线播放更可靠**：断网时可自动使用已下载或已缓存版本，并按实际音质显示；修复 Android 离线播放已下载歌曲时状态识别异常，以及切换音质时显示短暂丢失的问题。\n7. **高档音源下载更稳定**：优化网易云超清母带、沉浸声等音源的下载与回退；QQ 音乐 Hi-Res、臻品母带等无损以上音源遇到失效地址会自动刷新，下载列表如实显示实际档位。\n8. **iOS 26 过渡更顺滑**：自定义底栏下打开或收起正在播放页时也使用原生封面缩放转场；优化 Safari 底栏迷你播放条在展开、折叠时的布局稳定性。\n9. **Safari 底栏跟随板块排序**：播放键右侧的独立圆形入口会显示最右侧板块，调整板块顺序后同步生效。\n10. **iOS 歌单内查找更方便**：渐变或封面流样式下也能直接搜索歌单；本地聚合歌单支持按专辑名筛选。\n11. **修复播放页滚动文字点击不准**：长歌名、歌手信息滚动时，点击歌手或专辑仍能准确跳转。\n12. **修复存储占用重复计算**：已下载歌曲与离线镜像共用同一文件时，不再重复计入占用空间。\n13. **底栏设置更简洁**：将相关底栏选项整合为「底栏风格」选择；板块管理中锁定「我的」不可关闭时，仍可自由调整排序。\n14. **账号与热搜体验优化**：账号较多时，快速切换账号的列表可滚动查看；连续点击热搜或切换平台、账号时，不会出现结果错乱或显示上一个账号的数据。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.3.ipa` | 4.3（构建号 60） | iOS 17 及以上 |\n| Android | `Antunes-4.3.apk` | 4.3（versionCode 43） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.3` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.2`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6aa51259.ipa",
+          "size": 12277299,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.2",
+          "date": "2026-12-17T17:04:02Z",
+          "localizedDescription": "Antunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n## 一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。\n7. 新增 Safari 风格底栏选项：iOS 26 可选原生底栏与迷你播放条，默认保持原样。\n\n## 二、优化与修复\n\n8. 双端统一板块管理行高和间距。\n9. 缩小底栏歌词开关与下方板块的间距，保留分隔效果。\n10. 板块切换改用左右平移动画，减少闪烁。\n11. Android 同时稳定了缓冲期间的播放状态，暂停键和封面不会因缓冲被误判为暂停而变化。\n12. 歌曲加入歌单成功后立即刷新当前歌单、列表和收藏状态。\n13. 取消无版权歌曲置灰和点击限制，依次尝试可用来源，全部失败后再提示。\n14. 更新双端底栏图标样式，漫游入口采用新波纹造型。\n15. 精简推荐页设置：各板块默认展示，不再逐项开关；平台顺序和分组统一收进推荐页板块，未设置时默认横屏分组。\n16. 修复 QQ 音乐 SQ 下载被误判损坏、重复下载后降为 HQ 的问题，排除有损音源冒充无损；下载列表显示实际验证音质和下载目标档位。\n17. 修复 iOS 汽水音乐资料异常时头像、我喜欢的音乐和创建的歌单偶发消失的问题。\n18. 修复从搜索结果打开部分 QQ 音乐公开歌单异常的问题。\n19. 优化 iOS 全平台收藏页按钮布局，随机播放不再被挤成两行。\n20. 避免切换模式时触发整个窗口的过渡动画。\n21. 新歌曲加载期间保留原有界面和背景色，避免瞬间切回默认背景。\n22. 优化连续快速切换模式时的界面稳定性。\n23. 优化 Safari 底栏首次播放时的页面重建问题。\n24. 优化两套底栏的粗、细图标。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.2.ipa` | 4.2（构建号 59） | iOS 17 及以上 |\n| Android | `Antunes-4.2.apk` | 4.2（versionCode 42） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.2` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.1`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-396b019d.ipa",
+          "size": 12208469,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.1",
+          "date": "2026-12-16T12:56:06Z",
+          "localizedDescription": "Antunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n## 一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n## 二、代码精简\n\n- 清理 6 个无效函数及其相关代码。\n- 合并重复的歌单操作逻辑。\n- 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n- 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n- 拆分播放器模型、播放引擎事件和进度条组件。\n- 保留历史播放器回退实现。\n\n## 三、功能与体验\n\n1. 新增全平台收藏，汇总所有已登录账号的收藏歌曲，可查看全部或单独账号，支持搜索、播放全部、随机播放与刷新；单账号加载失败不影响其他账号。\n2. 全平台收藏可移入创建的歌单并排序，也可移回本地聚合。\n3. 新增播放器底部常用功能管理，默认播放器可从 10 项功能中选择 2–5 项并调整顺序；Apple Music 播放器保持原生布局。\n4. 新增平台主题色开关，关闭后界面统一使用黑白主色。\n5. 新增播放来源说明，设置中可查看各来源的播放路径与适用说明。\n6. 每日推荐支持下拉刷新，可强制获取最新内容，失败时保留原有列表并提示。\n7. Apple Music 风格播放器底部新增播放方式按钮，可切换随机播放、列表循环和单曲循环。\n8. Apple Music 风格播放器及部分横屏播放页的歌名、歌手、专辑与链接文本过长时横向滚动显示；默认播放器歌词页顶部保持 4.0 的单行样式。\n9. Android 歌曲长按菜单重新分组，整合播放、下一首播放、下载、收藏、歌单、评论、专辑、歌手与复制链接等操作。\n10. Apple Music 风格播放器点击封面改为切换歌词显示。\n11. 重做 iOS Apple Music 风格播放器歌词滚动，支持逐行跟随、手动滑动浏览，并在拖动进度后同步定位。\n12. 优化 iOS 播放页超长歌词句子的显示，避免单行溢出。\n13. Apple Music 风格播放器歌词改用系统字体，与 Coda 风格保持一致。\n14. 修正 Android 播放进度条与音量条填充宽度显示不准确的问题。\n15. 修复酷狗音乐部分歌曲评论取不到或评论错位的问题。\n16. 优化歌单选择弹窗尺寸，并调整 Android Apple Music 播放器评论面板样式。\n17. 优化「我的」页：喜欢歌曲显示数量，搜索入口常驻，歌单补充平台来源标注。\n18. 优化 iOS 歌单与专辑详情页底部留白，减少多余空档。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.1.ipa` | 4.1（构建号 58） | iOS 17 及以上 |\n| Android | `Antunes-4.1.apk` | 4.1（versionCode 41） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.1` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.0`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-283bcb7c.ipa",
+          "size": 12082116,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "4.5",
+      "versionDate": "2026-12-20T16:40:17Z",
+      "versionDescription": "Antunes 4.5 主要更新：新增双播放器底栏，主副播放器各自拥有独立歌单，支持同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换；新增支持原画质导入、静音循环播放和横竖屏分别设置的视频壁纸；Android Auto 车载浏览与播放控制上线，Android 端还新增 Safari 底栏与竖式底栏，五种底栏风格可自由切换；iOS 新增 CarPlay 独立开关，授权版本可开启车载功能。同步优化全局滚动流畅度及设置页、搜索和长歌单的性能，完善横屏播放器的歌词布局、下拉退出与按钮配色，并修复 iOS 自建玻璃与 Android 锁屏播放器的多项问题。\n\n## 一、新增功能\n\n1. **双播放器底栏**：支持独立歌单、同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换。\n2. **视频壁纸**：支持原画质导入、静音循环播放，横屏与竖屏可分别设置。\n3. **Android Auto**：支持在车载端浏览歌单及播放控制。\n4. **五种底栏风格（Android）**：新增 Safari 底栏与竖式底栏，支持五种底栏风格自由切换。\n5. **本地聚合长按删除**：支持长按删除自建歌单。\n6. **CarPlay 独立开关（iOS）**：新增 CarPlay 独立开关，授权版本可开启车载功能。\n\n## 二、优化与修复\n\n7. **滚动流畅度**：优化全局滚动体验，减少页面切换卡顿、掉帧及动画丢失。\n8. **页面加载与滚动性能**：优化设置页、搜索页及长歌单的加载与滚动性能。\n9. **横屏歌词布局**：横屏播放器歌词固定居左并上下铺满，竖屏歌词设置保持独立、不受影响。\n10. **横屏下拉退出**：恢复横屏播放器顶部下拉退出功能。\n11. **横屏按钮配色**：横屏播放器右上角按钮的选中背景及图标颜色随封面自适应。\n12. **竖式底栏交互**：切换板块后保持展开状态。\n13. **锁屏全屏封面（iOS）**：优化缓存与切歌过渡，减少空白占位。\n14. **锁屏播放器兼容性（Android）**：改善部分设备进度条及播放控制按钮缺失的问题。\n15. **自建玻璃播放器配色（iOS）**：修正播放器底部控件的深浅配色。\n16. **评论区闪烁修复（iOS）**：修复自建玻璃模式下长按评论出现闪烁的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.5.apk` | 4.5（versionCode 45） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.5.ipa` | 4.5（build 62） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.5` 分支，上一个发布分支是 `4.4`。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8568fc8a.ipa",
+      "size": 12599017,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "iOS 26/27 文件管理与缓存清理工具",
+      "localizedDescription": "📖 应用介绍\n\nWQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和系统容器。\n\n注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.9.80 (Build 143) · 2026-12-20 23:32\n\n自动同步：WQ Files 0.9.80 (Build 143)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest ro\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.80",
+          "date": "2026-12-20T15:32:45Z",
+          "localizedDescription": "自动同步：WQ Files 0.9.80 (Build 143)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest ro\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-77d31eeb.ipa",
+          "size": 4250537,
+          "buildVersion": "143",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.30",
+          "date": "2026-11-26T11:23:06Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and faster lists.\n\n## New\n\n- **Shortcuts actions:** WQ Files now adds actions to the Shortcuts app, for shortcuts and automations.\n  - **Files:** List Folder, Get File, Save File, Copy, Move, Rename, New Folder and Delete. They take full paths and work in any app's container, like the file browser.\n  - **Apps:** Clean App Caches and Back Up App Data, by bundle identifier. Clean App Caches also takes the identifier of an app extension, as the Cache Cleaner lists them.\n  - List Folder and Get File always work. Everything that changes files needs **Settings → Allow Shortcuts to Change Files**, which is off until you turn it on. Deleting and cleaning also need **Allow Deleting**.\n  - The actions follow the app's rules: deleted files go to Recently Deleted, a replaced file is kept in Backups, and nothing is replaced by accident: Copy and Save File give \"Name 2\" for a name that is taken, and Move, Rename and New Folder refuse it.\n  - An action that had to wait more than 20 seconds because WQ Files was busy is not run, so nothing is changed after Shortcuts has reported a failure.\n  - Most action names and descriptions in the Shortcuts app are in English for now.\n  - See [Shortcuts](https://github.com/kolbicz/WQFiles#shortcuts) in the README.\n- **Cache Cleaner:** the long-press menu of an app has **Copy Bundle ID**, handy for the Shortcuts actions.\n\n## Fixed\n\n### Files and folders\n\n- **Sort by Size:** when folder sizes finished measuring, the list was put in the new order but the rows on screen weren't. A tap, a swipe to delete or the long-press menu could then act on a different item than the row showed. The rows follow the order now.\n- **Folder sizes after an error:** after pulling down on a folder that first couldn't be listed, sizes were not measured until you left and came back.\n- **Folders with é, ü, Korean or similar characters in their path** could leave the access cache stuck, so every folder was refused until **Settings → Reset Access Cache**. They open normally now, and a cache that is already stuck is repaired on its own.\n- **Folders WQ Files couldn't open** were sometimes reported as cleaned or deleted, with nothing removed. They are reported as not accessible.\n- **Pictures over 4 MB** showed cut off, or as a hex dump. They are read whole and scaled down for viewing.\n- **Alphabet index** with Folders on Top listed its letters out of order in folders that hold both folders and files.\n- **Container roots and WQ Files' own backup folders** could be moved or renamed in the file browser. They are refused, as deleting them already was.\n- **Renaming, moving or uploading a file to a `-wal` or `-journal` name** next to a database another app has open is refused, as creating one already was.\n- **Importing several files with Keep Both:** when a database got a new name (\"db 2.sqlite\"), its `-wal` and `-shm` files kept their old names and landed next to the database that was already there, which could damage it. They now get the same new name.\n\n### Apps and backups\n\n- **Import as Backup:** on some devices nothing could be selected in the Files sheet ([#72](https://github.com/kolbicz/WQFiles/issues/72)). It now asks first whether you want to pick a file or a folder, and writes to the Log what the Files sheet returned.\n- **An interrupted restore that can't be undone** (the app was removed or reinstalled since, or its safety backup was deleted) blocked every restore of every app, with the same message at each launch. It is closed with a note that says where the data from before is.\n- **Imported backups with only Documents or only Library:** restoring one emptied the other folder of the app. It is left as it is now, and the import says when a folder is missing.\n- **Import as Backup** says how many symbolic links in the ZIP were left out, instead of calling the result verified without a word.\n- **A restore that was refused before it started** left a full \"Before restore\" copy of the app behind while saying nothing was changed.\n- **Selecting backups to delete:** a checked backup couldn't be unchecked.\n- **Cache Cleaner:** rows you unchecked were checked again by the rescan that starts on its own after 10 minutes or after cleaning. They stay unchecked; pull down to start over.\n- **Recently Deleted:** a database is restored together with its `-wal` and `-shm` files or not at all. Before, a failed restore could still leave the database in place. A `-wal` that was deleted together with its database now comes back with it; before, the database was restored without its latest changes.\n- **Apps reinstalled or updated since the app database was written:** the app's icon, its installed/offloaded state and **Open App Bundle** could point at the bundle of an earlier install. The bundle that exists is used.\n- **Your own Cache Cleaner entries** were offered as \"Add to Cache Cleaner\" again in the file browser after the app was reinstalled. They are recognised by app.\n- **An interrupted restore** could be closed at launch as \"app removed\" when the app's folder only couldn't be seen yet. Access is asked for before that is decided.\n\n### Viewers and editors\n\n- **Custom inspectors:** a faulty script could close WQ Files, or keep every later inspector waiting behind it. Scripts are stopped after about twice the time limit in total, and a replacement that doesn't load puts the inspector from before back. Where iOS offers no time limit for\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-188325b2.ipa",
+          "size": 2268148,
+          "buildVersion": "115",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.80",
+      "versionDate": "2026-12-20T15:32:45Z",
+      "versionDescription": "自动同步：WQ Files 0.9.80 (Build 143)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest ro\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-77d31eeb.ipa",
+      "size": 4250537,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.6 · 2026-12-20 22:49\n\n1.解决：解决几处已知问题\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.2.6",
+          "date": "2026-12-20T14:49:21Z",
+          "localizedDescription": "1.解决：解决几处已知问题\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a70919bb.ipa",
+          "size": 70396121,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.5",
+          "date": "2026-12-19T23:43:28Z",
+          "localizedDescription": "1.解决：解决几处已知问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f749a02c.ipa",
+          "size": 70327636,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.4",
+          "date": "2026-12-19T03:55:58Z",
+          "localizedDescription": "1.调整：改动几处UI元素的细节",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-ac483c73.ipa",
+          "size": 70320106,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.3",
+          "date": "2026-12-18T14:52:37Z",
+          "localizedDescription": "1.调整：改动几处UI元素的细节",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-c4fe726c.ipa",
+          "size": 75418082,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:45:42Z",
+          "localizedDescription": "1.新增：新增一些交互动画",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f1a2ef9e.ipa",
+          "size": 75436904,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:58:27Z",
+          "localizedDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
+          "size": 75207197,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.2.6",
+      "versionDate": "2026-12-20T14:49:21Z",
+      "versionDescription": "1.解决：解决几处已知问题\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a70919bb.ipa",
+      "size": 70396121,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "AltLoad",
       "bundleIdentifier": "com.mirazbakis.altload",
       "developerName": "mirazbakis",
       "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.0 (Build 27) · 2026-12-20 20:28\n\n## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.",
+      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.0 (Build 27) · 2026-12-20 21:45\n\n## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
       "tintColor": "#5B8DEF",
       "category": "utilities",
@@ -25,10 +264,10 @@
       "versions": [
         {
           "version": "2.8.0",
-          "date": "2026-12-20T12:28:24Z",
-          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.",
+          "date": "2026-12-20T13:45:16Z",
+          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-11f80df3.ipa",
-          "size": 14257703,
+          "size": 14289219,
           "buildVersion": "27",
           "minOSVersion": "17.4"
         }
@@ -38,30 +277,30 @@
         "privacy": {}
       },
       "version": "2.8.0",
-      "versionDate": "2026-12-20T12:28:24Z",
-      "versionDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.",
+      "versionDate": "2026-12-20T13:45:16Z",
+      "versionDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n- **Choose when to check for updates.** Settings › Updates turns the automatic check on or off, and has a Check Now button. AltLoad also says when the release you have was updated since you installed it.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.\n- **SideStore asked you to sign in anyway.** SideStore and SideStore Nightly clear their sign-in when they first open, and that also removed the one AltLoad gave them. They now open signed in, with the same certificate. If yours is signed out, install it again over the one you have.\n\n<!-- built:1797774118 -->",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-11f80df3.ipa",
-      "size": 14257703,
+      "size": 14289219,
       "minOSVersion": "17.4"
     },
     {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nCarWithin 来自 GitHub 开源项目 xmz28/CarWithin，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.1 (Build 29) · 2026-12-20 20:25\n\n## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarWithin.png",
+      "name": "ReadAware",
+      "bundleIdentifier": "com.readaware.app",
+      "developerName": "ahpxex",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nReadAware 是带自进化 Agent 的电子书阅读器：跨书记住你的阅读进度与偏好，并可通过插件扩展阅读器与 Agent 能力。\n\nReadAware 来自 GitHub 开源项目 ahpxex/read-aware，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.1 (Build 0.7.1) · 2026-12-20 21:22\n\nReadAware 0.7.1 「Recalire」 gives your account a home of its own, makes sync something you can see and trust across desktop, iPhone and Android, and adds reading reminders and exporting your original book files.\n\n> **Account has its own page.** Your plan, storage, devices and recovery kit moved out of Data & Sync to **Settings → Account**, the first entry in Settings. Data & Sync keeps the sync status, Sync now, the books waiting to upload, backups and the data folder.\n\n## New\n\n- **Account page.** See who is signed in, your plan and how much of it you use, every device on your account, and your encryption and recovery kit, in one place. Plans compare in the app: the next plan, what it adds and its price, with one button to upgrade (where purchase is allowed).\n- **Devices.** Every device signed in to your account is listed by name, with when it was last active. Sign any of them out from another device: it stops syncing at once and keeps its books. After your first sync on a new device, ReadAware tells you how many devices your library is now on.\n- **Recovery kit.** Save a recovery kit when you set your passphrase, or later from Settings → Account. If you forget your passphrase, connect a device with the recovery key instead. Typos are caught before anything is tried.\n- **A more generous free plan.** Reading place, highlights and notes now sync without a practical limit on every plan; the free plan caps only book files, at 50 MB.\n- **Sync you can see.** While a sync runs, the header shows it, with what is uploading or downloading; it disappears when the sync is done. Nothing shows when sync is idle.\n- **Pick up where another device left off.** With a book open, ReadAware offers the place you reached on another device. It moves there only when you choose Go there.\n- **Reading reminders.** Settings → Reminders sets reading reminders and alarms that ring as system notifications on desktop, iPhone and Android, and the agent can set them when you ask. On desktop, ReadAware can keep running in the system tray so reminders still ring after the window closes.\n- **Export original files.** Save a book's original file from its menu, or several at once from the selection toolbar, under a readable name. The agent can do it on request, and the `ra` CLI has `ra books export`.\n- **Collections on the shelf.** Drop a book on another to gather them in a new collection, or add a book to one from its menu.\n- **Docks in the reader.** Side panels float over the page unless you pin them beside it, and the top bar can be pinned above the page.\n- **Vercel AI Gateway** as an AI provider.\n\n## Improved\n\n- **Sync across devices.** Large book files upload and download part by part and resume where they stopped; a very long note or conversation no longer holds up the changes behind it; sync reconnects at once after sleep or a lost connection; removing a book frees its space on your account.\n- **Sync in plain words.** Every sync and account message speaks of books, devices and space, in all eight languages. A full library or a book too large for your plan is a calm notice of what still works, not an error.\n- **Big books.** In-book search, the shelf search and positions are much faster in long books, and search no longer gives up on very large sections.\n- **The agent's activity.** The live activity holds still while the agent works, its reasoning renders as formatted text, and replies flow in at the pace they arrive.\n- **Memory** works with stores of any size.\n\n## Fixed\n\n- A reading place is no longer taken back when the window is resized or a layout settles after syncing, and a page turned on a device with a wrong clock still wins.\n- Reading time is recorded on devices whose clock was reset.\n- Importing the same file twice at once makes one book.\n- Escape closes only the menu or dialog opened last, so a dialog inside Settings leaves Settings open.\n- The page scrolls again after dialogs close in a different order than they opened.\n- Pushing past a PDF's last page\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/ReadAware.png",
       "tintColor": "#5B8DEF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "1.2.1",
-          "date": "2026-12-20T12:25:25Z",
-          "localizedDescription": "## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-62ed9fb7.ipa",
-          "size": 6127645,
-          "buildVersion": "29",
+          "version": "0.7.1",
+          "date": "2026-12-20T13:22:04Z",
+          "localizedDescription": "ReadAware 0.7.1 「Recalire」 gives your account a home of its own, makes sync something you can see and trust across desktop, iPhone and Android, and adds reading reminders and exporting your original book files.\n\n> **Account has its own page.** Your plan, storage, devices and recovery kit moved out of Data & Sync to **Settings → Account**, the first entry in Settings. Data & Sync keeps the sync status, Sync now, the books waiting to upload, backups and the data folder.\n\n## New\n\n- **Account page.** See who is signed in, your plan and how much of it you use, every device on your account, and your encryption and recovery kit, in one place. Plans compare in the app: the next plan, what it adds and its price, with one button to upgrade (where purchase is allowed).\n- **Devices.** Every device signed in to your account is listed by name, with when it was last active. Sign any of them out from another device: it stops syncing at once and keeps its books. After your first sync on a new device, ReadAware tells you how many devices your library is now on.\n- **Recovery kit.** Save a recovery kit when you set your passphrase, or later from Settings → Account. If you forget your passphrase, connect a device with the recovery key instead. Typos are caught before anything is tried.\n- **A more generous free plan.** Reading place, highlights and notes now sync without a practical limit on every plan; the free plan caps only book files, at 50 MB.\n- **Sync you can see.** While a sync runs, the header shows it, with what is uploading or downloading; it disappears when the sync is done. Nothing shows when sync is idle.\n- **Pick up where another device left off.** With a book open, ReadAware offers the place you reached on another device. It moves there only when you choose Go there.\n- **Reading reminders.** Settings → Reminders sets reading reminders and alarms that ring as system notifications on desktop, iPhone and Android, and the agent can set them when you ask. On desktop, ReadAware can keep running in the system tray so reminders still ring after the window closes.\n- **Export original files.** Save a book's original file from its menu, or several at once from the selection toolbar, under a readable name. The agent can do it on request, and the `ra` CLI has `ra books export`.\n- **Collections on the shelf.** Drop a book on another to gather them in a new collection, or add a book to one from its menu.\n- **Docks in the reader.** Side panels float over the page unless you pin them beside it, and the top bar can be pinned above the page.\n- **Vercel AI Gateway** as an AI provider.\n\n## Improved\n\n- **Sync across devices.** Large book files upload and download part by part and resume where they stopped; a very long note or conversation no longer holds up the changes behind it; sync reconnects at once after sleep or a lost connection; removing a book frees its space on your account.\n- **Sync in plain words.** Every sync and account message speaks of books, devices and space, in all eight languages. A full library or a book too large for your plan is a calm notice of what still works, not an error.\n- **Big books.** In-book search, the shelf search and positions are much faster in long books, and search no longer gives up on very large sections.\n- **The agent's activity.** The live activity holds still while the agent works, its reasoning renders as formatted text, and replies flow in at the pace they arrive.\n- **Memory** works with stores of any size.\n\n## Fixed\n\n- A reading place is no longer taken back when the window is resized or a layout settles after syncing, and a page turned on a device with a wrong clock still wins.\n- Reading time is recorded on devices whose clock was reset.\n- Importing the same file twice at once makes one book.\n- Escape closes only the menu or dialog opened last, so a dialog inside Settings leaves Settings open.\n- The page scrolls again after dialogs close in a different order than they opened.\n- Pushing past a PDF's last page\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-91cb91d1.ipa",
+          "size": 17743024,
+          "buildVersion": "0.7.1",
           "minOSVersion": "16.0"
         }
       ],
@@ -69,11 +308,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.2.1",
-      "versionDate": "2026-12-20T12:25:25Z",
-      "versionDescription": "## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-62ed9fb7.ipa",
-      "size": 6127645,
+      "version": "0.7.1",
+      "versionDate": "2026-12-20T13:22:04Z",
+      "versionDescription": "ReadAware 0.7.1 「Recalire」 gives your account a home of its own, makes sync something you can see and trust across desktop, iPhone and Android, and adds reading reminders and exporting your original book files.\n\n> **Account has its own page.** Your plan, storage, devices and recovery kit moved out of Data & Sync to **Settings → Account**, the first entry in Settings. Data & Sync keeps the sync status, Sync now, the books waiting to upload, backups and the data folder.\n\n## New\n\n- **Account page.** See who is signed in, your plan and how much of it you use, every device on your account, and your encryption and recovery kit, in one place. Plans compare in the app: the next plan, what it adds and its price, with one button to upgrade (where purchase is allowed).\n- **Devices.** Every device signed in to your account is listed by name, with when it was last active. Sign any of them out from another device: it stops syncing at once and keeps its books. After your first sync on a new device, ReadAware tells you how many devices your library is now on.\n- **Recovery kit.** Save a recovery kit when you set your passphrase, or later from Settings → Account. If you forget your passphrase, connect a device with the recovery key instead. Typos are caught before anything is tried.\n- **A more generous free plan.** Reading place, highlights and notes now sync without a practical limit on every plan; the free plan caps only book files, at 50 MB.\n- **Sync you can see.** While a sync runs, the header shows it, with what is uploading or downloading; it disappears when the sync is done. Nothing shows when sync is idle.\n- **Pick up where another device left off.** With a book open, ReadAware offers the place you reached on another device. It moves there only when you choose Go there.\n- **Reading reminders.** Settings → Reminders sets reading reminders and alarms that ring as system notifications on desktop, iPhone and Android, and the agent can set them when you ask. On desktop, ReadAware can keep running in the system tray so reminders still ring after the window closes.\n- **Export original files.** Save a book's original file from its menu, or several at once from the selection toolbar, under a readable name. The agent can do it on request, and the `ra` CLI has `ra books export`.\n- **Collections on the shelf.** Drop a book on another to gather them in a new collection, or add a book to one from its menu.\n- **Docks in the reader.** Side panels float over the page unless you pin them beside it, and the top bar can be pinned above the page.\n- **Vercel AI Gateway** as an AI provider.\n\n## Improved\n\n- **Sync across devices.** Large book files upload and download part by part and resume where they stopped; a very long note or conversation no longer holds up the changes behind it; sync reconnects at once after sleep or a lost connection; removing a book frees its space on your account.\n- **Sync in plain words.** Every sync and account message speaks of books, devices and space, in all eight languages. A full library or a book too large for your plan is a calm notice of what still works, not an error.\n- **Big books.** In-book search, the shelf search and positions are much faster in long books, and search no longer gives up on very large sections.\n- **The agent's activity.** The live activity holds still while the agent works, its reasoning renders as formatted text, and replies flow in at the pace they arrive.\n- **Memory** works with stores of any size.\n\n## Fixed\n\n- A reading place is no longer taken back when the window is resized or a layout settles after syncing, and a page turned on a device with a wrong clock still wins.\n- Reading time is recorded on devices whose clock was reset.\n- Importing the same file twice at once makes one book.\n- Escape closes only the menu or dialog opened last, so a dialog inside Settings leaves Settings open.\n- The page scrolls again after dialogs close in a different order than they opened.\n- Pushing past a PDF's last page\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-91cb91d1.ipa",
+      "size": 17743024,
       "minOSVersion": "16.0"
     },
     {
@@ -483,109 +722,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.5 · 2026-12-20 07:43\n\n1.解决：解决几处已知问题",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.2.5",
-          "date": "2026-12-19T23:43:28Z",
-          "localizedDescription": "1.解决：解决几处已知问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f749a02c.ipa",
-          "size": 70327636,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.4",
-          "date": "2026-12-19T03:55:58Z",
-          "localizedDescription": "1.调整：改动几处UI元素的细节",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-ac483c73.ipa",
-          "size": 70320106,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.3",
-          "date": "2026-12-18T14:52:37Z",
-          "localizedDescription": "1.调整：改动几处UI元素的细节",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-c4fe726c.ipa",
-          "size": 75418082,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.2",
-          "date": "2026-12-18T00:45:42Z",
-          "localizedDescription": "1.新增：新增一些交互动画",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f1a2ef9e.ipa",
-          "size": 75436904,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-12-17T12:58:27Z",
-          "localizedDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
-          "size": 75207197,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:16:55Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
-          "size": 75200140,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.2.5",
-      "versionDate": "2026-12-19T23:43:28Z",
-      "versionDescription": "1.解决：解决几处已知问题",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f749a02c.ipa",
-      "size": 70327636,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.4.3 (Build 575) · 2026-12-20 01:36\n\n## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.4.3",
-          "date": "2026-12-19T17:36:32Z",
-          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-fabd94fa.ipa",
-          "size": 17129605,
-          "buildVersion": "575",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.4.3",
-      "versionDate": "2026-12-19T17:36:32Z",
-      "versionDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n体验优化与问题修复。\n\n- 优化收藏状态同步，详情页与各列表之间即时更新。\n- 首页顶部新增状态栏渐进模糊，偏好设置新增「图片避让状态栏」开关。\n- 支持长按作品爱心直接私密收藏，并新增「长按作品直接下载」开关。\n- 速览、画师主页、漫画、历史、小说与排行榜支持左右滑动切换子页。\n- 保存图片默认写入作品信息（可在偏好设置自定义并拖动排序），并重新梳理了偏好设置分组。\n- 修复任务进度页文字对比度偏低的问题。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nUsability refinements and bug fixes.\n\n- Improved bookmark sync so changes stay consistent across detail views and all feeds.\n- Added a subtle top status-bar blur on Home and a new \"Avoid Status Bar\" layout toggle.\n- Added long-press heart for private bookmarking and an optional \"Long-Press to Download\" toggle.\n- Added horizontal swipe switching across primary sub-tabs (Quick View, Artist, Manga, History, Novels, and Ranking).\n- Saving images now embeds artwork info by default (customizable with drag-to-reorder tags) alongside a cleaner Preferences layout.\n- Improved text contrast on the Download Jobs screen.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-fabd94fa.ipa",
-      "size": 17129605,
-      "minOSVersion": "26.0"
-    },
-    {
       "name": "Sshairy",
       "bundleIdentifier": "dev.sshairy.sshairy",
       "developerName": "Marchen-orz",
@@ -650,38 +786,6 @@
       "minOSVersion": "16.4"
     },
     {
-      "name": "DieHao",
-      "bundleIdentifier": "com.ldjx.accountmanager",
-      "developerName": "ldjx7",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.5 (Build 0.9.5) · 2026-12-19 23:05\n\n- release: v0.9.5",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
-      "tintColor": "#DIEHAO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.5",
-          "date": "2026-12-19T15:05:09Z",
-          "localizedDescription": "- release: v0.9.5",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-1ee603af.ipa",
-          "size": 22652906,
-          "buildVersion": "0.9.5",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.5",
-      "versionDate": "2026-12-19T15:05:09Z",
-      "versionDescription": "- release: v0.9.5",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-1ee603af.ipa",
-      "size": 22652906,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "Regitela",
       "bundleIdentifier": "com.ichitaso.regitela",
       "developerName": "ichitaso",
@@ -744,69 +848,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
       "size": 133439467,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv4.4 · 2026-12-19 18:54\n\nAntunes 4.4 主要更新：iOS 新增可全局启用的 Anyu 自建玻璃与磨砂强度调节，搜索栏、长按菜单、弹层和关闭按钮统一玻璃质感；双端横屏播放页焕新为双栏布局，封面边框即可查看并拖动播放进度。iOS 同时支持管理其他已保存账号的歌单、按账号保存搜索历史、关闭系统播放器歌词，自定义音源列表也会在数量较多时折叠收纳。搜索封面匹配、QQ 音乐封面补全、锁屏动态封面准备、竖式底栏识别、触控反馈覆盖、设置记忆与多账号歌单稳定性同步改进。\n\n## 一、新增功能\n\n1. **自建玻璃外观（iOS）**：支持全局启用 Anyu 风格磨砂玻璃并调节磨砂强度；搜索栏、长按操作菜单、弹层和关闭按钮统一适配自建玻璃。\n2. **横屏播放页焕新（iOS / Android）**：采用全新双栏布局，封面边框进度条可直接拖动或点按跳转；支持歌词、评论、待播清单切换、星标收藏及自定义底部按钮，旋转屏幕时保持竖屏面板状态，并支持横屏下滑关闭。\n3. **多账号歌单管理（iOS）**：可直接打开并管理其他已保存账号创建的歌单，支持移除歌单及「我喜欢的音乐」中的歌曲。\n4. **搜索历史（iOS）**：按账号独立保存最近搜索，自动记录并支持单条删除、清空。\n5. **系统播放器歌词开关（iOS）**：可在「设置 → 播放器」关闭锁屏和控制中心歌词，改为显示歌名与歌手。\n6. **自定义音源收纳**：导入 3 个及以上音源时默认折叠，按需展开列表。\n\n## 二、优化与修复\n\n7. **搜索与封面更准确**：优化热搜、歌手、专辑封面的匹配；热搜中的歌手条目改为头像展示且不会误触发播放；QQ 音乐封面缺失时自动补全。\n8. **锁屏动态封面（iOS）**：提前准备 iOS 26 锁屏动态封面预览，减少切歌时封面闪烁。\n9. **竖式底栏（iOS）**：触发按钮显示当前板块图标，支持点按展开、长按切换账号，并修复部分机型横屏误判。\n10. **触控反馈（iOS）**：扩大反馈覆盖范围，横屏控制、歌词点按、封面流、迷你播放条及下载/歌单操作均有触感反馈。\n11. **设置体验（iOS）**：记住设置分组的展开状态与浏览位置。\n12. **多账号歌单稳定性**：修复其他账号歌单缓存、喜欢状态及移除歌曲异常，移除前校验来源与曲目，避免误删或删错。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.4.apk` | 4.4（versionCode 44） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.4.ipa` | 4.4（build 61） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.4` 分支，上一个发布分支是 `4.3`。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "4.4",
-          "date": "2026-12-19T10:54:03Z",
-          "localizedDescription": "Antunes 4.4 主要更新：iOS 新增可全局启用的 Anyu 自建玻璃与磨砂强度调节，搜索栏、长按菜单、弹层和关闭按钮统一玻璃质感；双端横屏播放页焕新为双栏布局，封面边框即可查看并拖动播放进度。iOS 同时支持管理其他已保存账号的歌单、按账号保存搜索历史、关闭系统播放器歌词，自定义音源列表也会在数量较多时折叠收纳。搜索封面匹配、QQ 音乐封面补全、锁屏动态封面准备、竖式底栏识别、触控反馈覆盖、设置记忆与多账号歌单稳定性同步改进。\n\n## 一、新增功能\n\n1. **自建玻璃外观（iOS）**：支持全局启用 Anyu 风格磨砂玻璃并调节磨砂强度；搜索栏、长按操作菜单、弹层和关闭按钮统一适配自建玻璃。\n2. **横屏播放页焕新（iOS / Android）**：采用全新双栏布局，封面边框进度条可直接拖动或点按跳转；支持歌词、评论、待播清单切换、星标收藏及自定义底部按钮，旋转屏幕时保持竖屏面板状态，并支持横屏下滑关闭。\n3. **多账号歌单管理（iOS）**：可直接打开并管理其他已保存账号创建的歌单，支持移除歌单及「我喜欢的音乐」中的歌曲。\n4. **搜索历史（iOS）**：按账号独立保存最近搜索，自动记录并支持单条删除、清空。\n5. **系统播放器歌词开关（iOS）**：可在「设置 → 播放器」关闭锁屏和控制中心歌词，改为显示歌名与歌手。\n6. **自定义音源收纳**：导入 3 个及以上音源时默认折叠，按需展开列表。\n\n## 二、优化与修复\n\n7. **搜索与封面更准确**：优化热搜、歌手、专辑封面的匹配；热搜中的歌手条目改为头像展示且不会误触发播放；QQ 音乐封面缺失时自动补全。\n8. **锁屏动态封面（iOS）**：提前准备 iOS 26 锁屏动态封面预览，减少切歌时封面闪烁。\n9. **竖式底栏（iOS）**：触发按钮显示当前板块图标，支持点按展开、长按切换账号，并修复部分机型横屏误判。\n10. **触控反馈（iOS）**：扩大反馈覆盖范围，横屏控制、歌词点按、封面流、迷你播放条及下载/歌单操作均有触感反馈。\n11. **设置体验（iOS）**：记住设置分组的展开状态与浏览位置。\n12. **多账号歌单稳定性**：修复其他账号歌单缓存、喜欢状态及移除歌曲异常，移除前校验来源与曲目，避免误删或删错。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.4.apk` | 4.4（versionCode 44） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.4.ipa` | 4.4（build 61） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.4` 分支，上一个发布分支是 `4.3`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-f352258a.ipa",
-          "size": 12488536,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.3",
-          "date": "2026-12-18T08:12:55Z",
-          "localizedDescription": "Antunes 4.3 双端同步更新。这一版让曲库真正跟着你走：断网也能查看已登录账号的资料、喜欢与歌单，打开已缓存的歌单，已下载的歌曲可以直接离线播放，恢复联网后自动刷新。点歌也更快：热搜里能匹配到同名歌曲的关键词可以直接播放，横屏每日推荐可选 Cover Flow 封面流；iOS 新增可展开、收起的竖式底栏，长按即可切换账号，Apple Music 风格播放页支持播放时自动收起操控栏。同时优化了高档音源下载、离线播放状态与歌单内搜索，修复滚动歌名点击热区和存储统计等问题。\n\n## 一、新增功能\n\n1. **离线曲库（iOS / Android）**：断网也能查看已登录账号的资料、喜欢和创建或收藏的歌单，并打开已缓存的歌单；已下载的歌曲可在离线歌单中直接查看和播放，恢复联网后自动刷新。\n2. **竖式底栏（iOS）**：在「底栏风格」中选择竖式底栏。轻点右下角圆钮可展开或收起竖排板块，长按圆钮可快速切换账号；板块较多时可滚动查看。\n3. **热搜榜单直接点歌（iOS / Android）**：能匹配到同名歌曲的热搜关键词会显示播放按钮，点一下即可播放；歌手、话题类热搜仍进入搜索，也可长按或通过菜单选择「搜索关键词」。\n4. **每日推荐横屏封面流（iOS / Android）**：封面样式选择 Cover Flow 后，横屏查看每日推荐会显示可滑动的封面流，支持点封面播放、随机播放和刷新。\n5. **Apple Music 风格播放页支持自动收起操控栏（iOS）**：开启「播放时收起操控栏」后，播放中会自动隐藏操控栏；轻点原操控区域即可唤回，不会误触歌词。\n\n## 二、优化与修复\n\n6. **离线播放更可靠**：断网时可自动使用已下载或已缓存版本，并按实际音质显示；修复 Android 离线播放已下载歌曲时状态识别异常，以及切换音质时显示短暂丢失的问题。\n7. **高档音源下载更稳定**：优化网易云超清母带、沉浸声等音源的下载与回退；QQ 音乐 Hi-Res、臻品母带等无损以上音源遇到失效地址会自动刷新，下载列表如实显示实际档位。\n8. **iOS 26 过渡更顺滑**：自定义底栏下打开或收起正在播放页时也使用原生封面缩放转场；优化 Safari 底栏迷你播放条在展开、折叠时的布局稳定性。\n9. **Safari 底栏跟随板块排序**：播放键右侧的独立圆形入口会显示最右侧板块，调整板块顺序后同步生效。\n10. **iOS 歌单内查找更方便**：渐变或封面流样式下也能直接搜索歌单；本地聚合歌单支持按专辑名筛选。\n11. **修复播放页滚动文字点击不准**：长歌名、歌手信息滚动时，点击歌手或专辑仍能准确跳转。\n12. **修复存储占用重复计算**：已下载歌曲与离线镜像共用同一文件时，不再重复计入占用空间。\n13. **底栏设置更简洁**：将相关底栏选项整合为「底栏风格」选择；板块管理中锁定「我的」不可关闭时，仍可自由调整排序。\n14. **账号与热搜体验优化**：账号较多时，快速切换账号的列表可滚动查看；连续点击热搜或切换平台、账号时，不会出现结果错乱或显示上一个账号的数据。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.3.ipa` | 4.3（构建号 60） | iOS 17 及以上 |\n| Android | `Antunes-4.3.apk` | 4.3（versionCode 43） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.3` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.2`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6aa51259.ipa",
-          "size": 12277299,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.2",
-          "date": "2026-12-17T17:04:02Z",
-          "localizedDescription": "Antunes 4.2 双端同步更新。锁屏全屏封面、独立开关右上角入口、把收藏延续到其他账号，也让歌单顶部只留下你常用的按钮；这一版继续把双端体验打磨一致：更安静的板块切换、缓冲时也不会误变的播放状态、更清楚的无损下载与歌单状态。默认界面依旧简洁，需要什么再逐项开启；模式切换、新歌加载与 Safari 底栏首次播放的过渡进一步优化，连续快速切换模式时界面更稳定，两套底栏的粗、细图标也已升级。\n\n## 一、新增功能\n\n1. iOS 锁屏全屏封面：支持 iOS 26 的锁屏可将当前封面显示为全屏静态画面，并提供独立开关。\n2. 新增右上角功能管理：切换账号、搜索、私信可独立开关。\n3. 支持选择收藏账号：可收藏到其他已登录账号，自动匹配目标平台歌曲，多个版本时由用户选择；CarPlay 仍直接收藏当前账号。\n4. 其他账号收藏支持取消：菜单显示各账号收藏状态，已收藏可直接取消；多个版本时由用户选择。\n5. 歌单操作按钮可自定义：双端可开关随机播放、选择歌曲、下载全部、收藏歌单、定位当前歌曲、心动模式；播放全部始终保留。\n6. 新增底栏图标粗细设置：双端可选细体或粗体。\n7. 新增 Safari 风格底栏选项：iOS 26 可选原生底栏与迷你播放条，默认保持原样。\n\n## 二、优化与修复\n\n8. 双端统一板块管理行高和间距。\n9. 缩小底栏歌词开关与下方板块的间距，保留分隔效果。\n10. 板块切换改用左右平移动画，减少闪烁。\n11. Android 同时稳定了缓冲期间的播放状态，暂停键和封面不会因缓冲被误判为暂停而变化。\n12. 歌曲加入歌单成功后立即刷新当前歌单、列表和收藏状态。\n13. 取消无版权歌曲置灰和点击限制，依次尝试可用来源，全部失败后再提示。\n14. 更新双端底栏图标样式，漫游入口采用新波纹造型。\n15. 精简推荐页设置：各板块默认展示，不再逐项开关；平台顺序和分组统一收进推荐页板块，未设置时默认横屏分组。\n16. 修复 QQ 音乐 SQ 下载被误判损坏、重复下载后降为 HQ 的问题，排除有损音源冒充无损；下载列表显示实际验证音质和下载目标档位。\n17. 修复 iOS 汽水音乐资料异常时头像、我喜欢的音乐和创建的歌单偶发消失的问题。\n18. 修复从搜索结果打开部分 QQ 音乐公开歌单异常的问题。\n19. 优化 iOS 全平台收藏页按钮布局，随机播放不再被挤成两行。\n20. 避免切换模式时触发整个窗口的过渡动画。\n21. 新歌曲加载期间保留原有界面和背景色，避免瞬间切回默认背景。\n22. 优化连续快速切换模式时的界面稳定性。\n23. 优化 Safari 底栏首次播放时的页面重建问题。\n24. 优化两套底栏的粗、细图标。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.2.ipa` | 4.2（构建号 59） | iOS 17 及以上 |\n| Android | `Antunes-4.2.apk` | 4.2（versionCode 42） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.2` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.1`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-396b019d.ipa",
-          "size": 12208469,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.1",
-          "date": "2026-12-16T12:56:06Z",
-          "localizedDescription": "Antunes 4.1 双端同步更新。这一版先把隐患修干净，再给代码减负：跨平台收藏、歌单同步与更新安装都做了加固，聚合搜索与播放器相关逻辑同步拆分整理；全平台收藏、播放器底部功能管理、平台主题色等体验一并保留。\n\n## 一、隐患修复\n\n1. 修复跨平台收藏误匹配歌曲的问题。\n2. 多个匹配结果交由用户选择。\n3. 修复跨平台收藏后红心状态不同步。\n4. 区分付费歌曲、无版权歌曲及搜索请求失败。\n5. 修复本地聚合歌单保存失败仍提示成功。\n6. 优化 iCloud 歌单合并，保留多设备独立增删记录。\n7. 补齐 Android 汽水音乐安全验证解析逻辑。\n8. 优化 iOS 聚合搜索超时处理。\n9. 双端更新安装包强制执行 SHA-256 校验。\n\n## 二、代码精简\n\n- 清理 6 个无效函数及其相关代码。\n- 合并重复的歌单操作逻辑。\n- 拆分 Android 图标、环境色、歌曲匹配、播放器样式模块。\n- 拆分 QQ 音乐数据处理、酷狗数据解析及平台音质映射。\n- 拆分播放器模型、播放引擎事件和进度条组件。\n- 保留历史播放器回退实现。\n\n## 三、功能与体验\n\n1. 新增全平台收藏，汇总所有已登录账号的收藏歌曲，可查看全部或单独账号，支持搜索、播放全部、随机播放与刷新；单账号加载失败不影响其他账号。\n2. 全平台收藏可移入创建的歌单并排序，也可移回本地聚合。\n3. 新增播放器底部常用功能管理，默认播放器可从 10 项功能中选择 2–5 项并调整顺序；Apple Music 播放器保持原生布局。\n4. 新增平台主题色开关，关闭后界面统一使用黑白主色。\n5. 新增播放来源说明，设置中可查看各来源的播放路径与适用说明。\n6. 每日推荐支持下拉刷新，可强制获取最新内容，失败时保留原有列表并提示。\n7. Apple Music 风格播放器底部新增播放方式按钮，可切换随机播放、列表循环和单曲循环。\n8. Apple Music 风格播放器及部分横屏播放页的歌名、歌手、专辑与链接文本过长时横向滚动显示；默认播放器歌词页顶部保持 4.0 的单行样式。\n9. Android 歌曲长按菜单重新分组，整合播放、下一首播放、下载、收藏、歌单、评论、专辑、歌手与复制链接等操作。\n10. Apple Music 风格播放器点击封面改为切换歌词显示。\n11. 重做 iOS Apple Music 风格播放器歌词滚动，支持逐行跟随、手动滑动浏览，并在拖动进度后同步定位。\n12. 优化 iOS 播放页超长歌词句子的显示，避免单行溢出。\n13. Apple Music 风格播放器歌词改用系统字体，与 Coda 风格保持一致。\n14. 修正 Android 播放进度条与音量条填充宽度显示不准确的问题。\n15. 修复酷狗音乐部分歌曲评论取不到或评论错位的问题。\n16. 优化歌单选择弹窗尺寸，并调整 Android Apple Music 播放器评论面板样式。\n17. 优化「我的」页：喜欢歌曲显示数量，搜索入口常驻，歌单补充平台来源标注。\n18. 优化 iOS 歌单与专辑详情页底部留白，减少多余空档。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.1.ipa` | 4.1（构建号 58） | iOS 17 及以上 |\n| Android | `Antunes-4.1.apk` | 4.1（versionCode 41） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.1` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.0`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-283bcb7c.ipa",
-          "size": 12082116,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.0",
-          "date": "2026-12-15T16:10:59Z",
-          "localizedDescription": "这一版把「五家」真正连成一套：搜索默认聚合五平台并去重，本地歌单能把不同平台的歌混在一起排；播放器新增 Apple Music 风格样式，收藏与加歌单可以跨平台完成。设置搜索、应用内更新，以及一批平台音质与播放修复也一起到位，双端同步。\n\n1. 新增设置搜索，快速查找功能。\n2. 新增五平台聚合搜索，合并并去重搜索结果。\n3. 新增本地聚合歌单，支持跨平台混合歌曲、自定义封面和简介、移入创建的歌单并排序；iOS 支持通过 iCloud 同步。\n4. 新增 Apple Music 风格播放器，可在设置中开启，默认关闭。\n5. 新增「允许与其他应用同时播放」开关。\n6. 新增双端更新检查和安装包下载。\n7. 支持跨平台收藏和添加歌曲到歌单，遇到多个匹配结果时可手动选择。\n8. 双端搜索默认使用聚合模式。\n9. 优化歌手页布局，采用渐变封面柔光风格。\n10. 优化播放器底部按钮大小，iOS 使用原生液态玻璃背景并适配背景明暗。\n11. 优化 Apple Music 风格播放器，歌词页控制区可自动收起，顶部按钮外观与 Coda 对齐。\n12. 优化播放器手势，移除右滑评论区，减少左滑退出时误触歌词跳转。\n13. 优化静态封面播放动画，动态封面加载期间显示进度。\n14. 优化部分平台、歌单和播放器的封面画质。\n15. 漫游页支持与推荐、精选页同步壁纸。\n16. 修复 QQ 音乐每日推荐与官方数据不一致的问题。\n17. 修复网易云音乐会员无法获取超清母带等高音质的问题。\n18. 修复酷狗音乐评论区无内容的问题。\n19. 修复部分自定义音源歌曲无法播放并被跳过的问题。\n20. 修复汽水音乐登录时安全验证组件不可用的问题。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.0.ipa` | 4.0（构建号 55） | iOS 17 及以上 |\n| Android | `Antunes-4.0.apk` | 4.0（versionCode 40） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.0` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `3.9`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-c4ce8859.ipa",
-          "size": 11845071,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.4",
-      "versionDate": "2026-12-19T10:54:03Z",
-      "versionDescription": "Antunes 4.4 主要更新：iOS 新增可全局启用的 Anyu 自建玻璃与磨砂强度调节，搜索栏、长按菜单、弹层和关闭按钮统一玻璃质感；双端横屏播放页焕新为双栏布局，封面边框即可查看并拖动播放进度。iOS 同时支持管理其他已保存账号的歌单、按账号保存搜索历史、关闭系统播放器歌词，自定义音源列表也会在数量较多时折叠收纳。搜索封面匹配、QQ 音乐封面补全、锁屏动态封面准备、竖式底栏识别、触控反馈覆盖、设置记忆与多账号歌单稳定性同步改进。\n\n## 一、新增功能\n\n1. **自建玻璃外观（iOS）**：支持全局启用 Anyu 风格磨砂玻璃并调节磨砂强度；搜索栏、长按操作菜单、弹层和关闭按钮统一适配自建玻璃。\n2. **横屏播放页焕新（iOS / Android）**：采用全新双栏布局，封面边框进度条可直接拖动或点按跳转；支持歌词、评论、待播清单切换、星标收藏及自定义底部按钮，旋转屏幕时保持竖屏面板状态，并支持横屏下滑关闭。\n3. **多账号歌单管理（iOS）**：可直接打开并管理其他已保存账号创建的歌单，支持移除歌单及「我喜欢的音乐」中的歌曲。\n4. **搜索历史（iOS）**：按账号独立保存最近搜索，自动记录并支持单条删除、清空。\n5. **系统播放器歌词开关（iOS）**：可在「设置 → 播放器」关闭锁屏和控制中心歌词，改为显示歌名与歌手。\n6. **自定义音源收纳**：导入 3 个及以上音源时默认折叠，按需展开列表。\n\n## 二、优化与修复\n\n7. **搜索与封面更准确**：优化热搜、歌手、专辑封面的匹配；热搜中的歌手条目改为头像展示且不会误触发播放；QQ 音乐封面缺失时自动补全。\n8. **锁屏动态封面（iOS）**：提前准备 iOS 26 锁屏动态封面预览，减少切歌时封面闪烁。\n9. **竖式底栏（iOS）**：触发按钮显示当前板块图标，支持点按展开、长按切换账号，并修复部分机型横屏误判。\n10. **触控反馈（iOS）**：扩大反馈覆盖范围，横屏控制、歌词点按、封面流、迷你播放条及下载/歌单操作均有触感反馈。\n11. **设置体验（iOS）**：记住设置分组的展开状态与浏览位置。\n12. **多账号歌单稳定性**：修复其他账号歌单缓存、喜欢状态及移除歌曲异常，移除前校验来源与曲目，避免误删或删错。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.4.apk` | 4.4（versionCode 44） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.4.ipa` | 4.4（build 61） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.4` 分支，上一个发布分支是 `4.3`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-f352258a.ipa",
-      "size": 12488536,
-      "minOSVersion": "17.0"
     },
     {
       "name": "Apex-Drama",
@@ -903,47 +944,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-2d040e84.ipa",
       "size": 61747465,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "subtitle": "iOS 26/27 文件管理与缓存清理工具",
-      "localizedDescription": "📖 应用介绍\n\nWQ Files 是一款面向 iOS 26 / 27 的文件浏览器、应用数据管理和缓存清理工具，基于 worse_query，无需越狱或内核漏洞即可访问其他应用和系统容器。\n\n注意：iOS 27.3 beta 2 起 Apple 已修复 worse_query，无法使用；支持 iOS 26.0–26.7.2 / 27.0–27.3 beta 1。安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv0.9.75 (Build 141) · 2026-12-19 01:00\n\n自动同步：WQ Files 0.9.75 (Build 141)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n\n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both G\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "tintColor": "#0A84FF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.75",
-          "date": "2026-12-18T17:00:07Z",
-          "localizedDescription": "自动同步：WQ Files 0.9.75 (Build 141)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n\n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both G\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-647e4a62.ipa",
-          "size": 4056626,
-          "buildVersion": "141",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.9.30",
-          "date": "2026-11-26T11:23:06Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.30\n\nShortcuts actions, and a round of fixes after a full review of the code: safer restores and imports, fewer hangs, and faster lists.\n\n## New\n\n- **Shortcuts actions:** WQ Files now adds actions to the Shortcuts app, for shortcuts and automations.\n  - **Files:** List Folder, Get File, Save File, Copy, Move, Rename, New Folder and Delete. They take full paths and work in any app's container, like the file browser.\n  - **Apps:** Clean App Caches and Back Up App Data, by bundle identifier. Clean App Caches also takes the identifier of an app extension, as the Cache Cleaner lists them.\n  - List Folder and Get File always work. Everything that changes files needs **Settings → Allow Shortcuts to Change Files**, which is off until you turn it on. Deleting and cleaning also need **Allow Deleting**.\n  - The actions follow the app's rules: deleted files go to Recently Deleted, a replaced file is kept in Backups, and nothing is replaced by accident: Copy and Save File give \"Name 2\" for a name that is taken, and Move, Rename and New Folder refuse it.\n  - An action that had to wait more than 20 seconds because WQ Files was busy is not run, so nothing is changed after Shortcuts has reported a failure.\n  - Most action names and descriptions in the Shortcuts app are in English for now.\n  - See [Shortcuts](https://github.com/kolbicz/WQFiles#shortcuts) in the README.\n- **Cache Cleaner:** the long-press menu of an app has **Copy Bundle ID**, handy for the Shortcuts actions.\n\n## Fixed\n\n### Files and folders\n\n- **Sort by Size:** when folder sizes finished measuring, the list was put in the new order but the rows on screen weren't. A tap, a swipe to delete or the long-press menu could then act on a different item than the row showed. The rows follow the order now.\n- **Folder sizes after an error:** after pulling down on a folder that first couldn't be listed, sizes were not measured until you left and came back.\n- **Folders with é, ü, Korean or similar characters in their path** could leave the access cache stuck, so every folder was refused until **Settings → Reset Access Cache**. They open normally now, and a cache that is already stuck is repaired on its own.\n- **Folders WQ Files couldn't open** were sometimes reported as cleaned or deleted, with nothing removed. They are reported as not accessible.\n- **Pictures over 4 MB** showed cut off, or as a hex dump. They are read whole and scaled down for viewing.\n- **Alphabet index** with Folders on Top listed its letters out of order in folders that hold both folders and files.\n- **Container roots and WQ Files' own backup folders** could be moved or renamed in the file browser. They are refused, as deleting them already was.\n- **Renaming, moving or uploading a file to a `-wal` or `-journal` name** next to a database another app has open is refused, as creating one already was.\n- **Importing several files with Keep Both:** when a database got a new name (\"db 2.sqlite\"), its `-wal` and `-shm` files kept their old names and landed next to the database that was already there, which could damage it. They now get the same new name.\n\n### Apps and backups\n\n- **Import as Backup:** on some devices nothing could be selected in the Files sheet ([#72](https://github.com/kolbicz/WQFiles/issues/72)). It now asks first whether you want to pick a file or a folder, and writes to the Log what the Files sheet returned.\n- **An interrupted restore that can't be undone** (the app was removed or reinstalled since, or its safety backup was deleted) blocked every restore of every app, with the same message at each launch. It is closed with a note that says where the data from before is.\n- **Imported backups with only Documents or only Library:** restoring one emptied the other folder of the app. It is left as it is now, and the import says when a folder is missing.\n- **Import as Backup** says how many symbolic links in the ZIP were left out, instead of calling the result verified without a word.\n- **A restore that was refused before it started** left a full \"Before restore\" copy of the app behind while saying nothing was changed.\n- **Selecting backups to delete:** a checked backup couldn't be unchecked.\n- **Cache Cleaner:** rows you unchecked were checked again by the rescan that starts on its own after 10 minutes or after cleaning. They stay unchecked; pull down to start over.\n- **Recently Deleted:** a database is restored together with its `-wal` and `-shm` files or not at all. Before, a failed restore could still leave the database in place. A `-wal` that was deleted together with its database now comes back with it; before, the database was restored without its latest changes.\n- **Apps reinstalled or updated since the app database was written:** the app's icon, its installed/offloaded state and **Open App Bundle** could point at the bundle of an earlier install. The bundle that exists is used.\n- **Your own Cache Cleaner entries** were offered as \"Add to Cache Cleaner\" again in the file browser after the app was reinstalled. They are recognised by app.\n- **An interrupted restore** could be closed at launch as \"app removed\" when the app's folder only couldn't be seen yet. Access is asked for before that is decided.\n\n### Viewers and editors\n\n- **Custom inspectors:** a faulty script could close WQ Files, or keep every later inspector waiting behind it. Scripts are stopped after about twice the time limit in total, and a replacement that doesn't load puts the inspector from before back. Where iOS offers no time limit for\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-188325b2.ipa",
-          "size": 2268148,
-          "buildVersion": "115",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.75",
-      "versionDate": "2026-12-18T17:00:07Z",
-      "versionDescription": "自动同步：WQ Files 0.9.75 (Build 141)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n\n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both G\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-647e4a62.ipa",
-      "size": 4056626,
-      "minOSVersion": "15.0"
     },
     {
       "name": "MacroHard Todo",
@@ -1507,6 +1507,38 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DSH-Tether-8d631b00.ipa",
       "size": 7045467,
       "minOSVersion": "14.0"
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nCarWithin 来自 GitHub 开源项目 xmz28/CarWithin，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.0 (Build 28) · 2026-12-15 15:00\n\n## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarWithin.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-15T07:00:29Z",
+          "localizedDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-f1c7b0c1.ipa",
+          "size": 6662811,
+          "buildVersion": "28",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.0",
+      "versionDate": "2026-12-15T07:00:29Z",
+      "versionDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-f1c7b0c1.ipa",
+      "size": 6662811,
+      "minOSVersion": "16.0"
     },
     {
       "name": "JoyComic",
@@ -2089,38 +2121,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/benjipeng/curium/releases/download/curium-v0.1.21-b36/Curium-0.1.21-b36-arm64.ipa",
       "size": 103816375,
       "minOSVersion": "26.0"
-    },
-    {
-      "name": "ReadAware",
-      "bundleIdentifier": "com.readaware.app",
-      "developerName": "ahpxex",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nReadAware 是带自进化 Agent 的电子书阅读器：跨书记住你的阅读进度与偏好，并可通过插件扩展阅读器与 Agent 能力。\n\nReadAware 来自 GitHub 开源项目 ahpxex/read-aware，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.0 (Build 0.7.0) · 2026-12-09 01:24\n\nReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/ReadAware.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.7.0",
-          "date": "2026-12-08T17:24:29Z",
-          "localizedDescription": "ReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-2688ade6.ipa",
-          "size": 16767671,
-          "buildVersion": "0.7.0",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.7.0",
-      "versionDate": "2026-12-08T17:24:29Z",
-      "versionDescription": "ReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/ReadAware-2688ade6.ipa",
-      "size": 16767671,
-      "minOSVersion": "16.0"
     },
     {
       "name": "Orca",
