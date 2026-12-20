@@ -7,11 +7,422 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.nssurge.inc.surge-ios",
-    "com.pxx917144686.App",
-    "app.panda.ios"
+    "com.mirazbakis.altload",
+    "com.hanlinzhou.SameDeviceCarPlayPoC",
+    "nz.zheha.poki"
   ],
   "apps": [
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.8.0 (Build 27) · 2026-12-20 20:28\n\n## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-20T12:28:24Z",
+          "localizedDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-11f80df3.ipa",
+          "size": 14257703,
+          "buildVersion": "27",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.8.0",
+      "versionDate": "2026-12-20T12:28:24Z",
+      "versionDescription": "## AltLoad 2.8.0\n\nSigning in to Apple is now more reliable, along with 4 more languages.\n\n### New\n- **Hindi, Bengali, Tamil and Greek.** AltLoad is now in 18 languages. Pick yours in Settings › Language.\n\n### Fixed\n- **503 when signing in.** Apple's sign-in server sometimes answers 503 at random. AltLoad now tries again by itself instead of stopping and making you wait 10 minutes.\n- **Signing in again for no reason.** An install that failed for another reason could make AltLoad forget your sign-in, so the next try asked Apple again. It now keeps it unless Apple refuses it.\n- **Installs that stopped after revoking a certificate.** Apple can need a moment before a new certificate is ready. AltLoad now waits and tries again.\n- **Asked to revoke a certificate with slots still free.** When Apple refuses one kind of development certificate, AltLoad now tries the other kind before asking you to revoke anything.\n- **Revoking a certificate made by Xcode failed.** AltLoad now revokes it the way Apple expects, and marks it in the list, since your Mac may still be signing with it.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-11f80df3.ipa",
+      "size": 14257703,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nCarWithin 来自 GitHub 开源项目 xmz28/CarWithin，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.1 (Build 29) · 2026-12-20 20:25\n\n## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarWithin.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-20T12:25:25Z",
+          "localizedDescription": "## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-62ed9fb7.ipa",
+          "size": 6127645,
+          "buildVersion": "29",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.1",
+      "versionDate": "2026-12-20T12:25:25Z",
+      "versionDescription": "## 更新内容\n\n- 新增打开 App 或切换 Wi-Fi 时建议仪表预设。功能默认关闭，只在前台空闲时识别，确认后才切换，不覆盖导入预设。\n- 改善 Wi-Fi 等待提示和启动恢复：区分未连接、等待获取 IP、仅有 169.254 本地地址；从设置返回后重新确认地址，启动期间恢复网络时最多自动重试两次。取消连接后不会被迟到的回调重新拉起投屏。\n- 支持从相册识别预设二维码，按仪表协商选择并记忆源画布，改善锁屏及主副屏出画恢复。\n- 更新凯越 450RR、凯越 800X 旅行版、五羊本田 NWT150 Pro、九号 NWZ150 的适配。\n\n## 验证结果\n\n完整 iOS Release 构建通过。197 项测试通过、3 项跳过、0 失败；九号 4.3 / 5 / 7 寸模拟通过。本包尚未做 iPhone 或实际车机复测。\n\n## English release notes\n\n- Adds optional dashboard preset suggestions when opening the app or switching Wi-Fi. Suggestions require confirmation.\n- Improves Wi-Fi feedback and startup recovery, and prevents projection from restarting after cancellation.\n- Includes preset QR import from Photos, negotiated source canvas selection and recall, lock-screen and screen recovery, and selected Kove, Wuyang-Honda and Ninebot dashboard fixes.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-62ed9fb7.ipa",
+      "size": 6127645,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Poki",
+      "bundleIdentifier": "nz.zheha.poki",
+      "developerName": "JosssphZhou",
+      "subtitle": "开源 iPhone Agent · 读屏代操作，接自己的模型账号",
+      "localizedDescription": "📖 应用介绍\n\nPoki 是一个运行在 iPhone 上的开源 Agent 应用：像你一样使用你的 iPhone——读取屏幕内容，在真实应用里实时点击、输入和滑动，使用你自己的模型账号（OpenAI Realtime API / ChatGPT 账号语音等）。\n\n主要功能：Live Voice 多音色实时语音、聊天内交互式问题卡片、屏幕历史隐私管控、本地 loopback 自动恢复、Cloudflare 中继远程接入、支付/删除等敏感操作专用审批卡。\n\n安装包为未签名 IPA（external 变体），iOS 18+，需要自备证书签名安装。AGPL-3.0 开源。\n\n────────────────────\n📦 更新记录\n\nv0.5.6 (Build 3093) · 2026-12-20 17:49\n\nBuild 3093. Poki Setup 0.2.12.\n\n### Added\n- Start chatting immediately. To enable phone controls later, connect your iPhone over USB and run `poki-setup prepare-device --bundle-id <bundle-id>` for your existing installation. This leaves the app and its signature unchanged.\n- Send text or screenshots from Shortcuts to Screen History after you turn it on. Poki reads screenshot text on your iPhone and discards the image. App filters, lock state, and active phone tasks limit when a sample can be saved.\n\n### Changed\n- Use GPT-Live 1.2 by default for OpenAI voice while keeping existing GPT-Live 1.1 and Mini selections.\n- Resolve installed app names on the iPhone when available and use Poki Setup's verified name cache as a fallback. A cache entry alone does not authorize an app launch.\n- Match explanations for computer preparation, model choices, and proxy options to the system footnote size.\n\n### Fixed\n- Keep background Live voice open long enough for Poki to answer the first utterance.\n- Prevent the Home screen and chat transcript from overlapping when opening or returning from a conversation.\n- Keep Standard Voice open for a follow-up after a phone task, and preserve saved shortcuts that use the older voice action.\n- Stop renewal before changing signing credentials when Poki Setup cannot identify a single matching installation or signing team.\n\n### Acknowledgments\n- Thanks to @ZhehanZhang for the chat, USB preparation, Screen History, and voice improvements in #1062.\n\n## Install\n\nBeta 1 of Poki 0.5.6, for the Beta channel in Poki Setup. It is Alpha build 3093 (`app-0.5.6-alpha.3093`), unchanged, after the Poki Gym.\n\nInstall Poki-external with Poki Setup, or sign it with your own tool (entitlements in Poki-signing.zip). See native/ios-app/README.md.\n\nFull changelog\n\n### Changes since app-0.5.5\n- chore(setup): bump Poki Setup to 0.2.12 and document Poki 0.5.6 Beta 1 (#1094) (2ae5405)\n- docs: note the background Live voice fix in 0.5.6 (e1f824a)\n- fix(ios): wait for the first background Live reply before ending voice (5092239)\n- docs: note the Fast Voice startup fix in 0.5.6 (56ab383)\n- fix(core): fail Fast Voice reads and actions when automation is still starting (175cfd7)\n- docs: update the Poki 0.5.6 release notes (a16fb76)\n- feat(ios): offer GPT-Live 1.2 by default and retain saved voice choices (ba8fadc)\n- fix(ios): mount home and transcript exclusively (c4cd747)\n- feat(ios): prepare the Poki 0.5.6 production release (87df0c6)\n- fix(ios): keep normal voice open for a follow-up after phone tasks and retain saved shortcuts (f78e4f6)\n- fix(setup): reject conflicting signed renewal teams (9d104c9)\n- feat(setup): prepare an existing Poki over USB and guard renewals (417d546)\n- fix(ios): match hosted model option captions (42c7b4a)\n- fix(ios): match model and proxy option captions (c21e41a)\n- fix(ios): use standard footnotes for option explanations (0c05365)\n- feat(ios): import Shortcuts screen text or screenshots without a test session (be19832)\n- fix(ios): keep Senses read-only and yield to phone tasks (de20543)\n- feat(ios): honor existing Screen History exclusions for local sampling (eb9ba23)\n- fix(ios): revoke queued History inserts before SQLite writes (3c29273)\n- feat(ios): sample selected apps during visible prepared History sessions (1944d31)\n- fix(ios): style local history explanations and review captions consistently (e51d09f)\n- fix(ios): reject incomplete accessibility snapshots before local history writes (3bc512c)\n- fix(ios): end local sampling on dismissal or consent changes (76f5229)\n- feat(ios): sample reviewed local app lists into Screen History in the lab (8af0879)\n- Preserve the learning review footnotes (3edc81d)\n- fix(ios): keep terminal teaching interruptions across lock (7bd5a44)\n- fix(ios): pause learning across in-flight lock and explain opt-in (8bf7608)\n- feat(ios): let owners request a longer learning window in the lab (000d10b)\n- fix(ios): size teaching explanations like settings footnotes (fe30536)\n- fix(ios): discard a demonstration when an accessibility read fails (45afad6)\n- feat(ios): teach a reviewed skill from a short local accessibility session (37d7b03)\n- fix(ios): offer chat and computer preparation without legacy setup (16518ee)\n- feat(setup): cache verified app names for computer-prepared phones (8148b03)\n- feat(ios): resolve installed app names locally after computer preparation (a58fc2b)\n- fix(ios): match computer preparation notices to settings footnotes (5f4020a)\n- fix(ios): use the system footnote for settings explanations (037dc7c)\n- fix(ios): use standard footnotes for computer preparation (ce59742)\n- feat(ios): offer chat first and opt-in computer preparation (dd660cf)\n- feat(ios): separate computer-prepared automation from device connections (0a1b709)\n- docs(readme): update Poki App badges to 0.5.5 (#1050) (ad04b16)\n- Promote app-0.5.5-beta.1 to stable as app-0.5.5 (77d3602)\n- Promote app-0.5.5-alpha.3047 to beta as app-0.5.5-beta.1 (df89150)\n- docs: add 0.5.5 changelog entries (#1047) (dd06992)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/main/scripts/icons/poki.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.5.6",
+          "date": "2026-12-20T09:49:12Z",
+          "localizedDescription": "Build 3093. Poki Setup 0.2.12.\n\n### Added\n- Start chatting immediately. To enable phone controls later, connect your iPhone over USB and run `poki-setup prepare-device --bundle-id <bundle-id>` for your existing installation. This leaves the app and its signature unchanged.\n- Send text or screenshots from Shortcuts to Screen History after you turn it on. Poki reads screenshot text on your iPhone and discards the image. App filters, lock state, and active phone tasks limit when a sample can be saved.\n\n### Changed\n- Use GPT-Live 1.2 by default for OpenAI voice while keeping existing GPT-Live 1.1 and Mini selections.\n- Resolve installed app names on the iPhone when available and use Poki Setup's verified name cache as a fallback. A cache entry alone does not authorize an app launch.\n- Match explanations for computer preparation, model choices, and proxy options to the system footnote size.\n\n### Fixed\n- Keep background Live voice open long enough for Poki to answer the first utterance.\n- Prevent the Home screen and chat transcript from overlapping when opening or returning from a conversation.\n- Keep Standard Voice open for a follow-up after a phone task, and preserve saved shortcuts that use the older voice action.\n- Stop renewal before changing signing credentials when Poki Setup cannot identify a single matching installation or signing team.\n\n### Acknowledgments\n- Thanks to @ZhehanZhang for the chat, USB preparation, Screen History, and voice improvements in #1062.\n\n## Install\n\nBeta 1 of Poki 0.5.6, for the Beta channel in Poki Setup. It is Alpha build 3093 (`app-0.5.6-alpha.3093`), unchanged, after the Poki Gym.\n\nInstall Poki-external with Poki Setup, or sign it with your own tool (entitlements in Poki-signing.zip). See native/ios-app/README.md.\n\nFull changelog\n\n### Changes since app-0.5.5\n- chore(setup): bump Poki Setup to 0.2.12 and document Poki 0.5.6 Beta 1 (#1094) (2ae5405)\n- docs: note the background Live voice fix in 0.5.6 (e1f824a)\n- fix(ios): wait for the first background Live reply before ending voice (5092239)\n- docs: note the Fast Voice startup fix in 0.5.6 (56ab383)\n- fix(core): fail Fast Voice reads and actions when automation is still starting (175cfd7)\n- docs: update the Poki 0.5.6 release notes (a16fb76)\n- feat(ios): offer GPT-Live 1.2 by default and retain saved voice choices (ba8fadc)\n- fix(ios): mount home and transcript exclusively (c4cd747)\n- feat(ios): prepare the Poki 0.5.6 production release (87df0c6)\n- fix(ios): keep normal voice open for a follow-up after phone tasks and retain saved shortcuts (f78e4f6)\n- fix(setup): reject conflicting signed renewal teams (9d104c9)\n- feat(setup): prepare an existing Poki over USB and guard renewals (417d546)\n- fix(ios): match hosted model option captions (42c7b4a)\n- fix(ios): match model and proxy option captions (c21e41a)\n- fix(ios): use standard footnotes for option explanations (0c05365)\n- feat(ios): import Shortcuts screen text or screenshots without a test session (be19832)\n- fix(ios): keep Senses read-only and yield to phone tasks (de20543)\n- feat(ios): honor existing Screen History exclusions for local sampling (eb9ba23)\n- fix(ios): revoke queued History inserts before SQLite writes (3c29273)\n- feat(ios): sample selected apps during visible prepared History sessions (1944d31)\n- fix(ios): style local history explanations and review captions consistently (e51d09f)\n- fix(ios): reject incomplete accessibility snapshots before local history writes (3bc512c)\n- fix(ios): end local sampling on dismissal or consent changes (76f5229)\n- feat(ios): sample reviewed local app lists into Screen History in the lab (8af0879)\n- Preserve the learning review footnotes (3edc81d)\n- fix(ios): keep terminal teaching interruptions across lock (7bd5a44)\n- fix(ios): pause learning across in-flight lock and explain opt-in (8bf7608)\n- feat(ios): let owners request a longer learning window in the lab (000d10b)\n- fix(ios): size teaching explanations like settings footnotes (fe30536)\n- fix(ios): discard a demonstration when an accessibility read fails (45afad6)\n- feat(ios): teach a reviewed skill from a short local accessibility session (37d7b03)\n- fix(ios): offer chat and computer preparation without legacy setup (16518ee)\n- feat(setup): cache verified app names for computer-prepared phones (8148b03)\n- feat(ios): resolve installed app names locally after computer preparation (a58fc2b)\n- fix(ios): match computer preparation notices to settings footnotes (5f4020a)\n- fix(ios): use the system footnote for settings explanations (037dc7c)\n- fix(ios): use standard footnotes for computer preparation (ce59742)\n- feat(ios): offer chat first and opt-in computer preparation (dd660cf)\n- feat(ios): separate computer-prepared automation from device connections (0a1b709)\n- docs(readme): update Poki App badges to 0.5.5 (#1050) (ad04b16)\n- Promote app-0.5.5-beta.1 to stable as app-0.5.5 (77d3602)\n- Promote app-0.5.5-alpha.3047 to beta as app-0.5.5-beta.1 (df89150)\n- docs: add 0.5.5 changelog entries (#1047) (dd06992)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
+          "size": 156347264,
+          "buildVersion": "3093",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.5",
+          "date": "2026-12-18T09:58:49Z",
+          "localizedDescription": "# Poki 0.5.5\n\nBuild 3047. Poki Setup 0.2.11.\n\n### Added\n- Added Fast Voice mode in **Settings > Voice Interaction**. You can switch between real-time transcribe-and-act execution and Standard Voice back-and-forth conversation, with grouped mode, transcription, and model settings.\n- Added three streaming transcription providers for Fast Voice: Soniox (with installed app name hotwords), Alibaba Cloud Bailian, and On-Device Dictation with no API key required.\n- Added live captions while Poki is open in Fast Voice, continuous multi-command listening in one session, and mid-task voice barge-in that cancels queued actions not yet sent to your iPhone without ending the voice session.\n- Added local instant handling for exact app opens and iOS version questions without a model round-trip.\n- Added an AltStore Classic source preview workflow for published Beta releases.\n\n### Changed\n- Fast Voice pre-warms automation on microphone start, streams same-screen actions concurrently, recognizes native keyboard layout and Send keys directly, and dispatches model actions without extra Poki risk blocks or redundant post-action rechecks. System and third-party app authorization prompts remain unchanged.\n- Fast Voice no longer stops at a 15-turn limit while a continuous task makes progress. Counted and finite scroll requests stop on target or when the feed stops moving.\n- Deferred Keychain vault sync, system app icon lookups, 3D bear preload, and foreground maintenance until after the first frame so Poki launches faster and keeps Home smooth at 120Hz.\n- Attached a run-loop source to off-main-thread XCTest waits so requests wake as soon as answers arrive instead of sleeping for 100 ms per call.\n- Reduced model and screenshot latency for GPT-6.1 Terra and fast non-reasoning OpenAI models by disabling unnecessary reasoning, reusing session prompt cache keys, using `auto` image detail with 1:1 coordinate fidelity, passing upright full-viewport JPEGs through without re-encoding, and sorting OpenRouter Fast Voice routes by latency.\n- Reduced idle battery use by releasing local background services and deferring socket checks in local-only standby, sleeping Screen History until an event arrives while held, and supporting mounted-only in-process startup.\n- Unified the Poki Voice entry across Control Center, the Action Button, and Siri greetings, and updated computer install verification so Poki Setup no longer waits for phone automation before confirming an install.\n- Pinned stable Xcode and official iOS SDK verification for external release builds.\n\n### Fixed\n- Aligned screenshots, viewport crops, and touch coordinates with the foreground app's actual portrait or landscape orientation, and rejected stale captures from a prior rotation.\n- Waited for two matching screenshots 0.1 s apart before ending settle pauses or sending follow-up taps so alerts and screen transitions do not swallow touches.\n- Tapped SwiftUI Toggle rows and stretched UISwitch controls where the switch is dr\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
+          "size": 156220183,
+          "buildVersion": "3047",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.4",
+          "date": "2026-12-09T14:52:05Z",
+          "localizedDescription": "**Poki 0.5.4 Beta 1 Release Notes**\n\n**Gemini Live Voice & Models**\n- Added Gemini Live real-time voice with 8 official voices and independent preferences alongside ChatGPT voice.\n- Added continuous session support past 15 minutes and instant opening capture so your first words are never missed.\n- Added Gemini 4 Hydrogen (default for Gemini voice), Gemini 4 Carbon, and GPT-6.2 Astra.\n- Single-step actions (open app, back, home, single swipe) now complete immediately, saving 3–5 seconds per step, with 96% less image transfer during voice tasks.\n- Tasks over 3 seconds sync live progress for accurate status replies; mid-task interruptions preserve context and allow smooth barge-in.\n\n**Faster Phone Control**\n- Significantly reduced wait overhead across taps, swipes, and app switching for snappier multi-step execution.\n- Accelerated page reading across 10 complex apps including WeChat from 7+ seconds (up to 81 seconds) to ~0.4 seconds.\n\n**UI Responsiveness**\n- Resolved 8 smoothness bottlenecks so typing, scrolling, tab switching, and voice interactions stay fluid in long conversations.\n\n**Auto-Unlock & Streamlining**\n- Enabled Auto-Unlock in **Settings › Auto-Unlock** for hands-free task execution.\n- Fixed an issue where new instructions starting with \"continue\" were mistaken for resuming previous tasks.\n- Removed unused screens for a lighter, more reliable experience.\n\n**Additional Improvements**\n- Added a Clash for iOS setup guide and custom Tailscale endpoint support.\n- Added automatic retry on brief network drops before a reply begins.\n- Improved Screen History reliability with full-clear support, plus smoother search, drafts, and archived chat continuation.\n- Refined customization switching and added Dynamic Type and Reduce Motion support.\n\n**Contributors**\nThanks to everyone who contributed to this release: `@ScottH1122`, `@JosssphZhou`, `@Dreaminmaster`, `@ZhehanZhang`, `@ImSingee`.\n\n**Download**\nhttps://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1 *(iOS build 3043; desktop PokiSetup remains on v0.2.11.)*",
+          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
+          "size": 155268802,
+          "buildVersion": "3043",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.5.3",
+          "date": "2026-12-07T09:16:50Z",
+          "localizedDescription": "# Poki 0.5.3\n\nWelcome to Poki 0.5.3! This update brings 10 new bear outfits with mix-and-match wardrobe styling, local network file search and transfer between iPhone and Mac, faster and more natural Live Voice interactions, smoother long conversations, and a Windows crash fix in Poki Setup 0.2.11. Dive into all the details below.\n\n## Major Changes\n\n### New Bear Outfits and Wardrobe Customization\nYour bear companion should look the part, with more outfits to style and cleaner motion across every pose.\n- **10 New Outfits (13 to 22):** Mix and match hats and outfits freely in the wardrobe, and customize their color schemes.\n- **Animation Polish:** Fixed sleeve cuffs covering palms and shoulder gaps during rest, stretch, and wave animations.\n\n### iPhone-to-Mac LAN File Search and Transfer\nFinding a file on your Mac and moving it to your phone should happen in seconds without leaving Poki.\n- **Quick Pairing:** Pair your Mac from iPhone Settings by scanning a QR code or entering details manually. (#866, #867)\n- **Local File Transfer:** Search authorized directories on your Mac over the same local network and send files straight to your iPhone. Received images save to Photos, and documents open in the iOS share sheet. (#866, #867)\n\n### More Responsive Live Voice and Dynamic Island Fixes\nVoice conversations work best when Poki starts listening immediately, adapts as you speak, and keeps Live Activities accurate.\n- **Instant Live Voice:** Tap to start recording right away. Live transcription matches your spoken language and replies automatically in real time, with support for mid-speech corrections, preparing safe steps ahead while listening, and confirming screenshot delivery before reporting completion. (#862)\n- **Cleaner Dynamic Island State:** After a call task finishes, Dynamic Island returns directly to the active voice state instead of flashing a completed card, and waits until voice transcription finishes.\n\n### Smooth Long Conversations and Paginated Reading\nLonger sessions and dense lists should stay fluid, readable, and easy to control.\n- **Fluid Scrolling:** Long conversations scroll smoothly with the latest message centered, and background notifications run off the main thread so menus and follow-ups stay responsive. (#843, #845)\n- **Paginated List Reading:** Read long lists page by page with overlap preserved between pages, and stop counted scrolling on command. (#869)\n\n## Quality of Life\n- **Faster Startup:** Stops redundant connection checks as soon as local services respond. (#864)\n- **Cleaner Model Names:** Displays shorter model names in chat and settings.\n- **Refreshed App Icons:** Renaming an app refreshes its icon. (#892)\n- **Rate-Limit Handling:** Respects Gemini `Retry-After` headers. (#893)\n- **Live Activity Privacy:** Added an option to hide Poki Live Activities before taking screenshots or screen recordings. (#416)\n- **Visual Polish:** Smooth fallback when a hat fade-out is interrupted, and higher contrast on the What's New Cont\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
+          "size": 154916597,
+          "buildVersion": "2994",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.5.6",
+      "versionDate": "2026-12-20T09:49:12Z",
+      "versionDescription": "Build 3093. Poki Setup 0.2.12.\n\n### Added\n- Start chatting immediately. To enable phone controls later, connect your iPhone over USB and run `poki-setup prepare-device --bundle-id <bundle-id>` for your existing installation. This leaves the app and its signature unchanged.\n- Send text or screenshots from Shortcuts to Screen History after you turn it on. Poki reads screenshot text on your iPhone and discards the image. App filters, lock state, and active phone tasks limit when a sample can be saved.\n\n### Changed\n- Use GPT-Live 1.2 by default for OpenAI voice while keeping existing GPT-Live 1.1 and Mini selections.\n- Resolve installed app names on the iPhone when available and use Poki Setup's verified name cache as a fallback. A cache entry alone does not authorize an app launch.\n- Match explanations for computer preparation, model choices, and proxy options to the system footnote size.\n\n### Fixed\n- Keep background Live voice open long enough for Poki to answer the first utterance.\n- Prevent the Home screen and chat transcript from overlapping when opening or returning from a conversation.\n- Keep Standard Voice open for a follow-up after a phone task, and preserve saved shortcuts that use the older voice action.\n- Stop renewal before changing signing credentials when Poki Setup cannot identify a single matching installation or signing team.\n\n### Acknowledgments\n- Thanks to @ZhehanZhang for the chat, USB preparation, Screen History, and voice improvements in #1062.\n\n## Install\n\nBeta 1 of Poki 0.5.6, for the Beta channel in Poki Setup. It is Alpha build 3093 (`app-0.5.6-alpha.3093`), unchanged, after the Poki Gym.\n\nInstall Poki-external with Poki Setup, or sign it with your own tool (entitlements in Poki-signing.zip). See native/ios-app/README.md.\n\nFull changelog\n\n### Changes since app-0.5.5\n- chore(setup): bump Poki Setup to 0.2.12 and document Poki 0.5.6 Beta 1 (#1094) (2ae5405)\n- docs: note the background Live voice fix in 0.5.6 (e1f824a)\n- fix(ios): wait for the first background Live reply before ending voice (5092239)\n- docs: note the Fast Voice startup fix in 0.5.6 (56ab383)\n- fix(core): fail Fast Voice reads and actions when automation is still starting (175cfd7)\n- docs: update the Poki 0.5.6 release notes (a16fb76)\n- feat(ios): offer GPT-Live 1.2 by default and retain saved voice choices (ba8fadc)\n- fix(ios): mount home and transcript exclusively (c4cd747)\n- feat(ios): prepare the Poki 0.5.6 production release (87df0c6)\n- fix(ios): keep normal voice open for a follow-up after phone tasks and retain saved shortcuts (f78e4f6)\n- fix(setup): reject conflicting signed renewal teams (9d104c9)\n- feat(setup): prepare an existing Poki over USB and guard renewals (417d546)\n- fix(ios): match hosted model option captions (42c7b4a)\n- fix(ios): match model and proxy option captions (c21e41a)\n- fix(ios): use standard footnotes for option explanations (0c05365)\n- feat(ios): import Shortcuts screen text or screenshots without a test session (be19832)\n- fix(ios): keep Senses read-only and yield to phone tasks (de20543)\n- feat(ios): honor existing Screen History exclusions for local sampling (eb9ba23)\n- fix(ios): revoke queued History inserts before SQLite writes (3c29273)\n- feat(ios): sample selected apps during visible prepared History sessions (1944d31)\n- fix(ios): style local history explanations and review captions consistently (e51d09f)\n- fix(ios): reject incomplete accessibility snapshots before local history writes (3bc512c)\n- fix(ios): end local sampling on dismissal or consent changes (76f5229)\n- feat(ios): sample reviewed local app lists into Screen History in the lab (8af0879)\n- Preserve the learning review footnotes (3edc81d)\n- fix(ios): keep terminal teaching interruptions across lock (7bd5a44)\n- fix(ios): pause learning across in-flight lock and explain opt-in (8bf7608)\n- feat(ios): let owners request a longer learning window in the lab (000d10b)\n- fix(ios): size teaching explanations like settings footnotes (fe30536)\n- fix(ios): discard a demonstration when an accessibility read fails (45afad6)\n- feat(ios): teach a reviewed skill from a short local accessibility session (37d7b03)\n- fix(ios): offer chat and computer preparation without legacy setup (16518ee)\n- feat(setup): cache verified app names for computer-prepared phones (8148b03)\n- feat(ios): resolve installed app names locally after computer preparation (a58fc2b)\n- fix(ios): match computer preparation notices to settings footnotes (5f4020a)\n- fix(ios): use the system footnote for settings explanations (037dc7c)\n- fix(ios): use standard footnotes for computer preparation (ce59742)\n- feat(ios): offer chat first and opt-in computer preparation (dd660cf)\n- feat(ios): separate computer-prepared automation from device connections (0a1b709)\n- docs(readme): update Poki App badges to 0.5.5 (#1050) (ad04b16)\n- Promote app-0.5.5-beta.1 to stable as app-0.5.5 (77d3602)\n- Promote app-0.5.5-alpha.3047 to beta as app-0.5.5-beta.1 (df89150)\n- docs: add 0.5.5 changelog entries (#1047) (dd06992)",
+      "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.6-beta.1/Poki-external-0.5.6-3093.ipa",
+      "size": 156347264,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "Neutrino",
+      "bundleIdentifier": "io.github.iffix.neutrino",
+      "developerName": "iffiX",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nNeutrino Hub 可在自己的 Windows / macOS / Linux 电脑上一键部署 AI 应用（编码 Agent、聊天机器人与本地模型），并从手机或电脑远程使用。\n\nNeutrino 来自 GitHub 开源项目 iffiX/neutrino，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.4 (Build 0.7.4) · 2026-12-20 16:53\n\n0.7.4 moves DeepSeek Harness to 0.3.0 and lets a machine pick any version from 0.3.0 on, opens it from the Android app, and gives it computer use on Windows. A 0.7.3 hub upgrades in place.\n\nchange: DeepSeek Harness moves to 0.3.0-rc.4, and a machine can pick any published version from 0.3.0 on; a machine that has run 0.3.0 does not go back to 0.2.2-rc.5\nchange: on Windows, DeepSeek Harness runs in its account's desktop session, so its computer use reaches the screen; it runs while the account is signed in at the desktop\nfix: DeepSeek Harness opens from the Android app instead of answering 401\nfix: switching the AI gateway for DeepSeek Harness writes its settings while it is stopped, too\nfix: DeepSeek Harness opens on the first press on a busy machine\nfix: DeepSeek Harness on a Linux machine without a desktop login opens with its default workspace\nfix: the Windows and macOS hub packages start again after asyncssh 2.25.0",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Neutrino.png",
+      "tintColor": "#NEUTRINO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.7.4",
+          "date": "2026-12-20T08:53:14Z",
+          "localizedDescription": "0.7.4 moves DeepSeek Harness to 0.3.0 and lets a machine pick any version from 0.3.0 on, opens it from the Android app, and gives it computer use on Windows. A 0.7.3 hub upgrades in place.\n\nchange: DeepSeek Harness moves to 0.3.0-rc.4, and a machine can pick any published version from 0.3.0 on; a machine that has run 0.3.0 does not go back to 0.2.2-rc.5\nchange: on Windows, DeepSeek Harness runs in its account's desktop session, so its computer use reaches the screen; it runs while the account is signed in at the desktop\nfix: DeepSeek Harness opens from the Android app instead of answering 401\nfix: switching the AI gateway for DeepSeek Harness writes its settings while it is stopped, too\nfix: DeepSeek Harness opens on the first press on a busy machine\nfix: DeepSeek Harness on a Linux machine without a desktop login opens with its default workspace\nfix: the Windows and macOS hub packages start again after asyncssh 2.25.0",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-df2f0e13.ipa",
+          "size": 11170199,
+          "buildVersion": "0.7.4",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.7.4",
+      "versionDate": "2026-12-20T08:53:14Z",
+      "versionDescription": "0.7.4 moves DeepSeek Harness to 0.3.0 and lets a machine pick any version from 0.3.0 on, opens it from the Android app, and gives it computer use on Windows. A 0.7.3 hub upgrades in place.\n\nchange: DeepSeek Harness moves to 0.3.0-rc.4, and a machine can pick any published version from 0.3.0 on; a machine that has run 0.3.0 does not go back to 0.2.2-rc.5\nchange: on Windows, DeepSeek Harness runs in its account's desktop session, so its computer use reaches the screen; it runs while the account is signed in at the desktop\nfix: DeepSeek Harness opens from the Android app instead of answering 401\nfix: switching the AI gateway for DeepSeek Harness writes its settings while it is stopped, too\nfix: DeepSeek Harness opens on the first press on a busy machine\nfix: DeepSeek Harness on a Linux machine without a desktop login opens with its default workspace\nfix: the Windows and macOS hub packages start again after asyncssh 2.25.0",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-df2f0e13.ipa",
+      "size": 11170199,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.15 (Build 22) · 2026-12-20 15:39\n\n## 本次更新亮点（桌面 1.2.16 / Android 1.2.15 / iOS 1.2.15 / TV 1.2.10）\n\n### 手机与平板\n\n- **平板首页**　小尺寸 Android 平板的导航、推荐区和卡片布局更紧凑。首页榜单为评分留出独立空间，修复动漫榜评分被长片名挤出和旋转屏幕后榜单缺失的问题。\n- **键盘与输入框**　Android 平板弹出键盘时，搜索建议、线路配置和弹幕设置随可用高度调整，正在编辑的输入框保持可见。\n- **全屏播放**　手机和平板进入全屏后，轻点画面调出控制栏，点右下角的缩小按钮即可退出全屏。\n- **弹幕排布**　滚动弹幕从顶部第一行开始，优先使用同一行的空位。固定弹幕接在滚动区下方，密集时每次显示一条。仅容纳一行的小窗优先显示滚动弹幕。\n\n### 线路与播放\n\n- **iPhone 与 iPad**　修复「爱看」等 DRPY 线路返回无后缀 MP4 时，播放器可能无法识别视频格式的问题。补全媒体探测和分段读取的响应信息。\n- **DRPY 编写指南**　按站点响应选择 HTML 或 API 模板，通过两集示例串起搜索、详情和播放解析，附单文件 JSON 打包方法和排错表。[查看编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.16/docs/drpy-source-guide.md)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.16/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.16-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.16-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.16-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.16-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.16-linux-amd64.deb` | `sudo apt install ./Panda-1.2.16-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.15.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.15-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 沿用上版已签名安装包 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50595330499)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50596097322) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/50596817541) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 448 项单元测试、24 项发布工具测试、43 项桌面离线回归和 156 项移动端回归，另有 20 项按平台跳过。Android 手机与平板通过 28 项原生单元测试。\n- iPhone 和 iPad 模拟器各通过 25 项原生测试，覆盖无后缀 MP4 的 HTTPS 读取、媒体探测和 WKWebView 解码。WebKit 回归覆盖暂停切换「爱看」与恢复播放进度。\n- 在荣耀平板和华为手机上检查《蜡笔小新》的密集弹幕。手机抽取的 62 个画面中有 42 个同时显示滚动和固定弹幕，均未发现两类弹幕重叠。\n\n**完整提交对比** [v1.2.15…v1.2.16](https://github.com/7788dev/PandaTv/compare/v1.2.15...v1.2.16)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.15",
+          "date": "2026-12-20T07:39:09Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.16 / Android 1.2.15 / iOS 1.2.15 / TV 1.2.10）\n\n### 手机与平板\n\n- **平板首页**　小尺寸 Android 平板的导航、推荐区和卡片布局更紧凑。首页榜单为评分留出独立空间，修复动漫榜评分被长片名挤出和旋转屏幕后榜单缺失的问题。\n- **键盘与输入框**　Android 平板弹出键盘时，搜索建议、线路配置和弹幕设置随可用高度调整，正在编辑的输入框保持可见。\n- **全屏播放**　手机和平板进入全屏后，轻点画面调出控制栏，点右下角的缩小按钮即可退出全屏。\n- **弹幕排布**　滚动弹幕从顶部第一行开始，优先使用同一行的空位。固定弹幕接在滚动区下方，密集时每次显示一条。仅容纳一行的小窗优先显示滚动弹幕。\n\n### 线路与播放\n\n- **iPhone 与 iPad**　修复「爱看」等 DRPY 线路返回无后缀 MP4 时，播放器可能无法识别视频格式的问题。补全媒体探测和分段读取的响应信息。\n- **DRPY 编写指南**　按站点响应选择 HTML 或 API 模板，通过两集示例串起搜索、详情和播放解析，附单文件 JSON 打包方法和排错表。[查看编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.16/docs/drpy-source-guide.md)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.16/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.16-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.16-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.16-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.16-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.16-linux-amd64.deb` | `sudo apt install ./Panda-1.2.16-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.15.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.15-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 沿用上版已签名安装包 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50595330499)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50596097322) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/50596817541) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 448 项单元测试、24 项发布工具测试、43 项桌面离线回归和 156 项移动端回归，另有 20 项按平台跳过。Android 手机与平板通过 28 项原生单元测试。\n- iPhone 和 iPad 模拟器各通过 25 项原生测试，覆盖无后缀 MP4 的 HTTPS 读取、媒体探测和 WKWebView 解码。WebKit 回归覆盖暂停切换「爱看」与恢复播放进度。\n- 在荣耀平板和华为手机上检查《蜡笔小新》的密集弹幕。手机抽取的 62 个画面中有 42 个同时显示滚动和固定弹幕，均未发现两类弹幕重叠。\n\n**完整提交对比** [v1.2.15…v1.2.16](https://github.com/7788dev/PandaTv/compare/v1.2.15...v1.2.16)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-44b6c126.ipa",
+          "size": 3821687,
+          "buildVersion": "22",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.15",
+      "versionDate": "2026-12-20T07:39:09Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.16 / Android 1.2.15 / iOS 1.2.15 / TV 1.2.10）\n\n### 手机与平板\n\n- **平板首页**　小尺寸 Android 平板的导航、推荐区和卡片布局更紧凑。首页榜单为评分留出独立空间，修复动漫榜评分被长片名挤出和旋转屏幕后榜单缺失的问题。\n- **键盘与输入框**　Android 平板弹出键盘时，搜索建议、线路配置和弹幕设置随可用高度调整，正在编辑的输入框保持可见。\n- **全屏播放**　手机和平板进入全屏后，轻点画面调出控制栏，点右下角的缩小按钮即可退出全屏。\n- **弹幕排布**　滚动弹幕从顶部第一行开始，优先使用同一行的空位。固定弹幕接在滚动区下方，密集时每次显示一条。仅容纳一行的小窗优先显示滚动弹幕。\n\n### 线路与播放\n\n- **iPhone 与 iPad**　修复「爱看」等 DRPY 线路返回无后缀 MP4 时，播放器可能无法识别视频格式的问题。补全媒体探测和分段读取的响应信息。\n- **DRPY 编写指南**　按站点响应选择 HTML 或 API 模板，通过两集示例串起搜索、详情和播放解析，附单文件 JSON 打包方法和排错表。[查看编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.16/docs/drpy-source-guide.md)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.16/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.16-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.16-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.16-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.16-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.16-linux-amd64.deb` | `sudo apt install ./Panda-1.2.16-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.15.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.15-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 沿用上版已签名安装包 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50595330499)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50596097322) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/50596817541) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 448 项单元测试、24 项发布工具测试、43 项桌面离线回归和 156 项移动端回归，另有 20 项按平台跳过。Android 手机与平板通过 28 项原生单元测试。\n- iPhone 和 iPad 模拟器各通过 25 项原生测试，覆盖无后缀 MP4 的 HTTPS 读取、媒体探测和 WKWebView 解码。WebKit 回归覆盖暂停切换「爱看」与恢复播放进度。\n- 在荣耀平板和华为手机上检查《蜡笔小新》的密集弹幕。手机抽取的 62 个画面中有 42 个同时显示滚动和固定弹幕，均未发现两类弹幕重叠。\n\n**完整提交对比** [v1.2.15…v1.2.16](https://github.com/7788dev/PandaTv/compare/v1.2.15...v1.2.16)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-44b6c126.ipa",
+      "size": 3821687,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv3.1.0 · 2026-12-20 15:19\n\nDouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-20T07:19:57Z",
+          "localizedDescription": "DouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-93716ee1.ipa",
+          "size": 24535315
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-19T04:20:14Z",
+          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-7bf30b39.ipa",
+          "size": 24494370
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-18T06:19:07Z",
+          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-44fd59ea.ipa",
+          "size": 11228658
+        },
+        {
+          "version": "2.3",
+          "date": "2026-12-18T00:00:00Z",
+          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-61029b06.ipa",
+          "size": 67719796
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-17T12:13:42Z",
+          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-b23d0ef6.ipa",
+          "size": 11224717
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-be1c499b.ipa",
+          "size": 534724
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.1.0",
+      "versionDate": "2026-12-20T07:19:57Z",
+      "versionDescription": "DouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-93716ee1.ipa",
+      "size": 24535315
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv3.1.0 · 2026-12-20 15:19\n\nDouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
+      "tintColor": "#EE3B45",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-20T07:19:57Z",
+          "localizedDescription": "DouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-93716ee1.ipa",
+          "size": 24535315
+        },
+        {
+          "version": "3.0.6",
+          "date": "2026-12-19T04:20:14Z",
+          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-7bf30b39.ipa",
+          "size": 24494370
+        },
+        {
+          "version": "1.3.2",
+          "date": "2026-12-18T06:19:07Z",
+          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-44fd59ea.ipa",
+          "size": 11228658
+        },
+        {
+          "version": "2.3",
+          "date": "2026-12-18T00:00:00Z",
+          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-61029b06.ipa",
+          "size": 67719796
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-12-17T12:13:42Z",
+          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-b23d0ef6.ipa",
+          "size": 11224717
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-be1c499b.ipa",
+          "size": 534724
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.1.0",
+      "versionDate": "2026-12-20T07:19:57Z",
+      "versionDescription": "DouDuo 3.1.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n\n界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-93716ee1.ipa",
+      "size": 24535315
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。\n\nPiPixiv 来自 GitHub 开源项目 darriousliu/PiPixiv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.9.2 (Build 20902) · 2026-12-20 14:38\n\n## ✨ 新功能\n\n- 📊 **个人浏览统计。** 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n- 🖼️ **漫画详情页原图翻译开关。** 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n- 🖥️ **宽屏与多栏布局适配。** 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n\n## 🐛 问题修复与体验优化\n\n- 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n- 修复深层页面导航后后台切回或重建时可能触发 `TransactionTooLargeException` 崩溃的问题。\n- 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n- 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n\n## 🔧 依赖与构建\n\n- 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.2-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：[官网动态源](https://pipixiv.com/apps.json) / [GitHub 静态源](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json)。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 📊 **Browsing statistics.** Added a Statistics page under Profile showing browsing overview, trend curves, top creators, and top tags across Last 7 days, This month, and All time.\n- 🖼️ **Original-image manga translation option.** Added an option to translate with original images on detail pages, or follow the browsing quality setting when turned off.\n- 🖥️ **Wide-screen & multi-pane layouts.** Adapted major screens for tablets and desktops with multi-pane selection highlights and form scrollbars.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed an Android crash when touching or scrolling a page as a toast dismisses.\n- Fixed a `TransactionTooLargeException` crash after deep navigation.\n- Fixed a Linux desktop crash when opening the file picker.\n- Unified Material 3 Expressive press-morphing shapes and loading indicators, and improved the desktop missing-WebView sign-in notice.\n\n## 🔧 Dependencies & Build\n\n- Upgraded MMKV 2.5.0, mmkv-kotlin 1.6.0, Ktor 3.6.3, Nucleus 3.0.9, and other dependencies.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.2-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-linux-x86_64.deb) |\n\n> The iOS IPA\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PiPixiv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.9.2",
+          "date": "2026-12-20T06:38:06Z",
+          "localizedDescription": "## ✨ 新功能\n\n- 📊 **个人浏览统计。** 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n- 🖼️ **漫画详情页原图翻译开关。** 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n- 🖥️ **宽屏与多栏布局适配。** 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n\n## 🐛 问题修复与体验优化\n\n- 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n- 修复深层页面导航后后台切回或重建时可能触发 `TransactionTooLargeException` 崩溃的问题。\n- 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n- 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n\n## 🔧 依赖与构建\n\n- 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.2-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：[官网动态源](https://pipixiv.com/apps.json) / [GitHub 静态源](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json)。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 📊 **Browsing statistics.** Added a Statistics page under Profile showing browsing overview, trend curves, top creators, and top tags across Last 7 days, This month, and All time.\n- 🖼️ **Original-image manga translation option.** Added an option to translate with original images on detail pages, or follow the browsing quality setting when turned off.\n- 🖥️ **Wide-screen & multi-pane layouts.** Adapted major screens for tablets and desktops with multi-pane selection highlights and form scrollbars.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed an Android crash when touching or scrolling a page as a toast dismisses.\n- Fixed a `TransactionTooLargeException` crash after deep navigation.\n- Fixed a Linux desktop crash when opening the file picker.\n- Unified Material 3 Expressive press-morphing shapes and loading indicators, and improved the desktop missing-WebView sign-in notice.\n\n## 🔧 Dependencies & Build\n\n- Upgraded MMKV 2.5.0, mmkv-kotlin 1.6.0, Ktor 3.6.3, Nucleus 3.0.9, and other dependencies.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.2-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-linux-x86_64.deb) |\n\n> The iOS IPA\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-3b2471d1.ipa",
+          "size": 24707986,
+          "buildVersion": "20902",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.9.2",
+      "versionDate": "2026-12-20T06:38:06Z",
+      "versionDescription": "## ✨ 新功能\n\n- 📊 **个人浏览统计。** 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n- 🖼️ **漫画详情页原图翻译开关。** 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n- 🖥️ **宽屏与多栏布局适配。** 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n\n## 🐛 问题修复与体验优化\n\n- 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n- 修复深层页面导航后后台切回或重建时可能触发 `TransactionTooLargeException` 崩溃的问题。\n- 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n- 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n\n## 🔧 依赖与构建\n\n- 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.2-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：[官网动态源](https://pipixiv.com/apps.json) / [GitHub 静态源](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json)。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。\n\n---\n\n## English\n\n## ✨ New Features\n\n- 📊 **Browsing statistics.** Added a Statistics page under Profile showing browsing overview, trend curves, top creators, and top tags across Last 7 days, This month, and All time.\n- 🖼️ **Original-image manga translation option.** Added an option to translate with original images on detail pages, or follow the browsing quality setting when turned off.\n- 🖥️ **Wide-screen & multi-pane layouts.** Adapted major screens for tablets and desktops with multi-pane selection highlights and form scrollbars.\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed an Android crash when touching or scrolling a page as a toast dismisses.\n- Fixed a `TransactionTooLargeException` crash after deep navigation.\n- Fixed a Linux desktop crash when opening the file picker.\n- Unified Material 3 Expressive press-morphing shapes and loading indicators, and improved the desktop missing-WebView sign-in notice.\n\n## 🔧 Dependencies & Build\n\n- Upgraded MMKV 2.5.0, mmkv-kotlin 1.6.0, Ktor 3.6.3, Nucleus 3.0.9, and other dependencies.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.2-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.2-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.2-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.2-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.2-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.2-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.2-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-linux-x86_64.deb) |\n\n> The iOS IPA\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-3b2471d1.ipa",
+      "size": 24707986,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "CarCanvas",
+      "bundleIdentifier": "com.carcanvas.wq",
+      "developerName": "LinkPass888",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nCarCanvas 来自 GitHub 开源项目 LinkPass888/CarCanvas，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.4 (Build 12) · 2026-12-20 14:20\n\n### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarCanvas.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-20T06:20:23Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-e4f3a792.ipa",
+          "size": 890438,
+          "buildVersion": "12",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.4",
+      "versionDate": "2026-12-20T06:20:23Z",
+      "versionDescription": "### 简体中文\n\n#### 新增\n- **漏洞利用切换。** 设置里可选 worse_query（默认，支持 iOS/iPadOS 26.0–27.2.1）或 hotd0g（15.0–27.3）。\n\n### English\n\n#### Added\n- **Exploit switch.** Settings now offers worse_query (default, iOS/iPadOS 26.0–27.2.1) or hotd0g (15.0–27.3).\n\n### 日本語\n\n#### 追加\n- **脆弱性の切り替え。** 設定で worse_query（デフォルト、iOS/iPadOS 26.0–27.2.1）または hotd0g（15.0–27.3）を選べます。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-e4f3a792.ipa",
+      "size": 890438,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "BiliSail",
+      "bundleIdentifier": "dev.bilisail.bilisail",
+      "developerName": "CKopoer",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nBiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。\n\nBiliSail 来自 GitHub 开源项目 CKopoer/BiliSail，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3.4 (Build 0) · 2026-12-20 11:10\n\n> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+0 · 设置改版、游客推荐与移动端播放 ⛵**\n\n本次汇总自 1.3.3+9 以来的更新。设置页新增分类目录，首页、热门、精选和直播可独立启用游客推荐。Android 和 iOS 支持通话中手动静音续播，并可选择与其他应用同时播放。\n\n**⚙️ 设置与宽屏布局**\n\n- **设置页改版** 设置按「界面与浏览」「视频与直播」「系统与工具」分组。宽屏并排显示目录和详情，窄屏点开分类后可返回目录。画质与声音、播放界面与手势各有独立入口，原有偏好继续生效。\n- **宽屏标签对齐** 首页、动态、直播、搜索结果等页面的分类标签默认靠左，可在「设置 → 导航与布局 → 宽屏顶部标签栏布局」切换为「居中」。「我的」页面将历史记录、稍后再看、收藏和下载标签放在个人资料下方，紧接对应内容。\n\n**🧭 推荐、直播与消息**\n\n- **游客推荐** 在「设置 → 推荐与过滤 → 使用游客身份获取推荐」中，可分别切换「首页推荐」「综合热门」「精选与上下滑」和「直播推荐」。四项默认关闭，切换后对应列表从首批重新加载。已登录账号仍可正常互动，综合热门的开关只作用于主列表。\n- **直播分区** 宽屏展开直播推荐的分区后，可直接从分组列表选择子分区。展开前后，首行标签与右侧按钮保持对齐。\n- **消息未读提醒** 切回已打开的消息页时，会同步头像入口查到的新未读角标。私信列表可更新新会话及未读状态，同时保留已加载的会话和草稿，避免重复发送旧聊天的已读回执。\n\n**🎬 播放与小窗**\n\n- **通话中继续观看** Android 和 iOS 上，通话暂停视频或直播后，可以在播放器或支持的媒体控件上手动继续。音频仍被占用时，可静音观看，通话结束后在播放器里点「恢复声音」。直播若暂停较久或已经断流，会先确认房间仍在播，再按原画质和线路偏好重连。[反馈 #250](https://github.com/CKopoer/BiliSail/issues/250)\n- **与其他应用同时播放** Android 和 iOS 可在「设置 → 播放与进度」开启「允许与其他应用同时播放」，默认关闭。能否同时出声取决于系统和其他应用，来电时仍会暂停。\n- **桌面迷你窗** 沿用普通播放器的「点击」或「动态」控件交互设置，进入和还原迷你窗时保留控件的显示状态。鼠标悬停在控件上时，控件保持可见。\n- **iOS 全屏状态栏** 修复进入全屏、旋转或回到前台时，系统时间、电量和信号可能盖住播放器顶部控件的问题。\n\n完整更新范围：[v1.3.3+9 → v1.3.4+0](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B9...03442fa662f846993c4dfa1b5a350dc88ea411e5)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：03442fa662f846993c4dfa1b5a350dc88ea411e5\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50574040328) 中所列的来源构建产物。\n- BiliSail-1.3.4+0-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+0-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/BiliSail.png",
+      "tintColor": "#BILISAIL",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-20T03:10:54Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+0 · 设置改版、游客推荐与移动端播放 ⛵**\n\n本次汇总自 1.3.3+9 以来的更新。设置页新增分类目录，首页、热门、精选和直播可独立启用游客推荐。Android 和 iOS 支持通话中手动静音续播，并可选择与其他应用同时播放。\n\n**⚙️ 设置与宽屏布局**\n\n- **设置页改版** 设置按「界面与浏览」「视频与直播」「系统与工具」分组。宽屏并排显示目录和详情，窄屏点开分类后可返回目录。画质与声音、播放界面与手势各有独立入口，原有偏好继续生效。\n- **宽屏标签对齐** 首页、动态、直播、搜索结果等页面的分类标签默认靠左，可在「设置 → 导航与布局 → 宽屏顶部标签栏布局」切换为「居中」。「我的」页面将历史记录、稍后再看、收藏和下载标签放在个人资料下方，紧接对应内容。\n\n**🧭 推荐、直播与消息**\n\n- **游客推荐** 在「设置 → 推荐与过滤 → 使用游客身份获取推荐」中，可分别切换「首页推荐」「综合热门」「精选与上下滑」和「直播推荐」。四项默认关闭，切换后对应列表从首批重新加载。已登录账号仍可正常互动，综合热门的开关只作用于主列表。\n- **直播分区** 宽屏展开直播推荐的分区后，可直接从分组列表选择子分区。展开前后，首行标签与右侧按钮保持对齐。\n- **消息未读提醒** 切回已打开的消息页时，会同步头像入口查到的新未读角标。私信列表可更新新会话及未读状态，同时保留已加载的会话和草稿，避免重复发送旧聊天的已读回执。\n\n**🎬 播放与小窗**\n\n- **通话中继续观看** Android 和 iOS 上，通话暂停视频或直播后，可以在播放器或支持的媒体控件上手动继续。音频仍被占用时，可静音观看，通话结束后在播放器里点「恢复声音」。直播若暂停较久或已经断流，会先确认房间仍在播，再按原画质和线路偏好重连。[反馈 #250](https://github.com/CKopoer/BiliSail/issues/250)\n- **与其他应用同时播放** Android 和 iOS 可在「设置 → 播放与进度」开启「允许与其他应用同时播放」，默认关闭。能否同时出声取决于系统和其他应用，来电时仍会暂停。\n- **桌面迷你窗** 沿用普通播放器的「点击」或「动态」控件交互设置，进入和还原迷你窗时保留控件的显示状态。鼠标悬停在控件上时，控件保持可见。\n- **iOS 全屏状态栏** 修复进入全屏、旋转或回到前台时，系统时间、电量和信号可能盖住播放器顶部控件的问题。\n\n完整更新范围：[v1.3.3+9 → v1.3.4+0](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B9...03442fa662f846993c4dfa1b5a350dc88ea411e5)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：03442fa662f846993c4dfa1b5a350dc88ea411e5\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50574040328) 中所列的来源构建产物。\n- BiliSail-1.3.4+0-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+0-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-96959e84.ipa",
+          "size": 49005560,
+          "buildVersion": "0",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.4",
+      "versionDate": "2026-12-20T03:10:54Z",
+      "versionDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+0 · 设置改版、游客推荐与移动端播放 ⛵**\n\n本次汇总自 1.3.3+9 以来的更新。设置页新增分类目录，首页、热门、精选和直播可独立启用游客推荐。Android 和 iOS 支持通话中手动静音续播，并可选择与其他应用同时播放。\n\n**⚙️ 设置与宽屏布局**\n\n- **设置页改版** 设置按「界面与浏览」「视频与直播」「系统与工具」分组。宽屏并排显示目录和详情，窄屏点开分类后可返回目录。画质与声音、播放界面与手势各有独立入口，原有偏好继续生效。\n- **宽屏标签对齐** 首页、动态、直播、搜索结果等页面的分类标签默认靠左，可在「设置 → 导航与布局 → 宽屏顶部标签栏布局」切换为「居中」。「我的」页面将历史记录、稍后再看、收藏和下载标签放在个人资料下方，紧接对应内容。\n\n**🧭 推荐、直播与消息**\n\n- **游客推荐** 在「设置 → 推荐与过滤 → 使用游客身份获取推荐」中，可分别切换「首页推荐」「综合热门」「精选与上下滑」和「直播推荐」。四项默认关闭，切换后对应列表从首批重新加载。已登录账号仍可正常互动，综合热门的开关只作用于主列表。\n- **直播分区** 宽屏展开直播推荐的分区后，可直接从分组列表选择子分区。展开前后，首行标签与右侧按钮保持对齐。\n- **消息未读提醒** 切回已打开的消息页时，会同步头像入口查到的新未读角标。私信列表可更新新会话及未读状态，同时保留已加载的会话和草稿，避免重复发送旧聊天的已读回执。\n\n**🎬 播放与小窗**\n\n- **通话中继续观看** Android 和 iOS 上，通话暂停视频或直播后，可以在播放器或支持的媒体控件上手动继续。音频仍被占用时，可静音观看，通话结束后在播放器里点「恢复声音」。直播若暂停较久或已经断流，会先确认房间仍在播，再按原画质和线路偏好重连。[反馈 #250](https://github.com/CKopoer/BiliSail/issues/250)\n- **与其他应用同时播放** Android 和 iOS 可在「设置 → 播放与进度」开启「允许与其他应用同时播放」，默认关闭。能否同时出声取决于系统和其他应用，来电时仍会暂停。\n- **桌面迷你窗** 沿用普通播放器的「点击」或「动态」控件交互设置，进入和还原迷你窗时保留控件的显示状态。鼠标悬停在控件上时，控件保持可见。\n- **iOS 全屏状态栏** 修复进入全屏、旋转或回到前台时，系统时间、电量和信号可能盖住播放器顶部控件的问题。\n\n完整更新范围：[v1.3.3+9 → v1.3.4+0](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B9...03442fa662f846993c4dfa1b5a350dc88ea411e5)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：03442fa662f846993c4dfa1b5a350dc88ea411e5\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50574040328) 中所列的来源构建产物。\n- BiliSail-1.3.4+0-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+0-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-96959e84.ipa",
+      "size": 49005560,
+      "minOSVersion": "15.0"
+    },
     {
       "name": "Surge 6",
       "bundleIdentifier": "com.nssurge.inc.surge-ios",
@@ -141,70 +552,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f749a02c.ipa",
       "size": 70327636,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "PandaTv",
-      "bundleIdentifier": "app.panda.ios",
-      "developerName": "7788dev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.14 (Build 21) · 2026-12-20 03:44\n\n## 本次更新亮点（桌面 1.2.15 / Android 1.2.14 / iOS 1.2.14 / TV 1.2.10）\n\n### 手机与平板\n\n- **浏览与搜索**　调整首页推荐、继续观看、频道海报和搜索结果的间距与字号，统一按钮、弹层、加载和错误状态。修复部分 Android 设备上海报中间出现横线、搜索按钮紧挨和播放图标偏移的问题。\n- **播放与返回**　重新排布竖屏和横屏控件，修复线路、画质、倍速菜单重叠或缺少样式的问题。补全演职员头像，进入人物作品页后隐藏底部导航。按返回键先收起当前菜单，再回到上一页。\n- **Android 兼容性**　修复旧版 WebView 打开线路管理时报错的问题。高密度窄屏手机的界面最多缩小 6%，窗口与页面使用不透明底色。\n\n### 搜索与播放\n\n- **拼音全拼**　用电视遥控器输入 `LBXX` 或 `labixiaoxin` 都能找到《蜡笔小新》。完整匹配优先，支持多音字、数字和长片名。手机、平板和桌面同步支持。[#39](https://github.com/7788dev/PandaTv/issues/39)\n- **记住手选线路**　同一次运行中，换集、重试和重新进入同一作品时沿用手选线路。手选线路缺集时可重试、换线或恢复「自动选择」。只有一条线路也能打开菜单，其他结果会陆续补齐，TV 保留遥控器焦点。[#43](https://github.com/7788dev/PandaTv/issues/43)\n- **剧集匹配**　同一作品在不同站点被标为电视剧或动漫时，结合片名、年份、地区和分集判断。修复《假面骑士V3》等作品在有完整分集时仍提示找不到片源的问题。[#44](https://github.com/7788dev/PandaTv/issues/44)\n- **弹幕**　调整滚动和固定弹幕的轨道，减少遮挡。修复缓冲时弹幕继续移动、手动匹配显示旧结果等问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.15/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.15-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.15-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.15-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.15-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.15-linux-amd64.deb` | `sudo apt install ./Panda-1.2.15-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.14.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.14-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50527226209)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50529303685) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50530333107) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 447 项单元测试、24 项发布工具测试、43 项桌面离线回归和 152 项移动端回归。另有 18 项移动端用例按平台跳过。Android 手机与平板通过 28 项单元测试，TV 通过 315 项。iPhone 和 iPad 通过模拟器测试。\n- 在华为 GLK-AL00 和 vivo V2123A 上分轮检查布局与交互。桌面和移动端共用的匹配逻辑与 TV 端分别用非凡的真实目录核对《假面骑士V3》，均识别出第 1 至 52 集。验证范围为分集目录。\n\n**完整提交对比** [v1.2.14…v1.2.15](https://github.com/7788dev/PandaTv/compare/v1.2.14...v1.2.15)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.14",
-          "date": "2026-12-19T19:44:47Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.15 / Android 1.2.14 / iOS 1.2.14 / TV 1.2.10）\n\n### 手机与平板\n\n- **浏览与搜索**　调整首页推荐、继续观看、频道海报和搜索结果的间距与字号，统一按钮、弹层、加载和错误状态。修复部分 Android 设备上海报中间出现横线、搜索按钮紧挨和播放图标偏移的问题。\n- **播放与返回**　重新排布竖屏和横屏控件，修复线路、画质、倍速菜单重叠或缺少样式的问题。补全演职员头像，进入人物作品页后隐藏底部导航。按返回键先收起当前菜单，再回到上一页。\n- **Android 兼容性**　修复旧版 WebView 打开线路管理时报错的问题。高密度窄屏手机的界面最多缩小 6%，窗口与页面使用不透明底色。\n\n### 搜索与播放\n\n- **拼音全拼**　用电视遥控器输入 `LBXX` 或 `labixiaoxin` 都能找到《蜡笔小新》。完整匹配优先，支持多音字、数字和长片名。手机、平板和桌面同步支持。[#39](https://github.com/7788dev/PandaTv/issues/39)\n- **记住手选线路**　同一次运行中，换集、重试和重新进入同一作品时沿用手选线路。手选线路缺集时可重试、换线或恢复「自动选择」。只有一条线路也能打开菜单，其他结果会陆续补齐，TV 保留遥控器焦点。[#43](https://github.com/7788dev/PandaTv/issues/43)\n- **剧集匹配**　同一作品在不同站点被标为电视剧或动漫时，结合片名、年份、地区和分集判断。修复《假面骑士V3》等作品在有完整分集时仍提示找不到片源的问题。[#44](https://github.com/7788dev/PandaTv/issues/44)\n- **弹幕**　调整滚动和固定弹幕的轨道，减少遮挡。修复缓冲时弹幕继续移动、手动匹配显示旧结果等问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.15/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.15-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.15-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.15-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.15-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.15-linux-amd64.deb` | `sudo apt install ./Panda-1.2.15-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.14.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.14-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50527226209)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50529303685) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50530333107) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 447 项单元测试、24 项发布工具测试、43 项桌面离线回归和 152 项移动端回归。另有 18 项移动端用例按平台跳过。Android 手机与平板通过 28 项单元测试，TV 通过 315 项。iPhone 和 iPad 通过模拟器测试。\n- 在华为 GLK-AL00 和 vivo V2123A 上分轮检查布局与交互。桌面和移动端共用的匹配逻辑与 TV 端分别用非凡的真实目录核对《假面骑士V3》，均识别出第 1 至 52 集。验证范围为分集目录。\n\n**完整提交对比** [v1.2.14…v1.2.15](https://github.com/7788dev/PandaTv/compare/v1.2.14...v1.2.15)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-588a1329.ipa",
-          "size": 3821237,
-          "buildVersion": "21",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.14",
-      "versionDate": "2026-12-19T19:44:47Z",
-      "versionDescription": "## 本次更新亮点（桌面 1.2.15 / Android 1.2.14 / iOS 1.2.14 / TV 1.2.10）\n\n### 手机与平板\n\n- **浏览与搜索**　调整首页推荐、继续观看、频道海报和搜索结果的间距与字号，统一按钮、弹层、加载和错误状态。修复部分 Android 设备上海报中间出现横线、搜索按钮紧挨和播放图标偏移的问题。\n- **播放与返回**　重新排布竖屏和横屏控件，修复线路、画质、倍速菜单重叠或缺少样式的问题。补全演职员头像，进入人物作品页后隐藏底部导航。按返回键先收起当前菜单，再回到上一页。\n- **Android 兼容性**　修复旧版 WebView 打开线路管理时报错的问题。高密度窄屏手机的界面最多缩小 6%，窗口与页面使用不透明底色。\n\n### 搜索与播放\n\n- **拼音全拼**　用电视遥控器输入 `LBXX` 或 `labixiaoxin` 都能找到《蜡笔小新》。完整匹配优先，支持多音字、数字和长片名。手机、平板和桌面同步支持。[#39](https://github.com/7788dev/PandaTv/issues/39)\n- **记住手选线路**　同一次运行中，换集、重试和重新进入同一作品时沿用手选线路。手选线路缺集时可重试、换线或恢复「自动选择」。只有一条线路也能打开菜单，其他结果会陆续补齐，TV 保留遥控器焦点。[#43](https://github.com/7788dev/PandaTv/issues/43)\n- **剧集匹配**　同一作品在不同站点被标为电视剧或动漫时，结合片名、年份、地区和分集判断。修复《假面骑士V3》等作品在有完整分集时仍提示找不到片源的问题。[#44](https://github.com/7788dev/PandaTv/issues/44)\n- **弹幕**　调整滚动和固定弹幕的轨道，减少遮挡。修复缓冲时弹幕继续移动、手动匹配显示旧结果等问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.15/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.15-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.15-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.15-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.15-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.15-linux-amd64.deb` | `sudo apt install ./Panda-1.2.15-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.14.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.14-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50527226209)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50529303685) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50530333107) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 447 项单元测试、24 项发布工具测试、43 项桌面离线回归和 152 项移动端回归。另有 18 项移动端用例按平台跳过。Android 手机与平板通过 28 项单元测试，TV 通过 315 项。iPhone 和 iPad 通过模拟器测试。\n- 在华为 GLK-AL00 和 vivo V2123A 上分轮检查布局与交互。桌面和移动端共用的匹配逻辑与 TV 端分别用非凡的真实目录核对《假面骑士V3》，均识别出第 1 至 52 集。验证范围为分集目录。\n\n**完整提交对比** [v1.2.14…v1.2.15](https://github.com/7788dev/PandaTv/compare/v1.2.14...v1.2.15)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-588a1329.ipa",
-      "size": 3821237,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.7.0 (Build 26) · 2026-12-20 02:54\n\n## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.7.0",
-          "date": "2026-12-19T18:54:07Z",
-          "localizedDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-604a251a.ipa",
-          "size": 13782775,
-          "buildVersion": "26",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.7.0",
-      "versionDate": "2026-12-19T18:54:07Z",
-      "versionDescription": "## AltLoad 2.7.0\n\nSign your own apps with a certificate, and a simpler recommended install.\n\n### New\n- **Sign a custom IPA with a certificate.** For an app you add yourself, pick a certificate instead of signing in with your Apple ID. Choose it on the install screen under \"Sign with.\"\n- **Certificates for custom apps, in Tools › Certificates.** Pick one from the AltLoad Installs, or import your own.\n\n### Changed\n- **a-Shell mini is now the recommended Apple ID install.** One line in the free a-Shell mini app opens altpair and installs AltLoad with your own Apple ID; the iSH way is still there as an alternative. [altload.org/install](https://altload.org/install.html)\n\n### altpair 3.1.0\n[altpair](https://github.com/mirazbakis/AltPair), the a-Shell tool that installs AltLoad with your own Apple ID, has an update. Already have it? Run `altpair update` in a-Shell.\n- **Pairing:** altpair keeps a-Shell running while you're in Settings, and shows the code in a small window on top.\n- **VPN:** it sees LocalDevVPN as well as the AltLoad tunnel in WireGuard.\n- **New look:** its page is laid out like the iPhone's Settings app, with the AltLoad logo.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-604a251a.ipa",
-      "size": 13782775,
-      "minOSVersion": "17.4"
     },
     {
       "name": "PixAP",
@@ -494,134 +841,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv3.0.6 · 2026-12-19 12:20\n\nDouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.6",
-          "date": "2026-12-19T04:20:14Z",
-          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-7bf30b39.ipa",
-          "size": 24494370
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-18T07:54:37Z",
-          "localizedDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n- 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n- 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n- 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n- 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-d45f0e9c.ipa",
-          "size": 22991448
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-18T06:19:07Z",
-          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-44fd59ea.ipa",
-          "size": 11228658
-        },
-        {
-          "version": "2.3",
-          "date": "2026-12-18T00:00:00Z",
-          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-61029b06.ipa",
-          "size": 67719796
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T12:13:42Z",
-          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-b23d0ef6.ipa",
-          "size": 11224717
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-13T17:56:08Z",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-be1c499b.ipa",
-          "size": 534724
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.6",
-      "versionDate": "2026-12-19T04:20:14Z",
-      "versionDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-7bf30b39.ipa",
-      "size": 24494370
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv3.0.6 · 2026-12-19 12:20\n\nDouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
-      "tintColor": "#EE3B45",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.6",
-          "date": "2026-12-19T04:20:14Z",
-          "localizedDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-7bf30b39.ipa",
-          "size": 24494370
-        },
-        {
-          "version": "3.0.5",
-          "date": "2026-12-18T07:54:37Z",
-          "localizedDescription": "DouDuo 3.0.5\n\n包为未签名 IPA，需要自行签名安装。\n\n优化\n- 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n- 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n修复\n- 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n- 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-d45f0e9c.ipa",
-          "size": 22991448
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-12-18T06:19:07Z",
-          "localizedDescription": "果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-44fd59ea.ipa",
-          "size": 11228658
-        },
-        {
-          "version": "2.3",
-          "date": "2026-12-18T00:00:00Z",
-          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-61029b06.ipa",
-          "size": 67719796
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-12-17T12:13:42Z",
-          "localizedDescription": "果多 1.3.1 · 灵动岛适配 · 投屏更稳 · 核心 1.4.1\n\n首页\n- 直板机首页的海报放大了，一屏能看到两张半。\n\n播放\n- 横屏播放页的菜单栏和剧名会自动避开灵动岛，不再被挡住。\n- 沉浸式播放的进度圈会围着灵动岛 / 外屏前摄显示。\n- 播放核心升级到绿果 1.4.1，取片更稳。\n\n详情\n- 选季更稳了，选不出季的情况大幅减少，失败时会自动再试一次。\n- 修复部分剧的点赞数、评论数不显示的问题。\n\n投屏\n- 投屏连接被电视中途关闭时，会自动换一条新连接继续投，不再提示「Socket is not connected」。\n- 投屏后跳转进度失败，不再被当成投屏失败。\n\n修复\n- 下载速度明显提升，电视安装包的下载也更快。\n- 更新后会优先使用新版本自带的播放核心，不再被旧的在线更新盖住。\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，作者抖音 抖音 · 無為（抖音号 102071606），官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-b23d0ef6.ipa",
-          "size": 11224717
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-13T17:56:08Z",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-be1c499b.ipa",
-          "size": 534724
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.6",
-      "versionDate": "2026-12-19T04:20:14Z",
-      "versionDescription": "DouDuo 3.0.6\n\n包为未签名 IPA，需要自行签名安装。\n\n修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。作者抖音 抖音 · 無為（抖音号 102071606）。官网 oneduo.app 是长期固定入口。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-7bf30b39.ipa",
-      "size": 24494370
-    },
-    {
       "name": "Yuyue",
       "bundleIdentifier": "app.yuyue.Yuyue",
       "developerName": "inokoru",
@@ -686,38 +905,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "BiliSail",
-      "bundleIdentifier": "dev.bilisail.bilisail",
-      "developerName": "CKopoer",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nBiliSail 是专注观看体验的跨平台哔哩哔哩第三方客户端，支持 iOS、Android、Windows、macOS 与 Linux。\n\nBiliSail 来自 GitHub 开源项目 CKopoer/BiliSail，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.3.3 (Build 9) · 2026-12-19 01:33\n\n> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+9 · 批量下载、楼中楼排序与多标签播放 ⛵**\n\n本次汇总自 1.3.3+7 以来的更新。批量下载时，其他分集可自动匹配可用画质和编码。iOS 支持自选下载目录，楼中楼回复可按「最新」或「最热」查看。多标签模式下，播放页现在铺满标签栏下方的空间。\n\n**📥 下载与离线播放**\n\n- **批量下载画质与编码** 批量下载投稿、分 P 或剧集时，除了当前选定画质的那一项，其余各项会自动匹配不高于所选画质的最高可用档位，同档优先使用所选编码。例如选了 4K HEVC，另一集只有 4K AV1 和 1080P HEVC 时，会下载 4K AV1。单项下载和当前分集仍按所选画质与编码下载，已有任务沿用原设置。\n- **iOS 自定义下载目录** 在「下载 → 下载设置 → 自定义下载目录」中，可通过系统「文件」选取文件夹。更改只对新任务生效。若授权失效，重新选择原文件夹并保存，再刷新列表或重试下载即可。\n- **iOS 相册导入提示** 授权后，兼容的合并视频会自动另存到「照片」。如果权限不足、格式不兼容或导入失败，可在「已完成」中查看提示，原文件仍可离线播放。需要保存到相册时，建议选择 H.264 视频和 AAC 音频，合并为 MP4。\n\n**💬 评论与收藏**\n\n- **楼中楼排序** 打开评论详情时默认显示最新回复，也可切换到「最热」。切换只刷新当前楼的回复，保留主评论区的排序和阅读位置，也会保留正在回复的对象和草稿。\n- **默认收藏夹** 视频还未收藏时，「收藏到」弹窗会预选默认收藏夹，点击「保存」才会提交。已收藏的视频只勾选实际所在的收藏夹。\n\n**🎬 播放与弹幕**\n\n- **在线点播** 播放器会根据码率分段加载视频和音频，两条轨道各自从上次读到的位置继续加载，以减少部分线路返回 403 导致的播放失败。直播和本地播放保持原有方式。[反馈 #244](https://github.com/CKopoer/BiliSail/issues/244)\n- **Android 小窗弹幕** 修复全屏播放切到系统小窗后，状态栏黑底可能遮住画面顶部和首行弹幕的问题。[反馈 #240](https://github.com/CKopoer/BiliSail/issues/240)\n\n**🧭 多标签与桌面操作**\n\n- **多标签播放布局** 打开视频、影视、直播或离线播放等标签时，播放页会隐藏侧栏和页面顶栏，去掉外边距，标题只在标签栏显示。切回首页等浏览标签时，立即恢复原来的侧栏状态和页面尺寸，避免页面短暂缩放。\n- **触控板翻页** 在精选和上下滑模式中，双指纵向滑动达到翻页距离就会切换视频，无需等到松手。每次手势最多切换一条，中断惯性滚动时也会停在选中的视频上。\n- **macOS 应用图标** 恢复默认哔帆图标的原有大小，备用的粉红小电视 Dock 图标保留原有留白。\n\n完整更新范围见 [v1.3.3+7 → v1.3.3+9](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B7...caf24ef7e9081b5eba1c141c6008bf8af8420828)\n\n国内下载见 [夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交 caf24ef7e9081b5eba1c141c6008bf8af8420828\n- 本版使用 Flutter stable。各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50349720154) 中所列的来源构建产物。\n- `BiliSail-1.3.3+9-release-bundle.zip` 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包，任选一种安装。EXE 内嵌同一 MSI。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任随包提供的 `.cer` 证书。\n- Android 复用仓库配置的固定 release keystore。macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择。打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 `sudo apt install ./BiliSail-1.3.3+9-linux-x64.deb` 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 各平台的播放效果仍需实机验收。正式分发前仍需完成签名、资源许可和设备验证。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/BiliSail.png",
-      "tintColor": "#BILISAIL",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.3.3",
-          "date": "2026-12-18T17:33:24Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+9 · 批量下载、楼中楼排序与多标签播放 ⛵**\n\n本次汇总自 1.3.3+7 以来的更新。批量下载时，其他分集可自动匹配可用画质和编码。iOS 支持自选下载目录，楼中楼回复可按「最新」或「最热」查看。多标签模式下，播放页现在铺满标签栏下方的空间。\n\n**📥 下载与离线播放**\n\n- **批量下载画质与编码** 批量下载投稿、分 P 或剧集时，除了当前选定画质的那一项，其余各项会自动匹配不高于所选画质的最高可用档位，同档优先使用所选编码。例如选了 4K HEVC，另一集只有 4K AV1 和 1080P HEVC 时，会下载 4K AV1。单项下载和当前分集仍按所选画质与编码下载，已有任务沿用原设置。\n- **iOS 自定义下载目录** 在「下载 → 下载设置 → 自定义下载目录」中，可通过系统「文件」选取文件夹。更改只对新任务生效。若授权失效，重新选择原文件夹并保存，再刷新列表或重试下载即可。\n- **iOS 相册导入提示** 授权后，兼容的合并视频会自动另存到「照片」。如果权限不足、格式不兼容或导入失败，可在「已完成」中查看提示，原文件仍可离线播放。需要保存到相册时，建议选择 H.264 视频和 AAC 音频，合并为 MP4。\n\n**💬 评论与收藏**\n\n- **楼中楼排序** 打开评论详情时默认显示最新回复，也可切换到「最热」。切换只刷新当前楼的回复，保留主评论区的排序和阅读位置，也会保留正在回复的对象和草稿。\n- **默认收藏夹** 视频还未收藏时，「收藏到」弹窗会预选默认收藏夹，点击「保存」才会提交。已收藏的视频只勾选实际所在的收藏夹。\n\n**🎬 播放与弹幕**\n\n- **在线点播** 播放器会根据码率分段加载视频和音频，两条轨道各自从上次读到的位置继续加载，以减少部分线路返回 403 导致的播放失败。直播和本地播放保持原有方式。[反馈 #244](https://github.com/CKopoer/BiliSail/issues/244)\n- **Android 小窗弹幕** 修复全屏播放切到系统小窗后，状态栏黑底可能遮住画面顶部和首行弹幕的问题。[反馈 #240](https://github.com/CKopoer/BiliSail/issues/240)\n\n**🧭 多标签与桌面操作**\n\n- **多标签播放布局** 打开视频、影视、直播或离线播放等标签时，播放页会隐藏侧栏和页面顶栏，去掉外边距，标题只在标签栏显示。切回首页等浏览标签时，立即恢复原来的侧栏状态和页面尺寸，避免页面短暂缩放。\n- **触控板翻页** 在精选和上下滑模式中，双指纵向滑动达到翻页距离就会切换视频，无需等到松手。每次手势最多切换一条，中断惯性滚动时也会停在选中的视频上。\n- **macOS 应用图标** 恢复默认哔帆图标的原有大小，备用的粉红小电视 Dock 图标保留原有留白。\n\n完整更新范围见 [v1.3.3+7 → v1.3.3+9](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B7...caf24ef7e9081b5eba1c141c6008bf8af8420828)\n\n国内下载见 [夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交 caf24ef7e9081b5eba1c141c6008bf8af8420828\n- 本版使用 Flutter stable。各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50349720154) 中所列的来源构建产物。\n- `BiliSail-1.3.3+9-release-bundle.zip` 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包，任选一种安装。EXE 内嵌同一 MSI。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任随包提供的 `.cer` 证书。\n- Android 复用仓库配置的固定 release keystore。macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择。打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 `sudo apt install ./BiliSail-1.3.3+9-linux-x64.deb` 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 各平台的播放效果仍需实机验收。正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-5f323ebb.ipa",
-          "size": 48960715,
-          "buildVersion": "9",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.3.3",
-      "versionDate": "2026-12-18T17:33:24Z",
-      "versionDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+9 · 批量下载、楼中楼排序与多标签播放 ⛵**\n\n本次汇总自 1.3.3+7 以来的更新。批量下载时，其他分集可自动匹配可用画质和编码。iOS 支持自选下载目录，楼中楼回复可按「最新」或「最热」查看。多标签模式下，播放页现在铺满标签栏下方的空间。\n\n**📥 下载与离线播放**\n\n- **批量下载画质与编码** 批量下载投稿、分 P 或剧集时，除了当前选定画质的那一项，其余各项会自动匹配不高于所选画质的最高可用档位，同档优先使用所选编码。例如选了 4K HEVC，另一集只有 4K AV1 和 1080P HEVC 时，会下载 4K AV1。单项下载和当前分集仍按所选画质与编码下载，已有任务沿用原设置。\n- **iOS 自定义下载目录** 在「下载 → 下载设置 → 自定义下载目录」中，可通过系统「文件」选取文件夹。更改只对新任务生效。若授权失效，重新选择原文件夹并保存，再刷新列表或重试下载即可。\n- **iOS 相册导入提示** 授权后，兼容的合并视频会自动另存到「照片」。如果权限不足、格式不兼容或导入失败，可在「已完成」中查看提示，原文件仍可离线播放。需要保存到相册时，建议选择 H.264 视频和 AAC 音频，合并为 MP4。\n\n**💬 评论与收藏**\n\n- **楼中楼排序** 打开评论详情时默认显示最新回复，也可切换到「最热」。切换只刷新当前楼的回复，保留主评论区的排序和阅读位置，也会保留正在回复的对象和草稿。\n- **默认收藏夹** 视频还未收藏时，「收藏到」弹窗会预选默认收藏夹，点击「保存」才会提交。已收藏的视频只勾选实际所在的收藏夹。\n\n**🎬 播放与弹幕**\n\n- **在线点播** 播放器会根据码率分段加载视频和音频，两条轨道各自从上次读到的位置继续加载，以减少部分线路返回 403 导致的播放失败。直播和本地播放保持原有方式。[反馈 #244](https://github.com/CKopoer/BiliSail/issues/244)\n- **Android 小窗弹幕** 修复全屏播放切到系统小窗后，状态栏黑底可能遮住画面顶部和首行弹幕的问题。[反馈 #240](https://github.com/CKopoer/BiliSail/issues/240)\n\n**🧭 多标签与桌面操作**\n\n- **多标签播放布局** 打开视频、影视、直播或离线播放等标签时，播放页会隐藏侧栏和页面顶栏，去掉外边距，标题只在标签栏显示。切回首页等浏览标签时，立即恢复原来的侧栏状态和页面尺寸，避免页面短暂缩放。\n- **触控板翻页** 在精选和上下滑模式中，双指纵向滑动达到翻页距离就会切换视频，无需等到松手。每次手势最多切换一条，中断惯性滚动时也会停在选中的视频上。\n- **macOS 应用图标** 恢复默认哔帆图标的原有大小，备用的粉红小电视 Dock 图标保留原有留白。\n\n完整更新范围见 [v1.3.3+7 → v1.3.3+9](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B7...caf24ef7e9081b5eba1c141c6008bf8af8420828)\n\n国内下载见 [夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交 caf24ef7e9081b5eba1c141c6008bf8af8420828\n- 本版使用 Flutter stable。各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50349720154) 中所列的来源构建产物。\n- `BiliSail-1.3.3+9-release-bundle.zip` 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包，任选一种安装。EXE 内嵌同一 MSI。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任随包提供的 `.cer` 证书。\n- Android 复用仓库配置的固定 release keystore。macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择。打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 `sudo apt install ./BiliSail-1.3.3+9-linux-x64.deb` 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 各平台的播放效果仍需实机验收。正式分发前仍需完成签名、资源许可和设备验证。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/BiliSail-5f323ebb.ipa",
-      "size": 48960715,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -757,56 +944,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-647e4a62.ipa",
       "size": 4056626,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Poki",
-      "bundleIdentifier": "nz.zheha.poki",
-      "developerName": "JosssphZhou",
-      "subtitle": "开源 iPhone Agent · 读屏代操作，接自己的模型账号",
-      "localizedDescription": "📖 应用介绍\n\nPoki 是一个运行在 iPhone 上的开源 Agent 应用：像你一样使用你的 iPhone——读取屏幕内容，在真实应用里实时点击、输入和滑动，使用你自己的模型账号（OpenAI Realtime API / ChatGPT 账号语音等）。\n\n主要功能：Live Voice 多音色实时语音、聊天内交互式问题卡片、屏幕历史隐私管控、本地 loopback 自动恢复、Cloudflare 中继远程接入、支付/删除等敏感操作专用审批卡。\n\n安装包为未签名 IPA（external 变体），iOS 18+，需要自备证书签名安装。AGPL-3.0 开源。\n\n────────────────────\n📦 更新记录\n\nv0.5.5 (Build 3047) · 2026-12-18 17:58\n\n# Poki 0.5.5\n\nBuild 3047. Poki Setup 0.2.11.\n\n### Added\n- Added Fast Voice mode in **Settings > Voice Interaction**. You can switch between real-time transcribe-and-act execution and Standard Voice back-and-forth conversation, with grouped mode, transcription, and model settings.\n- Added three streaming transcription providers for Fast Voice: Soniox (with installed app name hotwords), Alibaba Cloud Bailian, and On-Device Dictation with no API key required.\n- Added live captions while Poki is open in Fast Voice, continuous multi-command listening in one session, and mid-task voice barge-in that cancels queued actions not yet sent to your iPhone without ending the voice session.\n- Added local instant handling for exact app opens and iOS version questions without a model round-trip.\n- Added an AltStore Classic source preview workflow for published Beta releases.\n\n### Changed\n- Fast Voice pre-warms automation on microphone start, streams same-screen actions concurrently, recognizes native keyboard layout and Send keys directly, and dispatches model actions without extra Poki risk blocks or redundant post-action rechecks. System and third-party app authorization prompts remain unchanged.\n- Fast Voice no longer stops at a 15-turn limit while a continuous task makes progress. Counted and finite scroll requests stop on target or when the feed stops moving.\n- Deferred Keychain vault sync, system app icon lookups, 3D bear preload, and foreground maintenance until after the first frame so Poki launches faster and keeps Home smooth at 120Hz.\n- Attached a run-loop source to off-main-thread XCTest waits so requests wake as soon as answers arrive instead of sleeping for 100 ms per call.\n- Reduced model and screenshot latency for GPT-6.1 Terra and fast non-reasoning OpenAI models by disabling unnecessary reasoning, reusing session prompt cache keys, using `auto` image detail with 1:1 coordinate fidelity, passing upright full-viewport JPEGs through without re-encoding, and sorting OpenRouter Fast Voice routes by latency.\n- Reduced idle battery use by releasing local background services and deferring socket checks in local-only standby, sleeping Screen History until an event arrives while held, and supporting mounted-only in-process startup.\n- Unified the Poki Voice entry across Control Center, the Action Button, and Siri greetings, and updated computer install verification so Poki Setup no longer waits for phone automation before confirming an install.\n- Pinned stable Xcode and official iOS SDK verification for external release builds.\n\n### Fixed\n- Aligned screenshots, viewport crops, and touch coordinates with the foreground app's actual portrait or landscape orientation, and rejected stale captures from a prior rotation.\n- Waited for two matching screenshots 0.1 s apart before ending settle pauses or sending follow-up taps so alerts and screen transitions do not swallow touches.\n- Tapped SwiftUI Toggle rows and stretched UISwitch controls where the switch is drawn rather than the row center, constrained picker wheel gestures to the target column, protected taps from Dynamic Island and bottom safe-area clipping, and recovered stalled accessibility reads with a bounded snapshot.\n- Preserved cursor position and text selection when a draft updates (#954), stopped lagged SwiftUI re-renders from rewinding committed Chinese during Pinyin composition, and prevented uncommitted Pinyin text from being sent.\n- Captured opening speech before Soniox connects and during direct app launches, split back-to-back Soniox commands cleanly across turn boundaries, yielded the microphone to external media without cancelling active tasks, rebuilt silent foreground capture once without reconnecting, stopped Fast Voice when a requested app is not in the foreground, and guided first-time background voice authorization back to Poki.\n- Fixed conversation titles overlapping the header boundary, resolved shared app-group storage cleanly after third-party re-signing, clarified path syntax when text taps are refused, and preserved active voice tasks when switching voice modes.\n\n### Acknowledgments\n- Thanks to @ZhehanZhang for preserving composer selection across draft updates (#954) and for 17 commits covering XCTest wakeup latency, still-frame settle checks, switch tap accuracy, local app opens, idle battery savings, third-party re-signing storage, setup verification, and release previews.\n\n## Install\nInstall `Poki-external-0.5.5-3047.ipa` with Poki Setup 0.2.11, or sign it with your own tool (entitlements in `Poki-signing.zip`). See `native/ios-app/README.md`.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/main/scripts/icons/poki.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.5.5",
-          "date": "2026-12-18T09:58:49Z",
-          "localizedDescription": "# Poki 0.5.5\n\nBuild 3047. Poki Setup 0.2.11.\n\n### Added\n- Added Fast Voice mode in **Settings > Voice Interaction**. You can switch between real-time transcribe-and-act execution and Standard Voice back-and-forth conversation, with grouped mode, transcription, and model settings.\n- Added three streaming transcription providers for Fast Voice: Soniox (with installed app name hotwords), Alibaba Cloud Bailian, and On-Device Dictation with no API key required.\n- Added live captions while Poki is open in Fast Voice, continuous multi-command listening in one session, and mid-task voice barge-in that cancels queued actions not yet sent to your iPhone without ending the voice session.\n- Added local instant handling for exact app opens and iOS version questions without a model round-trip.\n- Added an AltStore Classic source preview workflow for published Beta releases.\n\n### Changed\n- Fast Voice pre-warms automation on microphone start, streams same-screen actions concurrently, recognizes native keyboard layout and Send keys directly, and dispatches model actions without extra Poki risk blocks or redundant post-action rechecks. System and third-party app authorization prompts remain unchanged.\n- Fast Voice no longer stops at a 15-turn limit while a continuous task makes progress. Counted and finite scroll requests stop on target or when the feed stops moving.\n- Deferred Keychain vault sync, system app icon lookups, 3D bear preload, and foreground maintenance until after the first frame so Poki launches faster and keeps Home smooth at 120Hz.\n- Attached a run-loop source to off-main-thread XCTest waits so requests wake as soon as answers arrive instead of sleeping for 100 ms per call.\n- Reduced model and screenshot latency for GPT-6.1 Terra and fast non-reasoning OpenAI models by disabling unnecessary reasoning, reusing session prompt cache keys, using `auto` image detail with 1:1 coordinate fidelity, passing upright full-viewport JPEGs through without re-encoding, and sorting OpenRouter Fast Voice routes by latency.\n- Reduced idle battery use by releasing local background services and deferring socket checks in local-only standby, sleeping Screen History until an event arrives while held, and supporting mounted-only in-process startup.\n- Unified the Poki Voice entry across Control Center, the Action Button, and Siri greetings, and updated computer install verification so Poki Setup no longer waits for phone automation before confirming an install.\n- Pinned stable Xcode and official iOS SDK verification for external release builds.\n\n### Fixed\n- Aligned screenshots, viewport crops, and touch coordinates with the foreground app's actual portrait or landscape orientation, and rejected stale captures from a prior rotation.\n- Waited for two matching screenshots 0.1 s apart before ending settle pauses or sending follow-up taps so alerts and screen transitions do not swallow touches.\n- Tapped SwiftUI Toggle rows and stretched UISwitch controls where the switch is drawn rather than the row center, constrained picker wheel gestures to the target column, protected taps from Dynamic Island and bottom safe-area clipping, and recovered stalled accessibility reads with a bounded snapshot.\n- Preserved cursor position and text selection when a draft updates (#954), stopped lagged SwiftUI re-renders from rewinding committed Chinese during Pinyin composition, and prevented uncommitted Pinyin text from being sent.\n- Captured opening speech before Soniox connects and during direct app launches, split back-to-back Soniox commands cleanly across turn boundaries, yielded the microphone to external media without cancelling active tasks, rebuilt silent foreground capture once without reconnecting, stopped Fast Voice when a requested app is not in the foreground, and guided first-time background voice authorization back to Poki.\n- Fixed conversation titles overlapping the header boundary, resolved shared app-group storage cleanly after third-party re-signing, clarified path syntax when text taps are refused, and preserved active voice tasks when switching voice modes.\n\n### Acknowledgments\n- Thanks to @ZhehanZhang for preserving composer selection across draft updates (#954) and for 17 commits covering XCTest wakeup latency, still-frame settle checks, switch tap accuracy, local app opens, idle battery savings, third-party re-signing storage, setup verification, and release previews.\n\n## Install\nInstall `Poki-external-0.5.5-3047.ipa` with Poki Setup 0.2.11, or sign it with your own tool (entitlements in `Poki-signing.zip`). See `native/ios-app/README.md`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
-          "size": 156220183,
-          "buildVersion": "3047",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.5.4",
-          "date": "2026-12-09T14:52:05Z",
-          "localizedDescription": "**Poki 0.5.4 Beta 1 Release Notes**\n\n**Gemini Live Voice & Models**\n- Added Gemini Live real-time voice with 8 official voices and independent preferences alongside ChatGPT voice.\n- Added continuous session support past 15 minutes and instant opening capture so your first words are never missed.\n- Added Gemini 4 Hydrogen (default for Gemini voice), Gemini 4 Carbon, and GPT-6.2 Astra.\n- Single-step actions (open app, back, home, single swipe) now complete immediately, saving 3–5 seconds per step, with 96% less image transfer during voice tasks.\n- Tasks over 3 seconds sync live progress for accurate status replies; mid-task interruptions preserve context and allow smooth barge-in.\n\n**Faster Phone Control**\n- Significantly reduced wait overhead across taps, swipes, and app switching for snappier multi-step execution.\n- Accelerated page reading across 10 complex apps including WeChat from 7+ seconds (up to 81 seconds) to ~0.4 seconds.\n\n**UI Responsiveness**\n- Resolved 8 smoothness bottlenecks so typing, scrolling, tab switching, and voice interactions stay fluid in long conversations.\n\n**Auto-Unlock & Streamlining**\n- Enabled Auto-Unlock in **Settings › Auto-Unlock** for hands-free task execution.\n- Fixed an issue where new instructions starting with \"continue\" were mistaken for resuming previous tasks.\n- Removed unused screens for a lighter, more reliable experience.\n\n**Additional Improvements**\n- Added a Clash for iOS setup guide and custom Tailscale endpoint support.\n- Added automatic retry on brief network drops before a reply begins.\n- Improved Screen History reliability with full-clear support, plus smoother search, drafts, and archived chat continuation.\n- Refined customization switching and added Dynamic Type and Reduce Motion support.\n\n**Contributors**\nThanks to everyone who contributed to this release: `@ScottH1122`, `@JosssphZhou`, `@Dreaminmaster`, `@ZhehanZhang`, `@ImSingee`.\n\n**Download**\nhttps://github.com/JosssphZhou/poki/releases/tag/app-0.5.4-beta.1 *(iOS build 3043; desktop PokiSetup remains on v0.2.11.)*",
-          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.4-beta.1/Poki-external-0.5.4-3043.ipa",
-          "size": 155268802,
-          "buildVersion": "3043",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.5.3",
-          "date": "2026-12-07T09:16:50Z",
-          "localizedDescription": "# Poki 0.5.3\n\nWelcome to Poki 0.5.3! This update brings 10 new bear outfits with mix-and-match wardrobe styling, local network file search and transfer between iPhone and Mac, faster and more natural Live Voice interactions, smoother long conversations, and a Windows crash fix in Poki Setup 0.2.11. Dive into all the details below.\n\n## Major Changes\n\n### New Bear Outfits and Wardrobe Customization\nYour bear companion should look the part, with more outfits to style and cleaner motion across every pose.\n- **10 New Outfits (13 to 22):** Mix and match hats and outfits freely in the wardrobe, and customize their color schemes.\n- **Animation Polish:** Fixed sleeve cuffs covering palms and shoulder gaps during rest, stretch, and wave animations.\n\n### iPhone-to-Mac LAN File Search and Transfer\nFinding a file on your Mac and moving it to your phone should happen in seconds without leaving Poki.\n- **Quick Pairing:** Pair your Mac from iPhone Settings by scanning a QR code or entering details manually. (#866, #867)\n- **Local File Transfer:** Search authorized directories on your Mac over the same local network and send files straight to your iPhone. Received images save to Photos, and documents open in the iOS share sheet. (#866, #867)\n\n### More Responsive Live Voice and Dynamic Island Fixes\nVoice conversations work best when Poki starts listening immediately, adapts as you speak, and keeps Live Activities accurate.\n- **Instant Live Voice:** Tap to start recording right away. Live transcription matches your spoken language and replies automatically in real time, with support for mid-speech corrections, preparing safe steps ahead while listening, and confirming screenshot delivery before reporting completion. (#862)\n- **Cleaner Dynamic Island State:** After a call task finishes, Dynamic Island returns directly to the active voice state instead of flashing a completed card, and waits until voice transcription finishes.\n\n### Smooth Long Conversations and Paginated Reading\nLonger sessions and dense lists should stay fluid, readable, and easy to control.\n- **Fluid Scrolling:** Long conversations scroll smoothly with the latest message centered, and background notifications run off the main thread so menus and follow-ups stay responsive. (#843, #845)\n- **Paginated List Reading:** Read long lists page by page with overlap preserved between pages, and stop counted scrolling on command. (#869)\n\n## Quality of Life\n- **Faster Startup:** Stops redundant connection checks as soon as local services respond. (#864)\n- **Cleaner Model Names:** Displays shorter model names in chat and settings.\n- **Refreshed App Icons:** Renaming an app refreshes its icon. (#892)\n- **Rate-Limit Handling:** Respects Gemini `Retry-After` headers. (#893)\n- **Live Activity Privacy:** Added an option to hide Poki Live Activities before taking screenshots or screen recordings. (#416)\n- **Visual Polish:** Smooth fallback when a hat fade-out is interrupted, and higher contrast on the What's New Cont\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
-          "size": 154916597,
-          "buildVersion": "2994",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.5.5",
-      "versionDate": "2026-12-18T09:58:49Z",
-      "versionDescription": "# Poki 0.5.5\n\nBuild 3047. Poki Setup 0.2.11.\n\n### Added\n- Added Fast Voice mode in **Settings > Voice Interaction**. You can switch between real-time transcribe-and-act execution and Standard Voice back-and-forth conversation, with grouped mode, transcription, and model settings.\n- Added three streaming transcription providers for Fast Voice: Soniox (with installed app name hotwords), Alibaba Cloud Bailian, and On-Device Dictation with no API key required.\n- Added live captions while Poki is open in Fast Voice, continuous multi-command listening in one session, and mid-task voice barge-in that cancels queued actions not yet sent to your iPhone without ending the voice session.\n- Added local instant handling for exact app opens and iOS version questions without a model round-trip.\n- Added an AltStore Classic source preview workflow for published Beta releases.\n\n### Changed\n- Fast Voice pre-warms automation on microphone start, streams same-screen actions concurrently, recognizes native keyboard layout and Send keys directly, and dispatches model actions without extra Poki risk blocks or redundant post-action rechecks. System and third-party app authorization prompts remain unchanged.\n- Fast Voice no longer stops at a 15-turn limit while a continuous task makes progress. Counted and finite scroll requests stop on target or when the feed stops moving.\n- Deferred Keychain vault sync, system app icon lookups, 3D bear preload, and foreground maintenance until after the first frame so Poki launches faster and keeps Home smooth at 120Hz.\n- Attached a run-loop source to off-main-thread XCTest waits so requests wake as soon as answers arrive instead of sleeping for 100 ms per call.\n- Reduced model and screenshot latency for GPT-6.1 Terra and fast non-reasoning OpenAI models by disabling unnecessary reasoning, reusing session prompt cache keys, using `auto` image detail with 1:1 coordinate fidelity, passing upright full-viewport JPEGs through without re-encoding, and sorting OpenRouter Fast Voice routes by latency.\n- Reduced idle battery use by releasing local background services and deferring socket checks in local-only standby, sleeping Screen History until an event arrives while held, and supporting mounted-only in-process startup.\n- Unified the Poki Voice entry across Control Center, the Action Button, and Siri greetings, and updated computer install verification so Poki Setup no longer waits for phone automation before confirming an install.\n- Pinned stable Xcode and official iOS SDK verification for external release builds.\n\n### Fixed\n- Aligned screenshots, viewport crops, and touch coordinates with the foreground app's actual portrait or landscape orientation, and rejected stale captures from a prior rotation.\n- Waited for two matching screenshots 0.1 s apart before ending settle pauses or sending follow-up taps so alerts and screen transitions do not swallow touches.\n- Tapped SwiftUI Toggle rows and stretched UISwitch controls where the switch is drawn rather than the row center, constrained picker wheel gestures to the target column, protected taps from Dynamic Island and bottom safe-area clipping, and recovered stalled accessibility reads with a bounded snapshot.\n- Preserved cursor position and text selection when a draft updates (#954), stopped lagged SwiftUI re-renders from rewinding committed Chinese during Pinyin composition, and prevented uncommitted Pinyin text from being sent.\n- Captured opening speech before Soniox connects and during direct app launches, split back-to-back Soniox commands cleanly across turn boundaries, yielded the microphone to external media without cancelling active tasks, rebuilt silent foreground capture once without reconnecting, stopped Fast Voice when a requested app is not in the foreground, and guided first-time background voice authorization back to Poki.\n- Fixed conversation titles overlapping the header boundary, resolved shared app-group storage cleanly after third-party re-signing, clarified path syntax when text taps are refused, and preserved active voice tasks when switching voice modes.\n\n### Acknowledgments\n- Thanks to @ZhehanZhang for preserving composer selection across draft updates (#954) and for 17 commits covering XCTest wakeup latency, still-frame settle checks, switch tap accuracy, local app opens, idle battery savings, third-party re-signing storage, setup verification, and release previews.\n\n## Install\nInstall `Poki-external-0.5.5-3047.ipa` with Poki Setup 0.2.11, or sign it with your own tool (entitlements in `Poki-signing.zip`). See `native/ios-app/README.md`.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/JosssphZhou/poki/releases/download/app-0.5.5/Poki-external-0.5.5-3047.ipa",
-      "size": 156220183,
-      "minOSVersion": "18.0"
     },
     {
       "name": "MacroHard Todo",
@@ -1001,38 +1138,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "Neutrino",
-      "bundleIdentifier": "io.github.iffix.neutrino",
-      "developerName": "iffiX",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nNeutrino Hub 可在自己的 Windows / macOS / Linux 电脑上一键部署 AI 应用（编码 Agent、聊天机器人与本地模型），并从手机或电脑远程使用。\n\nNeutrino 来自 GitHub 开源项目 iffiX/neutrino，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.7.3 (Build 0.7.3) · 2026-12-17 09:36\n\n0.7.3 makes the Windows client fast again, lets MiniMax Code and CodeBuddy Code use the AI gateway without a vendor login, and redials a way that closes at once. A 0.7.2 hub upgrades in place.\n\nfix: on Windows, the client's buttons answer at once again, and Configure shows the ways as they were saved\nfix: MiniMax Code uses the AI gateway's model without asking for a MiniMax login\nfix: CodeBuddy Code's terminal and web page use the AI gateway without asking for a CodeBuddy login; switching its row restarts that account's CodeBuddy service\nfix: a way that takes the connection and closes it at once, as an SSH relay does while its hub restarts, is dialled again every second within a round\nfix: a hub with no port set as the uplink, as in server mode, gives EasyTier clients the address of its default route's network, not a container bridge's\nfix: a desktop client keeps the last networks it read when the system answers an empty list\nchange: Qoder CLI on the AI gateway needs a Qoder account login with a plan that allows custom models",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Neutrino.png",
-      "tintColor": "#NEUTRINO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.7.3",
-          "date": "2026-12-17T01:36:23Z",
-          "localizedDescription": "0.7.3 makes the Windows client fast again, lets MiniMax Code and CodeBuddy Code use the AI gateway without a vendor login, and redials a way that closes at once. A 0.7.2 hub upgrades in place.\n\nfix: on Windows, the client's buttons answer at once again, and Configure shows the ways as they were saved\nfix: MiniMax Code uses the AI gateway's model without asking for a MiniMax login\nfix: CodeBuddy Code's terminal and web page use the AI gateway without asking for a CodeBuddy login; switching its row restarts that account's CodeBuddy service\nfix: a way that takes the connection and closes it at once, as an SSH relay does while its hub restarts, is dialled again every second within a round\nfix: a hub with no port set as the uplink, as in server mode, gives EasyTier clients the address of its default route's network, not a container bridge's\nfix: a desktop client keeps the last networks it read when the system answers an empty list\nchange: Qoder CLI on the AI gateway needs a Qoder account login with a plan that allows custom models",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-edf509a3.ipa",
-          "size": 11170202,
-          "buildVersion": "0.7.3",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.7.3",
-      "versionDate": "2026-12-17T01:36:23Z",
-      "versionDescription": "0.7.3 makes the Windows client fast again, lets MiniMax Code and CodeBuddy Code use the AI gateway without a vendor login, and redials a way that closes at once. A 0.7.2 hub upgrades in place.\n\nfix: on Windows, the client's buttons answer at once again, and Configure shows the ways as they were saved\nfix: MiniMax Code uses the AI gateway's model without asking for a MiniMax login\nfix: CodeBuddy Code's terminal and web page use the AI gateway without asking for a CodeBuddy login; switching its row restarts that account's CodeBuddy service\nfix: a way that takes the connection and closes it at once, as an SSH relay does while its hub restarts, is dialled again every second within a round\nfix: a hub with no port set as the uplink, as in server mode, gives EasyTier clients the address of its default route's network, not a container bridge's\nfix: a desktop client keeps the last networks it read when the system answers an empty list\nchange: Qoder CLI on the AI gateway needs a Qoder account login with a plan that allows custom models",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-edf509a3.ipa",
-      "size": 11170202,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "知乎--",
       "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
       "developerName": "huamurui",
@@ -1201,38 +1306,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LiLite-d96bd517.ipa",
       "size": 40195621,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "CarCanvas",
-      "bundleIdentifier": "com.carcanvas.wq",
-      "developerName": "LinkPass888",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nCarCanvas 来自 GitHub 开源项目 LinkPass888/CarCanvas，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.3 (Build 11) · 2026-12-16 16:42\n\n### 简体中文\n\n#### 修复\n- **iOS 16 无法打开（#3）。** 构建目标误设为 iOS 26，导致低版本系统闪退；已改回 iOS 16.0 编译。\n\n#### 变更\n- **README 教程与已知限制更新。** 教程对齐锁定缓存、备份页与替换按钮；删掉已不存在的「最多 6 个缓存」限制。\n\n### English\n\n#### Fixed\n- **Would not open on iOS 16 (#3).** The build target was mistakenly set to iOS 26, crashing on older systems; it now builds for iOS 16.0.\n\n#### Changed\n- **README tutorial and limitations updated.** The guide now matches cache locking, the Backups tab and the Replace button; the obsolete six-wallpaper cache limit is gone.\n\n### 日本語\n\n#### 修正\n- **iOS 16 で起動しない問題（#3）。** ビルドターゲットが誤って iOS 26 になっており、旧システムでクラッシュしていました。iOS 16.0 向けビルドに戻しました。\n\n#### 変更\n- **README のチュートリアルと既知の制限を更新。** ロック、バックアップタブ、置き換えボタンに合わせ、存在しない「キャッシュ最大6枚」の制限を削除しました。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarCanvas.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.3",
-          "date": "2026-12-16T08:42:44Z",
-          "localizedDescription": "### 简体中文\n\n#### 修复\n- **iOS 16 无法打开（#3）。** 构建目标误设为 iOS 26，导致低版本系统闪退；已改回 iOS 16.0 编译。\n\n#### 变更\n- **README 教程与已知限制更新。** 教程对齐锁定缓存、备份页与替换按钮；删掉已不存在的「最多 6 个缓存」限制。\n\n### English\n\n#### Fixed\n- **Would not open on iOS 16 (#3).** The build target was mistakenly set to iOS 26, crashing on older systems; it now builds for iOS 16.0.\n\n#### Changed\n- **README tutorial and limitations updated.** The guide now matches cache locking, the Backups tab and the Replace button; the obsolete six-wallpaper cache limit is gone.\n\n### 日本語\n\n#### 修正\n- **iOS 16 で起動しない問題（#3）。** ビルドターゲットが誤って iOS 26 になっており、旧システムでクラッシュしていました。iOS 16.0 向けビルドに戻しました。\n\n#### 変更\n- **README のチュートリアルと既知の制限を更新。** ロック、バックアップタブ、置き換えボタンに合わせ、存在しない「キャッシュ最大6枚」の制限を削除しました。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-ccda6ba1.ipa",
-          "size": 871922,
-          "buildVersion": "11",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.3",
-      "versionDate": "2026-12-16T08:42:44Z",
-      "versionDescription": "### 简体中文\n\n#### 修复\n- **iOS 16 无法打开（#3）。** 构建目标误设为 iOS 26，导致低版本系统闪退；已改回 iOS 16.0 编译。\n\n#### 变更\n- **README 教程与已知限制更新。** 教程对齐锁定缓存、备份页与替换按钮；删掉已不存在的「最多 6 个缓存」限制。\n\n### English\n\n#### Fixed\n- **Would not open on iOS 16 (#3).** The build target was mistakenly set to iOS 26, crashing on older systems; it now builds for iOS 16.0.\n\n#### Changed\n- **README tutorial and limitations updated.** The guide now matches cache locking, the Backups tab and the Replace button; the obsolete six-wallpaper cache limit is gone.\n\n### 日本語\n\n#### 修正\n- **iOS 16 で起動しない問題（#3）。** ビルドターゲットが誤って iOS 26 になっており、旧システムでクラッシュしていました。iOS 16.0 向けビルドに戻しました。\n\n#### 変更\n- **README のチュートリアルと既知の制限を更新。** ロック、バックアップタブ、置き換えボタンに合わせ、存在しない「キャッシュ最大6枚」の制限を削除しました。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-ccda6ba1.ipa",
-      "size": 871922,
-      "minOSVersion": "16.0"
     },
     {
       "name": "StikDebug",
@@ -1436,38 +1509,6 @@
       "minOSVersion": "14.0"
     },
     {
-      "name": "CarWithin",
-      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "developerName": "xmz28",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nCarWithin 来自 GitHub 开源项目 xmz28/CarWithin，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.0 (Build 28) · 2026-12-15 15:00\n\n## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CarWithin.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-15T07:00:29Z",
-          "localizedDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-f1c7b0c1.ipa",
-          "size": 6662811,
-          "buildVersion": "28",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.0",
-      "versionDate": "2026-12-15T07:00:29Z",
-      "versionDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-f1c7b0c1.ipa",
-      "size": 6662811,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "JoyComic",
       "bundleIdentifier": "com.example.joycomic",
       "developerName": "xiaoqi419",
@@ -1498,38 +1539,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/JoyComic-8ec867a6.ipa",
       "size": 30564312,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "PiPixiv",
-      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
-      "developerName": "darriousliu",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPiPixiv 是 Compose Multiplatform 编写的全平台 Pixiv 第三方客户端，支持免代理直连、AI 翻译小说与动图导出。\n\nPiPixiv 来自 GitHub 开源项目 darriousliu/PiPixiv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.9.1 (Build 20901) · 2026-12-15 10:41\n\n## 🐛 问题修复与体验优化\n\n- 修复桌面端进入作品详情页时可能崩溃的问题。\n- 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n- 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n- 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.1-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.1-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：[官网动态源](https://pipixiv.com/apps.json) / [GitHub 静态源](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json)。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。\n\n---\n\n## English\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed a crash when opening artwork details on desktop.\n- Fixed batch download and Ugoira saving OOM crash loops and incomplete files after cancellation.\n- Improved vertical manga text recognition on iOS 26+ and local OCR status detection, switched iOS 18 and earlier to dedicated Core ML models, and renamed manga translation modes to Text / Image translation.\n- Removed swipe-to-dismiss on image preview to prevent accidental exits while panning or zooming.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.1-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.1-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-linux-x86_64.deb) |\n\n> The iOS IPA must be signed before installing. You can use SideStore, LiveContainer, AltStore, or Sideloadly, or add the app source for automatic updates: [Website source](https://pipixiv.com/apps.json) / [GitHub mirror](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json).\n> Minimum desktop systems: Windows 10, macOS 12, and Ubuntu 22.04 / Debian 12 or a distribution of the same generation.\n\n**完整变更 / Full Changelog** [v2.9.0...v2.9.1](https://github.com/darriousliu/PiPixiv/compare/v2.9.0...v2.9.1)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PiPixiv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.9.1",
-          "date": "2026-12-15T02:41:26Z",
-          "localizedDescription": "## 🐛 问题修复与体验优化\n\n- 修复桌面端进入作品详情页时可能崩溃的问题。\n- 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n- 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n- 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.1-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.1-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：[官网动态源](https://pipixiv.com/apps.json) / [GitHub 静态源](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json)。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。\n\n---\n\n## English\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed a crash when opening artwork details on desktop.\n- Fixed batch download and Ugoira saving OOM crash loops and incomplete files after cancellation.\n- Improved vertical manga text recognition on iOS 26+ and local OCR status detection, switched iOS 18 and earlier to dedicated Core ML models, and renamed manga translation modes to Text / Image translation.\n- Removed swipe-to-dismiss on image preview to prevent accidental exits while panning or zooming.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.1-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.1-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-linux-x86_64.deb) |\n\n> The iOS IPA must be signed before installing. You can use SideStore, LiveContainer, AltStore, or Sideloadly, or add the app source for automatic updates: [Website source](https://pipixiv.com/apps.json) / [GitHub mirror](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json).\n> Minimum desktop systems: Windows 10, macOS 12, and Ubuntu 22.04 / Debian 12 or a distribution of the same generation.\n\n**完整变更 / Full Changelog** [v2.9.0...v2.9.1](https://github.com/darriousliu/PiPixiv/compare/v2.9.0...v2.9.1)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-3e43172a.ipa",
-          "size": 24234251,
-          "buildVersion": "20901",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.9.1",
-      "versionDate": "2026-12-15T02:41:26Z",
-      "versionDescription": "## 🐛 问题修复与体验优化\n\n- 修复桌面端进入作品详情页时可能崩溃的问题。\n- 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n- 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n- 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n\n## 📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.1-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.1-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-linux-x86_64.deb) |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：[官网动态源](https://pipixiv.com/apps.json) / [GitHub 静态源](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json)。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。\n\n---\n\n## English\n\n## 🐛 Bug Fixes & Improvements\n\n- Fixed a crash when opening artwork details on desktop.\n- Fixed batch download and Ugoira saving OOM crash loops and incomplete files after cancellation.\n- Improved vertical manga text recognition on iOS 26+ and local OCR status detection, switched iOS 18 and earlier to dedicated Core ML models, and renamed manga translation modes to Text / Image translation.\n- Removed swipe-to-dismiss on image preview to prevent accidental exits while panning or zooming.\n\n## 📥 Download\n\n| Platform | Download |\n| --- | --- |\n| Android Default | [PiPixiv-v2.9.1-android-default.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk) |\n| Android FOSS | [PiPixiv-v2.9.1-android-foss.apk](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-foss.apk) |\n| iOS | [PiPixiv-v2.9.1-ios.ipa](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa) |\n| Windows x86_64 | [PiPixiv-v2.9.1-windows-x86_64.msi](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-windows-x86_64.msi) |\n| macOS Apple Silicon | [PiPixiv-v2.9.1-macos-arm64.dmg](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-macos-arm64.dmg) |\n| Linux x86_64 AppImage | [PiPixiv-v2.9.1-x86_64.AppImage](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-x86_64.AppImage) |\n| Linux x86_64 deb | [PiPixiv-v2.9.1-linux-x86_64.deb](https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-linux-x86_64.deb) |\n\n> The iOS IPA must be signed before installing. You can use SideStore, LiveContainer, AltStore, or Sideloadly, or add the app source for automatic updates: [Website source](https://pipixiv.com/apps.json) / [GitHub mirror](https://raw.githubusercontent.com/darriousliu/PiPixiv/master/apps.json).\n> Minimum desktop systems: Windows 10, macOS 12, and Ubuntu 22.04 / Debian 12 or a distribution of the same generation.\n\n**完整变更 / Full Changelog** [v2.9.0...v2.9.1](https://github.com/darriousliu/PiPixiv/compare/v2.9.0...v2.9.1)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PiPixiv-3e43172a.ipa",
-      "size": 24234251,
-      "minOSVersion": "18.0"
     },
     {
       "name": "Andarium",
