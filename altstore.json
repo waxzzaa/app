@@ -7,11 +7,157 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.duke486.pixez.ipad",
-    "com.ldjx.accountmanager",
-    "app.antunes.ios"
+    "app.getopencode.mobile",
+    "com.local.STV",
+    "com.frizzlem.sideinstaller"
   ],
   "apps": [
+    {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.getopencode.mobile",
+      "developerName": "alvarolorentedev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.204 (Build 204) · 2026-12-21 05:26\n\n## What's Changed\n* feat(extensions): host Psychoscript plugin GUIs by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/177\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.203...v1.0.204",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.204",
+          "date": "2026-12-20T21:26:38Z",
+          "localizedDescription": "## What's Changed\n* feat(extensions): host Psychoscript plugin GUIs by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/177\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.203...v1.0.204",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-0da192b2.ipa",
+          "size": 59065621,
+          "buildVersion": "204",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.204",
+      "versionDate": "2026-12-20T21:26:38Z",
+      "versionDescription": "## What's Changed\n* feat(extensions): host Psychoscript plugin GUIs by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/177\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.203...v1.0.204",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-0da192b2.ipa",
+      "size": 59065621,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.37 (Build 38) · 2026-12-21 03:11\n\n### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页补齐自动同步与下拉强制刷新（#131）。\n  - 优化 Telegram 频道编辑排序模式并新增一键置顶，解决长列表拖动卡顿（#141）。\n  - 包含此前合入的 iOS 外挂字幕挂载（#148）、HLS 内嵌 `data:` 子清单与快进取消上游下载（#149）以及搜索栏失焦与转场修复（#144 / #146）。\n- **桌面端播放体验升级**：\n  - 新增「桌面全屏（保留系统任务栏）」模式（快捷键 `W` / `Esc` 或工具栏按钮切换，退出自动恢复原最大化状态）（#142），并在沉浸全屏顶栏补齐切季入口（#133）。\n\n---\n- **iOS**：包内版本 1.0.37 build 38（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.37-android（versionCode 137）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f5ebe115758bd78c87caee4da7492dc759cf4ab9\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/50663515291",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:09Z",
+          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页补齐自动同步与下拉强制刷新（#131）。\n  - 优化 Telegram 频道编辑排序模式并新增一键置顶，解决长列表拖动卡顿（#141）。\n  - 包含此前合入的 iOS 外挂字幕挂载（#148）、HLS 内嵌 `data:` 子清单与快进取消上游下载（#149）以及搜索栏失焦与转场修复（#144 / #146）。\n- **桌面端播放体验升级**：\n  - 新增「桌面全屏（保留系统任务栏）」模式（快捷键 `W` / `Esc` 或工具栏按钮切换，退出自动恢复原最大化状态）（#142），并在沉浸全屏顶栏补齐切季入口（#133）。\n\n---\n- **iOS**：包内版本 1.0.37 build 38（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.37-android（versionCode 137）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f5ebe115758bd78c87caee4da7492dc759cf4ab9\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/50663515291",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-29de3d07.ipa",
+          "size": 55802529,
+          "buildVersion": "38",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-16T11:47:04Z",
+          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-bc7aaa9e.ipa",
+          "size": 55789135,
+          "buildVersion": "37",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.35",
+          "date": "2026-12-16T09:15:26Z",
+          "localizedDescription": "### 更新内容\n\n- **全三端原生支持 `type: \"live\"` 直播插件（iOS / Android 含 TV / Desktop）**：\n  - 将已启用的 `type: \"live\"` 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n  - 兼容带完整 `detail` 频道列表与省略 `detail` 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 `1.0×` 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n- **三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复**：\n  - 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 `tabBarMinimizeBehavior` 并重绑纵向 `UIScrollView`）。\n  - iOS 隔离 `HomeView` 顶栏收起状态、修复 KVO 异步回弹竞态、拆分后台听书/歌词时钟避免打断根树、移除短剧切集主线程 `drawHierarchy` 与重复 `AVAudioSession` IPC、限制插件封面反条纹并发；Android 消除双层全屏离屏玻璃捕获并补齐 Coil 磁盘缓存、反条纹下采样与 Compose 稳定模型配置；PC 端拆分 `MaterialApp` 主题与高频媒体进度通知，全站封面补齐 DPR `cacheWidth` 与模糊隔离。\n- **短剧无缝连播队列与连续虚拟弹幕舞台（三端）**：\n  - 播放层接入原生队列（iOS `AVQueuePlayer` + MPV `prefetch-playlist`、Android Media3 Playlist、PC `media_kit` Playlist），自动连播与预缓冲切集消除黑屏遮罩与重建停顿，完整保留上下滑切集、画中画与单集进度条。\n  - 弹幕层切集不再卸载舞台，新增下一集弹幕预取与首屏第 1 页流式下发，并在自动连播跨集时维持连续虚拟舞台时钟与轨道顺接，彻底消除弹幕闪断。\n- **自定义底部栏 / 侧栏排序与命名 + Sync v2 同步（三端）**：\n  - 支持自由排序、自定义名称与恢复默认（iOS 底栏、Android 手机底栏/平板侧栏/TV 侧栏、PC 左侧悬浮栏），通过 Sync v2 `portable.homePrefs`（`bottomTabOrder` / `bottomTabLabels`）跨端三方合并同步，并修复 iOS 非原生/涂鸦底栏图标错位问题。\n- **音乐搜索扩容分页与全端本机歌单管理（三端）**：\n  - 音乐聚合搜索单源单页上限由 18/20 提升至 50、移除 UI 30 条硬截断、兼容 `items`/`songs`/`list`/`data` 多字段解析，补齐真分页「加载更多」、显式「搜索」按钮、多源筛选与 0 结果清晰空态。\n  - 补齐 iOS 本机歌单删除/重命名/移除单曲 UI 入口、Android 二次确认与详情管理，并为 PC 端新增完整的本机自建/克隆/重命名/删除歌单与 Sync v2 同步支持。\n- **PC 端核心功能补齐与 Android/PC 订阅自动更新**：\n  - PC 端补齐多季排序与详情海报栏、播放内切季与三级「播完连刷推荐」、订阅 6 小时自动更新/6 路并发刷新/目录浏览挑装与 `update.url` 可更新检查、字幕与音轨切换、`跳过片头`、弹幕防挡字幕、定时关闭、画面适应/铺满、技术信息 HUD、Rust `HLSAdFilter` 切片去广告、WebDAV 自动同步与完整上传/拉取/测试/清除管理、外观「跟随系统」、小说阅读器样式设置，并修复设置页重复弹幕字号滑块。\n  - Android 端同步补齐插件订阅源 6 小时静默自动更新与顶部开关。\n\n---\n- **iOS**：包内版本 1.0.35 build 36（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.35-android（versionCode 135）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f48483c4865608c2c67b2ca08365167354a44ddb\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49754210888",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-a2f27f71.ipa",
+          "size": 55745077,
+          "buildVersion": "36",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.37",
+      "versionDate": "2026-12-20T19:11:09Z",
+      "versionDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页补齐自动同步与下拉强制刷新（#131）。\n  - 优化 Telegram 频道编辑排序模式并新增一键置顶，解决长列表拖动卡顿（#141）。\n  - 包含此前合入的 iOS 外挂字幕挂载（#148）、HLS 内嵌 `data:` 子清单与快进取消上游下载（#149）以及搜索栏失焦与转场修复（#144 / #146）。\n- **桌面端播放体验升级**：\n  - 新增「桌面全屏（保留系统任务栏）」模式（快捷键 `W` / `Esc` 或工具栏按钮切换，退出自动恢复原最大化状态）（#142），并在沉浸全屏顶栏补齐切季入口（#133）。\n\n---\n- **iOS**：包内版本 1.0.37 build 38（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.37-android（versionCode 137）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f5ebe115758bd78c87caee4da7492dc759cf4ab9\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/50663515291",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-29de3d07.ipa",
+      "size": 55802529,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSideInstaller 来自 GitHub 开源项目 FrizzleM/SideInstaller，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.6.0 (Build 1) · 2026-12-21 02:52\n\n## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/SideInstaller.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-20T18:52:21Z",
+          "localizedDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideInstaller-b2e5e4d8.ipa",
+          "size": 13030842,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.6.0",
+      "versionDate": "2026-12-20T18:52:21Z",
+      "versionDescription": "## v2.6.0: Your own certificate, Customize\n\n### Added\n- **Sign with your own certificate.** A paid developer account's certificate (.p12) and provisioning profile, or an enterprise one, can sign in place of the Apple ID: import them under Settings › Signing, or open a link in Feather's format (`sideinstaller://import-certificate?…`). No sign-in or App IDs, and apps last as long as the profile, up to a year. Apps keep their own bundle IDs.\n- **SideInstaller moves onto your certificate.** On a free Apple ID, the Install tab offers to re-sign SideInstaller itself; the new copy takes over the certificate and pairing file. Updates signed with your certificate replace SideInstaller in place.\n- **Certificates bought on sideinstaller.net** come in with `sideinstaller://order?id=…`, and a SideInstaller installed from the order page imports its certificate the first time it opens. The import also takes the certificate's .zip.\n- **Customize an app before it's signed**, as Feather does: icon, name, identifier, version, frameworks and extensions to leave out, Info.plist switches. Choices are kept per app. SideStore, LiveContainer + SideStore, Madeira and AltStore can be customized too (Install tab › Advanced), and Side by Side offers it for a custom .ipa.\n- **Tweaks** (.deb, .dylib, .framework), with ElleKit for Substrate tweaks, and **entitlements from a file**, under Customize › Modify.\n- **iLoader 2 (Mac ADI)**, iLoader's second anisette server.\n- **SideInstaller signs with the certificate siboot left**, so a free Apple ID no longer stops on error 7460.\n\n### Changed\n- **SideStore and LiveContainer + SideStore install their nightly builds only**, and Nightly is the default wherever there's a choice.\n\n### Fixed\n- A code by text message no longer ends the sign-in when Apple sent it to another number.\n- **JIT** follows LiveContainer when it relaunches itself, holds on while the app it opened is in front, and attaches the debugger more reliably.\n- Wi-Fi is found on any `en` interface, not only `en0`.\n- Turkish: Side by Side's steps are translated.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideInstaller-b2e5e4d8.ipa",
+      "size": 13030842,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.16 (Build 23) · 2026-12-21 02:19\n\n## 本次更新亮点（桌面 1.2.17 / Android 1.2.16 / iOS 1.2.16 / TV 1.2.11）\n\n### DRPY 线路\n\n- **直接导入 JS**　桌面、手机和平板可在「设置 → 线路 → 管理 → 添加」中上传 JS 文件或填写远程 JS 直链。TV 用户可用手机扫码上传，桌面和 TV 扫码页也支持粘贴脚本。之前保存的 JSON 线路可继续使用。\n- **爱看选集**　修复搜索到多部同名作品时可能提示「未找到可用片源」的问题。现在能区分 2024 年和 2026 年的《疾风劲草》，正确列出 2026 年版的 12 集。[#47](https://github.com/7788dev/PandaTv/issues/47)\n- **厂长资源样本**　新增可单独导入的 JS 样本。编写指南以厂长和爱看为例，演示如何把播放页地址或多个自定义字段传给 `lazy(input, ctx)`。厂长在部分网络环境下可能无法加载详情或播放，内置 DRPY 线路为爱看。[编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.17/docs/drpy-source-guide.md#选集如何传给-lazy) · [#48](https://github.com/7788dev/PandaTv/issues/48)\n\n### 播放与切集\n\n- **自动重试**　遇到短暂连接失败或播放中断时，播放器会在后台优先重试当前线路，恢复后接着原来的进度播放，减少手动点击「重试」的情况。\n- **记住可用线路**　自动模式下，播放器会在画面出现后记住这部剧当前使用的线路，直到退出应用。预加载和切集优先沿用同一条线路，缺集或持续失败时才尝试其他已启用线路。手动选线优先。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.17/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.17-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.17-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.17-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.17-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.17-linux-amd64.deb` | `sudo apt install ./Panda-1.2.17-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.16.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.16-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.11.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50659358249)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50660204827) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50661330591) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 457 项单元测试、24 项发布工具测试和 43 项桌面离线回归。Android 手机与平板通过 28 项原生单元测试，TV 通过 319 项。\n- 合并前 CI 通过 158 项移动端回归，另有 20 项按平台跳过。iPhone 和 iPad 模拟器各通过 25 项原生测试。\n- 在 Windows 桌面、华为 GLK-AL00 和 MuMu 模拟器上的 TV 客户端验证两份 JS 的上传、爱看选集与播放。用《两京十五日》检查切集时沿用同一条线路，在桌面端验证单次解码失败后原线恢复、连续失败后换线续播。\n\n**完整提交对比** [v1.2.16…v1.2.17](https://github.com/7788dev/PandaTv/compare/v1.2.16...v1.2.17)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.16",
+          "date": "2026-12-20T18:19:55Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.17 / Android 1.2.16 / iOS 1.2.16 / TV 1.2.11）\n\n### DRPY 线路\n\n- **直接导入 JS**　桌面、手机和平板可在「设置 → 线路 → 管理 → 添加」中上传 JS 文件或填写远程 JS 直链。TV 用户可用手机扫码上传，桌面和 TV 扫码页也支持粘贴脚本。之前保存的 JSON 线路可继续使用。\n- **爱看选集**　修复搜索到多部同名作品时可能提示「未找到可用片源」的问题。现在能区分 2024 年和 2026 年的《疾风劲草》，正确列出 2026 年版的 12 集。[#47](https://github.com/7788dev/PandaTv/issues/47)\n- **厂长资源样本**　新增可单独导入的 JS 样本。编写指南以厂长和爱看为例，演示如何把播放页地址或多个自定义字段传给 `lazy(input, ctx)`。厂长在部分网络环境下可能无法加载详情或播放，内置 DRPY 线路为爱看。[编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.17/docs/drpy-source-guide.md#选集如何传给-lazy) · [#48](https://github.com/7788dev/PandaTv/issues/48)\n\n### 播放与切集\n\n- **自动重试**　遇到短暂连接失败或播放中断时，播放器会在后台优先重试当前线路，恢复后接着原来的进度播放，减少手动点击「重试」的情况。\n- **记住可用线路**　自动模式下，播放器会在画面出现后记住这部剧当前使用的线路，直到退出应用。预加载和切集优先沿用同一条线路，缺集或持续失败时才尝试其他已启用线路。手动选线优先。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.17/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.17-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.17-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.17-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.17-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.17-linux-amd64.deb` | `sudo apt install ./Panda-1.2.17-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.16.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.16-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.11.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50659358249)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50660204827) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50661330591) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 457 项单元测试、24 项发布工具测试和 43 项桌面离线回归。Android 手机与平板通过 28 项原生单元测试，TV 通过 319 项。\n- 合并前 CI 通过 158 项移动端回归，另有 20 项按平台跳过。iPhone 和 iPad 模拟器各通过 25 项原生测试。\n- 在 Windows 桌面、华为 GLK-AL00 和 MuMu 模拟器上的 TV 客户端验证两份 JS 的上传、爱看选集与播放。用《两京十五日》检查切集时沿用同一条线路，在桌面端验证单次解码失败后原线恢复、连续失败后换线续播。\n\n**完整提交对比** [v1.2.16…v1.2.17](https://github.com/7788dev/PandaTv/compare/v1.2.16...v1.2.17)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-ece7f0ff.ipa",
+          "size": 3827022,
+          "buildVersion": "23",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.16",
+      "versionDate": "2026-12-20T18:19:55Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.17 / Android 1.2.16 / iOS 1.2.16 / TV 1.2.11）\n\n### DRPY 线路\n\n- **直接导入 JS**　桌面、手机和平板可在「设置 → 线路 → 管理 → 添加」中上传 JS 文件或填写远程 JS 直链。TV 用户可用手机扫码上传，桌面和 TV 扫码页也支持粘贴脚本。之前保存的 JSON 线路可继续使用。\n- **爱看选集**　修复搜索到多部同名作品时可能提示「未找到可用片源」的问题。现在能区分 2024 年和 2026 年的《疾风劲草》，正确列出 2026 年版的 12 集。[#47](https://github.com/7788dev/PandaTv/issues/47)\n- **厂长资源样本**　新增可单独导入的 JS 样本。编写指南以厂长和爱看为例，演示如何把播放页地址或多个自定义字段传给 `lazy(input, ctx)`。厂长在部分网络环境下可能无法加载详情或播放，内置 DRPY 线路为爱看。[编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.17/docs/drpy-source-guide.md#选集如何传给-lazy) · [#48](https://github.com/7788dev/PandaTv/issues/48)\n\n### 播放与切集\n\n- **自动重试**　遇到短暂连接失败或播放中断时，播放器会在后台优先重试当前线路，恢复后接着原来的进度播放，减少手动点击「重试」的情况。\n- **记住可用线路**　自动模式下，播放器会在画面出现后记住这部剧当前使用的线路，直到退出应用。预加载和切集优先沿用同一条线路，缺集或持续失败时才尝试其他已启用线路。手动选线优先。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.17/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.17-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.17-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.17-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.17-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.17-linux-amd64.deb` | `sudo apt install ./Panda-1.2.17-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.16.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.16-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.11.apk` | 使用既有发行证书签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50659358249)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50660204827) 和 [全平台正式构建](https://github.com/7788dev/PandaTv/actions/runs/50661330591) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 457 项单元测试、24 项发布工具测试和 43 项桌面离线回归。Android 手机与平板通过 28 项原生单元测试，TV 通过 319 项。\n- 合并前 CI 通过 158 项移动端回归，另有 20 项按平台跳过。iPhone 和 iPad 模拟器各通过 25 项原生测试。\n- 在 Windows 桌面、华为 GLK-AL00 和 MuMu 模拟器上的 TV 客户端验证两份 JS 的上传、爱看选集与播放。用《两京十五日》检查切集时沿用同一条线路，在桌面端验证单次解码失败后原线恢复、连续失败后换线续播。\n\n**完整提交对比** [v1.2.16…v1.2.17](https://github.com/7788dev/PandaTv/compare/v1.2.16...v1.2.17)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-ece7f0ff.ipa",
+      "size": 3827022,
+      "minOSVersion": "15.0"
+    },
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
@@ -186,7 +332,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
       "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.6 · 2026-12-20 22:49\n\n1.解决：解决几处已知问题\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
       "tintColor": "#4F7CFF",
       "category": "utilities",
       "screenshots": [],
@@ -405,38 +551,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Neutrino-df2f0e13.ipa",
       "size": 11170199,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "PandaTv",
-      "bundleIdentifier": "app.panda.ios",
-      "developerName": "7788dev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.15 (Build 22) · 2026-12-20 15:39\n\n## 本次更新亮点（桌面 1.2.16 / Android 1.2.15 / iOS 1.2.15 / TV 1.2.10）\n\n### 手机与平板\n\n- **平板首页**　小尺寸 Android 平板的导航、推荐区和卡片布局更紧凑。首页榜单为评分留出独立空间，修复动漫榜评分被长片名挤出和旋转屏幕后榜单缺失的问题。\n- **键盘与输入框**　Android 平板弹出键盘时，搜索建议、线路配置和弹幕设置随可用高度调整，正在编辑的输入框保持可见。\n- **全屏播放**　手机和平板进入全屏后，轻点画面调出控制栏，点右下角的缩小按钮即可退出全屏。\n- **弹幕排布**　滚动弹幕从顶部第一行开始，优先使用同一行的空位。固定弹幕接在滚动区下方，密集时每次显示一条。仅容纳一行的小窗优先显示滚动弹幕。\n\n### 线路与播放\n\n- **iPhone 与 iPad**　修复「爱看」等 DRPY 线路返回无后缀 MP4 时，播放器可能无法识别视频格式的问题。补全媒体探测和分段读取的响应信息。\n- **DRPY 编写指南**　按站点响应选择 HTML 或 API 模板，通过两集示例串起搜索、详情和播放解析，附单文件 JSON 打包方法和排错表。[查看编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.16/docs/drpy-source-guide.md)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.16/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.16-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.16-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.16-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.16-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.16-linux-amd64.deb` | `sudo apt install ./Panda-1.2.16-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.15.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.15-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 沿用上版已签名安装包 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50595330499)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50596097322) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/50596817541) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 448 项单元测试、24 项发布工具测试、43 项桌面离线回归和 156 项移动端回归，另有 20 项按平台跳过。Android 手机与平板通过 28 项原生单元测试。\n- iPhone 和 iPad 模拟器各通过 25 项原生测试，覆盖无后缀 MP4 的 HTTPS 读取、媒体探测和 WKWebView 解码。WebKit 回归覆盖暂停切换「爱看」与恢复播放进度。\n- 在荣耀平板和华为手机上检查《蜡笔小新》的密集弹幕。手机抽取的 62 个画面中有 42 个同时显示滚动和固定弹幕，均未发现两类弹幕重叠。\n\n**完整提交对比** [v1.2.15…v1.2.16](https://github.com/7788dev/PandaTv/compare/v1.2.15...v1.2.16)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.15",
-          "date": "2026-12-20T07:39:09Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.16 / Android 1.2.15 / iOS 1.2.15 / TV 1.2.10）\n\n### 手机与平板\n\n- **平板首页**　小尺寸 Android 平板的导航、推荐区和卡片布局更紧凑。首页榜单为评分留出独立空间，修复动漫榜评分被长片名挤出和旋转屏幕后榜单缺失的问题。\n- **键盘与输入框**　Android 平板弹出键盘时，搜索建议、线路配置和弹幕设置随可用高度调整，正在编辑的输入框保持可见。\n- **全屏播放**　手机和平板进入全屏后，轻点画面调出控制栏，点右下角的缩小按钮即可退出全屏。\n- **弹幕排布**　滚动弹幕从顶部第一行开始，优先使用同一行的空位。固定弹幕接在滚动区下方，密集时每次显示一条。仅容纳一行的小窗优先显示滚动弹幕。\n\n### 线路与播放\n\n- **iPhone 与 iPad**　修复「爱看」等 DRPY 线路返回无后缀 MP4 时，播放器可能无法识别视频格式的问题。补全媒体探测和分段读取的响应信息。\n- **DRPY 编写指南**　按站点响应选择 HTML 或 API 模板，通过两集示例串起搜索、详情和播放解析，附单文件 JSON 打包方法和排错表。[查看编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.16/docs/drpy-source-guide.md)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.16/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.16-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.16-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.16-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.16-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.16-linux-amd64.deb` | `sudo apt install ./Panda-1.2.16-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.15.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.15-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 沿用上版已签名安装包 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50595330499)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50596097322) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/50596817541) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 448 项单元测试、24 项发布工具测试、43 项桌面离线回归和 156 项移动端回归，另有 20 项按平台跳过。Android 手机与平板通过 28 项原生单元测试。\n- iPhone 和 iPad 模拟器各通过 25 项原生测试，覆盖无后缀 MP4 的 HTTPS 读取、媒体探测和 WKWebView 解码。WebKit 回归覆盖暂停切换「爱看」与恢复播放进度。\n- 在荣耀平板和华为手机上检查《蜡笔小新》的密集弹幕。手机抽取的 62 个画面中有 42 个同时显示滚动和固定弹幕，均未发现两类弹幕重叠。\n\n**完整提交对比** [v1.2.15…v1.2.16](https://github.com/7788dev/PandaTv/compare/v1.2.15...v1.2.16)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-44b6c126.ipa",
-          "size": 3821687,
-          "buildVersion": "22",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.15",
-      "versionDate": "2026-12-20T07:39:09Z",
-      "versionDescription": "## 本次更新亮点（桌面 1.2.16 / Android 1.2.15 / iOS 1.2.15 / TV 1.2.10）\n\n### 手机与平板\n\n- **平板首页**　小尺寸 Android 平板的导航、推荐区和卡片布局更紧凑。首页榜单为评分留出独立空间，修复动漫榜评分被长片名挤出和旋转屏幕后榜单缺失的问题。\n- **键盘与输入框**　Android 平板弹出键盘时，搜索建议、线路配置和弹幕设置随可用高度调整，正在编辑的输入框保持可见。\n- **全屏播放**　手机和平板进入全屏后，轻点画面调出控制栏，点右下角的缩小按钮即可退出全屏。\n- **弹幕排布**　滚动弹幕从顶部第一行开始，优先使用同一行的空位。固定弹幕接在滚动区下方，密集时每次显示一条。仅容纳一行的小窗优先显示滚动弹幕。\n\n### 线路与播放\n\n- **iPhone 与 iPad**　修复「爱看」等 DRPY 线路返回无后缀 MP4 时，播放器可能无法识别视频格式的问题。补全媒体探测和分段读取的响应信息。\n- **DRPY 编写指南**　按站点响应选择 HTML 或 API 模板，通过两集示例串起搜索、详情和播放解析，附单文件 JSON 打包方法和排错表。[查看编写指南](https://github.com/7788dev/PandaTv/blob/v1.2.16/docs/drpy-source-guide.md)\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.16/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.16-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.16-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.16-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.16-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.16-linux-amd64.deb` | `sudo apt install ./Panda-1.2.16-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.15.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.15-unsigned.ipa` | 通用真机 IPA，自签后安装。动态网页解析需 iOS 17+ |\n| Android TV (API 22+) | `Panda-TV-1.2.10.apk` | 沿用上版已签名安装包 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/50595330499)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/50596097322) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/50596817541) 通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 448 项单元测试、24 项发布工具测试、43 项桌面离线回归和 156 项移动端回归，另有 20 项按平台跳过。Android 手机与平板通过 28 项原生单元测试。\n- iPhone 和 iPad 模拟器各通过 25 项原生测试，覆盖无后缀 MP4 的 HTTPS 读取、媒体探测和 WKWebView 解码。WebKit 回归覆盖暂停切换「爱看」与恢复播放进度。\n- 在荣耀平板和华为手机上检查《蜡笔小新》的密集弹幕。手机抽取的 62 个画面中有 42 个同时显示滚动和固定弹幕，均未发现两类弹幕重叠。\n\n**完整提交对比** [v1.2.15…v1.2.16](https://github.com/7788dev/PandaTv/compare/v1.2.15...v1.2.16)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-44b6c126.ipa",
-      "size": 3821687,
-      "minOSVersion": "15.0"
     },
     {
       "name": "DouDuo",
@@ -752,38 +866,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-a862b1b2.ipa",
       "size": 25256964,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "OpenCode Mobile",
-      "bundleIdentifier": "app.getopencode.mobile",
-      "developerName": "alvarolorentedev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.203 (Build 203) · 2026-12-19 23:38\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.202...v1.0.203",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.203",
-          "date": "2026-12-19T15:38:16Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.202...v1.0.203",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2a1a976a.ipa",
-          "size": 59003235,
-          "buildVersion": "203",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.203",
-      "versionDate": "2026-12-19T15:38:16Z",
-      "versionDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.202...v1.0.203",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2a1a976a.ipa",
-      "size": 59003235,
-      "minOSVersion": "16.4"
     },
     {
       "name": "Regitela",
@@ -1209,56 +1291,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DropDrawer-83cbebb5.ipa",
       "size": 13303075,
       "minOSVersion": "16.2"
-    },
-    {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.36 (Build 37) · 2026-12-16 19:47\n\n### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#E85D75",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:04Z",
-          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-bc7aaa9e.ipa",
-          "size": 55789135,
-          "buildVersion": "37",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:26Z",
-          "localizedDescription": "### 更新内容\n\n- **全三端原生支持 `type: \"live\"` 直播插件（iOS / Android 含 TV / Desktop）**：\n  - 将已启用的 `type: \"live\"` 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n  - 兼容带完整 `detail` 频道列表与省略 `detail` 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 `1.0×` 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n- **三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复**：\n  - 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 `tabBarMinimizeBehavior` 并重绑纵向 `UIScrollView`）。\n  - iOS 隔离 `HomeView` 顶栏收起状态、修复 KVO 异步回弹竞态、拆分后台听书/歌词时钟避免打断根树、移除短剧切集主线程 `drawHierarchy` 与重复 `AVAudioSession` IPC、限制插件封面反条纹并发；Android 消除双层全屏离屏玻璃捕获并补齐 Coil 磁盘缓存、反条纹下采样与 Compose 稳定模型配置；PC 端拆分 `MaterialApp` 主题与高频媒体进度通知，全站封面补齐 DPR `cacheWidth` 与模糊隔离。\n- **短剧无缝连播队列与连续虚拟弹幕舞台（三端）**：\n  - 播放层接入原生队列（iOS `AVQueuePlayer` + MPV `prefetch-playlist`、Android Media3 Playlist、PC `media_kit` Playlist），自动连播与预缓冲切集消除黑屏遮罩与重建停顿，完整保留上下滑切集、画中画与单集进度条。\n  - 弹幕层切集不再卸载舞台，新增下一集弹幕预取与首屏第 1 页流式下发，并在自动连播跨集时维持连续虚拟舞台时钟与轨道顺接，彻底消除弹幕闪断。\n- **自定义底部栏 / 侧栏排序与命名 + Sync v2 同步（三端）**：\n  - 支持自由排序、自定义名称与恢复默认（iOS 底栏、Android 手机底栏/平板侧栏/TV 侧栏、PC 左侧悬浮栏），通过 Sync v2 `portable.homePrefs`（`bottomTabOrder` / `bottomTabLabels`）跨端三方合并同步，并修复 iOS 非原生/涂鸦底栏图标错位问题。\n- **音乐搜索扩容分页与全端本机歌单管理（三端）**：\n  - 音乐聚合搜索单源单页上限由 18/20 提升至 50、移除 UI 30 条硬截断、兼容 `items`/`songs`/`list`/`data` 多字段解析，补齐真分页「加载更多」、显式「搜索」按钮、多源筛选与 0 结果清晰空态。\n  - 补齐 iOS 本机歌单删除/重命名/移除单曲 UI 入口、Android 二次确认与详情管理，并为 PC 端新增完整的本机自建/克隆/重命名/删除歌单与 Sync v2 同步支持。\n- **PC 端核心功能补齐与 Android/PC 订阅自动更新**：\n  - PC 端补齐多季排序与详情海报栏、播放内切季与三级「播完连刷推荐」、订阅 6 小时自动更新/6 路并发刷新/目录浏览挑装与 `update.url` 可更新检查、字幕与音轨切换、`跳过片头`、弹幕防挡字幕、定时关闭、画面适应/铺满、技术信息 HUD、Rust `HLSAdFilter` 切片去广告、WebDAV 自动同步与完整上传/拉取/测试/清除管理、外观「跟随系统」、小说阅读器样式设置，并修复设置页重复弹幕字号滑块。\n  - Android 端同步补齐插件订阅源 6 小时静默自动更新与顶部开关。\n\n---\n- **iOS**：包内版本 1.0.35 build 36（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.35-android（versionCode 135）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f48483c4865608c2c67b2ca08365167354a44ddb\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49754210888",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-a2f27f71.ipa",
-          "size": 55745077,
-          "buildVersion": "36",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-12-15T12:41:56Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS 26/27 顶栏与原生液态玻璃底栏同步修复**：\n  - 修复 `HomeTabBarScrollBinder` / `TopBarScrollCollapseObserver` 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n  - 消除 iOS 26/27 透明安全区占位触发的系统 `UIScrollEdgeEffect` 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n- **插件详情二级列表真分页与上限放开（iOS / Android / Desktop）**：\n  - 将 `detail({ mode: \"list\", items })` 单页条目上限由写死的 `120` 条放宽至 `2000` 条，解决超 120 部作品的合集/标签详情被截断的问题。\n  - 新增真分页支持：请求透传 `page` 与可选游标 `cursor`，返回解析 `hasMore`、`total` / `totalCount`、`nextPage` 与 `nextCursor` / `cursor`，跨页自动去重并内置零新增防死循环保护；旧插件 100% 向后兼容。\n  - 详情页「作品列表」新增触底自动加载更多、加载进度角标（`已加载 M / 共 N 部`）、失败重试与手动「加载更多」交互。\n- **全三端架构瘦身：移除 TVBox 与苹果 CMS / 采集站支持（iOS / Android / Desktop）**：\n  - 完整移除 TVBox（含内置 Python / Spider / Web 嗅探运行时、点播与配置页）及苹果 CMS（MacCMS / 采集站）遗留代码与构建依赖，聚焦原生 `idj1` 插件生态并缩减包体积。\n  - 保留旧版历史记录、收藏及云同步备份的向后解码兼容，确保老用户平滑升级不丢失数据。\n\n---\n- **iOS**：包内版本 1.0.34 build 35（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.34-android（versionCode 134）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：ed0a6bb306088ab73caade76d53acfa3980d131b\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49536473303",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-56bf3c0b.ipa",
-          "size": 55438470,
-          "buildVersion": "35",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.36",
-      "versionDate": "2026-12-16T11:47:04Z",
-      "versionDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-bc7aaa9e.ipa",
-      "size": 55789135,
-      "minOSVersion": "16.0"
     },
     {
       "name": "轻哩 LiLite",
@@ -1961,38 +1993,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Codex-Mobile-Bridge-3f15339c.ipa",
       "size": 15905235,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "SideInstaller",
-      "bundleIdentifier": "com.frizzlem.sideinstaller",
-      "developerName": "FrizzleM",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSideInstaller 来自 GitHub 开源项目 FrizzleM/SideInstaller，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.5.0 (Build 1) · 2026-12-10 19:15\n\n## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/SideInstaller.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-10T11:15:14Z",
-          "localizedDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideInstaller-78e1c847.ipa",
-          "size": 12088921,
-          "buildVersion": "1",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.5.0",
-      "versionDate": "2026-12-10T11:15:14Z",
-      "versionDescription": "## v2.5.0: Loopback in WireGuard\n\nLocalDevVPN was taken down from the App Store, so SideInstaller now works through **WireGuard**, free on the App Store.\n\n- **Turn on Loopback** shows how wherever it's off: get WireGuard, tap **Share Loopback.conf** and pick WireGuard, then turn Loopback on. Settings › Loopback has the same steps and shows which app carries it. Loopback.conf is also at [sideinstaller.net/loopback](https://sideinstaller.net/loopback).\n- SideInstaller answers WireGuard itself, as SideStore's em_proxy does, so Loopback works while SideInstaller is open. Loopback.conf is SideStore.conf's tunnel: SideStore's **EMProxy (WireGuard) Server** answers it too.\n- If SideStore or siboot is answering WireGuard, SideInstaller says to close it.\n- WireGuard stops in Airplane Mode, so **Mobile Data Mode** isn't offered through it: join Wi-Fi.\n- LocalDevVPN keeps working where it's still installed, Mobile Data Mode included.\n- The Shortcuts action Is LocalDevVPN Connected is now **Is Loopback On**.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideInstaller-78e1c847.ipa",
-      "size": 12088921,
-      "minOSVersion": "17.4"
     },
     {
       "name": "WQManager",
