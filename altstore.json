@@ -7,11 +7,141 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "app.panda.ios",
-    "com.mirazbakis.altload",
-    "com.duke486.pixez.ipad"
+    "com.nssurge.inc.surge-ios",
+    "com.pxx917144686.App",
+    "app.panda.ios"
   ],
   "apps": [
+    {
+      "name": "Surge 6",
+      "bundleIdentifier": "com.nssurge.inc.surge-ios",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "网络调试代理 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4065) · 2026-12-20 07:53\n\n自动同步：Surge 6 6.100.0 (Build 4065)\n\n之前的Surge iOS，因为硬编码了我证书（group.b26d9af3ffccda33）所以其他证书出现崩溃问题（崩溃者，并没有给我崩溃日志，我只能瞎猜原因）",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.100.0",
+          "date": "2026-12-19T23:53:56Z",
+          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4065)\n\n之前的Surge iOS，因为硬编码了我证书（group.b26d9af3ffccda33）所以其他证书出现崩溃问题（崩溃者，并没有给我崩溃日志，我只能瞎猜原因）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-4ba10ec4.ipa",
+          "size": 56912971,
+          "buildVersion": "4065",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.0.1",
+          "date": "2026-11-23T16:00:37Z",
+          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
+          "size": 52824731,
+          "buildVersion": "4037",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-14T08:05:22Z",
+          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
+          "size": 44435617,
+          "buildVersion": "4026",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "5.22.1",
+          "date": "2026-09-14T17:00:00Z",
+          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
+          "size": 53203069,
+          "buildVersion": "3838",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.100.0",
+      "versionDate": "2026-12-19T23:53:56Z",
+      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4065)\n\n之前的Surge iOS，因为硬编码了我证书（group.b26d9af3ffccda33）所以其他证书出现崩溃问题（崩溃者，并没有给我崩溃日志，我只能瞎猜原因）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-4ba10ec4.ipa",
+      "size": 56912971,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.5 · 2026-12-20 07:43\n\n1.解决：解决几处已知问题",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.2.5",
+          "date": "2026-12-19T23:43:28Z",
+          "localizedDescription": "1.解决：解决几处已知问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f749a02c.ipa",
+          "size": 70327636,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.4",
+          "date": "2026-12-19T03:55:58Z",
+          "localizedDescription": "1.调整：改动几处UI元素的细节",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-ac483c73.ipa",
+          "size": 70320106,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.3",
+          "date": "2026-12-18T14:52:37Z",
+          "localizedDescription": "1.调整：改动几处UI元素的细节",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-c4fe726c.ipa",
+          "size": 75418082,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-12-18T00:45:42Z",
+          "localizedDescription": "1.新增：新增一些交互动画",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f1a2ef9e.ipa",
+          "size": 75436904,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.1",
+          "date": "2026-12-17T12:58:27Z",
+          "localizedDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
+          "size": 75207197,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-16T19:16:55Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
+          "size": 75200140,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.2.5",
+      "versionDate": "2026-12-19T23:43:28Z",
+      "versionDescription": "1.解决：解决几处已知问题",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f749a02c.ipa",
+      "size": 70327636,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "PandaTv",
       "bundleIdentifier": "app.panda.ios",
@@ -492,77 +622,6 @@
       "size": 24494370
     },
     {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.2.4 · 2026-12-19 11:55\n\n1.调整：改动几处UI元素的细节",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.2.4",
-          "date": "2026-12-19T03:55:58Z",
-          "localizedDescription": "1.调整：改动几处UI元素的细节",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-ac483c73.ipa",
-          "size": 70320106,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.3",
-          "date": "2026-12-18T14:52:37Z",
-          "localizedDescription": "1.调整：改动几处UI元素的细节",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-c4fe726c.ipa",
-          "size": 75418082,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.2",
-          "date": "2026-12-18T00:45:42Z",
-          "localizedDescription": "1.新增：新增一些交互动画",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f1a2ef9e.ipa",
-          "size": 75436904,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.1",
-          "date": "2026-12-17T12:58:27Z",
-          "localizedDescription": "1.修改：搜索页面“搜索历史”在玻璃模式中点击无效果问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-8b1eefc4.ipa",
-          "size": 75207197,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T19:16:55Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-84cedf2b.ipa",
-          "size": 75200140,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.1.9",
-          "date": "2026-12-15T19:07:56Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0e644649.ipa",
-          "size": 75021634,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.2.4",
-      "versionDate": "2026-12-19T03:55:58Z",
-      "versionDescription": "1.调整：改动几处UI元素的细节",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-ac483c73.ipa",
-      "size": 70320106,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "Yuyue",
       "bundleIdentifier": "app.yuyue.Yuyue",
       "developerName": "inokoru",
@@ -844,65 +903,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-879bed73.ipa",
       "size": 32155485,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Surge 6",
-      "bundleIdentifier": "com.nssurge.inc.surge-ios",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "网络调试代理 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4065) · 2026-12-18 08:07\n\n自动同步：Surge 6 6.100.0 (Build 4065)",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
-      "tintColor": "#F5A623",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "6.100.0",
-          "date": "2026-12-18T00:07:36Z",
-          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4065)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-350de09e.ipa",
-          "size": 56919337,
-          "buildVersion": "4065",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.0.1",
-          "date": "2026-11-23T16:00:37Z",
-          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
-          "size": 52824731,
-          "buildVersion": "4037",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.100.0",
-          "date": "2026-11-14T08:05:22Z",
-          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
-          "size": 44435617,
-          "buildVersion": "4026",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "5.22.1",
-          "date": "2026-09-14T17:00:00Z",
-          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
-          "size": 53203069,
-          "buildVersion": "3838",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.100.0",
-      "versionDate": "2026-12-18T00:07:36Z",
-      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4065)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-350de09e.ipa",
-      "size": 56919337,
-      "minOSVersion": "17.0"
     },
     {
       "name": "CupO-X",
