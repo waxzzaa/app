@@ -7,29 +7,93 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.huami.gestultx",
-    "cz.kolbi.wqfiles",
-    "app.antunes.ios"
+    "com.cupo.x",
+    "com.openssai.app",
+    "com.huami.gestultx"
   ],
   "apps": [
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.31 (Build 32) · 2026-12-23 04:43\n\n## 更新亮点\n\n- **彻底修复苹果 CMS 等直连 `.m3u8` 片源报错与 2–3 秒截断问题**：播放器 `libmpv` 补齐 `load-unsafe-playlists=yes` 与显式 `demuxer-lavf-o`（`allowed_extensions=ALL`、`http_persistent=0`、`seg_max_retry=5`、`max_reload=5` 及标准白名单含 `udp/rtp`），点播与直播全面兼容跨域嵌套播放列表、`.jpg/.png/.webp` 伪装切片及 `#EXT-X-DISCONTINUITY` 广告后切正片；\n- **修复本地 HLS 代理 3 项边界问题**：支持自动剥离 HLS 分片前置 PNG/JPEG/BMP 伪装图片头并修正 `Content-Type`，剥离片头广告时同步递增 `#EXT-X-MEDIA-SEQUENCE` 避免 AES-128 隐式 IV 错位，保留 `data:` 等非 HTTP 内联密钥 URI 不误重写。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.31",
+          "date": "2026-12-22T20:43:44Z",
+          "localizedDescription": "## 更新亮点\n\n- **彻底修复苹果 CMS 等直连 `.m3u8` 片源报错与 2–3 秒截断问题**：播放器 `libmpv` 补齐 `load-unsafe-playlists=yes` 与显式 `demuxer-lavf-o`（`allowed_extensions=ALL`、`http_persistent=0`、`seg_max_retry=5`、`max_reload=5` 及标准白名单含 `udp/rtp`），点播与直播全面兼容跨域嵌套播放列表、`.jpg/.png/.webp` 伪装切片及 `#EXT-X-DISCONTINUITY` 广告后切正片；\n- **修复本地 HLS 代理 3 项边界问题**：支持自动剥离 HLS 分片前置 PNG/JPEG/BMP 伪装图片头并修正 `Content-Type`，剥离片头广告时同步递增 `#EXT-X-MEDIA-SEQUENCE` 避免 AES-128 隐式 IV 错位，保留 `data:` 等非 HTTP 内联密钥 URI 不误重写。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-94006b4a.ipa",
+          "size": 16890334,
+          "buildVersion": "32",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.31",
+      "versionDate": "2026-12-22T20:43:44Z",
+      "versionDescription": "## 更新亮点\n\n- **彻底修复苹果 CMS 等直连 `.m3u8` 片源报错与 2–3 秒截断问题**：播放器 `libmpv` 补齐 `load-unsafe-playlists=yes` 与显式 `demuxer-lavf-o`（`allowed_extensions=ALL`、`http_persistent=0`、`seg_max_retry=5`、`max_reload=5` 及标准白名单含 `udp/rtp`），点播与直播全面兼容跨域嵌套播放列表、`.jpg/.png/.webp` 伪装切片及 `#EXT-X-DISCONTINUITY` 广告后切正片；\n- **修复本地 HLS 代理 3 项边界问题**：支持自动剥离 HLS 分片前置 PNG/JPEG/BMP 伪装图片头并修正 `Content-Type`，剥离片头广告时同步递增 `#EXT-X-MEDIA-SEQUENCE` 避免 AES-128 隐式 IV 错位，保留 `data:` 等非 HTTP 内联密钥 URI 不误重写。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-94006b4a.ipa",
+      "size": 16890334,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "TreeNB",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nTreeNB 来自 GitHub 开源项目 SheldonJoO/TreeNB，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.261221 (Build 202612211205) · 2026-12-23 01:34\n\n小组件两套透明（跟随系统 + 全透）、添加页预览显示真实图标、清理 SideStore 残留 widget、锁屏签名天数、待安装残留剔除。\n\n- build 202612211205\n- SHA256 577de03165818d3608fa5f3de01f6984661a88c0712f8fd2cbaf301409bb6771\n- size 20110110\n- 私有 descriptor hook 仅用于侧载，不可上架 App Store",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/TreeNB.png",
+      "tintColor": "#TREENB",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.261221",
+          "date": "2026-12-22T17:34:26Z",
+          "localizedDescription": "小组件两套透明（跟随系统 + 全透）、添加页预览显示真实图标、清理 SideStore 残留 widget、锁屏签名天数、待安装残留剔除。\n\n- build 202612211205\n- SHA256 577de03165818d3608fa5f3de01f6984661a88c0712f8fd2cbaf301409bb6771\n- size 20110110\n- 私有 descriptor hook 仅用于侧载，不可上架 App Store",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-ffd45a64.ipa",
+          "size": 20110110,
+          "buildVersion": "202612211205",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.261221",
+      "versionDate": "2026-12-22T17:34:26Z",
+      "versionDescription": "小组件两套透明（跟随系统 + 全透）、添加页预览显示真实图标、清理 SideStore 残留 widget、锁屏签名天数、待安装残留剔除。\n\n- build 202612211205\n- SHA256 577de03165818d3608fa5f3de01f6984661a88c0712f8fd2cbaf301409bb6771\n- size 20110110\n- 私有 descriptor hook 仅用于侧载，不可上架 App Store",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-ffd45a64.ipa",
+      "size": 20110110,
+      "minOSVersion": "15.0"
+    },
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
       "subtitle": "iOS 27 MobileGestalt 编辑器",
-      "localizedDescription": "📖 应用介绍\n\nGestaltX 是面向 iOS 27.x 的 MobileGestalt 编辑器，支持区域代码、设备预设、显示 / AOD / 设备参数调整与备份。\n\n安装包为未签名 IPA，需要自备证书签名；系统级修改有风险，请先备份。\n\n────────────────────\n📦 更新记录\n\nv1.2.3 (Build 12230022) · 2026-12-23 00:31\n\n自动同步：GestaltX 1.2.3 (Build 12230022)\n\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
+      "localizedDescription": "📖 应用介绍\n\nGestaltX 是面向 iOS 27.x 的 MobileGestalt 编辑器，支持区域代码、设备预设、显示 / AOD / 设备参数调整与备份。\n\n安装包为未签名 IPA，需要自备证书签名；系统级修改有风险，请先备份。\n\n────────────────────\n📦 更新记录\n\nv1.2.4 (Build 12230121) · 2026-12-23 01:32\n\n自动同步：GestaltX 1.2.4 (Build 12230121)\n\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "#8B5CF6",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "1.2.3",
-          "date": "2026-12-22T16:31:44Z",
-          "localizedDescription": "自动同步：GestaltX 1.2.3 (Build 12230022)\n\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GestaltX-6db31ce2.ipa",
-          "size": 7140895,
-          "buildVersion": "12230022",
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "自动同步：GestaltX 1.2.4 (Build 12230121)\n\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GestaltX-1cdf12dc.ipa",
+          "size": 7142403,
+          "buildVersion": "12230121",
           "minOSVersion": "26.0"
         },
         {
@@ -46,11 +110,107 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.2.3",
-      "versionDate": "2026-12-22T16:31:44Z",
-      "versionDescription": "自动同步：GestaltX 1.2.3 (Build 12230022)\n\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.3/CHANGELOG_ZH-CN.md)\n\nBuild `12230022`.\n\n### Fixed\n\n- Fixed several LiveContainer issues.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GestaltX-6db31ce2.ipa",
-      "size": 7140895,
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "versionDescription": "自动同步：GestaltX 1.2.4 (Build 12230121)\n\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GestaltX-1cdf12dc.ipa",
+      "size": 7142403,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "TendieMaker",
+      "bundleIdentifier": "com.tendiemaker.app",
+      "developerName": "mikevillarroel",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nTendieMaker 来自 GitHub 开源项目 mikevillarroel/tendiemaker，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.2 (Build 60) · 2026-12-23 01:15\n\n# TendieMaker 1.1.2\n\nAnimated lock-screen wallpapers (tendies), created and flashed right from your iPhone.\n\n## What's new\n\n- **Pack 4** — 10 new tendies (Banana, Cyberpunk, Fogata, I_C_U, Internals, Kal-El, Matrix, Ronin, Spiderman, eyecu), now in their own pack in the Online Gallery, full quality.\n- **Gallery + Online Gallery** — your library and the premade packs in one place, with search and pack tabs.\n- **Passcode Keys designer** — photo per key, saved themes, export/import `.passthm` files.\n- **Themes, Accent & Glass** — recolor the whole app, glass appearance, bottom-bar styles with auto-hide.\n- **Video picker** — choose from Photos or Files.\n- **App icons** — 6 icons to pick from in Settings.\n- Tunnel wording updated: built-in tunnel, or use TunnelBox.\n\nFree. No accounts, no subscriptions. Requires iOS 17+.\n\nSign with BuildBox, ESign, SideStore or AltStore. The built-in tunnel needs a developer-certificate signature; other signatures can use TunnelBox.\n\n> **Note:** TendieMaker now uses the bundle ID `com.tendiemaker.app`, so 1.1.2 installs as a **new app** next to your previous TendieMaker instead of updating it in place. Your tendies stay in the old app — export/import them, then delete the old one.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/TendieMaker.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-22T17:15:06Z",
+          "localizedDescription": "# TendieMaker 1.1.2\n\nAnimated lock-screen wallpapers (tendies), created and flashed right from your iPhone.\n\n## What's new\n\n- **Pack 4** — 10 new tendies (Banana, Cyberpunk, Fogata, I_C_U, Internals, Kal-El, Matrix, Ronin, Spiderman, eyecu), now in their own pack in the Online Gallery, full quality.\n- **Gallery + Online Gallery** — your library and the premade packs in one place, with search and pack tabs.\n- **Passcode Keys designer** — photo per key, saved themes, export/import `.passthm` files.\n- **Themes, Accent & Glass** — recolor the whole app, glass appearance, bottom-bar styles with auto-hide.\n- **Video picker** — choose from Photos or Files.\n- **App icons** — 6 icons to pick from in Settings.\n- Tunnel wording updated: built-in tunnel, or use TunnelBox.\n\nFree. No accounts, no subscriptions. Requires iOS 17+.\n\nSign with BuildBox, ESign, SideStore or AltStore. The built-in tunnel needs a developer-certificate signature; other signatures can use TunnelBox.\n\n> **Note:** TendieMaker now uses the bundle ID `com.tendiemaker.app`, so 1.1.2 installs as a **new app** next to your previous TendieMaker instead of updating it in place. Your tendies stay in the old app — export/import them, then delete the old one.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+          "size": 108613970,
+          "buildVersion": "60",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.2",
+      "versionDate": "2026-12-22T17:15:06Z",
+      "versionDescription": "# TendieMaker 1.1.2\n\nAnimated lock-screen wallpapers (tendies), created and flashed right from your iPhone.\n\n## What's new\n\n- **Pack 4** — 10 new tendies (Banana, Cyberpunk, Fogata, I_C_U, Internals, Kal-El, Matrix, Ronin, Spiderman, eyecu), now in their own pack in the Online Gallery, full quality.\n- **Gallery + Online Gallery** — your library and the premade packs in one place, with search and pack tabs.\n- **Passcode Keys designer** — photo per key, saved themes, export/import `.passthm` files.\n- **Themes, Accent & Glass** — recolor the whole app, glass appearance, bottom-bar styles with auto-hide.\n- **Video picker** — choose from Photos or Files.\n- **App icons** — 6 icons to pick from in Settings.\n- Tunnel wording updated: built-in tunnel, or use TunnelBox.\n\nFree. No accounts, no subscriptions. Requires iOS 17+.\n\nSign with BuildBox, ESign, SideStore or AltStore. The built-in tunnel needs a developer-certificate signature; other signatures can use TunnelBox.\n\n> **Note:** TendieMaker now uses the bundle ID `com.tendiemaker.app`, so 1.1.2 installs as a **new app** next to your previous TendieMaker instead of updating it in place. Your tendies stay in the old app — export/import them, then delete the old one.",
+      "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+      "size": 108613970,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.0 (Build 29) · 2026-12-23 01:13\n\n## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1797959443 -->",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T17:13:28Z",
+          "localizedDescription": "## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1797959443 -->",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-7305e435.ipa",
+          "size": 17076506,
+          "buildVersion": "29",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T17:13:28Z",
+      "versionDescription": "## AltLoad 3.0.0\n\nPairing and sign-in fixes, a developer portal, widgets, news, and an AltLoad that refreshes itself.\n\n### New\n- **AltLoad refreshes itself.** Sign AltLoad with your own Apple ID, and it refreshes and updates like your other apps. A copy from altload.org can install one for you and hand over your settings.\n- **Developer Portal.** Certificates, App IDs, devices, app groups and profiles in one place, in Tools. Export your `.p12` and `.mobileprovision`, with a password you choose.\n- **Widgets.** See how many days your apps have left on the Home Screen and Lock Screen. They need an AltLoad signed with your own Apple ID.\n- **News.** Posts from your sources on one page. iContain and Odysseus are in AltLoad's source.\n- **App data backups.** Back up an app's data without removing the app, put it back, or export it as a `.zip`.\n- **A look before you install.** AltLoad compares an app from a source with what the source says, and shows what it may use. App pages have screenshots and permissions.\n- **Look inside an IPA.** Its files, Info.plist, entitlements and libraries.\n- **Refresh All, refresh history and reminders** before an app expires.\n- **Make room.** When a free Apple ID already has 3 apps, pick one to deactivate and go on.\n- **Error help.** Common errors come with what they mean and what to do.\n- **Connection Details**, profiles on this iPhone, AltLoad's own files, signed IPA export, and opening an app after it's installed.\n- **Shortcuts for mobile data.** Airplane Mode is still the default.\n- **Account file.** Move your Apple IDs and signing keys to another iPhone in a file locked with a password.\n\n### Fixed\n- Pairing stopped when iOS dropped the first connection. AltLoad now keeps waiting and offers a fresh pairing.\n- Files that were listed but couldn't be picked.\n- Sign-in with anisette servers that Apple treats as a very old Mac. You may be asked for a code once after updating.\n- \"Permission denied\" when signing some IPAs.\n- Scrolling on the Install tab works differently on iOS 17, where it could get stuck.\n\n### Changed\n- The stores, AltLoad and iContain are always signed with your Apple ID.\n\n<!-- built:1797959443 -->",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-7305e435.ipa",
+      "size": 17076506,
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.0 (Build 577) · 2026-12-23 01:12\n\n## 简体中文\n\n### 浏览体验的下一步\n\n- 全新导航结构，将插画、漫画、小说与画师整合至首页、榜单、动态、我的与搜索\n- 全站接入一镜到底缩放转场，支持左右边缘滑动与触顶下拉返回\n- 首页新增画师推荐，漫画与小说顶部新增「继续阅读」\n- 榜单支持按类型自定义显示项并拖拽排序\n- 动态整合关注新作与追更，顶部画师头像支持快速筛选\n- 收藏分为插画·漫画、小说与追更，支持本地标签筛选与排除，并可独立导入导出\n- 搜索页可直接切换作品类型，新增热搜标签与悬浮历史联想\n- 重整 AI 翻译设置，内置 20 个常见服务商，支持单独配置特定内容翻译\n- 统计页新增外置「显示特定内容」开关；原屏蔽评论功能暂时下线，后续重制回归\n\n### macOS 原生桌面端\n- 专为 macOS 26 原生重写，正式结束测试阶段\n- 支持瀑布流浏览、鼠标拖拽横滑、漫画气泡翻译与全屏看图\n- 新增桌面端小说阅读器，支持单栏、双栏、双语对照与自动翻译\n- 支持新窗口看图，两次点击侧边栏可回到对应首页\n\n## English\n\n### The Next Step in Browsing\n\n- Redesigned navigation uniting Illustrations, Manga, Novels, and Artists across Home, Rankings, Feed, Me, and Search\n- Added smooth zoom transitions across the app with edge-swipe and pull-down dismissal\n- Added Recommended Artists in Home and Continue Reading shelves for Manga and Novels\n- Added per-category Ranking customization with drag-to-reorder\n- Unified Feed across followed works and Watchlist with quick filtering via the top artist bar\n- Reorganized Bookmarks into Illustrations·Manga, Novels, and Watchlist with local tag filtering, exclusion, and standalone import/export\n- Added inline media-type switching, trending tags, and floating history/suggestions in Search\n- Streamlined AI translation settings with 20 built-in providers and optional separate routing for restricted content\n- Added a direct \"Show Restricted Content\" switch in Stats; legacy comment blocking is temporarily retired for a future redesign\n\n### macOS Native Desktop App\n- Rebuilt natively for macOS 26 as a full desktop release\n- Supports waterfall browsing, mouse drag-scrolling, comic bubble translation, and fullscreen viewing\n- Added a desktop novel reader with single-column, two-column, bilingual, and auto-translation modes\n- Supports opening artworks in new windows and double-clicking sidebar tabs to return home",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T17:12:19Z",
+          "localizedDescription": "## 简体中文\n\n### 浏览体验的下一步\n\n- 全新导航结构，将插画、漫画、小说与画师整合至首页、榜单、动态、我的与搜索\n- 全站接入一镜到底缩放转场，支持左右边缘滑动与触顶下拉返回\n- 首页新增画师推荐，漫画与小说顶部新增「继续阅读」\n- 榜单支持按类型自定义显示项并拖拽排序\n- 动态整合关注新作与追更，顶部画师头像支持快速筛选\n- 收藏分为插画·漫画、小说与追更，支持本地标签筛选与排除，并可独立导入导出\n- 搜索页可直接切换作品类型，新增热搜标签与悬浮历史联想\n- 重整 AI 翻译设置，内置 20 个常见服务商，支持单独配置特定内容翻译\n- 统计页新增外置「显示特定内容」开关；原屏蔽评论功能暂时下线，后续重制回归\n\n### macOS 原生桌面端\n- 专为 macOS 26 原生重写，正式结束测试阶段\n- 支持瀑布流浏览、鼠标拖拽横滑、漫画气泡翻译与全屏看图\n- 新增桌面端小说阅读器，支持单栏、双栏、双语对照与自动翻译\n- 支持新窗口看图，两次点击侧边栏可回到对应首页\n\n## English\n\n### The Next Step in Browsing\n\n- Redesigned navigation uniting Illustrations, Manga, Novels, and Artists across Home, Rankings, Feed, Me, and Search\n- Added smooth zoom transitions across the app with edge-swipe and pull-down dismissal\n- Added Recommended Artists in Home and Continue Reading shelves for Manga and Novels\n- Added per-category Ranking customization with drag-to-reorder\n- Unified Feed across followed works and Watchlist with quick filtering via the top artist bar\n- Reorganized Bookmarks into Illustrations·Manga, Novels, and Watchlist with local tag filtering, exclusion, and standalone import/export\n- Added inline media-type switching, trending tags, and floating history/suggestions in Search\n- Streamlined AI translation settings with 20 built-in providers and optional separate routing for restricted content\n- Added a direct \"Show Restricted Content\" switch in Stats; legacy comment blocking is temporarily retired for a future redesign\n\n### macOS Native Desktop App\n- Rebuilt natively for macOS 26 as a full desktop release\n- Supports waterfall browsing, mouse drag-scrolling, comic bubble translation, and fullscreen viewing\n- Added a desktop novel reader with single-column, two-column, bilingual, and auto-translation modes\n- Supports opening artworks in new windows and double-clicking sidebar tabs to return home",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-a39ff2a5.ipa",
+          "size": 18336024,
+          "buildVersion": "577",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T17:12:19Z",
+      "versionDescription": "## 简体中文\n\n### 浏览体验的下一步\n\n- 全新导航结构，将插画、漫画、小说与画师整合至首页、榜单、动态、我的与搜索\n- 全站接入一镜到底缩放转场，支持左右边缘滑动与触顶下拉返回\n- 首页新增画师推荐，漫画与小说顶部新增「继续阅读」\n- 榜单支持按类型自定义显示项并拖拽排序\n- 动态整合关注新作与追更，顶部画师头像支持快速筛选\n- 收藏分为插画·漫画、小说与追更，支持本地标签筛选与排除，并可独立导入导出\n- 搜索页可直接切换作品类型，新增热搜标签与悬浮历史联想\n- 重整 AI 翻译设置，内置 20 个常见服务商，支持单独配置特定内容翻译\n- 统计页新增外置「显示特定内容」开关；原屏蔽评论功能暂时下线，后续重制回归\n\n### macOS 原生桌面端\n- 专为 macOS 26 原生重写，正式结束测试阶段\n- 支持瀑布流浏览、鼠标拖拽横滑、漫画气泡翻译与全屏看图\n- 新增桌面端小说阅读器，支持单栏、双栏、双语对照与自动翻译\n- 支持新窗口看图，两次点击侧边栏可回到对应首页\n\n## English\n\n### The Next Step in Browsing\n\n- Redesigned navigation uniting Illustrations, Manga, Novels, and Artists across Home, Rankings, Feed, Me, and Search\n- Added smooth zoom transitions across the app with edge-swipe and pull-down dismissal\n- Added Recommended Artists in Home and Continue Reading shelves for Manga and Novels\n- Added per-category Ranking customization with drag-to-reorder\n- Unified Feed across followed works and Watchlist with quick filtering via the top artist bar\n- Reorganized Bookmarks into Illustrations·Manga, Novels, and Watchlist with local tag filtering, exclusion, and standalone import/export\n- Added inline media-type switching, trending tags, and floating history/suggestions in Search\n- Streamlined AI translation settings with 20 built-in providers and optional separate routing for restricted content\n- Added a direct \"Show Restricted Content\" switch in Stats; legacy comment blocking is temporarily retired for a future redesign\n\n### macOS Native Desktop App\n- Rebuilt natively for macOS 26 as a full desktop release\n- Supports waterfall browsing, mouse drag-scrolling, comic bubble translation, and fullscreen viewing\n- Added a desktop novel reader with single-column, two-column, bilingual, and auto-translation modes\n- Supports opening artworks in new windows and double-clicking sidebar tabs to return home",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-a39ff2a5.ipa",
+      "size": 18336024,
       "minOSVersion": "26.0"
     },
     {
@@ -419,7 +579,7 @@
       "developerName": "pxx917144686",
       "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
       "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.0 · 2026-12-22 17:19\n\n1.修复：修复已知问题",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
       "tintColor": "#4F7CFF",
       "category": "utilities",
       "screenshots": [],
@@ -610,70 +770,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-2790a736.ipa",
       "size": 59441054,
       "minOSVersion": "16.4"
-    },
-    {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.30 (Build 31) · 2026-12-22 02:20\n\n## 更新亮点\n\n- **Android TV 深度防闪退专项加固**：Android 端显式切回稳定 Skia 渲染并启用 `largeHeap`，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\n- **低内存电视防 OOM 强杀**：WebView JS 池覆写 `onRenderProcessGone` 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 `libmpv`、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；\n- **播放器防撞车修复**：安全化退场释放顺序拦截在途异步回调、详情页点播加重入锁防遥控器双击叠出双解码器，修复 TV 误判手机方向切换问题；\n- **新增本地崩溃诊断黑匣子与手机扫码导出**：纯本地零云端上报，自动记录脱敏后的异常/系统强杀（LMK/Native/ANR）原因与近期操作摘要，电视端在「设置 → 崩溃诊断日志」可扫码一键复制到手机提交反馈。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.30",
-          "date": "2026-12-21T18:20:56Z",
-          "localizedDescription": "## 更新亮点\n\n- **Android TV 深度防闪退专项加固**：Android 端显式切回稳定 Skia 渲染并启用 `largeHeap`，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\n- **低内存电视防 OOM 强杀**：WebView JS 池覆写 `onRenderProcessGone` 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 `libmpv`、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；\n- **播放器防撞车修复**：安全化退场释放顺序拦截在途异步回调、详情页点播加重入锁防遥控器双击叠出双解码器，修复 TV 误判手机方向切换问题；\n- **新增本地崩溃诊断黑匣子与手机扫码导出**：纯本地零云端上报，自动记录脱敏后的异常/系统强杀（LMK/Native/ANR）原因与近期操作摘要，电视端在「设置 → 崩溃诊断日志」可扫码一键复制到手机提交反馈。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-eefb8a1a.ipa",
-          "size": 16881294,
-          "buildVersion": "31",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.30",
-      "versionDate": "2026-12-21T18:20:56Z",
-      "versionDescription": "## 更新亮点\n\n- **Android TV 深度防闪退专项加固**：Android 端显式切回稳定 Skia 渲染并启用 `largeHeap`，根治老 Mali/晶晨/联发科电视驱动因 Impeller 与全屏大模糊导致的底层闪退；\n- **低内存电视防 OOM 强杀**：WebView JS 池覆写 `onRenderProcessGone` 防连坐杀进程并按内存收敛并发与空闲回收；TV/低内存设备自适应收敛 `libmpv`、图片缓存与本地流代理水位（桌面/iOS/高配手机 4K 与高速策略零退化）；\n- **播放器防撞车修复**：安全化退场释放顺序拦截在途异步回调、详情页点播加重入锁防遥控器双击叠出双解码器，修复 TV 误判手机方向切换问题；\n- **新增本地崩溃诊断黑匣子与手机扫码导出**：纯本地零云端上报，自动记录脱敏后的异常/系统强杀（LMK/Native/ANR）原因与近期操作摘要，电视端在「设置 → 崩溃诊断日志」可扫码一键复制到手机提交反馈。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-eefb8a1a.ipa",
-      "size": 16881294,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "AltLoad",
-      "bundleIdentifier": "com.mirazbakis.altload",
-      "developerName": "mirazbakis",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nAltLoad 来自 GitHub 开源项目 mirazbakis/AltLoad，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.9.0 (Build 28) · 2026-12-22 02:15\n\n## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.9.0",
-          "date": "2026-12-21T18:15:22Z",
-          "localizedDescription": "## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-81c4f63f.ipa",
-          "size": 15765806,
-          "buildVersion": "28",
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.9.0",
-      "versionDate": "2026-12-21T18:15:22Z",
-      "versionDescription": "## AltLoad 2.9.0\n\nChange IPAs before you install them, and use AltLoad in 7 more languages.\n\n### New\n- **Customize an IPA.** Before installing an IPA you added, change its name, icon, bundle ID, version, minimum iOS and appearance, edit its Info.plist and entitlements, take out parts you don't need, and turn Liquid Glass on or off.\n- **Tweaks.** Add `.dylib`, `.deb` and `.zip` tweaks to an IPA. AltLoad points them at the right place inside the app and adds ElleKit when a tweak needs Substrate.\n- **Save the result.** Export the changed app as an IPA, or save the settings to use on another app. Refreshes and updates keep your changes, and a new bundle ID installs a second copy.\n- **Arabic, Thai, Polish, Dutch, Ukrainian, Swedish and Romanian.** AltLoad is now in 25 languages, with Arabic shown right to left. Pick yours in Settings › Language.\n- **JIT for apps made for StikDebug.** Apps such as LiveContainer can ask AltLoad for JIT with a `stikjit://` link.\n- **More anisette servers.** iloader's server and two others are in the list.\n\n### Changed\n- The built-in stores are never customized, so they always install as they are.\n\n<!-- built:1797862323 -->",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-81c4f63f.ipa",
-      "size": 15765806,
-      "minOSVersion": "17.4"
     },
     {
       "name": "NextTodo",
@@ -980,38 +1076,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-ece7f0ff.ipa",
       "size": 3827022,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.4.4 (Build 576) · 2026-12-21 01:26\n\n## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly\n\n### macOS (Limited Support)\n- Officially introducing the Mac edition (`PixAP-macOS.dmg`), currently experimental in beta with limited support\n- Includes desktop window resizing, menu bar integration, keyboard/mouse viewing and novel paging, and Finder folder saving, with ongoing improvements ahead",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.4.4",
-          "date": "2026-12-20T17:26:01Z",
-          "localizedDescription": "## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly\n\n### macOS (Limited Support)\n- Officially introducing the Mac edition (`PixAP-macOS.dmg`), currently experimental in beta with limited support\n- Includes desktop window resizing, menu bar integration, keyboard/mouse viewing and novel paging, and Finder folder saving, with ongoing improvements ahead",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-4cfe5e7e.ipa",
-          "size": 17240268,
-          "buildVersion": "576",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.4.4",
-      "versionDate": "2026-12-20T17:26:01Z",
-      "versionDescription": "## 简体中文\n\n- 优化水平滑动切换分栏时的手势隔离，避免误触底层卡片与按钮\n- 改进大屏与折叠屏展开态的自适应排版与页面切换体验\n- 优化特辑文章阅读排版，自动过滤页脚推广区块\n- 升级多端检查更新逻辑，按设备类型精准匹配对应安装包与更新记录\n\n### macOS（有限支持）\n- 正式发布 Mac 版（`PixAP-macOS.dmg`），目前处于实验性测试阶段，仅提供有限支持\n- 适配桌面端窗口缩放、菜单栏、键鼠看图/小说翻页与访达目录保存，后续将持续完善体验\n\n## English\n\n- Improved horizontal sub-tab swipe gesture isolation to prevent accidental touches on underlying cards and buttons\n- Refined adaptive layouts and transitions for wide screens and unfolded foldable displays\n- Improved Pixivision article formatting and automatically filtered promotional footer blocks\n- Upgraded multi-platform update checking to match device-specific packages and release history cleanly\n\n### macOS (Limited Support)\n- Officially introducing the Mac edition (`PixAP-macOS.dmg`), currently experimental in beta with limited support\n- Includes desktop window resizing, menu bar integration, keyboard/mouse viewing and novel paging, and Finder folder saving, with ongoing improvements ahead",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-4cfe5e7e.ipa",
-      "size": 17240268,
-      "minOSVersion": "26.0"
     },
     {
       "name": "ReadAware",
@@ -2715,70 +2779,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/LinuxRunner-9a101c22.ipa",
       "size": 31815793,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "TreeNB",
-      "bundleIdentifier": "com.openssai.app",
-      "developerName": "SheldonJoO",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nTreeNB 来自 GitHub 开源项目 SheldonJoO/TreeNB，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.261129 (Build 202611292115) · 2026-11-29 21:57\n\n## TreeNB 1.4.8 / 202611292115\n\n本版优先修复当前无法重置、导入 p12 证书的问题，并把 TreeNB 更新入口调整为「我的 → 关于 TreeNB → 更新树 App」。更新会锁定当前 TreeNB 的 App 身份与开发团队，在本机重签后覆盖安装，不新增第二个树 App。\n\n### 修复\n\n- 使用 CodeSignKit 兼容解析真实 p12，修复无 MAC 文件被 `SecPKCS12Import` 拒绝的问题。\n- 校验 p12 中证书与 RSA 私钥是否匹配；缺少私钥或不匹配时保留原证书。\n- 原始 p12 字节与密码原样保存，不重新导出、不修改密码、不吊销其他证书。\n- 修复「重置为当前账号证书」、手动导入 p12 与「一键自举中心」的证书导入失败。\n- TreeNB 更新入口从树 App 首页菜单迁移到「我的 → 关于 TreeNB」。\n\n### 覆盖更新\n\n- 更新包继续校验版本、大小、SHA256、IPA 结构、bundle identity、最低系统与 arm64 Mach-O。\n- 重签前确认当前 Apple ID 团队与 TreeNB 原签名团队一致；不一致时停止，避免装成另一个 App。\n- 重签后再次核对最终 bundle ID，再上传安装，确保覆盖现有 TreeNB。\n- 服务器只提供 unsigned IPA 和版本清单，不接收 Apple ID、密码、证书、私钥、配对文件、UDID 或 anisette 数据。\n\n### 验证\n\n- 4 个真实无 MAC p12 全部通过；加密 p12 密码校验、错误密码、证书/私钥不匹配、缺少私钥用例全部通过。\n- 干净上游补丁与重复执行校验通过。\n- 自动 L3 深度审查：0 项发现。\n- Xcode 26 构建信息与文件校验见随附 `artifact-metadata.json`、`SHA256SUMS.txt`。\n\n### 从 1747 更新\n\n1747 旧客户端会误判官方包身份，无法自行更新。请先打开 <https://TreeNB.idoer.help/>，使用 Minis 或电脑侧载工具覆盖安装 2115 一次；安装后核对构建号 `202611292115`。2115 起后续版本可通过「我的 → 关于 TreeNB → 更新树 App」更新。\n\n安装与帮助：<https://TreeNB.idoer.help/>",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/TreeNB.png",
-      "tintColor": "#TREENB",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.261129",
-          "date": "2026-11-29T13:57:49Z",
-          "localizedDescription": "## TreeNB 1.4.8 / 202611292115\n\n本版优先修复当前无法重置、导入 p12 证书的问题，并把 TreeNB 更新入口调整为「我的 → 关于 TreeNB → 更新树 App」。更新会锁定当前 TreeNB 的 App 身份与开发团队，在本机重签后覆盖安装，不新增第二个树 App。\n\n### 修复\n\n- 使用 CodeSignKit 兼容解析真实 p12，修复无 MAC 文件被 `SecPKCS12Import` 拒绝的问题。\n- 校验 p12 中证书与 RSA 私钥是否匹配；缺少私钥或不匹配时保留原证书。\n- 原始 p12 字节与密码原样保存，不重新导出、不修改密码、不吊销其他证书。\n- 修复「重置为当前账号证书」、手动导入 p12 与「一键自举中心」的证书导入失败。\n- TreeNB 更新入口从树 App 首页菜单迁移到「我的 → 关于 TreeNB」。\n\n### 覆盖更新\n\n- 更新包继续校验版本、大小、SHA256、IPA 结构、bundle identity、最低系统与 arm64 Mach-O。\n- 重签前确认当前 Apple ID 团队与 TreeNB 原签名团队一致；不一致时停止，避免装成另一个 App。\n- 重签后再次核对最终 bundle ID，再上传安装，确保覆盖现有 TreeNB。\n- 服务器只提供 unsigned IPA 和版本清单，不接收 Apple ID、密码、证书、私钥、配对文件、UDID 或 anisette 数据。\n\n### 验证\n\n- 4 个真实无 MAC p12 全部通过；加密 p12 密码校验、错误密码、证书/私钥不匹配、缺少私钥用例全部通过。\n- 干净上游补丁与重复执行校验通过。\n- 自动 L3 深度审查：0 项发现。\n- Xcode 26 构建信息与文件校验见随附 `artifact-metadata.json`、`SHA256SUMS.txt`。\n\n### 从 1747 更新\n\n1747 旧客户端会误判官方包身份，无法自行更新。请先打开 <https://TreeNB.idoer.help/>，使用 Minis 或电脑侧载工具覆盖安装 2115 一次；安装后核对构建号 `202611292115`。2115 起后续版本可通过「我的 → 关于 TreeNB → 更新树 App」更新。\n\n安装与帮助：<https://TreeNB.idoer.help/>",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-33743149.ipa",
-          "size": 21030483,
-          "buildVersion": "202611292115",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.261129",
-      "versionDate": "2026-11-29T13:57:49Z",
-      "versionDescription": "## TreeNB 1.4.8 / 202611292115\n\n本版优先修复当前无法重置、导入 p12 证书的问题，并把 TreeNB 更新入口调整为「我的 → 关于 TreeNB → 更新树 App」。更新会锁定当前 TreeNB 的 App 身份与开发团队，在本机重签后覆盖安装，不新增第二个树 App。\n\n### 修复\n\n- 使用 CodeSignKit 兼容解析真实 p12，修复无 MAC 文件被 `SecPKCS12Import` 拒绝的问题。\n- 校验 p12 中证书与 RSA 私钥是否匹配；缺少私钥或不匹配时保留原证书。\n- 原始 p12 字节与密码原样保存，不重新导出、不修改密码、不吊销其他证书。\n- 修复「重置为当前账号证书」、手动导入 p12 与「一键自举中心」的证书导入失败。\n- TreeNB 更新入口从树 App 首页菜单迁移到「我的 → 关于 TreeNB」。\n\n### 覆盖更新\n\n- 更新包继续校验版本、大小、SHA256、IPA 结构、bundle identity、最低系统与 arm64 Mach-O。\n- 重签前确认当前 Apple ID 团队与 TreeNB 原签名团队一致；不一致时停止，避免装成另一个 App。\n- 重签后再次核对最终 bundle ID，再上传安装，确保覆盖现有 TreeNB。\n- 服务器只提供 unsigned IPA 和版本清单，不接收 Apple ID、密码、证书、私钥、配对文件、UDID 或 anisette 数据。\n\n### 验证\n\n- 4 个真实无 MAC p12 全部通过；加密 p12 密码校验、错误密码、证书/私钥不匹配、缺少私钥用例全部通过。\n- 干净上游补丁与重复执行校验通过。\n- 自动 L3 深度审查：0 项发现。\n- Xcode 26 构建信息与文件校验见随附 `artifact-metadata.json`、`SHA256SUMS.txt`。\n\n### 从 1747 更新\n\n1747 旧客户端会误判官方包身份，无法自行更新。请先打开 <https://TreeNB.idoer.help/>，使用 Minis 或电脑侧载工具覆盖安装 2115 一次；安装后核对构建号 `202611292115`。2115 起后续版本可通过「我的 → 关于 TreeNB → 更新树 App」更新。\n\n安装与帮助：<https://TreeNB.idoer.help/>",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-33743149.ipa",
-      "size": 21030483,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "TendieMaker",
-      "bundleIdentifier": "com.tendiemaker.app",
-      "developerName": "mikevillarroel",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nTendieMaker 来自 GitHub 开源项目 mikevillarroel/tendiemaker，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.1.1 (Build 21) · 2026-11-28 22:31\n\nMaintenance update.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/TendieMaker.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-11-28T14:31:30Z",
-          "localizedDescription": "Maintenance update.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-          "size": 108570045,
-          "buildVersion": "21",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.1.1",
-      "versionDate": "2026-11-28T14:31:30Z",
-      "versionDescription": "Maintenance update.",
-      "downloadURL": "https://gh-proxy.com/https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-      "size": 108570045,
-      "minOSVersion": "17.0"
     },
     {
       "name": "3106",
