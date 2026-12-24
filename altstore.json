@@ -8,8 +8,8 @@
   "tintColor": "#5B8DEF",
   "featuredApps": [
     "app.panda.ios",
-    "com.dsh.mobile.ios",
-    "com.duke486.pixez.ipad"
+    "app.antunes.ios",
+    "com.dsh.mobile.ios"
   ],
   "apps": [
     {
@@ -17,19 +17,19 @@
       "bundleIdentifier": "app.panda.ios",
       "developerName": "7788dev",
       "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.17 (Build 24) · 2026-12-25 00:51\n\n## Panda v1.2.18\n\n本次发布包含桌面 1.2.18、Android 1.2.17、iOS 1.2.17 和 Android TV 1.2.12。\n\n### 主要更新\n\n- 改进桌面、移动端和 TV 的播放恢复、线路切换、HLS 校验与错误降级。\n- 支持按演员搜索，并在豆瓣搜索为空或详情接口受限时使用已验证的作品目录信息兜底。\n- 修复移动端长按二倍速、全屏手势、视频画面尺寸和触控播放器交互问题。\n- 改进 Android TV 搜索、拼音标题匹配、选集筛选持久化和首页内容展示。\n- Android TV 首页新增“首页仅推荐国产剧集与电影”开关，默认关闭。\n- 修复 TV 弹幕首帧慢爬、同轨重叠、动画电影被误判为多集等问题。\n- 支持懂片帝线路的请求头规则，并改进 TVBox/DRPY 线路与网盘播放切换。\n- 修复 iOS 在 Shadowrocket TUN Fake-IP 和 IPv6 环境下无法获取片源的问题。\n- Android TV 最低版本保持 API 21，继续支持 Android 5.0 设备。\n\n### 关联反馈\n\n本版本覆盖并验证了 #50、#52、#55、#56、#58、#59、#60、#62、#63。\n\n安装包和校验文件已随 Release 一并提供。",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.18 (Build 25) · 2026-12-25 06:41\n\n## 本次更新亮点（桌面 1.2.19 / Android 1.2.18 / iOS 1.2.18 / TV 1.2.12）\n\n### 搜索与返回\n\n- **桌面端返回**　修复搜索结果页点击左上角返回时先显示放大的「最近搜索 / 热搜」页面、需要再次点击才能离开的问题。现在点返回会直接回到来源页面（首页、频道或详情），搜索框同步清空。\n- **平板端返回**　搜索结果页一次返回来源页面，不再经过中间的独立搜索页面；从频道或详情进入搜索时回到原频道或详情。\n- **手机端分层返回**　保留「结果页 → 独立搜索页 → 原页面」的正常流程，最近搜索词继续保留，可继续搜索或再次返回首页。\n- **回归覆盖**　补充桌面、手机和平板回归用例，覆盖连续搜索复用历史记录、结果页与详情往返、顶部返回按钮和系统返回键。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.19/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.19-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.19-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.19-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.19-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.19-linux-amd64.deb` | `sudo apt install ./Panda-1.2.19-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.18.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.18-unsigned.ipa` | 通用真机 IPA，自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.12.apk` | 沿用 v1.2.18 的已签名安装包，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/51666344434/attempts/4)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/51674825336/attempts/3) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/51674965087/attempts/2) 均通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 491 项单元测试、24 项发布工具测试、规则检查和 45 项桌面离线回归。合并前 CI 覆盖 Windows、Linux、macOS、Android 手机/平板、iPhone/iPad 模拟器与双引擎 Web 回归。\n- 桌面端验证：首页搜索 → 结果页 → 一次返回首页；频道搜索 → 结果页 → 详情 → 返回结果 → 一次返回频道。\n- 手机端验证保留两级返回：结果页 → 独立搜索页 → 首页；平板端验证结果页一次返回原频道或首页。\n\n**完整提交对比** [v1.2.18…v1.2.19](https://github.com/7788dev/PandaTv/compare/v1.2.18...v1.2.19)",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
       "tintColor": "#5B8DEF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "1.2.17",
-          "date": "2026-12-24T16:51:57Z",
-          "localizedDescription": "## Panda v1.2.18\n\n本次发布包含桌面 1.2.18、Android 1.2.17、iOS 1.2.17 和 Android TV 1.2.12。\n\n### 主要更新\n\n- 改进桌面、移动端和 TV 的播放恢复、线路切换、HLS 校验与错误降级。\n- 支持按演员搜索，并在豆瓣搜索为空或详情接口受限时使用已验证的作品目录信息兜底。\n- 修复移动端长按二倍速、全屏手势、视频画面尺寸和触控播放器交互问题。\n- 改进 Android TV 搜索、拼音标题匹配、选集筛选持久化和首页内容展示。\n- Android TV 首页新增“首页仅推荐国产剧集与电影”开关，默认关闭。\n- 修复 TV 弹幕首帧慢爬、同轨重叠、动画电影被误判为多集等问题。\n- 支持懂片帝线路的请求头规则，并改进 TVBox/DRPY 线路与网盘播放切换。\n- 修复 iOS 在 Shadowrocket TUN Fake-IP 和 IPv6 环境下无法获取片源的问题。\n- Android TV 最低版本保持 API 21，继续支持 Android 5.0 设备。\n\n### 关联反馈\n\n本版本覆盖并验证了 #50、#52、#55、#56、#58、#59、#60、#62、#63。\n\n安装包和校验文件已随 Release 一并提供。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.18/Panda-iOS-1.2.17-unsigned.ipa",
-          "size": 3842505,
-          "buildVersion": "24",
+          "version": "1.2.18",
+          "date": "2026-12-24T22:41:41Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.19 / Android 1.2.18 / iOS 1.2.18 / TV 1.2.12）\n\n### 搜索与返回\n\n- **桌面端返回**　修复搜索结果页点击左上角返回时先显示放大的「最近搜索 / 热搜」页面、需要再次点击才能离开的问题。现在点返回会直接回到来源页面（首页、频道或详情），搜索框同步清空。\n- **平板端返回**　搜索结果页一次返回来源页面，不再经过中间的独立搜索页面；从频道或详情进入搜索时回到原频道或详情。\n- **手机端分层返回**　保留「结果页 → 独立搜索页 → 原页面」的正常流程，最近搜索词继续保留，可继续搜索或再次返回首页。\n- **回归覆盖**　补充桌面、手机和平板回归用例，覆盖连续搜索复用历史记录、结果页与详情往返、顶部返回按钮和系统返回键。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.19/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.19-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.19-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.19-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.19-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.19-linux-amd64.deb` | `sudo apt install ./Panda-1.2.19-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.18.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.18-unsigned.ipa` | 通用真机 IPA，自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.12.apk` | 沿用 v1.2.18 的已签名安装包，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/51666344434/attempts/4)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/51674825336/attempts/3) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/51674965087/attempts/2) 均通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 491 项单元测试、24 项发布工具测试、规则检查和 45 项桌面离线回归。合并前 CI 覆盖 Windows、Linux、macOS、Android 手机/平板、iPhone/iPad 模拟器与双引擎 Web 回归。\n- 桌面端验证：首页搜索 → 结果页 → 一次返回首页；频道搜索 → 结果页 → 详情 → 返回结果 → 一次返回频道。\n- 手机端验证保留两级返回：结果页 → 独立搜索页 → 首页；平板端验证结果页一次返回原频道或首页。\n\n**完整提交对比** [v1.2.18…v1.2.19](https://github.com/7788dev/PandaTv/compare/v1.2.18...v1.2.19)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-4be4b558.ipa",
+          "size": 3842727,
+          "buildVersion": "25",
           "minOSVersion": "15.0"
         }
       ],
@@ -37,12 +37,75 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.2.17",
-      "versionDate": "2026-12-24T16:51:57Z",
-      "versionDescription": "## Panda v1.2.18\n\n本次发布包含桌面 1.2.18、Android 1.2.17、iOS 1.2.17 和 Android TV 1.2.12。\n\n### 主要更新\n\n- 改进桌面、移动端和 TV 的播放恢复、线路切换、HLS 校验与错误降级。\n- 支持按演员搜索，并在豆瓣搜索为空或详情接口受限时使用已验证的作品目录信息兜底。\n- 修复移动端长按二倍速、全屏手势、视频画面尺寸和触控播放器交互问题。\n- 改进 Android TV 搜索、拼音标题匹配、选集筛选持久化和首页内容展示。\n- Android TV 首页新增“首页仅推荐国产剧集与电影”开关，默认关闭。\n- 修复 TV 弹幕首帧慢爬、同轨重叠、动画电影被误判为多集等问题。\n- 支持懂片帝线路的请求头规则，并改进 TVBox/DRPY 线路与网盘播放切换。\n- 修复 iOS 在 Shadowrocket TUN Fake-IP 和 IPv6 环境下无法获取片源的问题。\n- Android TV 最低版本保持 API 21，继续支持 Android 5.0 设备。\n\n### 关联反馈\n\n本版本覆盖并验证了 #50、#52、#55、#56、#58、#59、#60、#62、#63。\n\n安装包和校验文件已随 Release 一并提供。",
-      "downloadURL": "https://gh-proxy.com/https://github.com/7788dev/PandaTv/releases/download/v1.2.18/Panda-iOS-1.2.17-unsigned.ipa",
-      "size": 3842505,
+      "version": "1.2.18",
+      "versionDate": "2026-12-24T22:41:41Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.19 / Android 1.2.18 / iOS 1.2.18 / TV 1.2.12）\n\n### 搜索与返回\n\n- **桌面端返回**　修复搜索结果页点击左上角返回时先显示放大的「最近搜索 / 热搜」页面、需要再次点击才能离开的问题。现在点返回会直接回到来源页面（首页、频道或详情），搜索框同步清空。\n- **平板端返回**　搜索结果页一次返回来源页面，不再经过中间的独立搜索页面；从频道或详情进入搜索时回到原频道或详情。\n- **手机端分层返回**　保留「结果页 → 独立搜索页 → 原页面」的正常流程，最近搜索词继续保留，可继续搜索或再次返回首页。\n- **回归覆盖**　补充桌面、手机和平板回归用例，覆盖连续搜索复用历史记录、结果页与详情往返、顶部返回按钮和系统返回键。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。[各端运行截图](https://github.com/7788dev/PandaTv/blob/v1.2.19/README.md#界面预览)\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.19-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.19-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证。首次启动被拦截时请参阅仓库的安装说明 |\n| macOS (Intel) | `Panda-1.2.19-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.19-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.19-linux-amd64.deb` | `sudo apt install ./Panda-1.2.19-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.18.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.18-unsigned.ipa` | 通用真机 IPA，自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.12.apk` | 沿用 v1.2.18 的已签名安装包，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [合并前 CI](https://github.com/7788dev/PandaTv/actions/runs/51666344434/attempts/4)、[主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/51674825336/attempts/3) 和 [正式构建](https://github.com/7788dev/PandaTv/actions/runs/51674965087/attempts/2) 均通过。8 个安装包的 GitHub 附件摘要与 `SHA256SUMS.txt` 一致。\n- 本地通过 491 项单元测试、24 项发布工具测试、规则检查和 45 项桌面离线回归。合并前 CI 覆盖 Windows、Linux、macOS、Android 手机/平板、iPhone/iPad 模拟器与双引擎 Web 回归。\n- 桌面端验证：首页搜索 → 结果页 → 一次返回首页；频道搜索 → 结果页 → 详情 → 返回结果 → 一次返回频道。\n- 手机端验证保留两级返回：结果页 → 独立搜索页 → 首页；平板端验证结果页一次返回原频道或首页。\n\n**完整提交对比** [v1.2.18…v1.2.19](https://github.com/7788dev/PandaTv/compare/v1.2.18...v1.2.19)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-4be4b558.ipa",
+      "size": 3842727,
       "minOSVersion": "15.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv5.0 · 2026-12-25 03:08\n\nAntunes 5.0 正式发布。本次更新围绕「更好逛的歌手页、更顺手的播放器、更省心的离线体验」展开：歌手页支持透明艺术字标题与完整作品浏览，底部常用功能新增液态按钮与播放器快捷切换；网易云、QQ 音乐自建歌单排序支持云端同步，Android 离线歌曲迁移至公共 `Music/Antunes/` 目录。同时带来动态封面默认启用、悬浮搜索、下载回退与缓存清理、防重复跳转及 iOS 播放页布局等多项体验优化。\n\n## 新增功能\n\n### 双端\n\n1. **歌手页艺术字标题**：歌手详情页自动加载并长期缓存透明艺术字 Logo，无图时自动回落为文字标题。\n2. **歌手页分栏与更多歌曲**：新增「热门歌曲 / 专辑」分段切换，支持「查看全部 / 加载更多」加载完整的热门歌曲与专辑列表。\n3. **底部「液态按钮」开关**：在「设置 → 底部常用功能管理」顶部新增「液态按钮」（默认开启），关闭后切回同尺寸的扁平化圆形背景。\n4. **播放页快捷入口**：播放页「更多」菜单新增「底部常用功能」与「Apple Music 播放器」快捷切换。\n5. **歌单排序云端同步**：网易云音乐、QQ 音乐自建歌单调整歌曲顺序后，自动同步至官方服务器。\n6. **搜索自动弹出键盘开关**：通用设置新增「点击搜索自动弹出键盘」（默认关闭）。\n\n### Android\n\n7. **下载文件存入系统音乐目录**：离线下载歌曲保存至系统公共目录 `Music/Antunes/`，可在文件管理器中直接查看；旧版本已下载歌曲自动迁移。\n\n## 优化与修复\n\n### 双端\n\n1. **默认开启「动态封面」**：新安装与升级用户默认启用动态封面，仍可在设置中随时关闭。\n2. **详情页悬浮搜索优化**：歌单、歌手、专辑页右上角搜索条改为悬浮于列表上层，弹出过渡更顺滑，不再推动或滚动歌单。\n3. **下载与存储优化**：下载失败时自动回退至自定义音源；转存离线下载成功后自动清理对应在线缓存，避免占用双倍存储空间。\n4. **防重复跳转**：优化歌单、专辑、歌手页点击逻辑，防止连点时重复进入同一页面。\n5. **多平台歌手内容补全**：提升 QQ 音乐、波点、酷狗、汽水等平台歌手页的热门歌曲与专辑加载完整度。\n\n### iOS\n\n1. **默认播放页布局优化**：封面尺寸对齐 Apple Music 播放器比例，等距排布封面、三行歌词与进度条；暂停缩放封面时歌词保持静止；优化动态封面下载进度条显示位置。\n2. **默认开启「系统播放器歌词」**：默认在锁屏与控制中心同步显示歌词。\n3. **修复歌单页顶部闪烁**：修复开启歌单内搜索时，顶部「搜索歌单内歌曲」与歌单名重叠闪烁的问题。\n4. **修复自定义音源下载异常**：解决部分自定义音源歌曲无法正常下载的问题。\n\n### Android\n\n1. **优化离线音频格式识别**：完善 FLAC 等无损音质文件的格式校验与显示。\n2. **优化渐变歌单页底部留白**：播放曲目时自动增加底部留白，避免末尾歌曲被播放栏遮挡。\n\n## 安装包\n\n- **Android**：`Antunes-5.0.apk`（Android 10 及以上，versionCode 50）\n- **iOS**：`Antunes-5.0.ipa`（iOS 16 及以上，build 67，ad-hoc 侧载签名，按需重新签名）\n\nSHA-256 校验值：\n\ndd503dc4ca88ed43b6ad2ea9a4d6e296485991c69a2d74a65166df9a8d31c13b  Antunes-5.0.apk\n6841da7255c70282a6552f6425f3cf23348d8712aba4186d8c2aa47f97db92dd  Antunes-5.0.ipa",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "5.0",
+          "date": "2026-12-24T19:08:27Z",
+          "localizedDescription": "Antunes 5.0 正式发布。本次更新围绕「更好逛的歌手页、更顺手的播放器、更省心的离线体验」展开：歌手页支持透明艺术字标题与完整作品浏览，底部常用功能新增液态按钮与播放器快捷切换；网易云、QQ 音乐自建歌单排序支持云端同步，Android 离线歌曲迁移至公共 `Music/Antunes/` 目录。同时带来动态封面默认启用、悬浮搜索、下载回退与缓存清理、防重复跳转及 iOS 播放页布局等多项体验优化。\n\n## 新增功能\n\n### 双端\n\n1. **歌手页艺术字标题**：歌手详情页自动加载并长期缓存透明艺术字 Logo，无图时自动回落为文字标题。\n2. **歌手页分栏与更多歌曲**：新增「热门歌曲 / 专辑」分段切换，支持「查看全部 / 加载更多」加载完整的热门歌曲与专辑列表。\n3. **底部「液态按钮」开关**：在「设置 → 底部常用功能管理」顶部新增「液态按钮」（默认开启），关闭后切回同尺寸的扁平化圆形背景。\n4. **播放页快捷入口**：播放页「更多」菜单新增「底部常用功能」与「Apple Music 播放器」快捷切换。\n5. **歌单排序云端同步**：网易云音乐、QQ 音乐自建歌单调整歌曲顺序后，自动同步至官方服务器。\n6. **搜索自动弹出键盘开关**：通用设置新增「点击搜索自动弹出键盘」（默认关闭）。\n\n### Android\n\n7. **下载文件存入系统音乐目录**：离线下载歌曲保存至系统公共目录 `Music/Antunes/`，可在文件管理器中直接查看；旧版本已下载歌曲自动迁移。\n\n## 优化与修复\n\n### 双端\n\n1. **默认开启「动态封面」**：新安装与升级用户默认启用动态封面，仍可在设置中随时关闭。\n2. **详情页悬浮搜索优化**：歌单、歌手、专辑页右上角搜索条改为悬浮于列表上层，弹出过渡更顺滑，不再推动或滚动歌单。\n3. **下载与存储优化**：下载失败时自动回退至自定义音源；转存离线下载成功后自动清理对应在线缓存，避免占用双倍存储空间。\n4. **防重复跳转**：优化歌单、专辑、歌手页点击逻辑，防止连点时重复进入同一页面。\n5. **多平台歌手内容补全**：提升 QQ 音乐、波点、酷狗、汽水等平台歌手页的热门歌曲与专辑加载完整度。\n\n### iOS\n\n1. **默认播放页布局优化**：封面尺寸对齐 Apple Music 播放器比例，等距排布封面、三行歌词与进度条；暂停缩放封面时歌词保持静止；优化动态封面下载进度条显示位置。\n2. **默认开启「系统播放器歌词」**：默认在锁屏与控制中心同步显示歌词。\n3. **修复歌单页顶部闪烁**：修复开启歌单内搜索时，顶部「搜索歌单内歌曲」与歌单名重叠闪烁的问题。\n4. **修复自定义音源下载异常**：解决部分自定义音源歌曲无法正常下载的问题。\n\n### Android\n\n1. **优化离线音频格式识别**：完善 FLAC 等无损音质文件的格式校验与显示。\n2. **优化渐变歌单页底部留白**：播放曲目时自动增加底部留白，避免末尾歌曲被播放栏遮挡。\n\n## 安装包\n\n- **Android**：`Antunes-5.0.apk`（Android 10 及以上，versionCode 50）\n- **iOS**：`Antunes-5.0.ipa`（iOS 16 及以上，build 67，ad-hoc 侧载签名，按需重新签名）\n\nSHA-256 校验值：\n\ndd503dc4ca88ed43b6ad2ea9a4d6e296485991c69a2d74a65166df9a8d31c13b  Antunes-5.0.apk\n6841da7255c70282a6552f6425f3cf23348d8712aba4186d8c2aa47f97db92dd  Antunes-5.0.ipa",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-17b125ba.ipa",
+          "size": 12961940,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.9",
+          "date": "2026-12-23T17:41:06Z",
+          "localizedDescription": "Antunes 4.9 正式发布。本次更新如下：\n\n## 双端\n\n1. **修复 QQ 音乐歌单**：修复添加 QQ 音乐歌单失败的问题。\n2. **每日静默自动刷新**：推荐页、精选页、每日推荐支持每日 0 点与当天首次冷启动时静默自动刷新。\n3. **页面过渡更顺滑**：优化歌单、专辑、歌手页进入过渡动画，减少闪烁。\n4. **自建玻璃弹窗**：去除弹窗上方与周围的半透明黑色全屏遮罩。\n5. **全平台收藏**：记住上次选中的已登录账号。\n6. **板块与壁纸默认项**：开启全局玻璃或壁纸时默认开启「壁纸作用于其他板块」；推荐页板块默认开启已登录平台，新增账号时自动开启对应平台，以上开关均可手动关闭。\n7. **播放器「美化」菜单**：将「歌词显示 / 背景流光 / 播放时收起操作栏」合并为「美化」二级菜单。\n8. **底栏歌词设置**：「底栏歌词对齐」移至「底栏风格」下方，仅选择「歌词底栏」时显示。\n9. **关于页**：新增「联系我 · QQ」跳转入口。\n\n## iOS\n\n10. **主题配色**：修复 iOS 26.x 底栏与迷你播放器随背景翻色，严格跟随主题深浅。\n11. **低版本流畅度**：修复 iOS 26 以下系统进出播放器卡顿。\n12. **竖式底栏**：优化竖式底栏展开时背景玻璃同步渲染。\n13. **播放进度**：修复音频中断后进度条静默走动。\n14. **横屏显示**：修复横屏播放器静止截屏顶部出现圆角裁切。\n15. **壁纸显示**：修复进出歌单时壁纸偏移露白边。\n\n## Android\n\n16. **推荐页搜索**：修复推荐页右上角搜索按钮无效。\n17. **歌手搜索**：修复搜索歌手无内容问题，默认搜索改为「综合」。\n18. **歌手页专辑**：补全「专辑」切换按钮与全平台专辑加载。\n19. **本地缓存**：补齐本地持久化缓存，冷启动与切换板块不再空白重载。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.9.apk` | 4.9（versionCode 49） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.9.ipa` | 4.9（Build 66） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.9` 分支，上一个发布分支是 `4.8`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-14db1c01.ipa",
+          "size": 12869916,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.8",
+          "date": "2026-12-22T16:18:32Z",
+          "localizedDescription": "Antunes 4.8 正式发布。本次更新如下：\n\n## 一、新增\n\n1. **分主题、分方向图片壁纸**：支持分别设置竖屏浅色、竖屏深色、横屏浅色、横屏深色壁纸；未设置时自动沿用同方向另一主题或通用壁纸。\n2. **本地壁纸库**：最多可保存 20 张图片，支持缩略图管理、一键应用到指定主题 / 方向壁纸及删除；Android 端支持相册多选导入。\n3. **精选与搜索平台联动**：精选页、搜索平台切换、热门搜索标签及聚合搜索范围，均跟随「推荐页板块」的平台开关与排序。\n4. **酷狗音乐收藏专辑**：支持收藏专辑，并将收藏专辑与歌单正确分离，修复自建与收藏歌单归属错位问题。\n\n## 二、优化与修复\n\n5. **QQ 音乐搜索**：未登录时也可使用公开搜索，并自动补全单曲缺失的时长与专辑信息。\n6. **横屏播放器退出体验**：下拉退出时，顶部平滑呈现与屏幕贴合的圆角过渡。\n7. **iOS 26 主题同步**：优化深浅色主题同步与自建玻璃配色，修复底栏及播放器按钮在深浅色切换下配色不一致的问题。\n8. **设置页修复**：修复 iOS 设置页导航转场闪烁，以及 iOS 16 下自动混音设置页排版异常的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.8.apk` | 4.8（versionCode 48） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.8.ipa` | 4.8（Build 65） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.8` 分支，上一个发布分支是 `4.7`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8dcc5487.ipa",
+          "size": 12722291,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.7",
+          "date": "2026-12-21T20:43:52Z",
+          "localizedDescription": "Antunes 4.7 正式发布。本次更新如下：\n\n## 一、新增与升级\n\n1. **推荐页单曲长按菜单**：支持长按呼出操作菜单。\n2. **本地聚合歌单移除单曲**：支持长按移除单曲并保留本地下载文件。\n3. **歌手与专辑统一入口**：双端两套播放器的歌手与专辑合并为整体点击区，展开分段列表（上方按顺序列出「前往歌手」，下方「专辑」）。\n4. **无损 / Hi-Res 实时音效**：iOS 端 FLAC 现已支持全部音效预设与 10 段自定义均衡器。\n5. **全新设置页**：重构分类层级并优化滚动性能；支持搜索直达定位；将「播放器与歌单风格」移至「底栏与板块」下方；「“我的”页玻璃」更名为「全局玻璃以及壁纸」；完善「板块管理」与「播放与音质」说明。\n\n## 二、优化与修复\n\n6. **双播放器横屏单排**：横屏宽屏下改为单排对称排列（左共同播放、右板块按钮、中间主副均分）并收窄底部避让。\n7. **竖式底栏穿透收起**：展开时移除一次保护，点击或滑动外部直接收起并执行底层操作。\n8. **横屏播放器优化**：右上角选中高亮改为同心圆形；歌词居右时右侧两排胶囊移至右半屏左侧；胶囊新增液态玻璃按压放大；顶部下拉退出热区扩至两栏歌词高度且不遮挡点击。\n9. **自建玻璃统一**：统一单曲菜单、评论区、待播清单及播放器右上角菜单磨砂样式，提升可读性。\n10. **底栏深浅色同步**：原生底栏外观随主题实时同步。\n11. **混音与音效修复**：修复自动混音与音效同开卡死，以及无损歌曲音效页一直显示“正在准备”的问题。\n12. **歌词滚动闪烁修复**：修复 Apple Music 歌词手动浏览时控制栏与遮罩反复闪现。\n13. **低系统显示修复（iOS 26 以下）**：修复退出播放器主页局部黑屏及冷启动左上角展开异常。\n14. **歌词字体修复**：修复重复导入歌词字体可能失败的问题。\n15. **功能精简**：iOS 端下线视频壁纸（图片壁纸与 Android 端保留）；移除日文歌词读音设置项。\n\n## 致歉\n\n抱歉，本次4.7版本因稳定性考量对 4.6 的部分内容做了调整：\n\n1. **iOS 视频壁纸**：转场与切页存在缩放露边及稳定性问题，暂先下线（图片壁纸与 Android 端保留）。\n2. **全屏右滑退出改版**：部分系统存在手势冲突与边缘异常，已回退至更稳妥方案。\n3. **日文歌词读音**：为精简设置项已移除。\n\n待有更稳定方案后会再考虑带回，感谢理解与支持！\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.7.apk` | 4.7（versionCode 47） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.7.ipa` | 4.7（Build 64） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.7` 分支，上一个发布分支是 `4.6`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-36b31455.ipa",
+          "size": 12647776,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "4.6",
+          "date": "2026-12-21T08:00:51Z",
+          "localizedDescription": "Antunes 4.6 主要更新：全新设置页布局，优化功能分类与层级，设置搜索支持直接跳转并定位对应选项；推荐页新增单曲长按操作菜单，本地聚合自建歌单支持长按移除单曲并保留本地下载；自建玻璃样式统一覆盖单曲操作菜单、评论区及播放列表，播放器右上角操作菜单去除多余的原生玻璃背景。同步优化全屏右滑退出跟手动画、动态视频壁纸显示效果和设置页加载与滚动性能，并修复歌词字体重复导入、iOS 26 以下退出播放器局部黑屏等问题。\n\n## 一、新增功能\n\n1. **推荐页单曲长按菜单**：推荐页单曲支持长按呼出操作菜单。\n2. **本地聚合自建歌单移除单曲**：支持长按移除单曲，本地下载文件保留。\n\n## 二、优化与修复\n\n3. **全新设置页布局**：优化功能分类与层级，界面更加简洁。\n4. **设置搜索**：支持直接跳转并定位对应选项。\n5. **自建玻璃样式**：统一单曲操作菜单、评论区及播放列表的磨砂效果，提升文字可读性。\n6. **播放器右上角操作菜单**：适配自建玻璃，去除多余的原生玻璃背景。\n7. **全屏右滑退出**：优化退出播放器的跟手动画。\n8. **动态视频壁纸**：移除白色遮罩，保留视频原色。\n9. **设置页性能**：优化加载效率及滚动流畅度。\n10. **歌词字体**：修复重复导入歌词字体可能失败的问题。\n11. **退出播放器显示（iOS 26 以下）**：修复退出播放器时主页局部黑屏的问题。\n12. **日文歌词读音**：移除相关设置项。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.6.apk` | 4.6（versionCode 46） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.6.ipa` | 4.6（Build 63） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.6` 分支，上一个发布分支是 `4.5`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-3b97bcc2.ipa",
+          "size": 12673417,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.0",
+      "versionDate": "2026-12-24T19:08:27Z",
+      "versionDescription": "Antunes 5.0 正式发布。本次更新围绕「更好逛的歌手页、更顺手的播放器、更省心的离线体验」展开：歌手页支持透明艺术字标题与完整作品浏览，底部常用功能新增液态按钮与播放器快捷切换；网易云、QQ 音乐自建歌单排序支持云端同步，Android 离线歌曲迁移至公共 `Music/Antunes/` 目录。同时带来动态封面默认启用、悬浮搜索、下载回退与缓存清理、防重复跳转及 iOS 播放页布局等多项体验优化。\n\n## 新增功能\n\n### 双端\n\n1. **歌手页艺术字标题**：歌手详情页自动加载并长期缓存透明艺术字 Logo，无图时自动回落为文字标题。\n2. **歌手页分栏与更多歌曲**：新增「热门歌曲 / 专辑」分段切换，支持「查看全部 / 加载更多」加载完整的热门歌曲与专辑列表。\n3. **底部「液态按钮」开关**：在「设置 → 底部常用功能管理」顶部新增「液态按钮」（默认开启），关闭后切回同尺寸的扁平化圆形背景。\n4. **播放页快捷入口**：播放页「更多」菜单新增「底部常用功能」与「Apple Music 播放器」快捷切换。\n5. **歌单排序云端同步**：网易云音乐、QQ 音乐自建歌单调整歌曲顺序后，自动同步至官方服务器。\n6. **搜索自动弹出键盘开关**：通用设置新增「点击搜索自动弹出键盘」（默认关闭）。\n\n### Android\n\n7. **下载文件存入系统音乐目录**：离线下载歌曲保存至系统公共目录 `Music/Antunes/`，可在文件管理器中直接查看；旧版本已下载歌曲自动迁移。\n\n## 优化与修复\n\n### 双端\n\n1. **默认开启「动态封面」**：新安装与升级用户默认启用动态封面，仍可在设置中随时关闭。\n2. **详情页悬浮搜索优化**：歌单、歌手、专辑页右上角搜索条改为悬浮于列表上层，弹出过渡更顺滑，不再推动或滚动歌单。\n3. **下载与存储优化**：下载失败时自动回退至自定义音源；转存离线下载成功后自动清理对应在线缓存，避免占用双倍存储空间。\n4. **防重复跳转**：优化歌单、专辑、歌手页点击逻辑，防止连点时重复进入同一页面。\n5. **多平台歌手内容补全**：提升 QQ 音乐、波点、酷狗、汽水等平台歌手页的热门歌曲与专辑加载完整度。\n\n### iOS\n\n1. **默认播放页布局优化**：封面尺寸对齐 Apple Music 播放器比例，等距排布封面、三行歌词与进度条；暂停缩放封面时歌词保持静止；优化动态封面下载进度条显示位置。\n2. **默认开启「系统播放器歌词」**：默认在锁屏与控制中心同步显示歌词。\n3. **修复歌单页顶部闪烁**：修复开启歌单内搜索时，顶部「搜索歌单内歌曲」与歌单名重叠闪烁的问题。\n4. **修复自定义音源下载异常**：解决部分自定义音源歌曲无法正常下载的问题。\n\n### Android\n\n1. **优化离线音频格式识别**：完善 FLAC 等无损音质文件的格式校验与显示。\n2. **优化渐变歌单页底部留白**：播放曲目时自动增加底部留白，避免末尾歌曲被播放栏遮挡。\n\n## 安装包\n\n- **Android**：`Antunes-5.0.apk`（Android 10 及以上，versionCode 50）\n- **iOS**：`Antunes-5.0.ipa`（iOS 16 及以上，build 67，ad-hoc 侧载签名，按需重新签名）\n\nSHA-256 校验值：\n\ndd503dc4ca88ed43b6ad2ea9a4d6e296485991c69a2d74a65166df9a8d31c13b  Antunes-5.0.apk\n6841da7255c70282a6552f6425f3cf23348d8712aba4186d8c2aa47f97db92dd  Antunes-5.0.ipa",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-17b125ba.ipa",
+      "size": 12961940,
+      "minOSVersion": "17.0"
     },
     {
       "name": "DSH Mobile",
@@ -718,69 +781,6 @@
       "versionDescription": "## English\n\n### 📌 Release Overview\n\n**Vibex 0.2.0** is a milestone release across Desktop, Mobile, TUI, Headless Server, and Relay:\n\n- **Vibex Bot graduates from beta**, introducing **Vibex Bot SayGo** (Vibex's SkyDive — talk to your Bot to control your computer), **built-in offline speech-to-text (STT)**, parallel direct topics, and cross-instance Bot federation;\n- **Expands to 59 built-in ACP Agents**, with **zero-config startup scanning**, user-installed CLI preference with managed fallback, live background quota fetching, managed Agent auto-updates, and deep **Antigravity** and **Claude Code** integration (#120);\n- **Launches Repo Hub with GitHub repository automation**, featuring AI deep and multi-model expert PR review — team up with Vibex Bot to put your repository on full AI autopilot;\n- **Major Desktop workbench upgrade**: brand-new **Config Center** and **Usage Statistics**, upgraded editor workflows with **Git Diff / Blame / Stash / inline diff review annotations** and **rich Markdown** (LaTeX, Mermaid, PlantUML, GitHub Alerts), **cross-Worktree split panes** (#44), plus **AI translation** and **Side Chat**; smoother streaming message rendering, refined multi-instance workflows, and new page motion design;\n- **Mobile & remote upgrades**: full Remote and Relay transport performance overhaul (#61), new Mobile **Config Center**, **Usage Statistics**, and **Repo Hub** entries, and a thoroughly refined Mobile Bot experience.\n\n---\n\n### 🚀 What's new & fixed\n\n- **Vibex Bot SayGo, Live Stage & Offline Speech:** **Vibex Bot** graduates from developer beta into **Settings → Workspace** with reorderable **Projects / Bots** tabs. Start **SayGo** to detach a Bot into a frameless floating companion pill (edge-snap collapse, animated floating subtitles, live waveform, takeoff/return flight animation, physical-input confirm pause, click-through overlays, and optional suppression of auto-opened computer panels on real screens). The resizable **Bot Live Stage** docks Computer Use, Embedded Browser, Phone Virtual Screen, and interactive **Agent Canvas** HTML surfaces (Desktop & Mobile), paired with built-in local **Speech-to-Text** (`Settings → Speech`, `cpal` + `transcribe.cpp` + Silero VAD) for composer dictation and auto-downloaded SayGo voice models.\n- **Bot Parallel Topics, Federation & Inspector (#79, #86, #91, #113, #114, #117, #118, #127, #128, #129):** run parallel direct topics with `/btw` context forks, `/reset` lazy context reset with Undo (#91), standby topic pre-warming (#117), real-time auto-titling (#118), archived topic deletion, and main-session MCP tools (`vibex_bot_topic_list|create|rename|archive`, #86). Orchestrate workers across paired instances and collaborate in federated multi-instance Bot Rooms. Rebuilt the Bot Inspector with split follow-up/watch cards, local-timezone snooze (#113), deep-linked Needs-You details & **Open PR** actions (#127), routine execution modes/topic bindings/CRUD tools (#114, #129), atomic `expectedStatus` CAS (#128), custom sidebar groups, pin stars, short tags, and zero-flicker chat streaming & avatars.\n- **59 ACP Agents, Zero-Config & Deep Antigravity / Claude Code Integration (#112, #119, #120):** added 43 ACP agents (59 total) with zero-config Tier-0 scanning, user-CLI-first resolution (`PreferUser` / `PreferManaged` / `CustomCommand`), live quota telemetry, memory-pressure reaping, and managed Agent auto-updates. Upgraded to **ACP v1.26** and **Antigravity 1.5.32** unified CLI (YOLO mode, `usage --json`, local history import, `-xhigh` reasoning, terminal auth, #112); shipped deep **Claude Code** support (#121–#126, #132) with full-diff exact approvals, SDK retries/hooks/usage-limit resets, direct typed slash commands, collapsible subagent cards, live wait reasons, on-demand full tool payloads & streaming command output, safe Agent mode adoption, and Windows npm shim fix; and added mid-turn `delivery` modes (`steer`, `interrupt_and_send`) to `vibex_send_message` (#119).\n- **Repo Hu\n\n…（完整说明见上游 Release 页面）",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Vibex-ea960f0d.ipa",
       "size": 33417485,
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv4.9 · 2026-12-24 01:41\n\nAntunes 4.9 正式发布。本次更新如下：\n\n## 双端\n\n1. **修复 QQ 音乐歌单**：修复添加 QQ 音乐歌单失败的问题。\n2. **每日静默自动刷新**：推荐页、精选页、每日推荐支持每日 0 点与当天首次冷启动时静默自动刷新。\n3. **页面过渡更顺滑**：优化歌单、专辑、歌手页进入过渡动画，减少闪烁。\n4. **自建玻璃弹窗**：去除弹窗上方与周围的半透明黑色全屏遮罩。\n5. **全平台收藏**：记住上次选中的已登录账号。\n6. **板块与壁纸默认项**：开启全局玻璃或壁纸时默认开启「壁纸作用于其他板块」；推荐页板块默认开启已登录平台，新增账号时自动开启对应平台，以上开关均可手动关闭。\n7. **播放器「美化」菜单**：将「歌词显示 / 背景流光 / 播放时收起操作栏」合并为「美化」二级菜单。\n8. **底栏歌词设置**：「底栏歌词对齐」移至「底栏风格」下方，仅选择「歌词底栏」时显示。\n9. **关于页**：新增「联系我 · QQ」跳转入口。\n\n## iOS\n\n10. **主题配色**：修复 iOS 26.x 底栏与迷你播放器随背景翻色，严格跟随主题深浅。\n11. **低版本流畅度**：修复 iOS 26 以下系统进出播放器卡顿。\n12. **竖式底栏**：优化竖式底栏展开时背景玻璃同步渲染。\n13. **播放进度**：修复音频中断后进度条静默走动。\n14. **横屏显示**：修复横屏播放器静止截屏顶部出现圆角裁切。\n15. **壁纸显示**：修复进出歌单时壁纸偏移露白边。\n\n## Android\n\n16. **推荐页搜索**：修复推荐页右上角搜索按钮无效。\n17. **歌手搜索**：修复搜索歌手无内容问题，默认搜索改为「综合」。\n18. **歌手页专辑**：补全「专辑」切换按钮与全平台专辑加载。\n19. **本地缓存**：补齐本地持久化缓存，冷启动与切换板块不再空白重载。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.9.apk` | 4.9（versionCode 49） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.9.ipa` | 4.9（Build 66） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.9` 分支，上一个发布分支是 `4.8`。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "4.9",
-          "date": "2026-12-23T17:41:06Z",
-          "localizedDescription": "Antunes 4.9 正式发布。本次更新如下：\n\n## 双端\n\n1. **修复 QQ 音乐歌单**：修复添加 QQ 音乐歌单失败的问题。\n2. **每日静默自动刷新**：推荐页、精选页、每日推荐支持每日 0 点与当天首次冷启动时静默自动刷新。\n3. **页面过渡更顺滑**：优化歌单、专辑、歌手页进入过渡动画，减少闪烁。\n4. **自建玻璃弹窗**：去除弹窗上方与周围的半透明黑色全屏遮罩。\n5. **全平台收藏**：记住上次选中的已登录账号。\n6. **板块与壁纸默认项**：开启全局玻璃或壁纸时默认开启「壁纸作用于其他板块」；推荐页板块默认开启已登录平台，新增账号时自动开启对应平台，以上开关均可手动关闭。\n7. **播放器「美化」菜单**：将「歌词显示 / 背景流光 / 播放时收起操作栏」合并为「美化」二级菜单。\n8. **底栏歌词设置**：「底栏歌词对齐」移至「底栏风格」下方，仅选择「歌词底栏」时显示。\n9. **关于页**：新增「联系我 · QQ」跳转入口。\n\n## iOS\n\n10. **主题配色**：修复 iOS 26.x 底栏与迷你播放器随背景翻色，严格跟随主题深浅。\n11. **低版本流畅度**：修复 iOS 26 以下系统进出播放器卡顿。\n12. **竖式底栏**：优化竖式底栏展开时背景玻璃同步渲染。\n13. **播放进度**：修复音频中断后进度条静默走动。\n14. **横屏显示**：修复横屏播放器静止截屏顶部出现圆角裁切。\n15. **壁纸显示**：修复进出歌单时壁纸偏移露白边。\n\n## Android\n\n16. **推荐页搜索**：修复推荐页右上角搜索按钮无效。\n17. **歌手搜索**：修复搜索歌手无内容问题，默认搜索改为「综合」。\n18. **歌手页专辑**：补全「专辑」切换按钮与全平台专辑加载。\n19. **本地缓存**：补齐本地持久化缓存，冷启动与切换板块不再空白重载。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.9.apk` | 4.9（versionCode 49） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.9.ipa` | 4.9（Build 66） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.9` 分支，上一个发布分支是 `4.8`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-14db1c01.ipa",
-          "size": 12869916,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.8",
-          "date": "2026-12-22T16:18:32Z",
-          "localizedDescription": "Antunes 4.8 正式发布。本次更新如下：\n\n## 一、新增\n\n1. **分主题、分方向图片壁纸**：支持分别设置竖屏浅色、竖屏深色、横屏浅色、横屏深色壁纸；未设置时自动沿用同方向另一主题或通用壁纸。\n2. **本地壁纸库**：最多可保存 20 张图片，支持缩略图管理、一键应用到指定主题 / 方向壁纸及删除；Android 端支持相册多选导入。\n3. **精选与搜索平台联动**：精选页、搜索平台切换、热门搜索标签及聚合搜索范围，均跟随「推荐页板块」的平台开关与排序。\n4. **酷狗音乐收藏专辑**：支持收藏专辑，并将收藏专辑与歌单正确分离，修复自建与收藏歌单归属错位问题。\n\n## 二、优化与修复\n\n5. **QQ 音乐搜索**：未登录时也可使用公开搜索，并自动补全单曲缺失的时长与专辑信息。\n6. **横屏播放器退出体验**：下拉退出时，顶部平滑呈现与屏幕贴合的圆角过渡。\n7. **iOS 26 主题同步**：优化深浅色主题同步与自建玻璃配色，修复底栏及播放器按钮在深浅色切换下配色不一致的问题。\n8. **设置页修复**：修复 iOS 设置页导航转场闪烁，以及 iOS 16 下自动混音设置页排版异常的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.8.apk` | 4.8（versionCode 48） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.8.ipa` | 4.8（Build 65） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.8` 分支，上一个发布分支是 `4.7`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8dcc5487.ipa",
-          "size": 12722291,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.7",
-          "date": "2026-12-21T20:43:52Z",
-          "localizedDescription": "Antunes 4.7 正式发布。本次更新如下：\n\n## 一、新增与升级\n\n1. **推荐页单曲长按菜单**：支持长按呼出操作菜单。\n2. **本地聚合歌单移除单曲**：支持长按移除单曲并保留本地下载文件。\n3. **歌手与专辑统一入口**：双端两套播放器的歌手与专辑合并为整体点击区，展开分段列表（上方按顺序列出「前往歌手」，下方「专辑」）。\n4. **无损 / Hi-Res 实时音效**：iOS 端 FLAC 现已支持全部音效预设与 10 段自定义均衡器。\n5. **全新设置页**：重构分类层级并优化滚动性能；支持搜索直达定位；将「播放器与歌单风格」移至「底栏与板块」下方；「“我的”页玻璃」更名为「全局玻璃以及壁纸」；完善「板块管理」与「播放与音质」说明。\n\n## 二、优化与修复\n\n6. **双播放器横屏单排**：横屏宽屏下改为单排对称排列（左共同播放、右板块按钮、中间主副均分）并收窄底部避让。\n7. **竖式底栏穿透收起**：展开时移除一次保护，点击或滑动外部直接收起并执行底层操作。\n8. **横屏播放器优化**：右上角选中高亮改为同心圆形；歌词居右时右侧两排胶囊移至右半屏左侧；胶囊新增液态玻璃按压放大；顶部下拉退出热区扩至两栏歌词高度且不遮挡点击。\n9. **自建玻璃统一**：统一单曲菜单、评论区、待播清单及播放器右上角菜单磨砂样式，提升可读性。\n10. **底栏深浅色同步**：原生底栏外观随主题实时同步。\n11. **混音与音效修复**：修复自动混音与音效同开卡死，以及无损歌曲音效页一直显示“正在准备”的问题。\n12. **歌词滚动闪烁修复**：修复 Apple Music 歌词手动浏览时控制栏与遮罩反复闪现。\n13. **低系统显示修复（iOS 26 以下）**：修复退出播放器主页局部黑屏及冷启动左上角展开异常。\n14. **歌词字体修复**：修复重复导入歌词字体可能失败的问题。\n15. **功能精简**：iOS 端下线视频壁纸（图片壁纸与 Android 端保留）；移除日文歌词读音设置项。\n\n## 致歉\n\n抱歉，本次4.7版本因稳定性考量对 4.6 的部分内容做了调整：\n\n1. **iOS 视频壁纸**：转场与切页存在缩放露边及稳定性问题，暂先下线（图片壁纸与 Android 端保留）。\n2. **全屏右滑退出改版**：部分系统存在手势冲突与边缘异常，已回退至更稳妥方案。\n3. **日文歌词读音**：为精简设置项已移除。\n\n待有更稳定方案后会再考虑带回，感谢理解与支持！\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.7.apk` | 4.7（versionCode 47） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.7.ipa` | 4.7（Build 64） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.7` 分支，上一个发布分支是 `4.6`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-36b31455.ipa",
-          "size": 12647776,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.6",
-          "date": "2026-12-21T08:00:51Z",
-          "localizedDescription": "Antunes 4.6 主要更新：全新设置页布局，优化功能分类与层级，设置搜索支持直接跳转并定位对应选项；推荐页新增单曲长按操作菜单，本地聚合自建歌单支持长按移除单曲并保留本地下载；自建玻璃样式统一覆盖单曲操作菜单、评论区及播放列表，播放器右上角操作菜单去除多余的原生玻璃背景。同步优化全屏右滑退出跟手动画、动态视频壁纸显示效果和设置页加载与滚动性能，并修复歌词字体重复导入、iOS 26 以下退出播放器局部黑屏等问题。\n\n## 一、新增功能\n\n1. **推荐页单曲长按菜单**：推荐页单曲支持长按呼出操作菜单。\n2. **本地聚合自建歌单移除单曲**：支持长按移除单曲，本地下载文件保留。\n\n## 二、优化与修复\n\n3. **全新设置页布局**：优化功能分类与层级，界面更加简洁。\n4. **设置搜索**：支持直接跳转并定位对应选项。\n5. **自建玻璃样式**：统一单曲操作菜单、评论区及播放列表的磨砂效果，提升文字可读性。\n6. **播放器右上角操作菜单**：适配自建玻璃，去除多余的原生玻璃背景。\n7. **全屏右滑退出**：优化退出播放器的跟手动画。\n8. **动态视频壁纸**：移除白色遮罩，保留视频原色。\n9. **设置页性能**：优化加载效率及滚动流畅度。\n10. **歌词字体**：修复重复导入歌词字体可能失败的问题。\n11. **退出播放器显示（iOS 26 以下）**：修复退出播放器时主页局部黑屏的问题。\n12. **日文歌词读音**：移除相关设置项。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.6.apk` | 4.6（versionCode 46） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.6.ipa` | 4.6（Build 63） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.6` 分支，上一个发布分支是 `4.5`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-3b97bcc2.ipa",
-          "size": 12673417,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "4.5",
-          "date": "2026-12-20T16:40:17Z",
-          "localizedDescription": "Antunes 4.5 主要更新：新增双播放器底栏，主副播放器各自拥有独立歌单，支持同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换；新增支持原画质导入、静音循环播放和横竖屏分别设置的视频壁纸；Android Auto 车载浏览与播放控制上线，Android 端还新增 Safari 底栏与竖式底栏，五种底栏风格可自由切换；iOS 新增 CarPlay 独立开关，授权版本可开启车载功能。同步优化全局滚动流畅度及设置页、搜索和长歌单的性能，完善横屏播放器的歌词布局、下拉退出与按钮配色，并修复 iOS 自建玻璃与 Android 锁屏播放器的多项问题。\n\n## 一、新增功能\n\n1. **双播放器底栏**：支持独立歌单、同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换。\n2. **视频壁纸**：支持原画质导入、静音循环播放，横屏与竖屏可分别设置。\n3. **Android Auto**：支持在车载端浏览歌单及播放控制。\n4. **五种底栏风格（Android）**：新增 Safari 底栏与竖式底栏，支持五种底栏风格自由切换。\n5. **本地聚合长按删除**：支持长按删除自建歌单。\n6. **CarPlay 独立开关（iOS）**：新增 CarPlay 独立开关，授权版本可开启车载功能。\n\n## 二、优化与修复\n\n7. **滚动流畅度**：优化全局滚动体验，减少页面切换卡顿、掉帧及动画丢失。\n8. **页面加载与滚动性能**：优化设置页、搜索页及长歌单的加载与滚动性能。\n9. **横屏歌词布局**：横屏播放器歌词固定居左并上下铺满，竖屏歌词设置保持独立、不受影响。\n10. **横屏下拉退出**：恢复横屏播放器顶部下拉退出功能。\n11. **横屏按钮配色**：横屏播放器右上角按钮的选中背景及图标颜色随封面自适应。\n12. **竖式底栏交互**：切换板块后保持展开状态。\n13. **锁屏全屏封面（iOS）**：优化缓存与切歌过渡，减少空白占位。\n14. **锁屏播放器兼容性（Android）**：改善部分设备进度条及播放控制按钮缺失的问题。\n15. **自建玻璃播放器配色（iOS）**：修正播放器底部控件的深浅配色。\n16. **评论区闪烁修复（iOS）**：修复自建玻璃模式下长按评论出现闪烁的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.5.apk` | 4.5（versionCode 45） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.5.ipa` | 4.5（build 62） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.5` 分支，上一个发布分支是 `4.4`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-8568fc8a.ipa",
-          "size": 12599017,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "4.9",
-      "versionDate": "2026-12-23T17:41:06Z",
-      "versionDescription": "Antunes 4.9 正式发布。本次更新如下：\n\n## 双端\n\n1. **修复 QQ 音乐歌单**：修复添加 QQ 音乐歌单失败的问题。\n2. **每日静默自动刷新**：推荐页、精选页、每日推荐支持每日 0 点与当天首次冷启动时静默自动刷新。\n3. **页面过渡更顺滑**：优化歌单、专辑、歌手页进入过渡动画，减少闪烁。\n4. **自建玻璃弹窗**：去除弹窗上方与周围的半透明黑色全屏遮罩。\n5. **全平台收藏**：记住上次选中的已登录账号。\n6. **板块与壁纸默认项**：开启全局玻璃或壁纸时默认开启「壁纸作用于其他板块」；推荐页板块默认开启已登录平台，新增账号时自动开启对应平台，以上开关均可手动关闭。\n7. **播放器「美化」菜单**：将「歌词显示 / 背景流光 / 播放时收起操作栏」合并为「美化」二级菜单。\n8. **底栏歌词设置**：「底栏歌词对齐」移至「底栏风格」下方，仅选择「歌词底栏」时显示。\n9. **关于页**：新增「联系我 · QQ」跳转入口。\n\n## iOS\n\n10. **主题配色**：修复 iOS 26.x 底栏与迷你播放器随背景翻色，严格跟随主题深浅。\n11. **低版本流畅度**：修复 iOS 26 以下系统进出播放器卡顿。\n12. **竖式底栏**：优化竖式底栏展开时背景玻璃同步渲染。\n13. **播放进度**：修复音频中断后进度条静默走动。\n14. **横屏显示**：修复横屏播放器静止截屏顶部出现圆角裁切。\n15. **壁纸显示**：修复进出歌单时壁纸偏移露白边。\n\n## Android\n\n16. **推荐页搜索**：修复推荐页右上角搜索按钮无效。\n17. **歌手搜索**：修复搜索歌手无内容问题，默认搜索改为「综合」。\n18. **歌手页专辑**：补全「专辑」切换按钮与全平台专辑加载。\n19. **本地缓存**：补齐本地持久化缓存，冷启动与切换板块不再空白重载。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.9.apk` | 4.9（versionCode 49） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.9.ipa` | 4.9（Build 66） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.9` 分支，上一个发布分支是 `4.8`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-14db1c01.ipa",
-      "size": 12869916,
       "minOSVersion": "17.0"
     },
     {
