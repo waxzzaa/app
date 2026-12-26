@@ -7,11 +7,203 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "cz.kolbi.wqfiles",
-    "com.appautomaton.dysprosium",
-    "com.frizzlem.sideinstaller"
+    "com.zhosix.sidekite",
+    "com.pxx917144686.App",
+    "com.shashwath.gester"
   ],
   "apps": [
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nSideKite 来自 GitHub 开源项目 zhosix/sidekite，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.2 (Build 20261226) · 2026-12-26 19:03\n\n## What's New\n\n1. Fixed an issue causing Apple ID sign-in failures that occurred today\n2. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 修复今天出现的Apple ID登录失败问题\n2. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/SideKite.png",
+      "tintColor": "#SIDEKITE",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-12-26T11:03:01Z",
+          "localizedDescription": "## What's New\n\n1. Fixed an issue causing Apple ID sign-in failures that occurred today\n2. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 修复今天出现的Apple ID登录失败问题\n2. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-b4cda66f.ipa",
+          "size": 64589454,
+          "buildVersion": "20261226",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.2",
+      "versionDate": "2026-12-26T11:03:01Z",
+      "versionDescription": "## What's New\n\n1. Fixed an issue causing Apple ID sign-in failures that occurred today\n2. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 修复今天出现的Apple ID登录失败问题\n2. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-b4cda66f.ipa",
+      "size": 64589454,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.4 · 2026-12-26 17:52\n\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.3.4",
+          "date": "2026-12-26T09:52:38Z",
+          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
+          "size": 70370411,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-12-26T07:32:42Z",
+          "localizedDescription": "1.改进：下架应用 图标显示",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
+          "size": 70289665,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.2",
+          "date": "2026-12-25T17:37:06Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
+          "size": 70257601,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:51:23Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-deea0d0b.ipa",
+          "size": 70117452,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T09:19:29Z",
+          "localizedDescription": "1.修复：修复已知问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-5a1d49f7.ipa",
+          "size": 70074513,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.2.9",
+          "date": "2026-12-22T04:46:50Z",
+          "localizedDescription": "1.新增：搜索页- APP ID查询 + 可以使用ID搜索",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-906cc67c.ipa",
+          "size": 70114894,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.4",
+      "versionDate": "2026-12-26T09:52:38Z",
+      "versionDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
+      "size": 70370411,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "Gester",
+      "bundleIdentifier": "com.shashwath.gester",
+      "developerName": "sasobhabha",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nGester 来自 GitHub 开源项目 sasobhabha/Gester，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.0 (Build 1) · 2026-12-26 14:53\n\nGester now has Kernel R/W!",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Gester.png",
+      "tintColor": "#GESTER",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-26T06:53:33Z",
+          "localizedDescription": "Gester now has Kernel R/W!",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Gester-5377d54a.ipa",
+          "size": 1340318,
+          "buildVersion": "1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-26T06:53:33Z",
+      "versionDescription": "Gester now has Kernel R/W!",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Gester-5377d54a.ipa",
+      "size": 1340318
+    },
+    {
+      "name": "Surge 6",
+      "bundleIdentifier": "com.nssurge.inc.surge-ios",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "网络调试代理 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.1.1 (Build 4066) · 2026-12-26 14:27\n\n自动同步：Surge 6 6.1.1 (Build 4066)",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#F5A623",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "6.1.1",
+          "date": "2026-12-26T06:27:27Z",
+          "localizedDescription": "自动同步：Surge 6 6.1.1 (Build 4066)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-656c89ae.ipa",
+          "size": 56907947,
+          "buildVersion": "4066",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.0.1",
+          "date": "2026-11-23T16:00:37Z",
+          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
+          "size": 52824731,
+          "buildVersion": "4037",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "6.100.0",
+          "date": "2026-11-14T08:05:22Z",
+          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
+          "size": 44435617,
+          "buildVersion": "4026",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "5.22.1",
+          "date": "2026-09-14T17:00:00Z",
+          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
+          "size": 53203069,
+          "buildVersion": "3838",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "6.1.1",
+      "versionDate": "2026-12-26T06:27:27Z",
+      "versionDescription": "自动同步：Surge 6 6.1.1 (Build 4066)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-656c89ae.ipa",
+      "size": 56907947,
+      "minOSVersion": "17.0"
+    },
     {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
@@ -180,77 +372,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-07f701b1.ipa",
       "size": 31478586,
       "minOSVersion": "26.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.2 · 2026-12-26 01:37\n\n1.修改：修改一些内容",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.3.2",
-          "date": "2026-12-25T17:37:06Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
-          "size": 70257601,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-24T08:51:23Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-deea0d0b.ipa",
-          "size": 70117452,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:19:29Z",
-          "localizedDescription": "1.修复：修复已知问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-5a1d49f7.ipa",
-          "size": 70074513,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.9",
-          "date": "2026-12-22T04:46:50Z",
-          "localizedDescription": "1.新增：搜索页- APP ID查询 + 可以使用ID搜索",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-906cc67c.ipa",
-          "size": 70114894,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.8",
-          "date": "2026-12-21T17:29:03Z",
-          "localizedDescription": "1.修改：修复已知问题\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\n1.2 一个导致崩溃问题的低级错误；\n1.3 清理几个“残留无用的语言字符串”；",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-35392228.ipa",
-          "size": 70067686,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.7",
-          "date": "2026-12-21T03:25:58Z",
-          "localizedDescription": "1.修改：改动一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-f344d4a0.ipa",
-          "size": 70386762,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.3.2",
-      "versionDate": "2026-12-25T17:37:06Z",
-      "versionDescription": "1.修改：修改一些内容",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
-      "size": 70257601,
-      "minOSVersion": "16.0"
     },
     {
       "name": "Andarium",
@@ -1273,38 +1394,6 @@
       "minOSVersion": "27.0"
     },
     {
-      "name": "SideKite",
-      "bundleIdentifier": "com.zhosix.sidekite",
-      "developerName": "zhosix",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nSideKite 来自 GitHub 开源项目 zhosix/sidekite，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.3.1 (Build 202612231) · 2026-12-23 17:05\n\n## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/SideKite.png",
-      "tintColor": "#SIDEKITE",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.3.1",
-          "date": "2026-12-23T09:05:57Z",
-          "localizedDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-b81b139d.ipa",
-          "size": 64217163,
-          "buildVersion": "202612231",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.3.1",
-      "versionDate": "2026-12-23T09:05:57Z",
-      "versionDescription": "## What's New\n\n1. Refinements, enhancements, and fixes across features, details, and overall experience for better usability and higher efficiency\n\n## 更新日志\n\n1. 一些问题、功能、细节和体验等优化、增强和修复，体验更好，效率更高",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-b81b139d.ipa",
-      "size": 64217163,
-      "minOSVersion": "17.0"
-    },
-    {
       "name": "WQManager",
       "bundleIdentifier": "mumu.pduola.HDManager",
       "developerName": "hseons",
@@ -1836,65 +1925,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarCanvas-e4f3a792.ipa",
       "size": 890438,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Surge 6",
-      "bundleIdentifier": "com.nssurge.inc.surge-ios",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "网络调试代理 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nSurge 是 iOS / iPadOS 上的网络调试与代理工具，支持规则分流、HTTP / SOCKS5 / TUN 代理、脚本、MitM 与流量分析。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv6.100.0 (Build 4065) · 2026-12-20 07:53\n\n自动同步：Surge 6 6.100.0 (Build 4065)",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/f1/78/1cf1787e-2c50-5a38-390c-6de0bd5d0ef8/AppIconClassic-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
-      "tintColor": "#F5A623",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "6.100.0",
-          "date": "2026-12-19T23:53:56Z",
-          "localizedDescription": "自动同步：Surge 6 6.100.0 (Build 4065)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-4ba10ec4.ipa",
-          "size": 56912971,
-          "buildVersion": "4065",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.0.1",
-          "date": "2026-11-23T16:00:37Z",
-          "localizedDescription": "Surge 6.0.1 · Build 4037 · 正式版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-11397c62.ipa",
-          "size": 52824731,
-          "buildVersion": "4037",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "6.100.0",
-          "date": "2026-11-14T08:05:22Z",
-          "localizedDescription": "Surge 6.100.0 · Build 4026 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-7a138440.ipa",
-          "size": 44435617,
-          "buildVersion": "4026",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "5.22.1",
-          "date": "2026-09-14T17:00:00Z",
-          "localizedDescription": "Surge 5.22.1 · Build 3838 · 普通证书签名安装 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-8680ee22.ipa",
-          "size": 53203069,
-          "buildVersion": "3838",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "6.100.0",
-      "versionDate": "2026-12-19T23:53:56Z",
-      "versionDescription": "自动同步：Surge 6 6.100.0 (Build 4065)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Surge-6-4ba10ec4.ipa",
-      "size": 56912971,
-      "minOSVersion": "17.0"
     },
     {
       "name": "Regitela",
@@ -3466,38 +3496,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideTVstore-6425da15.ipa",
       "size": 23505258,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "Gester",
-      "bundleIdentifier": "com.kamui.escape",
-      "developerName": "sasobhabha",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nGester 来自 GitHub 开源项目 sasobhabha/Gester，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv2.4.1 (Build 241) · 2026-11-09 05:48\n\nGester 2.4.1",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Gester.png",
-      "tintColor": "#GESTER",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.4.1",
-          "date": "2026-11-08T21:48:00Z",
-          "localizedDescription": "Gester 2.4.1",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Gester-32527bf9.ipa",
-          "size": 4322369,
-          "buildVersion": "241",
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.4.1",
-      "versionDate": "2026-11-08T21:48:00Z",
-      "versionDescription": "Gester 2.4.1",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Gester-32527bf9.ipa",
-      "size": 4322369,
-      "minOSVersion": "14.0"
     },
     {
       "name": "TDrive",
