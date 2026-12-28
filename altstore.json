@@ -7,11 +7,342 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "app.getopencode.mobile",
-    "app.antunes.ios",
-    "app.panda.ios"
+    "com.bytecrossing.Egern",
+    "com.pxx917144686.App",
+    "com.ldjx.accountmanager"
   ],
   "apps": [
+    {
+      "name": "Egern",
+      "bundleIdentifier": "com.bytecrossing.Egern",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nEgern 是 iOS 上的规则化多协议代理客户端，支持订阅、策略组、规则分流、MitM 与脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。2.22.0 需要 iOS 18+。\n\n────────────────────\n📦 更新记录\n\nv2.23.0 (Build 807) · 2026-12-28 15:47\n\n自动同步：Egern 2.23.0 (Build 807)",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/12/5d/42125db1-6a4f-de58-cf03-72bf8e2e4354/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "tintColor": "#34C759",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.23.0",
+          "date": "2026-12-28T07:47:35Z",
+          "localizedDescription": "自动同步：Egern 2.23.0 (Build 807)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-f7ec9b94.ipa",
+          "size": 33263147,
+          "buildVersion": "807",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.22.0",
+          "date": "2026-11-20T14:13:54Z",
+          "localizedDescription": "Egern 2.22.0 · TestFlight Build 800 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-fad716ef.ipa",
+          "size": 31915569,
+          "buildVersion": "800",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2.21.0",
+          "date": "2026-11-10T20:18:20Z",
+          "localizedDescription": "Egern 2.21.0 · Build 798 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-23958c16.ipa",
+          "size": 32870640,
+          "buildVersion": "798",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.23.0",
+      "versionDate": "2026-12-28T07:47:35Z",
+      "versionDescription": "自动同步：Egern 2.23.0 (Build 807)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-f7ec9b94.ipa",
+      "size": 33263147,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.5 · 2026-12-28 15:43\n\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-28T07:43:01Z",
+          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
+          "size": 69128217,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "date": "2026-12-26T09:52:38Z",
+          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
+          "size": 70370411,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-12-26T07:32:42Z",
+          "localizedDescription": "1.改进：下架应用 图标显示",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
+          "size": 70289665,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.2",
+          "date": "2026-12-25T17:37:06Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
+          "size": 70257601,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.1",
+          "date": "2026-12-24T08:51:23Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-deea0d0b.ipa",
+          "size": 70117452,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T09:19:29Z",
+          "localizedDescription": "1.修复：修复已知问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-5a1d49f7.ipa",
+          "size": 70074513,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.5",
+      "versionDate": "2026-12-28T07:43:01Z",
+      "versionDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
+      "size": 69128217,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "DieHao",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.17 (Build 0.9.17) · 2026-12-28 14:00\n\n- fix: Android Muse cloud browser and desktop/mobile proxy speedtest & TUN bypass\n- release: v0.9.17 支持 R2 预签名直连同步、快照 304 协商与最低版本升级提示\n\n## 版本说明与可验证性\n- **源码提交**：`d71eb8013864de60a91edf802faf8940b8847061`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.17-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.17-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
+      "tintColor": "#DIEHAO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.17",
+          "date": "2026-12-28T06:00:51Z",
+          "localizedDescription": "- fix: Android Muse cloud browser and desktop/mobile proxy speedtest & TUN bypass\n- release: v0.9.17 支持 R2 预签名直连同步、快照 304 协商与最低版本升级提示\n\n## 版本说明与可验证性\n- **源码提交**：`d71eb8013864de60a91edf802faf8940b8847061`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.17-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.17-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-33158481.ipa",
+          "size": 24164144,
+          "buildVersion": "0.9.17",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.17",
+      "versionDate": "2026-12-28T06:00:51Z",
+      "versionDescription": "- fix: Android Muse cloud browser and desktop/mobile proxy speedtest & TUN bypass\n- release: v0.9.17 支持 R2 预签名直连同步、快照 304 协商与最低版本升级提示\n\n## 版本说明与可验证性\n- **源码提交**：`d71eb8013864de60a91edf802faf8940b8847061`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.17-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.17-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-33158481.ipa",
+      "size": 24164144,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.36 (Build 37) · 2026-12-28 13:51\n\n## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.36",
+          "date": "2026-12-28T05:51:55Z",
+          "localizedDescription": "## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-f245cfd8.ipa",
+          "size": 17039623,
+          "buildVersion": "37",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.36",
+      "versionDate": "2026-12-28T05:51:55Z",
+      "versionDescription": "## 更新亮点\n\n- **Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）**：设置页支持在默认 `GPU 渲染 (vo=gpu)` 与 `硬件直出 (vo=mediacodec_embed)` 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n- **软解渲染真正生效**：Android 端在 GPU 渲染下关闭硬件解码时同步启用 `gpu-dumb-mode=yes`，跳过复杂着色器管线提供真实软解兜底。\n- **本地崩溃诊断黑匣子增强**：记录播放首帧渲染快照（`vo` / `hwdec` / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-f245cfd8.ipa",
+      "size": 17039623,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Stash",
+      "bundleIdentifier": "ws.stash.app",
+      "developerName": "pxx917144686 (patched)",
+      "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
+      "localizedDescription": "📖 应用介绍\n\nStash 是 iOS / iPadOS 上的规则化多协议代理客户端，支持订阅、策略组、规则分流、MitM 与脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv5.2.0 (Build 1393) · 2026-12-28 12:39\n\n自动同步：Stash 5.2.0 (Build 1393)",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "tintColor": "#7C3AED",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "5.2.0",
+          "date": "2026-12-28T04:39:47Z",
+          "localizedDescription": "自动同步：Stash 5.2.0 (Build 1393)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-ac79613f.ipa",
+          "size": 69293030,
+          "buildVersion": "1393",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.0",
+          "date": "2026-10-11T07:05:38Z",
+          "localizedDescription": "Stash 3.6.0 · Build 1324 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-48af754f.ipa",
+          "size": 65087089,
+          "buildVersion": "1324",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.6.0",
+          "date": "2026-09-29T10:10:00Z",
+          "localizedDescription": "Stash 3.6.0 · TestFlight Build 1315 · iOS 27 版 · patched",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-6a869230.ipa",
+          "size": 77461418,
+          "buildVersion": "1315",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.2.0",
+      "versionDate": "2026-12-28T04:39:47Z",
+      "versionDescription": "自动同步：Stash 5.2.0 (Build 1393)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-ac79613f.ipa",
+      "size": 69293030,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "developerName": "suversal",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nWrapPin 来自 GitHub 开源项目 suversal/WrapPin，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.30 (Build 123) · 2026-12-28 11:47\n\n## WrapPin 1.0.30（Build 123）\n\n### 更新内容\n\n- 修复 [#79](https://github.com/suversal/WrapPin/issues/79) 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n- 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n- 选择 Shadowrocket 时，WrapPin 固定通过 `10.7.0.1` 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 `UnexpectedEof`，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。[排查步骤](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.zh-CN.md)\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tunnel 签名配置。覆盖升级时沿用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.zh-CN.md)\n\n### What's new\n\n- Fix a misleading pairing rejection message when the connection closes during the initial handshake ([#79](https://github.com/suversal/WrapPin/issues/79)). WrapPin retries an early disconnect once on a new connection.\n- Connection checks now require a valid pairing handshake response. The iPhone still verifies the saved pairing when a location session starts.\n- Shadowrocket connections use the device route at `10.7.0.1` to avoid other addresses on the same subnet.\n\nIf you still see `UnexpectedEof`, keep the pairing file, enable **Include Route 10.7.0.1/32** in Shadowrocket under **Settings → Other**, then reconnect the VPN on Wi-Fi. Try LocalDevVPN with the same pairing file to compare results. [Troubleshooting](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.md)\n\nBoth IPAs are unsigned and require iOS/iPadOS 18.0 or later. Use Standard for SideStore. Tunnel requires matching Packet Tunnel signing profiles for the app and its embedded extension. Upgrade the same edition with the existing signing identity. [Installation guide](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.md)\n\n### SHA-256\n\n- `WrapPin-Standard-1.0.30-build123-unsigned.ipa`\n  - SHA-256 `ea73936f6dda5d4afaffd85feef581cf06c13a21a293294938ca595deb42baf2`\n- `WrapPin-Tunnel-1.0.30-build123-unsigned.ipa`\n  - SHA-256 `157ffb7f897b07749bbab731cc0e2013e41fbc2b9df666a32d9ef1aeb58e0f1c`",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/WrapPin.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.30",
+          "date": "2026-12-28T03:47:47Z",
+          "localizedDescription": "## WrapPin 1.0.30（Build 123）\n\n### 更新内容\n\n- 修复 [#79](https://github.com/suversal/WrapPin/issues/79) 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n- 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n- 选择 Shadowrocket 时，WrapPin 固定通过 `10.7.0.1` 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 `UnexpectedEof`，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。[排查步骤](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.zh-CN.md)\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tunnel 签名配置。覆盖升级时沿用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.zh-CN.md)\n\n### What's new\n\n- Fix a misleading pairing rejection message when the connection closes during the initial handshake ([#79](https://github.com/suversal/WrapPin/issues/79)). WrapPin retries an early disconnect once on a new connection.\n- Connection checks now require a valid pairing handshake response. The iPhone still verifies the saved pairing when a location session starts.\n- Shadowrocket connections use the device route at `10.7.0.1` to avoid other addresses on the same subnet.\n\nIf you still see `UnexpectedEof`, keep the pairing file, enable **Include Route 10.7.0.1/32** in Shadowrocket under **Settings → Other**, then reconnect the VPN on Wi-Fi. Try LocalDevVPN with the same pairing file to compare results. [Troubleshooting](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.md)\n\nBoth IPAs are unsigned and require iOS/iPadOS 18.0 or later. Use Standard for SideStore. Tunnel requires matching Packet Tunnel signing profiles for the app and its embedded extension. Upgrade the same edition with the existing signing identity. [Installation guide](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.md)\n\n### SHA-256\n\n- `WrapPin-Standard-1.0.30-build123-unsigned.ipa`\n  - SHA-256 `ea73936f6dda5d4afaffd85feef581cf06c13a21a293294938ca595deb42baf2`\n- `WrapPin-Tunnel-1.0.30-build123-unsigned.ipa`\n  - SHA-256 `157ffb7f897b07749bbab731cc0e2013e41fbc2b9df666a32d9ef1aeb58e0f1c`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WrapPin-8c13f714.ipa",
+          "size": 7318542,
+          "buildVersion": "123",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.30",
+      "versionDate": "2026-12-28T03:47:47Z",
+      "versionDescription": "## WrapPin 1.0.30（Build 123）\n\n### 更新内容\n\n- 修复 [#79](https://github.com/suversal/WrapPin/issues/79) 中配对握手提前断开时误报「iPhone 拒绝了已保存的配对会话」的问题。首次握手意外断开时，WrapPin 会新建连接重试一次。\n- 连接检测收到有效的配对握手响应后才显示可达。开始定位时，iPhone 仍会验证已保存的配对。\n- 选择 Shadowrocket 时，WrapPin 固定通过 `10.7.0.1` 连接本机，避免误连同网段的其他地址。\n\n如果仍遇到 `UnexpectedEof`，请保留配对文件，确认 Shadowrocket「设置 → 其它」中的「包含路由 10.7.0.1/32」已开启，在 Wi-Fi 下重连 VPN 后重试。也可以用同一份配对文件切换到 LocalDevVPN 对比。[排查步骤](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.zh-CN.md)\n\n两版均为 iOS/iPadOS 18.0+ 未签名 IPA。使用 SideStore 请选择 Standard。Tunnel 的主 App 和内置扩展都需要匹配的 Packet Tunnel 签名配置。覆盖升级时沿用原版本类型和签名身份。[安装说明](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.zh-CN.md)\n\n### What's new\n\n- Fix a misleading pairing rejection message when the connection closes during the initial handshake ([#79](https://github.com/suversal/WrapPin/issues/79)). WrapPin retries an early disconnect once on a new connection.\n- Connection checks now require a valid pairing handshake response. The iPhone still verifies the saved pairing when a location session starts.\n- Shadowrocket connections use the device route at `10.7.0.1` to avoid other addresses on the same subnet.\n\nIf you still see `UnexpectedEof`, keep the pairing file, enable **Include Route 10.7.0.1/32** in Shadowrocket under **Settings → Other**, then reconnect the VPN on Wi-Fi. Try LocalDevVPN with the same pairing file to compare results. [Troubleshooting](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/ShadowrocketIntegration.md)\n\nBoth IPAs are unsigned and require iOS/iPadOS 18.0 or later. Use Standard for SideStore. Tunnel requires matching Packet Tunnel signing profiles for the app and its embedded extension. Upgrade the same edition with the existing signing identity. [Installation guide](https://github.com/suversal/WrapPin/blob/v1.0.30/Documentation/Installation.md)\n\n### SHA-256\n\n- `WrapPin-Standard-1.0.30-build123-unsigned.ipa`\n  - SHA-256 `ea73936f6dda5d4afaffd85feef581cf06c13a21a293294938ca595deb42baf2`\n- `WrapPin-Tunnel-1.0.30-build123-unsigned.ipa`\n  - SHA-256 `157ffb7f897b07749bbab731cc0e2013e41fbc2b9df666a32d9ef1aeb58e0f1c`",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WrapPin-8c13f714.ipa",
+      "size": 7318542,
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.player",
+      "developerName": "Minireel",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.12 (Build 0.0.12) · 2026-12-28 10:55\n\n## 本次更新\n- 移动端播放按钮两侧新增快退、快进 5 秒。全屏拖动进度条被系统中断时，保留原播放位置。\n- iOS 退出播放时不再强制切回竖屏，横屏使用 iPad 时可保持原方向。\n- 插件中心显示实际安装数量，并提示有多少插件被当前内容范围隐藏。搜索结果不再重复显示来源名称。\n- 折叠侧栏后仍能通过读屏识别导航按钮。关闭代理设置后，键盘焦点回到入口按钮。\n- 修复过期 Cookie 占满存储条数上限，导致新登录会话无法保存的问题。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* feat(mobile): 在播放按钮两侧增加快退和快进 5 秒 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/165\n* fix(mobile): 全屏进度条拖动被系统取消时不再跳转 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/171\n* fix(a11y): 保留折叠侧栏的可访问名称与当前页状态 by @wendaining in https://github.com/Minireel/HGhub/pull/166\n* fix(settings): 关闭代理弹层后把焦点还给入口按钮 by @wendaining in https://github.com/Minireel/HGhub/pull/167\n* fix(search): 搜索结果不再重复显示来源名称 by @wendaining in https://github.com/Minireel/HGhub/pull/168\n* 修复插件中心已安装数量与内容范围提示 by @lujiayu666666 in https://github.com/Minireel/HGhub/pull/173\n* fix(ios): 退出播放时不再强制将横屏设备切回竖屏（#178） by @dadada98hu in https://github.com/Minireel/HGhub/pull/181\n* fix(hpp): 过期 Cookie 不再占满 3000 条上限 by @thejesh23 in https://github.com/Minireel/HGhub/pull/189\n\n## New Contributors\n* @Palind-Rome made their first contribution in https://github.com/Minireel/HGhub/pull/165\n* @lujiayu666666 made their first contribution in https://github.com/Minireel/HGhub/pull/173\n* @dadada98hu made their first contribution in https://github.com/Minireel/HGhub/pull/181\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.11...v0.0.12",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.0.12",
+          "date": "2026-12-28T02:55:12Z",
+          "localizedDescription": "## 本次更新\n- 移动端播放按钮两侧新增快退、快进 5 秒。全屏拖动进度条被系统中断时，保留原播放位置。\n- iOS 退出播放时不再强制切回竖屏，横屏使用 iPad 时可保持原方向。\n- 插件中心显示实际安装数量，并提示有多少插件被当前内容范围隐藏。搜索结果不再重复显示来源名称。\n- 折叠侧栏后仍能通过读屏识别导航按钮。关闭代理设置后，键盘焦点回到入口按钮。\n- 修复过期 Cookie 占满存储条数上限，导致新登录会话无法保存的问题。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* feat(mobile): 在播放按钮两侧增加快退和快进 5 秒 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/165\n* fix(mobile): 全屏进度条拖动被系统取消时不再跳转 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/171\n* fix(a11y): 保留折叠侧栏的可访问名称与当前页状态 by @wendaining in https://github.com/Minireel/HGhub/pull/166\n* fix(settings): 关闭代理弹层后把焦点还给入口按钮 by @wendaining in https://github.com/Minireel/HGhub/pull/167\n* fix(search): 搜索结果不再重复显示来源名称 by @wendaining in https://github.com/Minireel/HGhub/pull/168\n* 修复插件中心已安装数量与内容范围提示 by @lujiayu666666 in https://github.com/Minireel/HGhub/pull/173\n* fix(ios): 退出播放时不再强制将横屏设备切回竖屏（#178） by @dadada98hu in https://github.com/Minireel/HGhub/pull/181\n* fix(hpp): 过期 Cookie 不再占满 3000 条上限 by @thejesh23 in https://github.com/Minireel/HGhub/pull/189\n\n## New Contributors\n* @Palind-Rome made their first contribution in https://github.com/Minireel/HGhub/pull/165\n* @lujiayu666666 made their first contribution in https://github.com/Minireel/HGhub/pull/173\n* @dadada98hu made their first contribution in https://github.com/Minireel/HGhub/pull/181\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.11...v0.0.12",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-f52ee15b.ipa",
+          "size": 5904605,
+          "buildVersion": "0.0.12",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.12",
+      "versionDate": "2026-12-28T02:55:12Z",
+      "versionDescription": "## 本次更新\n- 移动端播放按钮两侧新增快退、快进 5 秒。全屏拖动进度条被系统中断时，保留原播放位置。\n- iOS 退出播放时不再强制切回竖屏，横屏使用 iPad 时可保持原方向。\n- 插件中心显示实际安装数量，并提示有多少插件被当前内容范围隐藏。搜索结果不再重复显示来源名称。\n- 折叠侧栏后仍能通过读屏识别导航按钮。关闭代理设置后，键盘焦点回到入口按钮。\n- 修复过期 Cookie 占满存储条数上限，导致新登录会话无法保存的问题。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* feat(mobile): 在播放按钮两侧增加快退和快进 5 秒 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/165\n* fix(mobile): 全屏进度条拖动被系统取消时不再跳转 by @Palind-Rome in https://github.com/Minireel/HGhub/pull/171\n* fix(a11y): 保留折叠侧栏的可访问名称与当前页状态 by @wendaining in https://github.com/Minireel/HGhub/pull/166\n* fix(settings): 关闭代理弹层后把焦点还给入口按钮 by @wendaining in https://github.com/Minireel/HGhub/pull/167\n* fix(search): 搜索结果不再重复显示来源名称 by @wendaining in https://github.com/Minireel/HGhub/pull/168\n* 修复插件中心已安装数量与内容范围提示 by @lujiayu666666 in https://github.com/Minireel/HGhub/pull/173\n* fix(ios): 退出播放时不再强制将横屏设备切回竖屏（#178） by @dadada98hu in https://github.com/Minireel/HGhub/pull/181\n* fix(hpp): 过期 Cookie 不再占满 3000 条上限 by @thejesh23 in https://github.com/Minireel/HGhub/pull/189\n\n## New Contributors\n* @Palind-Rome made their first contribution in https://github.com/Minireel/HGhub/pull/165\n* @lujiayu666666 made their first contribution in https://github.com/Minireel/HGhub/pull/173\n* @dadada98hu made their first contribution in https://github.com/Minireel/HGhub/pull/181\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.11...v0.0.12",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-f52ee15b.ipa",
+      "size": 5904605,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Legado",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。\n\nLegado 来自 GitHub 开源项目 Aminark/legado-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.30 (Build 45) · 2026-12-28 10:06\n\n小浣熊阅读 0.1.30（构建 45），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复部分书源在搜索时触发的闪退。书源较多时限制并发，降低内存占用。（#58）\n- 修复部分文件提供器中无法选择 `.legadobackup` 备份的问题。选中后先校验并显示预览，确认后再合并书库。（#59）\n- 测试书源时可以离开页面，重启后可继续未完成的任务。支持按结果分组，同章比对可标记疑似错章、缺节和重复内容。\n- 「文件管理」支持将本地书或已缓存的网络书导出为 TXT 或 EPUB。可选择章节，导出前可预览缺章、缺图和疑似推广段落。\n- 长按书架上的网络文字书可打开离线副本。可在「其他设置」中开启追更后自动缓存新章，默认仅在 Wi-Fi 下下载。\n- 多人朗读会结合对白前后的动作判断说话者。离线朗读新增多种可选语音包。切换 EPUB 原排版和文字朗读时，结合上下文定位阅读进度。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 `SHA256SUMS` 校验文件。本版尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Legado.png",
+      "tintColor": "#LEGADO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.1.30",
+          "date": "2026-12-28T02:06:05Z",
+          "localizedDescription": "小浣熊阅读 0.1.30（构建 45），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复部分书源在搜索时触发的闪退。书源较多时限制并发，降低内存占用。（#58）\n- 修复部分文件提供器中无法选择 `.legadobackup` 备份的问题。选中后先校验并显示预览，确认后再合并书库。（#59）\n- 测试书源时可以离开页面，重启后可继续未完成的任务。支持按结果分组，同章比对可标记疑似错章、缺节和重复内容。\n- 「文件管理」支持将本地书或已缓存的网络书导出为 TXT 或 EPUB。可选择章节，导出前可预览缺章、缺图和疑似推广段落。\n- 长按书架上的网络文字书可打开离线副本。可在「其他设置」中开启追更后自动缓存新章，默认仅在 Wi-Fi 下下载。\n- 多人朗读会结合对白前后的动作判断说话者。离线朗读新增多种可选语音包。切换 EPUB 原排版和文字朗读时，结合上下文定位阅读进度。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 `SHA256SUMS` 校验文件。本版尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-b025deaf.ipa",
+          "size": 33691930,
+          "buildVersion": "45",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.30",
+      "versionDate": "2026-12-28T02:06:05Z",
+      "versionDescription": "小浣熊阅读 0.1.30（构建 45），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复部分书源在搜索时触发的闪退。书源较多时限制并发，降低内存占用。（#58）\n- 修复部分文件提供器中无法选择 `.legadobackup` 备份的问题。选中后先校验并显示预览，确认后再合并书库。（#59）\n- 测试书源时可以离开页面，重启后可继续未完成的任务。支持按结果分组，同章比对可标记疑似错章、缺节和重复内容。\n- 「文件管理」支持将本地书或已缓存的网络书导出为 TXT 或 EPUB。可选择章节，导出前可预览缺章、缺图和疑似推广段落。\n- 长按书架上的网络文字书可打开离线副本。可在「其他设置」中开启追更后自动缓存新章，默认仅在 Wi-Fi 下下载。\n- 多人朗读会结合对白前后的动作判断说话者。离线朗读新增多种可选语音包。切换 EPUB 原排版和文字朗读时，结合上下文定位阅读进度。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 `SHA256SUMS` 校验文件。本版尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-b025deaf.ipa",
+      "size": 33691930,
+      "minOSVersion": "15.0"
+    },
     {
       "name": "OpenCode Mobile",
       "bundleIdentifier": "app.getopencode.mobile",
@@ -138,38 +469,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-4d5fa857.ipa",
       "size": 3918918,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "DieHao",
-      "bundleIdentifier": "com.ldjx.accountmanager",
-      "developerName": "ldjx7",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.16 (Build 0.9.16) · 2026-12-28 03:29\n\n- ci: 错峰调度社区版桌面构建于 iOS 之后，确保同时最多占用 2 个 macOS runner\n- ci: 添加 workflow concurrency 防并发占满 macOS runner 并用预编译 xcodegen 加速 iOS 构建\n- ci(ios): iOS 构建切至 macos-15-intel 避开 arm64 runner 排队超时\n- ci(macos): 桌面 macOS 构建切至 macos-15-intel 避开 arm64 runner 排队超时\n- fix(linux): 修复 read_linux_cookie_specs max_age_secs 类型为 i64 并修正 direct_chat cfg 分支\n- ci: 桌面 macOS 切至 macos-26 并输出完整 Linux 无色编译诊断标注\n- ci(linux): 补全 xcap/enigo/AppImage 依赖、分流 macOS runner 并输出 Linux 失败诊断标注\n- fix(linux): 补全 Linux 剪贴板写入条件编译并配置 tauri.linux.conf.json 规避 deb 中文包名报错\n- release: v0.9.16\n- feat: Ubuntu构建与社区版隔离更新、IP纯净度与测速链路可视化、iOS内置代理恢复、Windows防闪退与6+成员群聊性能优化、Muse协议修复及邮箱验证码60s冷却\n- chore: sync sponsors in README\n\n## 版本说明与可验证性\n- **源码提交**：`8b4ee695f789c312d1a246f7d9b44c90a3bbd469`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.16-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.16-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
-      "tintColor": "#DIEHAO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.16",
-          "date": "2026-12-27T19:29:37Z",
-          "localizedDescription": "- ci: 错峰调度社区版桌面构建于 iOS 之后，确保同时最多占用 2 个 macOS runner\n- ci: 添加 workflow concurrency 防并发占满 macOS runner 并用预编译 xcodegen 加速 iOS 构建\n- ci(ios): iOS 构建切至 macos-15-intel 避开 arm64 runner 排队超时\n- ci(macos): 桌面 macOS 构建切至 macos-15-intel 避开 arm64 runner 排队超时\n- fix(linux): 修复 read_linux_cookie_specs max_age_secs 类型为 i64 并修正 direct_chat cfg 分支\n- ci: 桌面 macOS 切至 macos-26 并输出完整 Linux 无色编译诊断标注\n- ci(linux): 补全 xcap/enigo/AppImage 依赖、分流 macOS runner 并输出 Linux 失败诊断标注\n- fix(linux): 补全 Linux 剪贴板写入条件编译并配置 tauri.linux.conf.json 规避 deb 中文包名报错\n- release: v0.9.16\n- feat: Ubuntu构建与社区版隔离更新、IP纯净度与测速链路可视化、iOS内置代理恢复、Windows防闪退与6+成员群聊性能优化、Muse协议修复及邮箱验证码60s冷却\n- chore: sync sponsors in README\n\n## 版本说明与可验证性\n- **源码提交**：`8b4ee695f789c312d1a246f7d9b44c90a3bbd469`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.16-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.16-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-2054b7a0.ipa",
-          "size": 24138610,
-          "buildVersion": "0.9.16",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.16",
-      "versionDate": "2026-12-27T19:29:37Z",
-      "versionDescription": "- ci: 错峰调度社区版桌面构建于 iOS 之后，确保同时最多占用 2 个 macOS runner\n- ci: 添加 workflow concurrency 防并发占满 macOS runner 并用预编译 xcodegen 加速 iOS 构建\n- ci(ios): iOS 构建切至 macos-15-intel 避开 arm64 runner 排队超时\n- ci(macos): 桌面 macOS 构建切至 macos-15-intel 避开 arm64 runner 排队超时\n- fix(linux): 修复 read_linux_cookie_specs max_age_secs 类型为 i64 并修正 direct_chat cfg 分支\n- ci: 桌面 macOS 切至 macos-26 并输出完整 Linux 无色编译诊断标注\n- ci(linux): 补全 xcap/enigo/AppImage 依赖、分流 macOS runner 并输出 Linux 失败诊断标注\n- fix(linux): 补全 Linux 剪贴板写入条件编译并配置 tauri.linux.conf.json 规避 deb 中文包名报错\n- release: v0.9.16\n- feat: Ubuntu构建与社区版隔离更新、IP纯净度与测速链路可视化、iOS内置代理恢复、Windows防闪退与6+成员群聊性能优化、Muse协议修复及邮箱验证码60s冷却\n- chore: sync sponsors in README\n\n## 版本说明与可验证性\n- **源码提交**：`8b4ee695f789c312d1a246f7d9b44c90a3bbd469`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.16-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.16-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-2054b7a0.ipa",
-      "size": 24138610,
-      "minOSVersion": "16.0"
     },
     {
       "name": "NextTodo",
@@ -471,56 +770,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Loon-914d19a3.ipa",
       "size": 40219752,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Stash",
-      "bundleIdentifier": "ws.stash.app",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nStash 是 iOS / iPadOS 上的规则化多协议代理客户端，支持订阅、策略组、规则分流、MitM 与脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。\n\n────────────────────\n📦 更新记录\n\nv5.2.0 (Build 1388) · 2026-12-27 22:39\n\n自动同步：Stash 5.2.0 (Build 1388)",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "tintColor": "#7C3AED",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "5.2.0",
-          "date": "2026-12-27T14:39:19Z",
-          "localizedDescription": "自动同步：Stash 5.2.0 (Build 1388)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-7ae9ae5b.ipa",
-          "size": 68716335,
-          "buildVersion": "1388",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.6.0",
-          "date": "2026-10-11T07:05:38Z",
-          "localizedDescription": "Stash 3.6.0 · Build 1324 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-48af754f.ipa",
-          "size": 65087089,
-          "buildVersion": "1324",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.6.0",
-          "date": "2026-09-29T10:10:00Z",
-          "localizedDescription": "Stash 3.6.0 · TestFlight Build 1315 · iOS 27 版 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-6a869230.ipa",
-          "size": 77461418,
-          "buildVersion": "1315",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.2.0",
-      "versionDate": "2026-12-27T14:39:19Z",
-      "versionDescription": "自动同步：Stash 5.2.0 (Build 1388)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Stash-7ae9ae5b.ipa",
-      "size": 68716335,
-      "minOSVersion": "16.0"
     },
     {
       "name": "SPlayer Next",
@@ -916,38 +1165,6 @@
       "minOSVersion": "17.4"
     },
     {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.35 (Build 36) · 2026-12-27 00:57\n\n## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.35",
-          "date": "2026-12-26T16:57:48Z",
-          "localizedDescription": "## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-97290f84.ipa",
-          "size": 17035161,
-          "buildVersion": "36",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.35",
-      "versionDate": "2026-12-26T16:57:48Z",
-      "versionDescription": "## 更新亮点\n\n- **彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧**：Android 端硬解切换为零拷贝直出（`hwdec=mediacodec,mediacodec-copy`）并启用轻量化渲染参数（`bilinear` + `framedrop=vo`），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n- **修复 Android 端多路下载加速偶发退化为 1 路的问题**：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-97290f84.ipa",
-      "size": 17035161,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "Orca",
       "bundleIdentifier": "com.thm.orcaios",
       "developerName": "huami1314",
@@ -1051,77 +1268,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-86fcf2d0.ipa",
       "size": 21967878,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.4 · 2026-12-26 17:52\n\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:52:38Z",
-          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
-          "size": 70370411,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "date": "2026-12-26T07:32:42Z",
-          "localizedDescription": "1.改进：下架应用 图标显示",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
-          "size": 70289665,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.2",
-          "date": "2026-12-25T17:37:06Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
-          "size": 70257601,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-24T08:51:23Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-deea0d0b.ipa",
-          "size": 70117452,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:19:29Z",
-          "localizedDescription": "1.修复：修复已知问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-5a1d49f7.ipa",
-          "size": 70074513,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.2.9",
-          "date": "2026-12-22T04:46:50Z",
-          "localizedDescription": "1.新增：搜索页- APP ID查询 + 可以使用ID搜索",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-906cc67c.ipa",
-          "size": 70114894,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.3.4",
-      "versionDate": "2026-12-26T09:52:38Z",
-      "versionDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
-      "size": 70370411,
-      "minOSVersion": "16.0"
     },
     {
       "name": "Dysprosium",
@@ -1314,38 +1460,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CarWithin-13feb38b.ipa",
       "size": 7427485,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Legado",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n小浣熊阅读（Legado iOS）是开源阅读的 iOS 版本，兼容「阅读」书源，支持多源搜索、书架管理、本地阅读与朗读。\n\nLegado 来自 GitHub 开源项目 Aminark/legado-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.1.29 (Build 44) · 2026-12-25 15:40\n\n小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Legado.png",
-      "tintColor": "#LEGADO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.1.29",
-          "date": "2026-12-25T07:40:13Z",
-          "localizedDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-cb8afb6b.ipa",
-          "size": 33499879,
-          "buildVersion": "44",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.1.29",
-      "versionDate": "2026-12-25T07:40:13Z",
-      "versionDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Legado-cb8afb6b.ipa",
-      "size": 33499879,
-      "minOSVersion": "15.0"
     },
     {
       "name": "DSH Mobile",
@@ -2367,38 +2481,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "HGhub",
-      "bundleIdentifier": "com.hghub.player",
-      "developerName": "Minireel",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nHGhub 是插件式多端影视播放器，支持自定义插件源，覆盖手机与桌面端。\n\nHGhub 来自 GitHub 开源项目 Minireel/HGhub，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.0.11 (Build 0.0.11) · 2026-12-14 18:22\n\n## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/HGhub.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.0.11",
-          "date": "2026-12-14T10:22:17Z",
-          "localizedDescription": "## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-8f31b1e3.ipa",
-          "size": 5922618,
-          "buildVersion": "0.0.11",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.0.11",
-      "versionDate": "2026-12-14T10:22:17Z",
-      "versionDescription": "## 本次更新\n- Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n- 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n- 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n- Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n\n## 初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\n**iOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。**\n\n## 下载说明\n- Windows：安装版 `.exe` 或便携版 `_portable.zip`。\n- Android：根据设备架构选择签名 `.apk`。\n- macOS（可用性未验证）：选择 `arm64`、`x64` 或 `universal` 的 `.dmg` / `.app.tar.gz`。\n- iOS（可用性未验证）：`_ios.ipa` 为未签名包，需要通过 TrollStore 或自行签名安装。\n- Linux：`.deb` 或 `.AppImage`。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n## What's Changed\n* fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n* fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n* fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\n\n## New Contributors\n* @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n* @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163\n\n**Full Changelog**: https://github.com/Minireel/HGhub/compare/v0.0.10...v0.0.11",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/HGhub-8f31b1e3.ipa",
-      "size": 5922618,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "Tonari",
       "bundleIdentifier": "com.leo.tonari.native",
       "developerName": "leorxx11",
@@ -2982,38 +3064,6 @@
       "minOSVersion": "17.0"
     },
     {
-      "name": "WrapPin",
-      "bundleIdentifier": "com.suversal.wrappin",
-      "developerName": "suversal",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nWrapPin 来自 GitHub 开源项目 suversal/WrapPin，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.29 (Build 108) · 2026-11-30 21:16\n\n## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/WrapPin.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.29",
-          "date": "2026-11-30T13:16:27Z",
-          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WrapPin-e3966fe3.ipa",
-          "size": 7310602,
-          "buildVersion": "108",
-          "minOSVersion": "18.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.29",
-      "versionDate": "2026-11-30T13:16:27Z",
-      "versionDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WrapPin-e3966fe3.ipa",
-      "size": 7310602,
-      "minOSVersion": "18.0"
-    },
-    {
       "name": "LinuxRunner",
       "bundleIdentifier": "dev.linuxrunner.app",
       "developerName": "mxhm11cr",
@@ -3295,47 +3345,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Crumb-44b98d3b.ipa",
       "size": 42111737,
       "minOSVersion": "16.4"
-    },
-    {
-      "name": "Egern",
-      "bundleIdentifier": "com.bytecrossing.Egern",
-      "developerName": "pxx917144686 (patched)",
-      "subtitle": "规则化多协议代理客户端 · patched 版，需自签",
-      "localizedDescription": "📖 应用介绍\n\nEgern 是 iOS 上的规则化多协议代理客户端，支持订阅、策略组、规则分流、MitM 与脚本。\n\n⚠️ 本源收录的是 patched 版本，安装包未签名，需要自备证书签名。仅供个人学习研究，请支持正版。2.22.0 需要 iOS 18+。\n\n────────────────────\n📦 更新记录\n\nv2.22.0 (Build 800) · 2026-11-20 22:13\n\nEgern 2.22.0 · TestFlight Build 800 · patched",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/12/5d/42125db1-6a4f-de58-cf03-72bf8e2e4354/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "tintColor": "#34C759",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "2.22.0",
-          "date": "2026-11-20T14:13:54Z",
-          "localizedDescription": "Egern 2.22.0 · TestFlight Build 800 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-fad716ef.ipa",
-          "size": 31915569,
-          "buildVersion": "800",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2.21.0",
-          "date": "2026-11-10T20:18:20Z",
-          "localizedDescription": "Egern 2.21.0 · Build 798 · patched",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-23958c16.ipa",
-          "size": 32870640,
-          "buildVersion": "798",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "2.22.0",
-      "versionDate": "2026-11-20T14:13:54Z",
-      "versionDescription": "Egern 2.22.0 · TestFlight Build 800 · patched",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Egern-fad716ef.ipa",
-      "size": 31915569,
-      "minOSVersion": "18.0"
     },
     {
       "name": "KuangShuati",
