@@ -7,11 +7,260 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "io.github.iffix.neutrino",
-    "dev.infinityf4p.tiebapure",
-    "app.antunes.ios"
+    "com.ldjx.accountmanager",
+    "app.panda.ios",
+    "com.pxx917144686.App"
   ],
   "apps": [
+    {
+      "name": "DieHao",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.19 (Build 0.9.19) · 2026-12-29 18:03\n\n- release: v0.9.19 优化测速引擎与跨平台 TUN 绕过、支持订阅私有 DoH 解析、修复多账号切换串号与进度条显示异常、优化 Muse 实时视频额度自动切号及群聊/同步稳定性\n\n## 版本说明与可验证性\n- **源码提交**：`8cc6a7597cd1879fb704227c9c498d7ce2efa565`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.9.19-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.19-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
+      "tintColor": "#DIEHAO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.9.19",
+          "date": "2026-12-29T10:03:26Z",
+          "localizedDescription": "- release: v0.9.19 优化测速引擎与跨平台 TUN 绕过、支持订阅私有 DoH 解析、修复多账号切换串号与进度条显示异常、优化 Muse 实时视频额度自动切号及群聊/同步稳定性\n\n## 版本说明与可验证性\n- **源码提交**：`8cc6a7597cd1879fb704227c9c498d7ce2efa565`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.9.19-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.19-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-e010de6b.ipa",
+          "size": 24495735,
+          "buildVersion": "0.9.19",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.19",
+      "versionDate": "2026-12-29T10:03:26Z",
+      "versionDescription": "- release: v0.9.19 优化测速引擎与跨平台 TUN 绕过、支持订阅私有 DoH 解析、修复多账号切换串号与进度条显示异常、优化 Muse 实时视频额度自动切号及群聊/同步稳定性\n\n## 版本说明与可验证性\n- **源码提交**：`8cc6a7597cd1879fb704227c9c498d7ce2efa565`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.9.19-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.19-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-e010de6b.ipa",
+      "size": 24495735,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.21 (Build 36) · 2026-12-29 15:12\n\n## 本次更新亮点（桌面 1.2.22 / Android 1.2.21 / iOS 1.2.21 / TV 1.2.15）\n\n### Linux 启动器与窗口图标\n\n- **安装后显示 Panda 图标**　修复部分 Linux 桌面安装 deb 后只显示通用图标的问题。deb 和 AppImage 现提供从 16 到 512 像素的 8 种标准尺寸，并修正启动器与运行中窗口的关联。[#81](https://github.com/7788dev/PandaTv/issues/81)\n\n### 片源查询与 Android TV\n\n- **查找片源超时**　电视端查找多条线路时，达到 25 秒查询时限后会保留已找到的剧集。没有结果时可以重试，后续查询失败也不会清空已显示的选集。\n- **爱看线路提示**　电脑、手机、平板和电视在没有可用线路时，会保留站点返回的 HTTP 403 等具体原因，方便更换线路后重试。康佳 V563（Android 9）直连爱看能否恢复播放，仍待原机验证。[#80](https://github.com/7788dev/PandaTv/issues/80)\n- **电视端续看**　修复刷新选集后可能播错集、影片卡片丢失总集数的问题。\n\n### 播放与直播\n\n- **切换画质**　电脑、手机和平板切换画质失败时，保留原视频的播放或暂停状态，可以重新选择。同一条 HLS 线路已有目标画质时可直接切换。\n- **换线续播**　修复 HLS 视频在同一位置反复解码失败、无法切换备用线路的问题。遇到损坏的分片时，播放器会先在原线路重试，仍然失败时尝试换线续播。对于片头长度不同的 MP4 视频，换线时会重新核对画面与进度。\n- **直播频道**　将内置频道中误标为「山西卫视」的条目更正为「陕西卫视」，保留原来的选台记录。自行导入的频道不受影响。\n\n### 搜索与离线浏览\n\n- **搜索和影人作品**　搜索结果缺页时保留已加载的影片，重试时补查缺失内容。修复打开影人主页后只看到部分作品的问题。手机和平板在搜索联想失败时仍可直接提交搜索。\n- **离线启动**　改善电脑、手机和平板在缓存更新中断后无法打开首页或频道的问题。修复部分旧版平板旋转屏幕后侧栏没有随布局更新的问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.22-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.22-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.22-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.22-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.22-linux-amd64.deb` | `sudo apt install ./Panda-1.2.22-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.21.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.21-unsigned.ipa` | 通用真机 IPA，构建号 36，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.15.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52465127541) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52465177394) 涵盖各端打包和校验。\n- 本地通过 678 项单元测试、78 项发布工具测试和 52 项桌面离线回归。Android TV 通过 409 项单元测试。\n- Linux deb 已通过 GTK 和 Qt 图标检查，AppImage 已通过 Qt 图标检查。两个安装包均已验证运行中窗口与启动器的关联。[移动端 Chromium 和 WebKit 回归](https://github.com/7788dev/PandaTv/actions/runs/52465127541/job/162303218656)通过 253 项，另有 31 项跳过。旧版 WebKit 启动与布局检查通过。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.22/docs/reports/2026-12-29-end-to-end-quality.md)\n\n**完整提交对比** [v1.2.21…v1.2.22](https://github.com/7788dev/PandaTv/compare/v1.2.21...v1.2.22)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.21",
+          "date": "2026-12-29T07:12:08Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.22 / Android 1.2.21 / iOS 1.2.21 / TV 1.2.15）\n\n### Linux 启动器与窗口图标\n\n- **安装后显示 Panda 图标**　修复部分 Linux 桌面安装 deb 后只显示通用图标的问题。deb 和 AppImage 现提供从 16 到 512 像素的 8 种标准尺寸，并修正启动器与运行中窗口的关联。[#81](https://github.com/7788dev/PandaTv/issues/81)\n\n### 片源查询与 Android TV\n\n- **查找片源超时**　电视端查找多条线路时，达到 25 秒查询时限后会保留已找到的剧集。没有结果时可以重试，后续查询失败也不会清空已显示的选集。\n- **爱看线路提示**　电脑、手机、平板和电视在没有可用线路时，会保留站点返回的 HTTP 403 等具体原因，方便更换线路后重试。康佳 V563（Android 9）直连爱看能否恢复播放，仍待原机验证。[#80](https://github.com/7788dev/PandaTv/issues/80)\n- **电视端续看**　修复刷新选集后可能播错集、影片卡片丢失总集数的问题。\n\n### 播放与直播\n\n- **切换画质**　电脑、手机和平板切换画质失败时，保留原视频的播放或暂停状态，可以重新选择。同一条 HLS 线路已有目标画质时可直接切换。\n- **换线续播**　修复 HLS 视频在同一位置反复解码失败、无法切换备用线路的问题。遇到损坏的分片时，播放器会先在原线路重试，仍然失败时尝试换线续播。对于片头长度不同的 MP4 视频，换线时会重新核对画面与进度。\n- **直播频道**　将内置频道中误标为「山西卫视」的条目更正为「陕西卫视」，保留原来的选台记录。自行导入的频道不受影响。\n\n### 搜索与离线浏览\n\n- **搜索和影人作品**　搜索结果缺页时保留已加载的影片，重试时补查缺失内容。修复打开影人主页后只看到部分作品的问题。手机和平板在搜索联想失败时仍可直接提交搜索。\n- **离线启动**　改善电脑、手机和平板在缓存更新中断后无法打开首页或频道的问题。修复部分旧版平板旋转屏幕后侧栏没有随布局更新的问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.22-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.22-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.22-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.22-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.22-linux-amd64.deb` | `sudo apt install ./Panda-1.2.22-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.21.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.21-unsigned.ipa` | 通用真机 IPA，构建号 36，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.15.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52465127541) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52465177394) 涵盖各端打包和校验。\n- 本地通过 678 项单元测试、78 项发布工具测试和 52 项桌面离线回归。Android TV 通过 409 项单元测试。\n- Linux deb 已通过 GTK 和 Qt 图标检查，AppImage 已通过 Qt 图标检查。两个安装包均已验证运行中窗口与启动器的关联。[移动端 Chromium 和 WebKit 回归](https://github.com/7788dev/PandaTv/actions/runs/52465127541/job/162303218656)通过 253 项，另有 31 项跳过。旧版 WebKit 启动与布局检查通过。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.22/docs/reports/2026-12-29-end-to-end-quality.md)\n\n**完整提交对比** [v1.2.21…v1.2.22](https://github.com/7788dev/PandaTv/compare/v1.2.21...v1.2.22)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-a4533803.ipa",
+          "size": 4117948,
+          "buildVersion": "36",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.21",
+      "versionDate": "2026-12-29T07:12:08Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.22 / Android 1.2.21 / iOS 1.2.21 / TV 1.2.15）\n\n### Linux 启动器与窗口图标\n\n- **安装后显示 Panda 图标**　修复部分 Linux 桌面安装 deb 后只显示通用图标的问题。deb 和 AppImage 现提供从 16 到 512 像素的 8 种标准尺寸，并修正启动器与运行中窗口的关联。[#81](https://github.com/7788dev/PandaTv/issues/81)\n\n### 片源查询与 Android TV\n\n- **查找片源超时**　电视端查找多条线路时，达到 25 秒查询时限后会保留已找到的剧集。没有结果时可以重试，后续查询失败也不会清空已显示的选集。\n- **爱看线路提示**　电脑、手机、平板和电视在没有可用线路时，会保留站点返回的 HTTP 403 等具体原因，方便更换线路后重试。康佳 V563（Android 9）直连爱看能否恢复播放，仍待原机验证。[#80](https://github.com/7788dev/PandaTv/issues/80)\n- **电视端续看**　修复刷新选集后可能播错集、影片卡片丢失总集数的问题。\n\n### 播放与直播\n\n- **切换画质**　电脑、手机和平板切换画质失败时，保留原视频的播放或暂停状态，可以重新选择。同一条 HLS 线路已有目标画质时可直接切换。\n- **换线续播**　修复 HLS 视频在同一位置反复解码失败、无法切换备用线路的问题。遇到损坏的分片时，播放器会先在原线路重试，仍然失败时尝试换线续播。对于片头长度不同的 MP4 视频，换线时会重新核对画面与进度。\n- **直播频道**　将内置频道中误标为「山西卫视」的条目更正为「陕西卫视」，保留原来的选台记录。自行导入的频道不受影响。\n\n### 搜索与离线浏览\n\n- **搜索和影人作品**　搜索结果缺页时保留已加载的影片，重试时补查缺失内容。修复打开影人主页后只看到部分作品的问题。手机和平板在搜索联想失败时仍可直接提交搜索。\n- **离线启动**　改善电脑、手机和平板在缓存更新中断后无法打开首页或频道的问题。修复部分旧版平板旋转屏幕后侧栏没有随布局更新的问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.22-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.22-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.22-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.22-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.22-linux-amd64.deb` | `sudo apt install ./Panda-1.2.22-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.21.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.21-unsigned.ipa` | 通用真机 IPA，构建号 36，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.15.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52465127541) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52465177394) 涵盖各端打包和校验。\n- 本地通过 678 项单元测试、78 项发布工具测试和 52 项桌面离线回归。Android TV 通过 409 项单元测试。\n- Linux deb 已通过 GTK 和 Qt 图标检查，AppImage 已通过 Qt 图标检查。两个安装包均已验证运行中窗口与启动器的关联。[移动端 Chromium 和 WebKit 回归](https://github.com/7788dev/PandaTv/actions/runs/52465127541/job/162303218656)通过 253 项，另有 31 项跳过。旧版 WebKit 启动与布局检查通过。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.22/docs/reports/2026-12-29-end-to-end-quality.md)\n\n**完整提交对比** [v1.2.21…v1.2.22](https://github.com/7788dev/PandaTv/compare/v1.2.21...v1.2.22)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-a4533803.ipa",
+      "size": 4117948,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.7 · 2026-12-29 14:59\n\n1.改进：“玻璃”的效果",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:25Z",
+          "localizedDescription": "1.改进：“玻璃”的效果",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
+          "size": 69202904,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.6",
+          "date": "2026-12-28T14:56:58Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
+          "size": 69202119,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.5",
+          "date": "2026-12-28T07:43:01Z",
+          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
+          "size": 69128217,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "date": "2026-12-26T09:52:38Z",
+          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
+          "size": 70370411,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-12-26T07:32:42Z",
+          "localizedDescription": "1.改进：下架应用 图标显示",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
+          "size": 70289665,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.2",
+          "date": "2026-12-25T17:37:06Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
+          "size": 70257601,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.7",
+      "versionDate": "2026-12-29T06:59:25Z",
+      "versionDescription": "1.改进：“玻璃”的效果",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
+      "size": 69202904,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.39 (Build 40) · 2026-12-29 14:40\n\n### 桌面端\n\n- 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n- 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\n\n### iOS 与桌面端同步\n\n- iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。**确认清理并双向同步后，其他设备上的对应记录也会删除**，仍在使用该来源时请保留（#158）。\n- 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\n\n### Android\n\n- 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n- 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\n\n### iOS\n\n- 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n- 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n---\n- **iOS**：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：cb0aac818b923a68aaa95d6eb518ac7d0837fc36\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/52460457640",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.39",
+          "date": "2026-12-29T06:40:05Z",
+          "localizedDescription": "### 桌面端\n\n- 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n- 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\n\n### iOS 与桌面端同步\n\n- iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。**确认清理并双向同步后，其他设备上的对应记录也会删除**，仍在使用该来源时请保留（#158）。\n- 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\n\n### Android\n\n- 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n- 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\n\n### iOS\n\n- 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n- 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n---\n- **iOS**：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：cb0aac818b923a68aaa95d6eb518ac7d0837fc36\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/52460457640",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ba292fd5.ipa",
+          "size": 55899346,
+          "buildVersion": "40",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.38",
+          "date": "2026-12-23T06:35:32Z",
+          "localizedDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-efd949a8.ipa",
+          "size": 55813536,
+          "buildVersion": "39",
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "1.0.37",
+          "date": "2026-12-20T19:11:09Z",
+          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页补齐自动同步与下拉强制刷新（#131）。\n  - 优化 Telegram 频道编辑排序模式并新增一键置顶，解决长列表拖动卡顿（#141）。\n  - 包含此前合入的 iOS 外挂字幕挂载（#148）、HLS 内嵌 `data:` 子清单与快进取消上游下载（#149）以及搜索栏失焦与转场修复（#144 / #146）。\n- **桌面端播放体验升级**：\n  - 新增「桌面全屏（保留系统任务栏）」模式（快捷键 `W` / `Esc` 或工具栏按钮切换，退出自动恢复原最大化状态）（#142），并在沉浸全屏顶栏补齐切季入口（#133）。\n\n---\n- **iOS**：包内版本 1.0.37 build 38（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.37-android（versionCode 137）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f5ebe115758bd78c87caee4da7492dc759cf4ab9\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/50663515291",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-29de3d07.ipa",
+          "size": 55802529,
+          "buildVersion": "38",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.39",
+      "versionDate": "2026-12-29T06:40:05Z",
+      "versionDescription": "### 桌面端\n\n- 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n- 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\n\n### iOS 与桌面端同步\n\n- iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。**确认清理并双向同步后，其他设备上的对应记录也会删除**，仍在使用该来源时请保留（#158）。\n- 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\n\n### Android\n\n- 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n- 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\n\n### iOS\n\n- 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n- 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n---\n- **iOS**：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：cb0aac818b923a68aaa95d6eb518ac7d0837fc36\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/52460457640",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-ba292fd5.ipa",
+      "size": 55899346,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "MacroHard Todo",
+      "bundleIdentifier": "com.macrohardtodo.app",
+      "developerName": "lei-ctyh",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nMacroHard Todo 是本地优先的开源待办事项应用，可一键迁移 Microsoft To Do，支持 WebDAV 多端同步以及 MCP/CLI 的 AI Agent 接入。\n\nMacroHard Todo 来自 GitHub 开源项目 lei-ctyh/MacroHardTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.4.3 (Build 6) · 2026-12-29 10:55\n\n## 本次更新\n\n### Added\n- 桌面端开启「开机自动启动」后，可选择「静默启动」。登录时应用只在托盘运行，手动打开仍显示主窗口（#40）。\n- 桌面端和移动端支持用 RGB 或 Hex 自定义清单主题色，颜色可随清单同步（#38）。\n- iOS 主屏幕支持深色应用图标（#41）。官网新增正式版和公开 Beta 软件源入口，仍可下载未签名 IPA。\n\n### Changed\n- 桌面端全局快捷键默认关闭，保留已自定义的绑定。可在「设置 → 常规 → 全局快捷键」录制或清除组合键，遇到冲突或可能影响 AltGr 输入时会提示（#37）。\n- 桌面端编辑任务标题时按 Shift + Enter 换行，按 Enter 保存。移动端可查看和编辑完整的多行标题（#39）。\n- 桌面端可拖动建议和详情面板的左边缘调整宽度，自动记住设置，双击恢复默认。优化主面板圆角、侧栏衔接、滚动条和浅色主题下的清单图标对比度（#38）。\n\n### Fixed\n- 修复部分导入或旧版重复待办完成后未生成下一期的问题。按完成日期重复时从实际完成日计算，按计划日期重复时经过短月或平年后会恢复原定日期（#42）。\n- 跳过逾期周期时正确计算重复次数。多台设备离线完成同一期待办后，同步时会合并重复生成的下一期。\n- 撤销完成时只收回未改动的下一期，保留已编辑的下一期并提示，同时保留已完成的历史记录。\n- 桌面端完成清单中最后一项任务后，仍可展开「已完成」分组。感谢 @brooke-zb 反馈（#36）。\n- 桌面端不再默认占用 `Ctrl + Alt + W` 和 `Ctrl + Alt + T`，避免干扰 AltGr 输入。感谢 @NMarlon 反馈（#37）。\n\n## 安装包说明\n\n- **Windows**：下载 `*_x64-setup.exe`（NSIS 中文安装向导，无需管理员权限）或 `*_windows_x64_portable.zip`（免安装压缩包）\n- **macOS**：Apple Silicon（M1–M4）下载 `*_aarch64.dmg`，Intel 机型下载 `*_x64.dmg`\n- **Linux**：下载 `*.AppImage`（通用，内置 `AppImageUpdate` `.zsync` 增量更新元数据）或 `*.deb`（Debian / Ubuntu）\n- **Android**：绝大多数主流手机请下载 `*_android-arm64-v8a.apk`；老旧 32 位设备选 `armeabi-v7a`，模拟器/x86 设备选 `x86` 或 `x86_64`\n- **iOS 16.4+** 可通过 SideStore 或 AltStore Classic 订阅[正式版](https://lei-ctyh.github.io/MacroHardTodo/#ios-install)或[公开 Beta](https://lei-ctyh.github.io/MacroHardTodo/?channel=beta#ios-install)。如需安装本次发布的确切版本，下载 `*_ios_unsigned.ipa`，用 Sideloadly 等工具签名侧载。详见[安装与续签](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.zh-CN.md)。\n- **iOS 16.4+** Subscribe to [stable](https://lei-ctyh.github.io/MacroHardTodo/#ios-install) or [public Beta](https://lei-ctyh.github.io/MacroHardTodo/?channel=beta#ios-install) in SideStore or AltStore Classic. To install this exact version, download `*_ios_unsigned.ipa` and sign it with a tool such as Sideloadly. See the [installation and refresh guide](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.md).\n\n> **安全提示**：开源项目暂未购买商业代码签名证书。Windows 首次运行若弹出 SmartScreen 拦截，请点击「更多信息」→「仍要运行」；macOS 若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。所有产物均由 GitHub Actions 公开源码自动构建，可通过附件 `SHA256SUMS.txt` 校验完整性。\n\n完整变更记录见 [CHANGELOG.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/CHANGELOG.md)。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/MacroHard-Todo.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.4.3",
+          "date": "2026-12-29T02:55:23Z",
+          "localizedDescription": "## 本次更新\n\n### Added\n- 桌面端开启「开机自动启动」后，可选择「静默启动」。登录时应用只在托盘运行，手动打开仍显示主窗口（#40）。\n- 桌面端和移动端支持用 RGB 或 Hex 自定义清单主题色，颜色可随清单同步（#38）。\n- iOS 主屏幕支持深色应用图标（#41）。官网新增正式版和公开 Beta 软件源入口，仍可下载未签名 IPA。\n\n### Changed\n- 桌面端全局快捷键默认关闭，保留已自定义的绑定。可在「设置 → 常规 → 全局快捷键」录制或清除组合键，遇到冲突或可能影响 AltGr 输入时会提示（#37）。\n- 桌面端编辑任务标题时按 Shift + Enter 换行，按 Enter 保存。移动端可查看和编辑完整的多行标题（#39）。\n- 桌面端可拖动建议和详情面板的左边缘调整宽度，自动记住设置，双击恢复默认。优化主面板圆角、侧栏衔接、滚动条和浅色主题下的清单图标对比度（#38）。\n\n### Fixed\n- 修复部分导入或旧版重复待办完成后未生成下一期的问题。按完成日期重复时从实际完成日计算，按计划日期重复时经过短月或平年后会恢复原定日期（#42）。\n- 跳过逾期周期时正确计算重复次数。多台设备离线完成同一期待办后，同步时会合并重复生成的下一期。\n- 撤销完成时只收回未改动的下一期，保留已编辑的下一期并提示，同时保留已完成的历史记录。\n- 桌面端完成清单中最后一项任务后，仍可展开「已完成」分组。感谢 @brooke-zb 反馈（#36）。\n- 桌面端不再默认占用 `Ctrl + Alt + W` 和 `Ctrl + Alt + T`，避免干扰 AltGr 输入。感谢 @NMarlon 反馈（#37）。\n\n## 安装包说明\n\n- **Windows**：下载 `*_x64-setup.exe`（NSIS 中文安装向导，无需管理员权限）或 `*_windows_x64_portable.zip`（免安装压缩包）\n- **macOS**：Apple Silicon（M1–M4）下载 `*_aarch64.dmg`，Intel 机型下载 `*_x64.dmg`\n- **Linux**：下载 `*.AppImage`（通用，内置 `AppImageUpdate` `.zsync` 增量更新元数据）或 `*.deb`（Debian / Ubuntu）\n- **Android**：绝大多数主流手机请下载 `*_android-arm64-v8a.apk`；老旧 32 位设备选 `armeabi-v7a`，模拟器/x86 设备选 `x86` 或 `x86_64`\n- **iOS 16.4+** 可通过 SideStore 或 AltStore Classic 订阅[正式版](https://lei-ctyh.github.io/MacroHardTodo/#ios-install)或[公开 Beta](https://lei-ctyh.github.io/MacroHardTodo/?channel=beta#ios-install)。如需安装本次发布的确切版本，下载 `*_ios_unsigned.ipa`，用 Sideloadly 等工具签名侧载。详见[安装与续签](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.zh-CN.md)。\n- **iOS 16.4+** Subscribe to [stable](https://lei-ctyh.github.io/MacroHardTodo/#ios-install) or [public Beta](https://lei-ctyh.github.io/MacroHardTodo/?channel=beta#ios-install) in SideStore or AltStore Classic. To install this exact version, download `*_ios_unsigned.ipa` and sign it with a tool such as Sideloadly. See the [installation and refresh guide](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.md).\n\n> **安全提示**：开源项目暂未购买商业代码签名证书。Windows 首次运行若弹出 SmartScreen 拦截，请点击「更多信息」→「仍要运行」；macOS 若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。所有产物均由 GitHub Actions 公开源码自动构建，可通过附件 `SHA256SUMS.txt` 校验完整性。\n\n完整变更记录见 [CHANGELOG.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/CHANGELOG.md)。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MacroHard-Todo-655f54fd.ipa",
+          "size": 13782170,
+          "buildVersion": "6",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.4.3",
+      "versionDate": "2026-12-29T02:55:23Z",
+      "versionDescription": "## 本次更新\n\n### Added\n- 桌面端开启「开机自动启动」后，可选择「静默启动」。登录时应用只在托盘运行，手动打开仍显示主窗口（#40）。\n- 桌面端和移动端支持用 RGB 或 Hex 自定义清单主题色，颜色可随清单同步（#38）。\n- iOS 主屏幕支持深色应用图标（#41）。官网新增正式版和公开 Beta 软件源入口，仍可下载未签名 IPA。\n\n### Changed\n- 桌面端全局快捷键默认关闭，保留已自定义的绑定。可在「设置 → 常规 → 全局快捷键」录制或清除组合键，遇到冲突或可能影响 AltGr 输入时会提示（#37）。\n- 桌面端编辑任务标题时按 Shift + Enter 换行，按 Enter 保存。移动端可查看和编辑完整的多行标题（#39）。\n- 桌面端可拖动建议和详情面板的左边缘调整宽度，自动记住设置，双击恢复默认。优化主面板圆角、侧栏衔接、滚动条和浅色主题下的清单图标对比度（#38）。\n\n### Fixed\n- 修复部分导入或旧版重复待办完成后未生成下一期的问题。按完成日期重复时从实际完成日计算，按计划日期重复时经过短月或平年后会恢复原定日期（#42）。\n- 跳过逾期周期时正确计算重复次数。多台设备离线完成同一期待办后，同步时会合并重复生成的下一期。\n- 撤销完成时只收回未改动的下一期，保留已编辑的下一期并提示，同时保留已完成的历史记录。\n- 桌面端完成清单中最后一项任务后，仍可展开「已完成」分组。感谢 @brooke-zb 反馈（#36）。\n- 桌面端不再默认占用 `Ctrl + Alt + W` 和 `Ctrl + Alt + T`，避免干扰 AltGr 输入。感谢 @NMarlon 反馈（#37）。\n\n## 安装包说明\n\n- **Windows**：下载 `*_x64-setup.exe`（NSIS 中文安装向导，无需管理员权限）或 `*_windows_x64_portable.zip`（免安装压缩包）\n- **macOS**：Apple Silicon（M1–M4）下载 `*_aarch64.dmg`，Intel 机型下载 `*_x64.dmg`\n- **Linux**：下载 `*.AppImage`（通用，内置 `AppImageUpdate` `.zsync` 增量更新元数据）或 `*.deb`（Debian / Ubuntu）\n- **Android**：绝大多数主流手机请下载 `*_android-arm64-v8a.apk`；老旧 32 位设备选 `armeabi-v7a`，模拟器/x86 设备选 `x86` 或 `x86_64`\n- **iOS 16.4+** 可通过 SideStore 或 AltStore Classic 订阅[正式版](https://lei-ctyh.github.io/MacroHardTodo/#ios-install)或[公开 Beta](https://lei-ctyh.github.io/MacroHardTodo/?channel=beta#ios-install)。如需安装本次发布的确切版本，下载 `*_ios_unsigned.ipa`，用 Sideloadly 等工具签名侧载。详见[安装与续签](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.zh-CN.md)。\n- **iOS 16.4+** Subscribe to [stable](https://lei-ctyh.github.io/MacroHardTodo/#ios-install) or [public Beta](https://lei-ctyh.github.io/MacroHardTodo/?channel=beta#ios-install) in SideStore or AltStore Classic. To install this exact version, download `*_ios_unsigned.ipa` and sign it with a tool such as Sideloadly. See the [installation and refresh guide](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.md).\n\n> **安全提示**：开源项目暂未购买商业代码签名证书。Windows 首次运行若弹出 SmartScreen 拦截，请点击「更多信息」→「仍要运行」；macOS 若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。所有产物均由 GitHub Actions 公开源码自动构建，可通过附件 `SHA256SUMS.txt` 校验完整性。\n\n完整变更记录见 [CHANGELOG.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/CHANGELOG.md)。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MacroHard-Todo-655f54fd.ipa",
+      "size": 13782170,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "NextTodo",
+      "bundleIdentifier": "cn.juniexd.nexttodo",
+      "developerName": "JunieXD",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.8.1491 (Build 1491) · 2026-12-29 10:27\n\n### 新功能\n\n#### 日历\n\n- 时间轴可以缩放：手机上两指张开、捏拢，电脑上按住 Ctrl（Mac 上 ⌘）滚滚轮或在触控板上捏合，缩小了一屏看完一天。\n\n#### 插件\n\n- 插件能做快捷入口：长按 App 图标（电脑上右键点托盘图标），直接弹出插件的小窗口，记一笔、打个卡，不用打开 NextTodo（iPhone 上先打开它）；Android 上还能拖到桌面上单独成一个图标。插件更新后才有。\n\n#### AI 和 agent\n\n- 新增“AI 修改”，代替“AI 重新添加”：在事项的菜单或详情的“更多”里写一句“改到周五下午三点”“拆成几步”，AI 直接改这一项，可以撤销；不写就重新整理一遍。批量操作里也能选几项一起改。\n\n#### App\n\n- macOS 和 Windows 上新增打开主窗口的全局快捷键，和弹出小窗的一起在“设置 → 系统”里设。\n\n### 改进\n\n#### 事项\n\n- 给重复的事项点“放弃”时，先问是只跳过这一次，还是以后都不做。\n- 事项详情底部的“完成”改为“保存”，点它关闭详情，不再容易误把事项标为完成；要完成它，点标题左边的圆圈，或“更多”里的“完成”。\n- “回顾”可以连待办的一起列出：点筛选按钮打开“待办的事项”，写周报时带上接下来要做的，翻到下一周就是下周的计划，一样能复制成文字、让 AI 总结。\n\n#### 接下来\n\n- 重复事项做完后，“接下来”立即列出下一次，不再等到第二天；想照旧的，在“设置 → 列表和添加”里关掉。\n- 筛选里的“截止”可以改成任意天数以内，也可以把没有截止的一起列上，筛选页面和“接下来”小组件同样能选。\n\n#### 日历\n\n- 手机的时间轴上也能选出从几点到几点：点空白处出现的“+”框上下各有一个圆点，按住拖长，加的事项就占这一段；电脑上也能拖这个框的上下边缘。\n\n#### 文件夹和标签\n\n- 标了星的事项还没有单独的一页时，“接下来”里有提示，点一下就能添加“标星”页面；“设置 → 页面”里可以直接去添加插件的页面。\n- 电脑上可以把事项拖到左栏的“今天”“明天”等筛选页面上：改到那天截止，或标上星、加上标签、移进文件夹。\n\n#### 提醒\n\n- 几个事项定在同一时刻提醒时，只响一次、收在一起，不再接连弹出好几条；邮件、QQ、群机器人和 Webhook 也合成一条发送。\n\n#### 插件\n\n- 插件能连接更多网站：不允许网页读取的（如各家的日历服务器），由 NextTodo 代为请求，仍限于安装时写明的那些。\n\n#### AI 和 agent\n\n- AI 添加和整理事项更准：“周五”“下周三”是哪天由程序查，不靠 AI 推算；漏写了原文里的日期、钟点、提醒或链接时，自动再核对一次；发给 AI 的说明只留用得上的部分，更省 token。\n\n#### 账号和同步\n\n- 网盘拒绝请求时，提示写明网盘给出的原因，如坚果云的流量已用完、请求过于频繁、设备时间不准。\n\n#### App\n\n- 隐私锁的“启动时锁定”改为“打开时锁定”：电脑上关掉窗口后再打开，也要先解锁。\n- macOS 上关掉主窗口后，程序坞里不再有 NextTodo 的图标，只留在菜单栏里，打开主窗口时回来。\n\n### 修复\n\n#### 事项\n\n- 修复描述超过 20000 个字时，关掉详情后写的内容全部丢失的问题：过长的文字改为存成附件。\n\n#### 小组件和小窗\n\n- 修复 Android 上打开快速添加小窗时，偶尔整个屏幕变成一片底色，看不到后面的 App 的问题。\n\n#### AI 和 agent\n\n- 修复 AI 添加把说到已有事项的话当成要修改它、不添加事项的问题：现在都会新建，要改已有的用“AI 修改”。\n- 修复用过“AI 总结”后，打开 AI 整理的“调用记录”出错的问题。\n\n#### App\n\n- 修复 Windows 上窗口一再卡住，几秒到一两分钟没有反应，有时整台电脑也跟着卡，本机模式下还反复提示“无法连接 App 内置的服务端”的问题；滚动列表、拉大拉小窗口时最明显，只有二三十项也会。\n- 修复 App 内置的服务端没有回应时，“读取同步的状态失败”每隔几秒就弹一次的问题，现在只提示一次。\n- 修复 Windows 上更新时，杀毒软件等程序正好在读 NextTodo 的主程序，安装就中止，App 也没有再打开的问题。\n- 修复 iOS App 里操作后，或在插件的输入框里打字时，页面会放大、双击才恢复原样的问题。\n\n---\n\n### New features\n\n#### Calendar\n\n- The timeline zooms: pinch on phones, turn the wheel with Ctrl held (⌘ on a Mac) or pinch the trackpad on computers; zoomed out, a whole day fits the screen.\n\n#### Plugins\n\n- Plugins can add shortcuts: long-press the app's icon (on a computer, right-click the tray icon) and a small window of the plugin's comes up, to log an expense or check in, without opening NextTodo (on iPhone, NextTodo opens first); on Android one can be dragged onto the home screen as an icon of its own. Once the plugin has been updated.\n\n#### AI and agents\n\n- \"Edit with AI\", in place of \"Re-add with AI\": write \"move to Friday 3 pm\" or \"split into steps\" from a task's menu or \"More\" in its details, and AI changes that task directly, with undo; leave it empty to have the task redone from what it says. In batch mode it works on several at once.\n\n#### Apps\n\n- On macOS and Windows, a global shortcut can open the main window too, set in \"Settings → System\" beside the one for the mini window.\n\n### Improvements\n\n#### Tasks\n\n- Dropping a repeating task first asks whether to skip only this time or to stop it for good.\n- The button at the bottom of a task's details is now \"Save\" rather than \"Done\": it closes them, so a task isn't checked off by mistake; to check it off, tap the circle left of its title, or \"Done\" under \"More\".\n- Recap can list what is still to be done too: turn on \"Tasks to do\" in its filter for a weekly report with what comes next, or go a week ahead for next week's plan, to copy as text or have AI write up.\n\n#### Next\n\n- Once a repeating task is done, Next lists its next time at once rather than the next day; turn this off in \"Settings → Lists and adding\" to have it as before.\n- The filter's \"Due\" can go any number of days ahead and list tasks with no due date too, on filter pages and Next widgets as well.\n\n#### Calendar\n\n- On phones too, a stretch of the timeline can be picked: the \"+\" box a tap makes has a dot at its top and bottom to drag it longer by, and the task you add takes up that span; on computers, drag the box's edges.\n\n#### Folders and tags\n\n- When starred tas\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
+      "tintColor": "#NEXTTODO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.8.1491",
+          "date": "2026-12-29T02:27:57Z",
+          "localizedDescription": "### 新功能\n\n#### 日历\n\n- 时间轴可以缩放：手机上两指张开、捏拢，电脑上按住 Ctrl（Mac 上 ⌘）滚滚轮或在触控板上捏合，缩小了一屏看完一天。\n\n#### 插件\n\n- 插件能做快捷入口：长按 App 图标（电脑上右键点托盘图标），直接弹出插件的小窗口，记一笔、打个卡，不用打开 NextTodo（iPhone 上先打开它）；Android 上还能拖到桌面上单独成一个图标。插件更新后才有。\n\n#### AI 和 agent\n\n- 新增“AI 修改”，代替“AI 重新添加”：在事项的菜单或详情的“更多”里写一句“改到周五下午三点”“拆成几步”，AI 直接改这一项，可以撤销；不写就重新整理一遍。批量操作里也能选几项一起改。\n\n#### App\n\n- macOS 和 Windows 上新增打开主窗口的全局快捷键，和弹出小窗的一起在“设置 → 系统”里设。\n\n### 改进\n\n#### 事项\n\n- 给重复的事项点“放弃”时，先问是只跳过这一次，还是以后都不做。\n- 事项详情底部的“完成”改为“保存”，点它关闭详情，不再容易误把事项标为完成；要完成它，点标题左边的圆圈，或“更多”里的“完成”。\n- “回顾”可以连待办的一起列出：点筛选按钮打开“待办的事项”，写周报时带上接下来要做的，翻到下一周就是下周的计划，一样能复制成文字、让 AI 总结。\n\n#### 接下来\n\n- 重复事项做完后，“接下来”立即列出下一次，不再等到第二天；想照旧的，在“设置 → 列表和添加”里关掉。\n- 筛选里的“截止”可以改成任意天数以内，也可以把没有截止的一起列上，筛选页面和“接下来”小组件同样能选。\n\n#### 日历\n\n- 手机的时间轴上也能选出从几点到几点：点空白处出现的“+”框上下各有一个圆点，按住拖长，加的事项就占这一段；电脑上也能拖这个框的上下边缘。\n\n#### 文件夹和标签\n\n- 标了星的事项还没有单独的一页时，“接下来”里有提示，点一下就能添加“标星”页面；“设置 → 页面”里可以直接去添加插件的页面。\n- 电脑上可以把事项拖到左栏的“今天”“明天”等筛选页面上：改到那天截止，或标上星、加上标签、移进文件夹。\n\n#### 提醒\n\n- 几个事项定在同一时刻提醒时，只响一次、收在一起，不再接连弹出好几条；邮件、QQ、群机器人和 Webhook 也合成一条发送。\n\n#### 插件\n\n- 插件能连接更多网站：不允许网页读取的（如各家的日历服务器），由 NextTodo 代为请求，仍限于安装时写明的那些。\n\n#### AI 和 agent\n\n- AI 添加和整理事项更准：“周五”“下周三”是哪天由程序查，不靠 AI 推算；漏写了原文里的日期、钟点、提醒或链接时，自动再核对一次；发给 AI 的说明只留用得上的部分，更省 token。\n\n#### 账号和同步\n\n- 网盘拒绝请求时，提示写明网盘给出的原因，如坚果云的流量已用完、请求过于频繁、设备时间不准。\n\n#### App\n\n- 隐私锁的“启动时锁定”改为“打开时锁定”：电脑上关掉窗口后再打开，也要先解锁。\n- macOS 上关掉主窗口后，程序坞里不再有 NextTodo 的图标，只留在菜单栏里，打开主窗口时回来。\n\n### 修复\n\n#### 事项\n\n- 修复描述超过 20000 个字时，关掉详情后写的内容全部丢失的问题：过长的文字改为存成附件。\n\n#### 小组件和小窗\n\n- 修复 Android 上打开快速添加小窗时，偶尔整个屏幕变成一片底色，看不到后面的 App 的问题。\n\n#### AI 和 agent\n\n- 修复 AI 添加把说到已有事项的话当成要修改它、不添加事项的问题：现在都会新建，要改已有的用“AI 修改”。\n- 修复用过“AI 总结”后，打开 AI 整理的“调用记录”出错的问题。\n\n#### App\n\n- 修复 Windows 上窗口一再卡住，几秒到一两分钟没有反应，有时整台电脑也跟着卡，本机模式下还反复提示“无法连接 App 内置的服务端”的问题；滚动列表、拉大拉小窗口时最明显，只有二三十项也会。\n- 修复 App 内置的服务端没有回应时，“读取同步的状态失败”每隔几秒就弹一次的问题，现在只提示一次。\n- 修复 Windows 上更新时，杀毒软件等程序正好在读 NextTodo 的主程序，安装就中止，App 也没有再打开的问题。\n- 修复 iOS App 里操作后，或在插件的输入框里打字时，页面会放大、双击才恢复原样的问题。\n\n---\n\n### New features\n\n#### Calendar\n\n- The timeline zooms: pinch on phones, turn the wheel with Ctrl held (⌘ on a Mac) or pinch the trackpad on computers; zoomed out, a whole day fits the screen.\n\n#### Plugins\n\n- Plugins can add shortcuts: long-press the app's icon (on a computer, right-click the tray icon) and a small window of the plugin's comes up, to log an expense or check in, without opening NextTodo (on iPhone, NextTodo opens first); on Android one can be dragged onto the home screen as an icon of its own. Once the plugin has been updated.\n\n#### AI and agents\n\n- \"Edit with AI\", in place of \"Re-add with AI\": write \"move to Friday 3 pm\" or \"split into steps\" from a task's menu or \"More\" in its details, and AI changes that task directly, with undo; leave it empty to have the task redone from what it says. In batch mode it works on several at once.\n\n#### Apps\n\n- On macOS and Windows, a global shortcut can open the main window too, set in \"Settings → System\" beside the one for the mini window.\n\n### Improvements\n\n#### Tasks\n\n- Dropping a repeating task first asks whether to skip only this time or to stop it for good.\n- The button at the bottom of a task's details is now \"Save\" rather than \"Done\": it closes them, so a task isn't checked off by mistake; to check it off, tap the circle left of its title, or \"Done\" under \"More\".\n- Recap can list what is still to be done too: turn on \"Tasks to do\" in its filter for a weekly report with what comes next, or go a week ahead for next week's plan, to copy as text or have AI write up.\n\n#### Next\n\n- Once a repeating task is done, Next lists its next time at once rather than the next day; turn this off in \"Settings → Lists and adding\" to have it as before.\n- The filter's \"Due\" can go any number of days ahead and list tasks with no due date too, on filter pages and Next widgets as well.\n\n#### Calendar\n\n- On phones too, a stretch of the timeline can be picked: the \"+\" box a tap makes has a dot at its top and bottom to drag it longer by, and the task you add takes up that span; on computers, drag the box's edges.\n\n#### Folders and tags\n\n- When starred tas\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-13f51a29.ipa",
+          "size": 13303332,
+          "buildVersion": "1491",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.8.1491",
+      "versionDate": "2026-12-29T02:27:57Z",
+      "versionDescription": "### 新功能\n\n#### 日历\n\n- 时间轴可以缩放：手机上两指张开、捏拢，电脑上按住 Ctrl（Mac 上 ⌘）滚滚轮或在触控板上捏合，缩小了一屏看完一天。\n\n#### 插件\n\n- 插件能做快捷入口：长按 App 图标（电脑上右键点托盘图标），直接弹出插件的小窗口，记一笔、打个卡，不用打开 NextTodo（iPhone 上先打开它）；Android 上还能拖到桌面上单独成一个图标。插件更新后才有。\n\n#### AI 和 agent\n\n- 新增“AI 修改”，代替“AI 重新添加”：在事项的菜单或详情的“更多”里写一句“改到周五下午三点”“拆成几步”，AI 直接改这一项，可以撤销；不写就重新整理一遍。批量操作里也能选几项一起改。\n\n#### App\n\n- macOS 和 Windows 上新增打开主窗口的全局快捷键，和弹出小窗的一起在“设置 → 系统”里设。\n\n### 改进\n\n#### 事项\n\n- 给重复的事项点“放弃”时，先问是只跳过这一次，还是以后都不做。\n- 事项详情底部的“完成”改为“保存”，点它关闭详情，不再容易误把事项标为完成；要完成它，点标题左边的圆圈，或“更多”里的“完成”。\n- “回顾”可以连待办的一起列出：点筛选按钮打开“待办的事项”，写周报时带上接下来要做的，翻到下一周就是下周的计划，一样能复制成文字、让 AI 总结。\n\n#### 接下来\n\n- 重复事项做完后，“接下来”立即列出下一次，不再等到第二天；想照旧的，在“设置 → 列表和添加”里关掉。\n- 筛选里的“截止”可以改成任意天数以内，也可以把没有截止的一起列上，筛选页面和“接下来”小组件同样能选。\n\n#### 日历\n\n- 手机的时间轴上也能选出从几点到几点：点空白处出现的“+”框上下各有一个圆点，按住拖长，加的事项就占这一段；电脑上也能拖这个框的上下边缘。\n\n#### 文件夹和标签\n\n- 标了星的事项还没有单独的一页时，“接下来”里有提示，点一下就能添加“标星”页面；“设置 → 页面”里可以直接去添加插件的页面。\n- 电脑上可以把事项拖到左栏的“今天”“明天”等筛选页面上：改到那天截止，或标上星、加上标签、移进文件夹。\n\n#### 提醒\n\n- 几个事项定在同一时刻提醒时，只响一次、收在一起，不再接连弹出好几条；邮件、QQ、群机器人和 Webhook 也合成一条发送。\n\n#### 插件\n\n- 插件能连接更多网站：不允许网页读取的（如各家的日历服务器），由 NextTodo 代为请求，仍限于安装时写明的那些。\n\n#### AI 和 agent\n\n- AI 添加和整理事项更准：“周五”“下周三”是哪天由程序查，不靠 AI 推算；漏写了原文里的日期、钟点、提醒或链接时，自动再核对一次；发给 AI 的说明只留用得上的部分，更省 token。\n\n#### 账号和同步\n\n- 网盘拒绝请求时，提示写明网盘给出的原因，如坚果云的流量已用完、请求过于频繁、设备时间不准。\n\n#### App\n\n- 隐私锁的“启动时锁定”改为“打开时锁定”：电脑上关掉窗口后再打开，也要先解锁。\n- macOS 上关掉主窗口后，程序坞里不再有 NextTodo 的图标，只留在菜单栏里，打开主窗口时回来。\n\n### 修复\n\n#### 事项\n\n- 修复描述超过 20000 个字时，关掉详情后写的内容全部丢失的问题：过长的文字改为存成附件。\n\n#### 小组件和小窗\n\n- 修复 Android 上打开快速添加小窗时，偶尔整个屏幕变成一片底色，看不到后面的 App 的问题。\n\n#### AI 和 agent\n\n- 修复 AI 添加把说到已有事项的话当成要修改它、不添加事项的问题：现在都会新建，要改已有的用“AI 修改”。\n- 修复用过“AI 总结”后，打开 AI 整理的“调用记录”出错的问题。\n\n#### App\n\n- 修复 Windows 上窗口一再卡住，几秒到一两分钟没有反应，有时整台电脑也跟着卡，本机模式下还反复提示“无法连接 App 内置的服务端”的问题；滚动列表、拉大拉小窗口时最明显，只有二三十项也会。\n- 修复 App 内置的服务端没有回应时，“读取同步的状态失败”每隔几秒就弹一次的问题，现在只提示一次。\n- 修复 Windows 上更新时，杀毒软件等程序正好在读 NextTodo 的主程序，安装就中止，App 也没有再打开的问题。\n- 修复 iOS App 里操作后，或在插件的输入框里打字时，页面会放大、双击才恢复原样的问题。\n\n---\n\n### New features\n\n#### Calendar\n\n- The timeline zooms: pinch on phones, turn the wheel with Ctrl held (⌘ on a Mac) or pinch the trackpad on computers; zoomed out, a whole day fits the screen.\n\n#### Plugins\n\n- Plugins can add shortcuts: long-press the app's icon (on a computer, right-click the tray icon) and a small window of the plugin's comes up, to log an expense or check in, without opening NextTodo (on iPhone, NextTodo opens first); on Android one can be dragged onto the home screen as an icon of its own. Once the plugin has been updated.\n\n#### AI and agents\n\n- \"Edit with AI\", in place of \"Re-add with AI\": write \"move to Friday 3 pm\" or \"split into steps\" from a task's menu or \"More\" in its details, and AI changes that task directly, with undo; leave it empty to have the task redone from what it says. In batch mode it works on several at once.\n\n#### Apps\n\n- On macOS and Windows, a global shortcut can open the main window too, set in \"Settings → System\" beside the one for the mini window.\n\n### Improvements\n\n#### Tasks\n\n- Dropping a repeating task first asks whether to skip only this time or to stop it for good.\n- The button at the bottom of a task's details is now \"Save\" rather than \"Done\": it closes them, so a task isn't checked off by mistake; to check it off, tap the circle left of its title, or \"Done\" under \"More\".\n- Recap can list what is still to be done too: turn on \"Tasks to do\" in its filter for a weekly report with what comes next, or go a week ahead for next week's plan, to copy as text or have AI write up.\n\n#### Next\n\n- Once a repeating task is done, Next lists its next time at once rather than the next day; turn this off in \"Settings → Lists and adding\" to have it as before.\n- The filter's \"Due\" can go any number of days ahead and list tasks with no due date too, on filter pages and Next widgets as well.\n\n#### Calendar\n\n- On phones too, a stretch of the timeline can be picked: the \"+\" box a tap makes has a dot at its top and bottom to drag it longer by, and the task you add takes up that span; on computers, drag the box's edges.\n\n#### Folders and tags\n\n- When starred tas\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-13f51a29.ipa",
+      "size": 13303332,
+      "minOSVersion": "16.4"
+    },
     {
       "name": "Neutrino",
       "bundleIdentifier": "io.github.iffix.neutrino",
@@ -190,38 +439,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "PandaTv",
-      "bundleIdentifier": "app.panda.ios",
-      "developerName": "7788dev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.20 (Build 35) · 2026-12-29 01:05\n\n## 本次更新亮点（桌面 1.2.21 / Android 1.2.20 / iOS 1.2.20 / TV 1.2.14）\n\n### 电视直播与自定义 IPTV 直播源\n\n- **在电脑、手机和平板上看直播**　打开「直播」即可浏览 16 个央视频道和 13 个卫视频道。手机和平板选台后开始播放，平板横屏时可在画面右侧换台。支持按分组浏览、搜索频道，并记住每个直播源上次选中的频道。[#75](https://github.com/7788dev/PandaTv/issues/75)\n- **添加自己的直播源**　在「设置 → 管理直播源」中添加订阅链接，或粘贴 M3U、TXT、含 `lives` 的 TVBox 配置。可编辑、刷新、切换、停用和删除自定义源。刷新时如果部分子列表读取失败，会保留原有频道。\n- **回放与回到直播**　可在当前线路允许的时间范围内拖动回看。提供兼容回放模板的直播源还可按日期选择已结束的半小时时段，最长 7 天。点「回到直播」返回实时画面。频道可用性和回放范围取决于直播源。\n\n[桌面直播](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-desktop.webp) · [平板横屏换台](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-wide-detail-tablet.webp) · [手机回放](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-inline-replay-phone.webp)\n\n### 手机与平板\n\n- **Android 平板横屏**　修复部分平板在放大系统显示尺寸后被识别为手机、首页固定为竖屏的问题。横屏或弹出键盘导致可用高度变小时，宽度足够的平板仍保留平板布局。[#76](https://github.com/7788dev/PandaTv/issues/76)\n- **iPhone 与 iPad**　本次通用 IPA 为 1.2.20（构建号 35），包含直播入口、直播源管理和直播播放支持。改进爱看线路加载、视频定位及切换线路时的进度恢复。\n- **点播断流恢复**　内置点播直链在播放中失效时，会尝试为同一部影片、同一集重新获取地址并从中断位置续播。\n\n### 播放、历史与收藏\n\n- **全屏时钟**　电脑、手机、平板和 Android TV 在全屏点播或直播时，可在右上角查看系统时间。默认随播放控件显示，在「设置 → 播放 → 全屏时钟」中可选「常驻显示」或「关闭」。电视端按遥控器确认键循环切换。[#78](https://github.com/7788dev/PandaTv/issues/78)\n- **桌面播放**　改善拖动进度条后长时间等待的问题，避免切换线路后旧请求覆盖新的视频分片。\n- **历史与收藏**　修复同一影片有多条观看记录时，重启后片名或影片信息可能丢失的问题，覆盖 Android TV。手机和平板在同步大量历史后分批显示记录，减少滚动时的卡顿。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.21-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.21-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.21-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.21-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.21-linux-amd64.deb` | `sudo apt install ./Panda-1.2.21-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.20.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.20-unsigned.ipa` | 通用真机 IPA，构建号 35，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.14.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [正式构建](https://github.com/7788dev/PandaTv/actions/runs/52339583858) 涵盖各端打包和校验。\n- 本地通过 647 项单元测试、78 项发布工具测试和 49 项桌面离线回归。Android 手机与平板通过 32 项单元测试，Android TV 通过 388 项单元测试。\n- 移动端 Chromium 和 WebKit 回归通过 234 项，另有 30 项按平台跳过，覆盖直播、时钟显示模式、设置保存和全屏锁定。旧版 WebKit 启动与布局检查通过。\n\n**完整提交对比** [v1.2.20…v1.2.21](https://github.com/7788dev/PandaTv/compare/v1.2.20...v1.2.21)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.20",
-          "date": "2026-12-28T17:05:24Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.21 / Android 1.2.20 / iOS 1.2.20 / TV 1.2.14）\n\n### 电视直播与自定义 IPTV 直播源\n\n- **在电脑、手机和平板上看直播**　打开「直播」即可浏览 16 个央视频道和 13 个卫视频道。手机和平板选台后开始播放，平板横屏时可在画面右侧换台。支持按分组浏览、搜索频道，并记住每个直播源上次选中的频道。[#75](https://github.com/7788dev/PandaTv/issues/75)\n- **添加自己的直播源**　在「设置 → 管理直播源」中添加订阅链接，或粘贴 M3U、TXT、含 `lives` 的 TVBox 配置。可编辑、刷新、切换、停用和删除自定义源。刷新时如果部分子列表读取失败，会保留原有频道。\n- **回放与回到直播**　可在当前线路允许的时间范围内拖动回看。提供兼容回放模板的直播源还可按日期选择已结束的半小时时段，最长 7 天。点「回到直播」返回实时画面。频道可用性和回放范围取决于直播源。\n\n[桌面直播](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-desktop.webp) · [平板横屏换台](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-wide-detail-tablet.webp) · [手机回放](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-inline-replay-phone.webp)\n\n### 手机与平板\n\n- **Android 平板横屏**　修复部分平板在放大系统显示尺寸后被识别为手机、首页固定为竖屏的问题。横屏或弹出键盘导致可用高度变小时，宽度足够的平板仍保留平板布局。[#76](https://github.com/7788dev/PandaTv/issues/76)\n- **iPhone 与 iPad**　本次通用 IPA 为 1.2.20（构建号 35），包含直播入口、直播源管理和直播播放支持。改进爱看线路加载、视频定位及切换线路时的进度恢复。\n- **点播断流恢复**　内置点播直链在播放中失效时，会尝试为同一部影片、同一集重新获取地址并从中断位置续播。\n\n### 播放、历史与收藏\n\n- **全屏时钟**　电脑、手机、平板和 Android TV 在全屏点播或直播时，可在右上角查看系统时间。默认随播放控件显示，在「设置 → 播放 → 全屏时钟」中可选「常驻显示」或「关闭」。电视端按遥控器确认键循环切换。[#78](https://github.com/7788dev/PandaTv/issues/78)\n- **桌面播放**　改善拖动进度条后长时间等待的问题，避免切换线路后旧请求覆盖新的视频分片。\n- **历史与收藏**　修复同一影片有多条观看记录时，重启后片名或影片信息可能丢失的问题，覆盖 Android TV。手机和平板在同步大量历史后分批显示记录，减少滚动时的卡顿。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.21-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.21-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.21-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.21-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.21-linux-amd64.deb` | `sudo apt install ./Panda-1.2.21-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.20.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.20-unsigned.ipa` | 通用真机 IPA，构建号 35，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.14.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [正式构建](https://github.com/7788dev/PandaTv/actions/runs/52339583858) 涵盖各端打包和校验。\n- 本地通过 647 项单元测试、78 项发布工具测试和 49 项桌面离线回归。Android 手机与平板通过 32 项单元测试，Android TV 通过 388 项单元测试。\n- 移动端 Chromium 和 WebKit 回归通过 234 项，另有 30 项按平台跳过，覆盖直播、时钟显示模式、设置保存和全屏锁定。旧版 WebKit 启动与布局检查通过。\n\n**完整提交对比** [v1.2.20…v1.2.21](https://github.com/7788dev/PandaTv/compare/v1.2.20...v1.2.21)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-7f6033d9.ipa",
-          "size": 4116390,
-          "buildVersion": "35",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.20",
-      "versionDate": "2026-12-28T17:05:24Z",
-      "versionDescription": "## 本次更新亮点（桌面 1.2.21 / Android 1.2.20 / iOS 1.2.20 / TV 1.2.14）\n\n### 电视直播与自定义 IPTV 直播源\n\n- **在电脑、手机和平板上看直播**　打开「直播」即可浏览 16 个央视频道和 13 个卫视频道。手机和平板选台后开始播放，平板横屏时可在画面右侧换台。支持按分组浏览、搜索频道，并记住每个直播源上次选中的频道。[#75](https://github.com/7788dev/PandaTv/issues/75)\n- **添加自己的直播源**　在「设置 → 管理直播源」中添加订阅链接，或粘贴 M3U、TXT、含 `lives` 的 TVBox 配置。可编辑、刷新、切换、停用和删除自定义源。刷新时如果部分子列表读取失败，会保留原有频道。\n- **回放与回到直播**　可在当前线路允许的时间范围内拖动回看。提供兼容回放模板的直播源还可按日期选择已结束的半小时时段，最长 7 天。点「回到直播」返回实时画面。频道可用性和回放范围取决于直播源。\n\n[桌面直播](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-desktop.webp) · [平板横屏换台](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-wide-detail-tablet.webp) · [手机回放](https://github.com/7788dev/PandaTv/blob/v1.2.21/docs/screenshots/live-inline-replay-phone.webp)\n\n### 手机与平板\n\n- **Android 平板横屏**　修复部分平板在放大系统显示尺寸后被识别为手机、首页固定为竖屏的问题。横屏或弹出键盘导致可用高度变小时，宽度足够的平板仍保留平板布局。[#76](https://github.com/7788dev/PandaTv/issues/76)\n- **iPhone 与 iPad**　本次通用 IPA 为 1.2.20（构建号 35），包含直播入口、直播源管理和直播播放支持。改进爱看线路加载、视频定位及切换线路时的进度恢复。\n- **点播断流恢复**　内置点播直链在播放中失效时，会尝试为同一部影片、同一集重新获取地址并从中断位置续播。\n\n### 播放、历史与收藏\n\n- **全屏时钟**　电脑、手机、平板和 Android TV 在全屏点播或直播时，可在右上角查看系统时间。默认随播放控件显示，在「设置 → 播放 → 全屏时钟」中可选「常驻显示」或「关闭」。电视端按遥控器确认键循环切换。[#78](https://github.com/7788dev/PandaTv/issues/78)\n- **桌面播放**　改善拖动进度条后长时间等待的问题，避免切换线路后旧请求覆盖新的视频分片。\n- **历史与收藏**　修复同一影片有多条观看记录时，重启后片名或影片信息可能丢失的问题，覆盖 Android TV。手机和平板在同步大量历史后分批显示记录，减少滚动时的卡顿。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.21-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.21-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.21-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.21-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.21-linux-amd64.deb` | `sudo apt install ./Panda-1.2.21-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.20.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.20-unsigned.ipa` | 通用真机 IPA，构建号 35，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.14.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [正式构建](https://github.com/7788dev/PandaTv/actions/runs/52339583858) 涵盖各端打包和校验。\n- 本地通过 647 项单元测试、78 项发布工具测试和 49 项桌面离线回归。Android 手机与平板通过 32 项单元测试，Android TV 通过 388 项单元测试。\n- 移动端 Chromium 和 WebKit 回归通过 234 项，另有 30 项按平台跳过，覆盖直播、时钟显示模式、设置保存和全屏锁定。旧版 WebKit 启动与布局检查通过。\n\n**完整提交对比** [v1.2.20…v1.2.21](https://github.com/7788dev/PandaTv/compare/v1.2.20...v1.2.21)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-7f6033d9.ipa",
-      "size": 4116390,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "Sshairy",
       "bundleIdentifier": "dev.sshairy.sshairy",
       "developerName": "Marchen-orz",
@@ -284,77 +501,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/AltLoad-12bf3280.ipa",
       "size": 20386124,
       "minOSVersion": "17.4"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.6 · 2026-12-28 22:56\n\n1.修改：修改一些内容",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.3.6",
-          "date": "2026-12-28T14:56:58Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
-          "size": 69202119,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.5",
-          "date": "2026-12-28T07:43:01Z",
-          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
-          "size": 69128217,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:52:38Z",
-          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
-          "size": 70370411,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "date": "2026-12-26T07:32:42Z",
-          "localizedDescription": "1.改进：下架应用 图标显示",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
-          "size": 70289665,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.2",
-          "date": "2026-12-25T17:37:06Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
-          "size": 70257601,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.1",
-          "date": "2026-12-24T08:51:23Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-deea0d0b.ipa",
-          "size": 70117452,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.3.6",
-      "versionDate": "2026-12-28T14:56:58Z",
-      "versionDescription": "1.修改：修改一些内容",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
-      "size": 69202119,
-      "minOSVersion": "16.0"
     },
     {
       "name": "CarWithin",
@@ -515,38 +661,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DSH-Tether-ab6cb81a.ipa",
       "size": 7020310,
       "minOSVersion": "14.0"
-    },
-    {
-      "name": "DieHao",
-      "bundleIdentifier": "com.ldjx.accountmanager",
-      "developerName": "ldjx7",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.18 (Build 0.9.18) · 2026-12-28 17:26\n\n- release: v0.9.18 修复 Muse 连接 GitHub 授权拦截、多活动抽奖并存、赞助商弹窗优化与热更字段透传\n\n## 版本说明与可验证性\n- **源码提交**：`58ac3cf892e4cd50cbb59d258458f449fdb88c24`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.18-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.18-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
-      "tintColor": "#DIEHAO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.18",
-          "date": "2026-12-28T09:26:13Z",
-          "localizedDescription": "- release: v0.9.18 修复 Muse 连接 GitHub 授权拦截、多活动抽奖并存、赞助商弹窗优化与热更字段透传\n\n## 版本说明与可验证性\n- **源码提交**：`58ac3cf892e4cd50cbb59d258458f449fdb88c24`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.18-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.18-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-50f44ddf.ipa",
-          "size": 24192327,
-          "buildVersion": "0.9.18",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.18",
-      "versionDate": "2026-12-28T09:26:13Z",
-      "versionDescription": "- release: v0.9.18 修复 Muse 连接 GitHub 授权拦截、多活动抽奖并存、赞助商弹窗优化与热更字段透传\n\n## 版本说明与可验证性\n- **源码提交**：`58ac3cf892e4cd50cbb59d258458f449fdb88c24`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包已单独发布至 [叠号社区版 v0.9.18-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.18-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-50f44ddf.ipa",
-      "size": 24192327,
-      "minOSVersion": "16.0"
     },
     {
       "name": "PiPixiv",
@@ -838,38 +952,6 @@
       "versionDescription": "## What's Changed\n* chore(deps): upgrade Expo SDK 58 dependencies and security baseline by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/182\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.210...v1.0.211",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-8bc33d25.ipa",
       "size": 66478843,
-      "minOSVersion": "16.4"
-    },
-    {
-      "name": "NextTodo",
-      "bundleIdentifier": "cn.juniexd.nexttodo",
-      "developerName": "JunieXD",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.7.1448 (Build 1448) · 2026-12-28 01:33\n\n### 新功能\n\n#### AI 和 agent\n\n- AI 添加和 AI 整理事项能让插件来做，比如写“加一个习惯：每天喝水 8 杯”，确认后由“习惯打卡”添加，可以整个撤销，也可以在插件的详情页设成“直接执行”或“不使用”。\n\n### 改进\n\n#### 事项\n\n- 英文界面里，轮班选哪几天的一行改叫“Days of the cycle”，原来的“Days on”看不懂。\n- 上下挨着的两项，下面一项在等上面一项时，中间有线连起来：“接下来”、筛选页面、日历和“日程”里都有。\n- “接下来”里展开的后续、详情里的前置和后续，截止和“完成后可做”“另需……”一起写在标题下面，不再只写其中一样。\n\n#### 接下来\n\n- “接下来”也能按标签分组或不分组，和筛选页面一样。\n\n#### 日历\n\n- 选中那天的列表里，做完和放弃的都收在“已完成”一组，“日程”里只有还没做的；原来截止在那天的，做完了仍留在“日程”。\n\n#### 文件夹和标签\n\n- “添加筛选页面”的“常用”里有“标星”，点一下就多一页，只列标了星的事项。\n\n#### 提醒\n\n- 批量操作的“更多”里有“提醒…”，给选中的几项一起设提醒。\n- 从没用过提醒的人第一次给事项设了几点时，“接下来”里有一张提示：截止到了不会自动提醒，可以当场设一个。\n\n#### 小组件和小窗\n\n- 电脑桌面上的“接下来”小组件能选分组，每个各自设。\n\n#### 插件\n\n- 插件接口升到 1.9。\n- 插件卡片上的按钮可以直接打开插件的某一页，比如新建一条、打开其中一条，在小组件、电脑的小窗和别的插件的页面里都行。\n- 再点左栏里插件的同一条，插件的页面回到那一条；原来页面走到别处后，再点没有反应。\n- 插件可以把自己的声音交给 NextTodo 播，和别的声音一样响。\n\n#### App\n\n- 设置里多了一页“声音和触感”：完成音效和每个会出声的插件各有一条响度滑杆，从静音到响一倍，“完成音效”和“触感反馈”也移到了这里。\n- 各种完成音效和主题的音效调成一样响，不再有的轻、有的响。\n\n### 修复\n\n#### 事项\n\n- 系统 WebView 版本较旧的手机上，详情里标题很长的前置、后续不再盖住日期和移除按钮。\n- 同一天第二次完成重复事项时，“接下来”末尾的“今天已完成 N 项”不再先变少、再变多。\n\n#### 插件\n\n- Android 手机换了字体时，打开插件的页面，文字不再先用别的字体显示、再变过来。\n- 鸿蒙上打开 App 后还没碰过屏幕时，插件的声音也能响，比如番茄钟刚好到点。\n\n#### 外观\n\n- 底部栏两端选中的标记对准图标和文字：玻璃主题不悬浮时的圆块，和纸张这类主题悬浮时的下划线。\n- 系统 WebView 版本较旧的 Android 手机上，页面也铺到状态栏和导航栏下面，玻璃等主题的背景不再断成两截。\n\n#### App\n\n- Android 14 及以前、系统 WebView 版本较新的手机上，页面上下不再多空出一条，添加框和键盘之间不再有缝。\n\n---\n\n### New features\n\n#### AI and agents\n\n- AI add and AI organize can have your plugins do the work, as in \"Add a habit: 8 glasses of water a day\", which Habits adds once you confirm and which can be undone as a whole; a plugin's page can set it to \"Run right away\" or \"Never\".\n\n### Improvements\n\n#### Tasks\n\n- For shifts, the row for the days you work is called \"Days of the cycle\" instead of \"Days on\".\n- Two tasks right after one another are joined by a line where the second waits for the first: in Next, filter pages, the calendar and the agenda.\n- Follow-ups shown in Next, and prerequisites and follow-ups in a task's details, say under the title both when they are due and what they wait for, no longer only one of the two.\n\n#### Next\n\n- Next can be grouped by tag or not at all too, as filter pages can.\n\n#### Calendar\n\n- In the list of the day picked, everything done or dropped is under \"Done\", and \"Agenda\" has only what is left to do; before, tasks due that day stayed under \"Agenda\" once done.\n\n#### Folders and tags\n\n- \"Add a filter page\" has \"Starred\" under \"Common\": one tap makes a page of the tasks with a star.\n\n#### Reminders\n\n- \"Reminders…\" under \"More\" in batch actions sets the reminders of several tasks at once.\n- The first time you have a task due at a time and have never used reminders, a tip in Next says that a due time doesn't remind you of itself, with a button to set a reminder.\n\n#### Widgets and quick windows\n\n- Each Next widget on a computer's desktop has its own grouping.\n\n#### Plugins\n\n- The plugin API is now 1.9.\n- Buttons on a plugin's card can open a page of the plugin directly, to add something or to see one thing on the card, say: in widgets, in the computer's menu bar window and on other plugins' pages.\n- Tapping the item of a plugin already chosen in the sidebar takes its page back to that item; before, once the page had gone elsewhere, nothing happened.\n- A plugin can have NextTodo play its sounds, as loud as the others.\n\n#### Apps\n\n- The settings have a new page, \"Sound and haptics\", with a slider for how loud the sound when done and each plugin's sounds are, from muted to twice as loud; \"Sound when done\" and \"Haptic feedback\" moved there too.\n- The sounds when done, themes' included, are now equally loud.\n\n### Fixes\n\n#### Tasks\n\n- On phones with an older system WebView, long titles of prerequisites and follow-ups in a task's details no longer cover the date and the remove button.\n- Completing a repeating task a second time in a day no longer makes \"N done today\" at the end of Next drop for a moment before it goes up.\n\n#### Plugins\n\n- On Android phones with a font of their own, a plugin's page no longer shows its text in another font first.\n- On\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
-      "tintColor": "#NEXTTODO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.7.1448",
-          "date": "2026-12-27T17:33:11Z",
-          "localizedDescription": "### 新功能\n\n#### AI 和 agent\n\n- AI 添加和 AI 整理事项能让插件来做，比如写“加一个习惯：每天喝水 8 杯”，确认后由“习惯打卡”添加，可以整个撤销，也可以在插件的详情页设成“直接执行”或“不使用”。\n\n### 改进\n\n#### 事项\n\n- 英文界面里，轮班选哪几天的一行改叫“Days of the cycle”，原来的“Days on”看不懂。\n- 上下挨着的两项，下面一项在等上面一项时，中间有线连起来：“接下来”、筛选页面、日历和“日程”里都有。\n- “接下来”里展开的后续、详情里的前置和后续，截止和“完成后可做”“另需……”一起写在标题下面，不再只写其中一样。\n\n#### 接下来\n\n- “接下来”也能按标签分组或不分组，和筛选页面一样。\n\n#### 日历\n\n- 选中那天的列表里，做完和放弃的都收在“已完成”一组，“日程”里只有还没做的；原来截止在那天的，做完了仍留在“日程”。\n\n#### 文件夹和标签\n\n- “添加筛选页面”的“常用”里有“标星”，点一下就多一页，只列标了星的事项。\n\n#### 提醒\n\n- 批量操作的“更多”里有“提醒…”，给选中的几项一起设提醒。\n- 从没用过提醒的人第一次给事项设了几点时，“接下来”里有一张提示：截止到了不会自动提醒，可以当场设一个。\n\n#### 小组件和小窗\n\n- 电脑桌面上的“接下来”小组件能选分组，每个各自设。\n\n#### 插件\n\n- 插件接口升到 1.9。\n- 插件卡片上的按钮可以直接打开插件的某一页，比如新建一条、打开其中一条，在小组件、电脑的小窗和别的插件的页面里都行。\n- 再点左栏里插件的同一条，插件的页面回到那一条；原来页面走到别处后，再点没有反应。\n- 插件可以把自己的声音交给 NextTodo 播，和别的声音一样响。\n\n#### App\n\n- 设置里多了一页“声音和触感”：完成音效和每个会出声的插件各有一条响度滑杆，从静音到响一倍，“完成音效”和“触感反馈”也移到了这里。\n- 各种完成音效和主题的音效调成一样响，不再有的轻、有的响。\n\n### 修复\n\n#### 事项\n\n- 系统 WebView 版本较旧的手机上，详情里标题很长的前置、后续不再盖住日期和移除按钮。\n- 同一天第二次完成重复事项时，“接下来”末尾的“今天已完成 N 项”不再先变少、再变多。\n\n#### 插件\n\n- Android 手机换了字体时，打开插件的页面，文字不再先用别的字体显示、再变过来。\n- 鸿蒙上打开 App 后还没碰过屏幕时，插件的声音也能响，比如番茄钟刚好到点。\n\n#### 外观\n\n- 底部栏两端选中的标记对准图标和文字：玻璃主题不悬浮时的圆块，和纸张这类主题悬浮时的下划线。\n- 系统 WebView 版本较旧的 Android 手机上，页面也铺到状态栏和导航栏下面，玻璃等主题的背景不再断成两截。\n\n#### App\n\n- Android 14 及以前、系统 WebView 版本较新的手机上，页面上下不再多空出一条，添加框和键盘之间不再有缝。\n\n---\n\n### New features\n\n#### AI and agents\n\n- AI add and AI organize can have your plugins do the work, as in \"Add a habit: 8 glasses of water a day\", which Habits adds once you confirm and which can be undone as a whole; a plugin's page can set it to \"Run right away\" or \"Never\".\n\n### Improvements\n\n#### Tasks\n\n- For shifts, the row for the days you work is called \"Days of the cycle\" instead of \"Days on\".\n- Two tasks right after one another are joined by a line where the second waits for the first: in Next, filter pages, the calendar and the agenda.\n- Follow-ups shown in Next, and prerequisites and follow-ups in a task's details, say under the title both when they are due and what they wait for, no longer only one of the two.\n\n#### Next\n\n- Next can be grouped by tag or not at all too, as filter pages can.\n\n#### Calendar\n\n- In the list of the day picked, everything done or dropped is under \"Done\", and \"Agenda\" has only what is left to do; before, tasks due that day stayed under \"Agenda\" once done.\n\n#### Folders and tags\n\n- \"Add a filter page\" has \"Starred\" under \"Common\": one tap makes a page of the tasks with a star.\n\n#### Reminders\n\n- \"Reminders…\" under \"More\" in batch actions sets the reminders of several tasks at once.\n- The first time you have a task due at a time and have never used reminders, a tip in Next says that a due time doesn't remind you of itself, with a button to set a reminder.\n\n#### Widgets and quick windows\n\n- Each Next widget on a computer's desktop has its own grouping.\n\n#### Plugins\n\n- The plugin API is now 1.9.\n- Buttons on a plugin's card can open a page of the plugin directly, to add something or to see one thing on the card, say: in widgets, in the computer's menu bar window and on other plugins' pages.\n- Tapping the item of a plugin already chosen in the sidebar takes its page back to that item; before, once the page had gone elsewhere, nothing happened.\n- A plugin can have NextTodo play its sounds, as loud as the others.\n\n#### Apps\n\n- The settings have a new page, \"Sound and haptics\", with a slider for how loud the sound when done and each plugin's sounds are, from muted to twice as loud; \"Sound when done\" and \"Haptic feedback\" moved there too.\n- The sounds when done, themes' included, are now equally loud.\n\n### Fixes\n\n#### Tasks\n\n- On phones with an older system WebView, long titles of prerequisites and follow-ups in a task's details no longer cover the date and the remove button.\n- Completing a repeating task a second time in a day no longer makes \"N done today\" at the end of Next drop for a moment before it goes up.\n\n#### Plugins\n\n- On Android phones with a font of their own, a plugin's page no longer shows its text in another font first.\n- On\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-c799db73.ipa",
-          "size": 13219739,
-          "buildVersion": "1448",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.7.1448",
-      "versionDate": "2026-12-27T17:33:11Z",
-      "versionDescription": "### 新功能\n\n#### AI 和 agent\n\n- AI 添加和 AI 整理事项能让插件来做，比如写“加一个习惯：每天喝水 8 杯”，确认后由“习惯打卡”添加，可以整个撤销，也可以在插件的详情页设成“直接执行”或“不使用”。\n\n### 改进\n\n#### 事项\n\n- 英文界面里，轮班选哪几天的一行改叫“Days of the cycle”，原来的“Days on”看不懂。\n- 上下挨着的两项，下面一项在等上面一项时，中间有线连起来：“接下来”、筛选页面、日历和“日程”里都有。\n- “接下来”里展开的后续、详情里的前置和后续，截止和“完成后可做”“另需……”一起写在标题下面，不再只写其中一样。\n\n#### 接下来\n\n- “接下来”也能按标签分组或不分组，和筛选页面一样。\n\n#### 日历\n\n- 选中那天的列表里，做完和放弃的都收在“已完成”一组，“日程”里只有还没做的；原来截止在那天的，做完了仍留在“日程”。\n\n#### 文件夹和标签\n\n- “添加筛选页面”的“常用”里有“标星”，点一下就多一页，只列标了星的事项。\n\n#### 提醒\n\n- 批量操作的“更多”里有“提醒…”，给选中的几项一起设提醒。\n- 从没用过提醒的人第一次给事项设了几点时，“接下来”里有一张提示：截止到了不会自动提醒，可以当场设一个。\n\n#### 小组件和小窗\n\n- 电脑桌面上的“接下来”小组件能选分组，每个各自设。\n\n#### 插件\n\n- 插件接口升到 1.9。\n- 插件卡片上的按钮可以直接打开插件的某一页，比如新建一条、打开其中一条，在小组件、电脑的小窗和别的插件的页面里都行。\n- 再点左栏里插件的同一条，插件的页面回到那一条；原来页面走到别处后，再点没有反应。\n- 插件可以把自己的声音交给 NextTodo 播，和别的声音一样响。\n\n#### App\n\n- 设置里多了一页“声音和触感”：完成音效和每个会出声的插件各有一条响度滑杆，从静音到响一倍，“完成音效”和“触感反馈”也移到了这里。\n- 各种完成音效和主题的音效调成一样响，不再有的轻、有的响。\n\n### 修复\n\n#### 事项\n\n- 系统 WebView 版本较旧的手机上，详情里标题很长的前置、后续不再盖住日期和移除按钮。\n- 同一天第二次完成重复事项时，“接下来”末尾的“今天已完成 N 项”不再先变少、再变多。\n\n#### 插件\n\n- Android 手机换了字体时，打开插件的页面，文字不再先用别的字体显示、再变过来。\n- 鸿蒙上打开 App 后还没碰过屏幕时，插件的声音也能响，比如番茄钟刚好到点。\n\n#### 外观\n\n- 底部栏两端选中的标记对准图标和文字：玻璃主题不悬浮时的圆块，和纸张这类主题悬浮时的下划线。\n- 系统 WebView 版本较旧的 Android 手机上，页面也铺到状态栏和导航栏下面，玻璃等主题的背景不再断成两截。\n\n#### App\n\n- Android 14 及以前、系统 WebView 版本较新的手机上，页面上下不再多空出一条，添加框和键盘之间不再有缝。\n\n---\n\n### New features\n\n#### AI and agents\n\n- AI add and AI organize can have your plugins do the work, as in \"Add a habit: 8 glasses of water a day\", which Habits adds once you confirm and which can be undone as a whole; a plugin's page can set it to \"Run right away\" or \"Never\".\n\n### Improvements\n\n#### Tasks\n\n- For shifts, the row for the days you work is called \"Days of the cycle\" instead of \"Days on\".\n- Two tasks right after one another are joined by a line where the second waits for the first: in Next, filter pages, the calendar and the agenda.\n- Follow-ups shown in Next, and prerequisites and follow-ups in a task's details, say under the title both when they are due and what they wait for, no longer only one of the two.\n\n#### Next\n\n- Next can be grouped by tag or not at all too, as filter pages can.\n\n#### Calendar\n\n- In the list of the day picked, everything done or dropped is under \"Done\", and \"Agenda\" has only what is left to do; before, tasks due that day stayed under \"Agenda\" once done.\n\n#### Folders and tags\n\n- \"Add a filter page\" has \"Starred\" under \"Common\": one tap makes a page of the tasks with a star.\n\n#### Reminders\n\n- \"Reminders…\" under \"More\" in batch actions sets the reminders of several tasks at once.\n- The first time you have a task due at a time and have never used reminders, a tip in Next says that a due time doesn't remind you of itself, with a button to set a reminder.\n\n#### Widgets and quick windows\n\n- Each Next widget on a computer's desktop has its own grouping.\n\n#### Plugins\n\n- The plugin API is now 1.9.\n- Buttons on a plugin's card can open a page of the plugin directly, to add something or to see one thing on the card, say: in widgets, in the computer's menu bar window and on other plugins' pages.\n- Tapping the item of a plugin already chosen in the sidebar takes its page back to that item; before, once the page had gone elsewhere, nothing happened.\n- A plugin can have NextTodo play its sounds, as loud as the others.\n\n#### Apps\n\n- The settings have a new page, \"Sound and haptics\", with a slider for how loud the sound when done and each plugin's sounds are, from muted to twice as loud; \"Sound when done\" and \"Haptic feedback\" moved there too.\n- The sounds when done, themes' included, are now equally loud.\n\n### Fixes\n\n#### Tasks\n\n- On phones with an older system WebView, long titles of prerequisites and follow-ups in a task's details no longer cover the date and the remove button.\n- Completing a repeating task a second time in a day no longer makes \"N done today\" at the end of Next drop for a moment before it goes up.\n\n#### Plugins\n\n- On Android phones with a font of their own, a plugin's page no longer shows its text in another font first.\n- On\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-c799db73.ipa",
-      "size": 13219739,
       "minOSVersion": "16.4"
     },
     {
@@ -1896,56 +1978,6 @@
       "minOSVersion": "16.0"
     },
     {
-      "name": "i短剧",
-      "bundleIdentifier": "com.local.STV",
-      "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "📖 应用介绍\n\ni短剧是一款面向 iOS / iPadOS 16.0+ 的跨端播放与阅读框架：支持多源短剧、长视频、小说与漫画，内置 QuickJS 插件沙箱、TVBox 配置、弹幕与字幕，播放器可在 AVPlayer 与 MPVKit 之间自动切换。项目以 GPL-3.0 开源，禁止付费分发。\n\niOS 安装包为未签名 IPA，需要自签或 TrollStore 安装。\n\n────────────────────\n📦 更新记录\n\nv1.0.38 (Build 39) · 2026-12-23 14:35\n\n### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/my-name-is-alan/iDuanJu/main/STV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#E85D75",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.38",
-          "date": "2026-12-23T06:35:32Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-efd949a8.ipa",
-          "size": 55813536,
-          "buildVersion": "39",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.37",
-          "date": "2026-12-20T19:11:09Z",
-          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页补齐自动同步与下拉强制刷新（#131）。\n  - 优化 Telegram 频道编辑排序模式并新增一键置顶，解决长列表拖动卡顿（#141）。\n  - 包含此前合入的 iOS 外挂字幕挂载（#148）、HLS 内嵌 `data:` 子清单与快进取消上游下载（#149）以及搜索栏失焦与转场修复（#144 / #146）。\n- **桌面端播放体验升级**：\n  - 新增「桌面全屏（保留系统任务栏）」模式（快捷键 `W` / `Esc` 或工具栏按钮切换，退出自动恢复原最大化状态）（#142），并在沉浸全屏顶栏补齐切季入口（#133）。\n\n---\n- **iOS**：包内版本 1.0.37 build 38（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.37-android（versionCode 137）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f5ebe115758bd78c87caee4da7492dc759cf4ab9\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/50663515291",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-29de3d07.ipa",
-          "size": 55802529,
-          "buildVersion": "38",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:04Z",
-          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-bc7aaa9e.ipa",
-          "size": 55789135,
-          "buildVersion": "37",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.38",
-      "versionDate": "2026-12-23T06:35:32Z",
-      "versionDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/i-efd949a8.ipa",
-      "size": 55813536,
-      "minOSVersion": "16.0"
-    },
-    {
       "name": "TreeNB",
       "bundleIdentifier": "com.openssai.app",
       "developerName": "SheldonJoO",
@@ -2176,38 +2208,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sonar-d2d8be71.ipa",
       "size": 4342147,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "MacroHard Todo",
-      "bundleIdentifier": "com.macrohardtodo.app",
-      "developerName": "lei-ctyh",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nMacroHard Todo 是本地优先的开源待办事项应用，可一键迁移 Microsoft To Do，支持 WebDAV 多端同步以及 MCP/CLI 的 AI Agent 接入。\n\nMacroHard Todo 来自 GitHub 开源项目 lei-ctyh/MacroHardTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.4.2 (Build 6) · 2026-12-21 18:00\n\n## 本次更新\n\n### Added\n- 双端「设置 → 关于」新增隐藏测试版更新通道：连续点击版本号 5 次可解锁「接收测试版更新 (Pre-release)」开关，默认隐藏不影响正式版用户。\n\n### Changed\n- 精简重构更新提示弹窗：移除冗余说明小字与技术文件名，正文采用 14px 标准字号与完整列表圆点，中文界面自动本地化更新分节标题，包大小合并至主操作按钮。\n\n### Fixed\n- 修复 `v0.4.1` 桌面小组件首次加载因 Hook 顺序异常导致白屏不显示的问题。\n- 修复桌面小组件吸附到屏幕边缘后拖拽中反复被拉回、难以拽走的问题，改为拖动全程无阻力跟手、仅松手时触发边缘吸附。\n\n## 安装包说明\n\n- **Windows**：下载 `*_x64-setup.exe`（NSIS 中文安装向导，无需管理员权限）或 `*_windows_x64_portable.zip`（免安装压缩包）\n- **macOS**：Apple Silicon（M1–M4）下载 `*_aarch64.dmg`，Intel 机型下载 `*_x64.dmg`\n- **Linux**：下载 `*.AppImage`（通用，内置 `AppImageUpdate` `.zsync` 增量更新元数据）或 `*.deb`（Debian / Ubuntu）\n- **Android**：绝大多数主流手机请下载 `*_android-arm64-v8a.apk`；老旧 32 位设备选 `armeabi-v7a`，模拟器/x86 设备选 `x86` 或 `x86_64`\n- **iOS（需 iOS 16.4+）**：下载 `*_ios_unsigned.ipa`，使用 Sideloadly / AltStore 免费签名侧载（详见 [docs/ios-sideload.zh-CN.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.zh-CN.md)）\n\n> **安全提示**：开源项目暂未购买商业代码签名证书。Windows 首次运行若弹出 SmartScreen 拦截，请点击「更多信息」→「仍要运行」；macOS 若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。所有产物均由 GitHub Actions 公开源码自动构建，可通过附件 `SHA256SUMS.txt` 校验完整性。\n\n完整变更记录见 [CHANGELOG.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/CHANGELOG.md)。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/MacroHard-Todo.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.4.2",
-          "date": "2026-12-21T10:00:56Z",
-          "localizedDescription": "## 本次更新\n\n### Added\n- 双端「设置 → 关于」新增隐藏测试版更新通道：连续点击版本号 5 次可解锁「接收测试版更新 (Pre-release)」开关，默认隐藏不影响正式版用户。\n\n### Changed\n- 精简重构更新提示弹窗：移除冗余说明小字与技术文件名，正文采用 14px 标准字号与完整列表圆点，中文界面自动本地化更新分节标题，包大小合并至主操作按钮。\n\n### Fixed\n- 修复 `v0.4.1` 桌面小组件首次加载因 Hook 顺序异常导致白屏不显示的问题。\n- 修复桌面小组件吸附到屏幕边缘后拖拽中反复被拉回、难以拽走的问题，改为拖动全程无阻力跟手、仅松手时触发边缘吸附。\n\n## 安装包说明\n\n- **Windows**：下载 `*_x64-setup.exe`（NSIS 中文安装向导，无需管理员权限）或 `*_windows_x64_portable.zip`（免安装压缩包）\n- **macOS**：Apple Silicon（M1–M4）下载 `*_aarch64.dmg`，Intel 机型下载 `*_x64.dmg`\n- **Linux**：下载 `*.AppImage`（通用，内置 `AppImageUpdate` `.zsync` 增量更新元数据）或 `*.deb`（Debian / Ubuntu）\n- **Android**：绝大多数主流手机请下载 `*_android-arm64-v8a.apk`；老旧 32 位设备选 `armeabi-v7a`，模拟器/x86 设备选 `x86` 或 `x86_64`\n- **iOS（需 iOS 16.4+）**：下载 `*_ios_unsigned.ipa`，使用 Sideloadly / AltStore 免费签名侧载（详见 [docs/ios-sideload.zh-CN.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.zh-CN.md)）\n\n> **安全提示**：开源项目暂未购买商业代码签名证书。Windows 首次运行若弹出 SmartScreen 拦截，请点击「更多信息」→「仍要运行」；macOS 若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。所有产物均由 GitHub Actions 公开源码自动构建，可通过附件 `SHA256SUMS.txt` 校验完整性。\n\n完整变更记录见 [CHANGELOG.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/CHANGELOG.md)。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MacroHard-Todo-79e3b25f.ipa",
-          "size": 13687096,
-          "buildVersion": "6",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.4.2",
-      "versionDate": "2026-12-21T10:00:56Z",
-      "versionDescription": "## 本次更新\n\n### Added\n- 双端「设置 → 关于」新增隐藏测试版更新通道：连续点击版本号 5 次可解锁「接收测试版更新 (Pre-release)」开关，默认隐藏不影响正式版用户。\n\n### Changed\n- 精简重构更新提示弹窗：移除冗余说明小字与技术文件名，正文采用 14px 标准字号与完整列表圆点，中文界面自动本地化更新分节标题，包大小合并至主操作按钮。\n\n### Fixed\n- 修复 `v0.4.1` 桌面小组件首次加载因 Hook 顺序异常导致白屏不显示的问题。\n- 修复桌面小组件吸附到屏幕边缘后拖拽中反复被拉回、难以拽走的问题，改为拖动全程无阻力跟手、仅松手时触发边缘吸附。\n\n## 安装包说明\n\n- **Windows**：下载 `*_x64-setup.exe`（NSIS 中文安装向导，无需管理员权限）或 `*_windows_x64_portable.zip`（免安装压缩包）\n- **macOS**：Apple Silicon（M1–M4）下载 `*_aarch64.dmg`，Intel 机型下载 `*_x64.dmg`\n- **Linux**：下载 `*.AppImage`（通用，内置 `AppImageUpdate` `.zsync` 增量更新元数据）或 `*.deb`（Debian / Ubuntu）\n- **Android**：绝大多数主流手机请下载 `*_android-arm64-v8a.apk`；老旧 32 位设备选 `armeabi-v7a`，模拟器/x86 设备选 `x86` 或 `x86_64`\n- **iOS（需 iOS 16.4+）**：下载 `*_ios_unsigned.ipa`，使用 Sideloadly / AltStore 免费签名侧载（详见 [docs/ios-sideload.zh-CN.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/docs/ios-sideload.zh-CN.md)）\n\n> **安全提示**：开源项目暂未购买商业代码签名证书。Windows 首次运行若弹出 SmartScreen 拦截，请点击「更多信息」→「仍要运行」；macOS 若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」。所有产物均由 GitHub Actions 公开源码自动构建，可通过附件 `SHA256SUMS.txt` 校验完整性。\n\n完整变更记录见 [CHANGELOG.md](https://github.com/lei-ctyh/MacroHardTodo/blob/master/CHANGELOG.md)。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/MacroHard-Todo-79e3b25f.ipa",
-      "size": 13687096,
-      "minOSVersion": "16.4"
     },
     {
       "name": "CarCanvas",
