@@ -7,11 +7,369 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.hanlinzhou.SameDeviceCarPlayPoC",
-    "com.ichitaso.regitela",
-    "com.kdt.livecontainer"
+    "com.cupo.x",
+    "com.duke486.pixez.ipad",
+    "com.ldjx.accountmanager"
   ],
   "apps": [
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.39 (Build 40) · 2026-12-30 23:33\n\n## 更新亮点\n\n- **新增 115 网盘全链路支持（响应 Issue #12）**：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。\n- **完整支持 115 分享链接解析与高画质播放**：识别站源/猫源中的 `115.com/s/`、`115cdn.com/s/`、`anxia.com/s/` 分享链接及提取码，自动递归列举目录并挂载同目录/`Subs/` 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.38...v1.0.39",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.39",
+          "date": "2026-12-30T15:33:38Z",
+          "localizedDescription": "## 更新亮点\n\n- **新增 115 网盘全链路支持（响应 Issue #12）**：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。\n- **完整支持 115 分享链接解析与高画质播放**：识别站源/猫源中的 `115.com/s/`、`115cdn.com/s/`、`anxia.com/s/` 分享链接及提取码，自动递归列举目录并挂载同目录/`Subs/` 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.38...v1.0.39",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-67e65947.ipa",
+          "size": 17139114,
+          "buildVersion": "40",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.39",
+      "versionDate": "2026-12-30T15:33:38Z",
+      "versionDescription": "## 更新亮点\n\n- **新增 115 网盘全链路支持（响应 Issue #12）**：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。\n- **完整支持 115 分享链接解析与高画质播放**：识别站源/猫源中的 `115.com/s/`、`115cdn.com/s/`、`anxia.com/s/` 分享链接及提取码，自动递归列举目录并挂载同目录/`Subs/` 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.38...v1.0.39",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-67e65947.ipa",
+      "size": 17139114,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.4 (Build 581) · 2026-12-30 23:13\n\n## 简体中文\n\n- 桌面小组件支持长按单独切换来源（推荐 / 排行 / 关注），不同尺寸错开轮播，修复部分侧载无法载入与小号文字截断问题。\n- 偏好设置新增「桌面小组件」分区与「小组件隐藏文字」开关，优化刷新按钮样式。\n- 修复设置与引导页问号提示气泡对位与文字配色。\n\n## English\n\n- Widgets now support long-press per-widget sources (Recommended / Rankings / Following) with distinct rotation across sizes; fixed sideload loading and small-widget text truncation.\n- Added a Home Screen Widget section and \"Hide Widget Text\" toggle in Preferences, plus a cleaner refresh icon.\n- Fixed help tooltip arrow alignment and text color in Settings and onboarding.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-30T15:13:17Z",
+          "localizedDescription": "## 简体中文\n\n- 桌面小组件支持长按单独切换来源（推荐 / 排行 / 关注），不同尺寸错开轮播，修复部分侧载无法载入与小号文字截断问题。\n- 偏好设置新增「桌面小组件」分区与「小组件隐藏文字」开关，优化刷新按钮样式。\n- 修复设置与引导页问号提示气泡对位与文字配色。\n\n## English\n\n- Widgets now support long-press per-widget sources (Recommended / Rankings / Following) with distinct rotation across sizes; fixed sideload loading and small-widget text truncation.\n- Added a Home Screen Widget section and \"Hide Widget Text\" toggle in Preferences, plus a cleaner refresh icon.\n- Fixed help tooltip arrow alignment and text color in Settings and onboarding.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-d178b23c.ipa",
+          "size": 31854532,
+          "buildVersion": "581",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.0.4",
+      "versionDate": "2026-12-30T15:13:17Z",
+      "versionDescription": "## 简体中文\n\n- 桌面小组件支持长按单独切换来源（推荐 / 排行 / 关注），不同尺寸错开轮播，修复部分侧载无法载入与小号文字截断问题。\n- 偏好设置新增「桌面小组件」分区与「小组件隐藏文字」开关，优化刷新按钮样式。\n- 修复设置与引导页问号提示气泡对位与文字配色。\n\n## English\n\n- Widgets now support long-press per-widget sources (Recommended / Rankings / Following) with distinct rotation across sizes; fixed sideload loading and small-widget text truncation.\n- Added a Home Screen Widget section and \"Hide Widget Text\" toggle in Preferences, plus a cleaner refresh icon.\n- Fixed help tooltip arrow alignment and text color in Settings and onboarding.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-d178b23c.ipa",
+      "size": 31854532,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "DieHao",
+      "bundleIdentifier": "com.ldjx.accountmanager",
+      "developerName": "ldjx7",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.10.0 (Build 0.10.0) · 2026-12-30 20:33\n\n- feat: 支持赞助商弹窗每次打开按策略重新洗牌并适配移动端插件沙箱编译\n- release: v0.10.0 新增插件扩展架构与实验性 Gemini 插件适配、支持模型切换/Agent 独立会话与群聊双模式、API 网关支持多图参考与首尾帧、优化登录态静默保活/消息秒发并移除左侧置灰 AI 入口\n\n## 版本说明与可验证性\n- **源码提交**：`1b93ba5f7ccfaf2ddbdcc0418fa55d42761774b8`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.10.0-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.10.0-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
+      "tintColor": "#DIEHAO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.10.0",
+          "date": "2026-12-30T12:33:25Z",
+          "localizedDescription": "- feat: 支持赞助商弹窗每次打开按策略重新洗牌并适配移动端插件沙箱编译\n- release: v0.10.0 新增插件扩展架构与实验性 Gemini 插件适配、支持模型切换/Agent 独立会话与群聊双模式、API 网关支持多图参考与首尾帧、优化登录态静默保活/消息秒发并移除左侧置灰 AI 入口\n\n## 版本说明与可验证性\n- **源码提交**：`1b93ba5f7ccfaf2ddbdcc0418fa55d42761774b8`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.10.0-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.10.0-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-1d257ef4.ipa",
+          "size": 26020812,
+          "buildVersion": "0.10.0",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.10.0",
+      "versionDate": "2026-12-30T12:33:25Z",
+      "versionDescription": "- feat: 支持赞助商弹窗每次打开按策略重新洗牌并适配移动端插件沙箱编译\n- release: v0.10.0 新增插件扩展架构与实验性 Gemini 插件适配、支持模型切换/Agent 独立会话与群聊双模式、API 网关支持多图参考与首尾帧、优化登录态静默保活/消息秒发并移除左侧置灰 AI 入口\n\n## 版本说明与可验证性\n- **源码提交**：`1b93ba5f7ccfaf2ddbdcc0418fa55d42761774b8`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.10.0-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.10.0-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-1d257ef4.ipa",
+      "size": 26020812,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.22 (Build 37) · 2026-12-30 20:13\n\n## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.22",
+          "date": "2026-12-30T12:13:12Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-5333af78.ipa",
+          "size": 4151205,
+          "buildVersion": "37",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.22",
+      "versionDate": "2026-12-30T12:13:12Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-5333af78.ipa",
+      "size": 4151205,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.8 · 2026-12-30 20:08\n\n1.修改：修改已知问题",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.3.8",
+          "date": "2026-12-30T12:08:14Z",
+          "localizedDescription": "1.修改：修改已知问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-01ea623b.ipa",
+          "size": 69218408,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:25Z",
+          "localizedDescription": "1.改进：“玻璃”的效果",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
+          "size": 69202904,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.6",
+          "date": "2026-12-28T14:56:58Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
+          "size": 69202119,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.5",
+          "date": "2026-12-28T07:43:01Z",
+          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
+          "size": 69128217,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.4",
+          "date": "2026-12-26T09:52:38Z",
+          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
+          "size": 70370411,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.3",
+          "date": "2026-12-26T07:32:42Z",
+          "localizedDescription": "1.改进：下架应用 图标显示",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
+          "size": 70289665,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.3.8",
+      "versionDate": "2026-12-30T12:08:14Z",
+      "versionDescription": "1.修改：修改已知问题",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-01ea623b.ipa",
+      "size": 69218408,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "OpenCode Mobile",
+      "bundleIdentifier": "app.getopencode.mobile",
+      "developerName": "alvarolorentedev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.212 (Build 212) · 2026-12-30 19:30\n\n## What's Changed\n* fix(sharing): preserve shared files for composer handoff (#181) by @marotoweb in https://github.com/alvarolorentedev/opencode-mobile/pull/183\n* feat(voice): migrate to Sherpa 3.1 and Pocket TTS by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/184\n* feat(sessions): add Unattended permission mode (#185) by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/186\n\n## New Contributors\n* @marotoweb made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/183\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.211...v1.0.212",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.212",
+          "date": "2026-12-30T11:30:34Z",
+          "localizedDescription": "## What's Changed\n* fix(sharing): preserve shared files for composer handoff (#181) by @marotoweb in https://github.com/alvarolorentedev/opencode-mobile/pull/183\n* feat(voice): migrate to Sherpa 3.1 and Pocket TTS by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/184\n* feat(sessions): add Unattended permission mode (#185) by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/186\n\n## New Contributors\n* @marotoweb made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/183\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.211...v1.0.212",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-6b666096.ipa",
+          "size": 70373711,
+          "buildVersion": "212",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.212",
+      "versionDate": "2026-12-30T11:30:34Z",
+      "versionDescription": "## What's Changed\n* fix(sharing): preserve shared files for composer handoff (#181) by @marotoweb in https://github.com/alvarolorentedev/opencode-mobile/pull/183\n* feat(voice): migrate to Sherpa 3.1 and Pocket TTS by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/184\n* feat(sessions): add Unattended permission mode (#185) by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/186\n\n## New Contributors\n* @marotoweb made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/183\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.211...v1.0.212",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-6b666096.ipa",
+      "size": 70373711,
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "Regram",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nRegram 是基于 Telegram iOS 源码的第三方 Telegram 客户端，支持消息过滤、AI 翻译和语音转文字等增强功能。\n\nRegram 来自 GitHub 开源项目 RegramDev/Regram-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv13.5 (Build 34676) · 2026-12-30 18:00\n\n## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-folder-tags-checks.py`（114/114）、`check-reza-branding.py`、`ICUImportCheck.py`、`JSCImportCheck.py release_arm64`、`build-system/ci/test_*.py`（25/25）、`build-system/Make/tests`（83/83）及 `package.py` 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，`TeamIdentifier=not set`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34675` 逐项一致。\n- **未验证范围**：本版本**尚未在真实 iOS 设备上执行真机实测验收**（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：`e56f01693d`（PR #77，Closes #76）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34676.ipa` | 133481943 | `89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786` |",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
+      "tintColor": "#REGRAM",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-30T10:00:47Z",
+          "localizedDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-folder-tags-checks.py`（114/114）、`check-reza-branding.py`、`ICUImportCheck.py`、`JSCImportCheck.py release_arm64`、`build-system/ci/test_*.py`（25/25）、`build-system/Make/tests`（83/83）及 `package.py` 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，`TeamIdentifier=not set`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34675` 逐项一致。\n- **未验证范围**：本版本**尚未在真实 iOS 设备上执行真机实测验收**（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：`e56f01693d`（PR #77，Closes #76）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34676.ipa` | 133481943 | `89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786` |",
+          "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+          "size": 133481943,
+          "buildVersion": "34676",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "13.5",
+      "versionDate": "2026-12-30T10:00:47Z",
+      "versionDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-folder-tags-checks.py`（114/114）、`check-reza-branding.py`、`ICUImportCheck.py`、`JSCImportCheck.py release_arm64`、`build-system/ci/test_*.py`（25/25）、`build-system/Make/tests`（83/83）及 `package.py` 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，`TeamIdentifier=not set`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34675` 逐项一致。\n- **未验证范围**：本版本**尚未在真实 iOS 设备上执行真机实测验收**（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：`e56f01693d`（PR #77，Closes #76）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34676.ipa` | 133481943 | `89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786` |",
+      "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+      "size": 133481943,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Sshairy",
+      "bundleIdentifier": "dev.sshairy.sshairy",
+      "developerName": "Marchen-orz",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nSshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。\n\nSshairy 来自 GitHub 开源项目 Marchen-orz/Sshairy，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.6.0 (Build 44) · 2026-12-30 17:43\n\n# Sshairy 0.6.0\n\n<!-- zh -->\n新增目录同步，可以对比并同步本机与服务器、或两台服务器上的文件夹。命令片段支持剪贴板、日期和时间变量，粘贴或运行前可以直接修改内容。\n\n## 目录同步\n\n- 在 SFTP 页面对比并同步两个文件夹，支持双向和单向，两侧可以是本机或任意服务器（`a72eb1c`）。\n- 双栏时，把指针停在分界线上会出现同步按钮；单栏时，按钮在工具栏的「更多」之前（`e3567bd`、`a27bb12`）。\n- 可按大小与时间或仅按大小对比，再逐项选择复制方向、跳过或删除。双向同步的冲突默认跳过，可统一选用一侧（`a72eb1c`、`08d525b`）。\n- 单向同步默认删除目标侧多出的文件，双向同步只删除你选中的项。删除无法恢复，开始前会显示数量并请你确认（`08d525b`）。\n- 可以排除文件夹和文件类型，默认排除 `.git`、`node_modules` 等。常用的同步目录可以收藏（`a72eb1c`）。\n\n## 命令片段\n\n- 片段中可以使用 `${{clipboard}}`、`${{date}}`、`${{time}}`，插入或运行时会换成剪贴板内容、当前日期和时间。编辑时点击标签即可插入（`c7ac2cd`、`6dea6a9`、`7d80192`）。\n- 新增「默认折叠片段目录」设置，桌面端和手机端都可使用（`69cdbb1`、`72d6899`）。\n\n## 终端\n\n- 粘贴或运行前的确认窗口中，点击文字即可修改内容（`b7660a6`、`8507ab1`、`1a90a95`）。\n- 从多行输入框发送时不再重复确认，含有隐藏控制字符时除外（`1a90a95`）。\n\n## 修复\n\n- 用空格预览纯文本后，可以再按空格关闭（`be0f16f`）。\n- SFTP 页面的路径栏现在会显示悬停效果（`be0f16f`）。\n- 打开菜单和下拉框时，不会再有一行看起来像已选中（`fed37ce`）。\n- 积云和凝露风格下，工具栏按钮的外观保持一致（`fed37ce`）。\n\n感谢 [devil233-ui](https://github.com/devil233-ui) 贡献片段变量、可修改的确认窗口和默认折叠设置（#28、#29、#30）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.5.4 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.5.4...v0.6.0)\n<!-- /zh -->\n\n<!-- en -->\nCompare and sync folders between your computer and a server, or between two servers. Snippets can use the clipboard, date and time, and you can edit text before it is pasted or run.\n\n## Folder sync\n\n- Compare and sync two folders on the SFTP page, two-way or one-way. Either side can be this computer or any server (`a72eb1c`).\n- With two panes, rest the pointer on the divider to show the sync button. With one pane, it sits before the More menu in the toolbar (`e3567bd`, `a27bb12`).\n- Compare by size and time or by size only, then choose to copy either way, skip or delete each item. Two-way sync skips conflicts by default, and you can settle them all in favor of one side (`a72eb1c`, `08d525b`).\n- One-way sync deletes extra files on the target by default. Two-way sync deletes only what you choose. Deleted files cannot be recovered, so you see the count and confirm first (`08d525b`).\n- Exclude folders and file types. `.git`, `node_modules` and similar folders are excluded by default. Save the folder pairs you use often as favorites (`a72eb1c`).\n\n## Snippets\n\n- Use `${{clipboard}}`, `${{date}}` and `${{time}}` in a snippet to fill in the clipboard text, current date or time when it is inserted or run. Click a badge in the editor to add one (`c7ac2cd`, `6dea6a9`, `7d80192`).\n- A new setting keeps snippet folders collapsed by default, on desktop and phones (`69cdbb1`, `72d6899`).\n\n## Terminal\n\n- Click the text in the paste or run confirmation to edit it before sending (`b7660a6`, `8507ab1`, `1a90a95`).\n- Sending from the multiline composer no longer asks again, unless the text has hidden control characters (`1a90a95`).\n\n## Fixes\n\n- Press Space again to close a plain text preview opened with Space (`be0f16f`).\n- The path bar on the SFTP page now shows its hover effect (`be0f16f`).\n- Menus and drop-downs no longer open with a row that looks selected (`fed37ce`).\n- Toolbar buttons look consistent in the Cumulus and Dew styles (`fed37ce`).\n\nThanks to [devil233-ui](https://github.com/devil233-ui) for snippet variables, the editable confirmation and the collapse setting (#28, #29, #30).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0 and later has separate `arm64-v8a`, `armeabi-v7a`, and `x86_64` APKs signed with the existing preview certificate, so they install over earlier versions\n- iOS has an unsigned IPA that you sign yourself before installing\n- HarmonyOS has an unsigned AR\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Sshairy.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.6.0",
+          "date": "2026-12-30T09:43:00Z",
+          "localizedDescription": "# Sshairy 0.6.0\n\n<!-- zh -->\n新增目录同步，可以对比并同步本机与服务器、或两台服务器上的文件夹。命令片段支持剪贴板、日期和时间变量，粘贴或运行前可以直接修改内容。\n\n## 目录同步\n\n- 在 SFTP 页面对比并同步两个文件夹，支持双向和单向，两侧可以是本机或任意服务器（`a72eb1c`）。\n- 双栏时，把指针停在分界线上会出现同步按钮；单栏时，按钮在工具栏的「更多」之前（`e3567bd`、`a27bb12`）。\n- 可按大小与时间或仅按大小对比，再逐项选择复制方向、跳过或删除。双向同步的冲突默认跳过，可统一选用一侧（`a72eb1c`、`08d525b`）。\n- 单向同步默认删除目标侧多出的文件，双向同步只删除你选中的项。删除无法恢复，开始前会显示数量并请你确认（`08d525b`）。\n- 可以排除文件夹和文件类型，默认排除 `.git`、`node_modules` 等。常用的同步目录可以收藏（`a72eb1c`）。\n\n## 命令片段\n\n- 片段中可以使用 `${{clipboard}}`、`${{date}}`、`${{time}}`，插入或运行时会换成剪贴板内容、当前日期和时间。编辑时点击标签即可插入（`c7ac2cd`、`6dea6a9`、`7d80192`）。\n- 新增「默认折叠片段目录」设置，桌面端和手机端都可使用（`69cdbb1`、`72d6899`）。\n\n## 终端\n\n- 粘贴或运行前的确认窗口中，点击文字即可修改内容（`b7660a6`、`8507ab1`、`1a90a95`）。\n- 从多行输入框发送时不再重复确认，含有隐藏控制字符时除外（`1a90a95`）。\n\n## 修复\n\n- 用空格预览纯文本后，可以再按空格关闭（`be0f16f`）。\n- SFTP 页面的路径栏现在会显示悬停效果（`be0f16f`）。\n- 打开菜单和下拉框时，不会再有一行看起来像已选中（`fed37ce`）。\n- 积云和凝露风格下，工具栏按钮的外观保持一致（`fed37ce`）。\n\n感谢 [devil233-ui](https://github.com/devil233-ui) 贡献片段变量、可修改的确认窗口和默认折叠设置（#28、#29、#30）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.5.4 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.5.4...v0.6.0)\n<!-- /zh -->\n\n<!-- en -->\nCompare and sync folders between your computer and a server, or between two servers. Snippets can use the clipboard, date and time, and you can edit text before it is pasted or run.\n\n## Folder sync\n\n- Compare and sync two folders on the SFTP page, two-way or one-way. Either side can be this computer or any server (`a72eb1c`).\n- With two panes, rest the pointer on the divider to show the sync button. With one pane, it sits before the More menu in the toolbar (`e3567bd`, `a27bb12`).\n- Compare by size and time or by size only, then choose to copy either way, skip or delete each item. Two-way sync skips conflicts by default, and you can settle them all in favor of one side (`a72eb1c`, `08d525b`).\n- One-way sync deletes extra files on the target by default. Two-way sync deletes only what you choose. Deleted files cannot be recovered, so you see the count and confirm first (`08d525b`).\n- Exclude folders and file types. `.git`, `node_modules` and similar folders are excluded by default. Save the folder pairs you use often as favorites (`a72eb1c`).\n\n## Snippets\n\n- Use `${{clipboard}}`, `${{date}}` and `${{time}}` in a snippet to fill in the clipboard text, current date or time when it is inserted or run. Click a badge in the editor to add one (`c7ac2cd`, `6dea6a9`, `7d80192`).\n- A new setting keeps snippet folders collapsed by default, on desktop and phones (`69cdbb1`, `72d6899`).\n\n## Terminal\n\n- Click the text in the paste or run confirmation to edit it before sending (`b7660a6`, `8507ab1`, `1a90a95`).\n- Sending from the multiline composer no longer asks again, unless the text has hidden control characters (`1a90a95`).\n\n## Fixes\n\n- Press Space again to close a plain text preview opened with Space (`be0f16f`).\n- The path bar on the SFTP page now shows its hover effect (`be0f16f`).\n- Menus and drop-downs no longer open with a row that looks selected (`fed37ce`).\n- Toolbar buttons look consistent in the Cumulus and Dew styles (`fed37ce`).\n\nThanks to [devil233-ui](https://github.com/devil233-ui) for snippet variables, the editable confirmation and the collapse setting (#28, #29, #30).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0 and later has separate `arm64-v8a`, `armeabi-v7a`, and `x86_64` APKs signed with the existing preview certificate, so they install over earlier versions\n- iOS has an unsigned IPA that you sign yourself before installing\n- HarmonyOS has an unsigned AR\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-ca2c8d6c.ipa",
+          "size": 25708108,
+          "buildVersion": "44",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.6.0",
+      "versionDate": "2026-12-30T09:43:00Z",
+      "versionDescription": "# Sshairy 0.6.0\n\n<!-- zh -->\n新增目录同步，可以对比并同步本机与服务器、或两台服务器上的文件夹。命令片段支持剪贴板、日期和时间变量，粘贴或运行前可以直接修改内容。\n\n## 目录同步\n\n- 在 SFTP 页面对比并同步两个文件夹，支持双向和单向，两侧可以是本机或任意服务器（`a72eb1c`）。\n- 双栏时，把指针停在分界线上会出现同步按钮；单栏时，按钮在工具栏的「更多」之前（`e3567bd`、`a27bb12`）。\n- 可按大小与时间或仅按大小对比，再逐项选择复制方向、跳过或删除。双向同步的冲突默认跳过，可统一选用一侧（`a72eb1c`、`08d525b`）。\n- 单向同步默认删除目标侧多出的文件，双向同步只删除你选中的项。删除无法恢复，开始前会显示数量并请你确认（`08d525b`）。\n- 可以排除文件夹和文件类型，默认排除 `.git`、`node_modules` 等。常用的同步目录可以收藏（`a72eb1c`）。\n\n## 命令片段\n\n- 片段中可以使用 `${{clipboard}}`、`${{date}}`、`${{time}}`，插入或运行时会换成剪贴板内容、当前日期和时间。编辑时点击标签即可插入（`c7ac2cd`、`6dea6a9`、`7d80192`）。\n- 新增「默认折叠片段目录」设置，桌面端和手机端都可使用（`69cdbb1`、`72d6899`）。\n\n## 终端\n\n- 粘贴或运行前的确认窗口中，点击文字即可修改内容（`b7660a6`、`8507ab1`、`1a90a95`）。\n- 从多行输入框发送时不再重复确认，含有隐藏控制字符时除外（`1a90a95`）。\n\n## 修复\n\n- 用空格预览纯文本后，可以再按空格关闭（`be0f16f`）。\n- SFTP 页面的路径栏现在会显示悬停效果（`be0f16f`）。\n- 打开菜单和下拉框时，不会再有一行看起来像已选中（`fed37ce`）。\n- 积云和凝露风格下，工具栏按钮的外观保持一致（`fed37ce`）。\n\n感谢 [devil233-ui](https://github.com/devil233-ui) 贡献片段变量、可修改的确认窗口和默认折叠设置（#28、#29、#30）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.5.4 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.5.4...v0.6.0)\n<!-- /zh -->\n\n<!-- en -->\nCompare and sync folders between your computer and a server, or between two servers. Snippets can use the clipboard, date and time, and you can edit text before it is pasted or run.\n\n## Folder sync\n\n- Compare and sync two folders on the SFTP page, two-way or one-way. Either side can be this computer or any server (`a72eb1c`).\n- With two panes, rest the pointer on the divider to show the sync button. With one pane, it sits before the More menu in the toolbar (`e3567bd`, `a27bb12`).\n- Compare by size and time or by size only, then choose to copy either way, skip or delete each item. Two-way sync skips conflicts by default, and you can settle them all in favor of one side (`a72eb1c`, `08d525b`).\n- One-way sync deletes extra files on the target by default. Two-way sync deletes only what you choose. Deleted files cannot be recovered, so you see the count and confirm first (`08d525b`).\n- Exclude folders and file types. `.git`, `node_modules` and similar folders are excluded by default. Save the folder pairs you use often as favorites (`a72eb1c`).\n\n## Snippets\n\n- Use `${{clipboard}}`, `${{date}}` and `${{time}}` in a snippet to fill in the clipboard text, current date or time when it is inserted or run. Click a badge in the editor to add one (`c7ac2cd`, `6dea6a9`, `7d80192`).\n- A new setting keeps snippet folders collapsed by default, on desktop and phones (`69cdbb1`, `72d6899`).\n\n## Terminal\n\n- Click the text in the paste or run confirmation to edit it before sending (`b7660a6`, `8507ab1`, `1a90a95`).\n- Sending from the multiline composer no longer asks again, unless the text has hidden control characters (`1a90a95`).\n\n## Fixes\n\n- Press Space again to close a plain text preview opened with Space (`be0f16f`).\n- The path bar on the SFTP page now shows its hover effect (`be0f16f`).\n- Menus and drop-downs no longer open with a row that looks selected (`fed37ce`).\n- Toolbar buttons look consistent in the Cumulus and Dew styles (`fed37ce`).\n\nThanks to [devil233-ui](https://github.com/devil233-ui) for snippet variables, the editable confirmation and the collapse setting (#28, #29, #30).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- Linux x64 has an AppImage and a deb\n- Android 8.0 and later has separate `arm64-v8a`, `armeabi-v7a`, and `x86_64` APKs signed with the existing preview certificate, so they install over earlier versions\n- iOS has an unsigned IPA that you sign yourself before installing\n- HarmonyOS has an unsigned AR\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-ca2c8d6c.ipa",
+      "size": 25708108,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv5.7 · 2026-12-30 17:07\n\nAntunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」与「提前预加载」之间；\n   - 「提前预加载」与「仅 Wi-Fi」移至「播放与音效」内；\n   - 「自动续播」与「允许与其他应用同时播放」移至「自动混音」下方；\n   - 「播放来源」提示独立分组并紧随「播放来源」设置下方，与音质设置隔离；\n   - 「冷启动板块」移至「通用」内；\n   - 「底栏管理」更名为「底栏和播放控制条」，播放控制条三项开关迁入其中，并与底栏设置分组隔离标注；「底栏文字」与「底栏图标粗细」移至「底栏风格」下方；\n   - 「板块管理」下的五个折叠项拆分为独立卡片。\n2. **歌曲缓存合并（iOS）**：自定义音频缓存及其索引与官方音源缓存合并管理。\n3. **自建玻璃播放控制条防误触（iOS）**：为自建玻璃模式下的播放控制条本体及边缘增加安全保护区与间距，避免点击时同时进入播放页或误触控制条下方内容。\n4. **Safari 底栏颜色文字自适应（iOS）**：根据底栏背景自动调整文字与图标配色。\n\n## 修复\n\n1. **汽水音乐登录验证码乱码（双端）**：修复汽水音乐登录短信安全验证页文字出现乱码的问题。\n2. **实体底栏进度条圆角（iOS）**：修复实体底栏开启播放控制条进度条美化后，进度条圆角与实体底栏弧度不一致的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.7.apk](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.apk)（versionCode 57，v2 签名）\n  - SHA-256：`4f391c2c8c0ce796575e1a638abdbc181f86014fa68d00322f4cbe67add49fa0`\n- **iOS**：[Antunes-5.7.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa)（Build 74，arm64 侧载包）\n  - SHA-256：`9f60bf50fa3f2e14f39beae6e5b458524b73f57ca70949d6108f80f02e081618`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "5.7",
+          "date": "2026-12-30T09:07:49Z",
+          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」与「提前预加载」之间；\n   - 「提前预加载」与「仅 Wi-Fi」移至「播放与音效」内；\n   - 「自动续播」与「允许与其他应用同时播放」移至「自动混音」下方；\n   - 「播放来源」提示独立分组并紧随「播放来源」设置下方，与音质设置隔离；\n   - 「冷启动板块」移至「通用」内；\n   - 「底栏管理」更名为「底栏和播放控制条」，播放控制条三项开关迁入其中，并与底栏设置分组隔离标注；「底栏文字」与「底栏图标粗细」移至「底栏风格」下方；\n   - 「板块管理」下的五个折叠项拆分为独立卡片。\n2. **歌曲缓存合并（iOS）**：自定义音频缓存及其索引与官方音源缓存合并管理。\n3. **自建玻璃播放控制条防误触（iOS）**：为自建玻璃模式下的播放控制条本体及边缘增加安全保护区与间距，避免点击时同时进入播放页或误触控制条下方内容。\n4. **Safari 底栏颜色文字自适应（iOS）**：根据底栏背景自动调整文字与图标配色。\n\n## 修复\n\n1. **汽水音乐登录验证码乱码（双端）**：修复汽水音乐登录短信安全验证页文字出现乱码的问题。\n2. **实体底栏进度条圆角（iOS）**：修复实体底栏开启播放控制条进度条美化后，进度条圆角与实体底栏弧度不一致的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.7.apk](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.apk)（versionCode 57，v2 签名）\n  - SHA-256：`4f391c2c8c0ce796575e1a638abdbc181f86014fa68d00322f4cbe67add49fa0`\n- **iOS**：[Antunes-5.7.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa)（Build 74，arm64 侧载包）\n  - SHA-256：`9f60bf50fa3f2e14f39beae6e5b458524b73f57ca70949d6108f80f02e081618`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e359daf3.ipa",
+          "size": 14679683,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.6",
+          "date": "2026-12-28T20:24:13Z",
+          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n## 新增\n\n1. **实体底栏（双端）**：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. **大图主页（双端）**：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。\n3. **汽水音乐听歌时长上报（双端）**：补齐汽水音乐完整听歌时长同步，升级至 PC 4.0.0 协议与完整上报字段；接入自动拉取的外部签名流程，账号凭证不出本机，并补发切歌／播完结束事件与短阶梯失败自动补报。\n4. **CarPlay 车载滚动歌词（iOS）**：连接 CarPlay 时，按车机屏幕可用宽度实时分段滚动显示当前歌词；同时优化车机播放页收藏、循环、随机等控制按钮的状态同步。\n5. **Android Auto 播控图标补全（Android）**：补齐车载界面的收藏、单曲循环、列表循环与随机播放自定义图标，完善车机端播放状态联动。\n\n## 优化\n\n1. **板块管理默认配置调整（双端）**：「搜索」板块改为默认开启，推荐、精选／探索、漫游、搜索、我的五个主板块默认全开；旧安装配置执行一次性迁移，此后仍尊重用户的手动开关。\n2. **QQ 音乐逐字歌词补全（iOS）**：QQ 音乐曲目在保留原歌词文本与标点的前提下，自动匹配并借用逐字时间轴，提升逐字高亮覆盖率。\n3. **歌词翻译与注音切换防跳动（iOS）**：开启或关闭翻译、注音时，按原文所在的屏幕位置锚定视图，减少歌词列表上下跳动。\n4. **横屏歌单 Cover Flow 跟随播放（iOS）**：横屏歌单切换或自动播放到下一首时，Cover Flow 封面自动滚动并对齐当前播放曲目。\n\n## 安装包\n\n- **Android**：[Antunes-5.6.apk](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.apk)（versionCode 56，v2 签名）\n  - SHA-256：`56765abe1662cae024b2a3fd92cad535eb6c4d85699a566a60399fa7b663c8f9`\n- **iOS**：[Antunes-5.6.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa)（Build 73，arm64 侧载包）\n  - SHA-256：`bb73b133e372826a782103379023848ac72777ef06802f7878d8a57e1e6c6943`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6054337a.ipa",
+          "size": 14490315,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.5",
+          "date": "2026-12-27T20:57:03Z",
+          "localizedDescription": "# Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n## 新增（双端）\n\n1. **播放控制条左右滑动切歌**：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. **播放控制条进度条美化**：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. **播放控制条切歌按钮**：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。\n4. **播放控制条歌词**：新增开关（默认关闭）。开启后在底部控制条中按当前可用宽度自动分段显示实时歌词（与 Safari 收缩样式一致），宽度随切歌按钮开关自适应。\n5. **专辑页动态封面**：专辑页的渐变封面与经典封面均支持动态封面，与播放页共用「动态封面」开关及同一份本地磁盘缓存。\n6. **非登录状态下载支持**：未登录状态下现可正常下载、查看、离线播放与删除歌曲；保存目录命名为「本地聚合」，与各登录账号的「平台-用户名」目录平级并独立保存。\n\n## 优化\n\n1. **本地聚合歌单对齐普通平台歌单（双端）**：歌单副标题改为 `by 本地聚合` 并接入「→ 编辑」入口，在编辑页内补齐「删除歌单」确认流程；工具栏替换为与普通平台歌单一致的圆形「选择歌曲」与「下载全部」按钮，并补齐「定位当前歌曲」及搜索栏标题。\n2. **「播放器与歌单风格」设置分区与默认值调整（双端）**：细分为「播放器页面」「播放控制条」「系统播放器（iOS）」「歌单封面风格」四个分区，并将「锁屏全屏封面」改名为「系统锁屏全屏封面」。默认值对齐为：动态封面开启、副歌定位默认「区域」、系统播放器歌词开启、播放控制条切歌按钮开启，系统锁屏全屏封面与播放控制条进度条美化/歌词默认关闭。\n3. **相似风格漫游播控左键（双端）**：相似风格漫游下的播控左键统一调整为与私人漫游一致的收藏按钮。\n\n## 修复\n\n1. **相似风格漫游与私人漫游隔离（双端）**：严格隔离两者的状态标志、冷启动恢复、队列推送、通知栏按钮与单曲循环/播放模式拦截；修复私人漫游启动死锁回归及 macOS 编译条件缺口，并清理旧方案的冗余字段。\n\n## 安装包\n\n- **Android**：`Antunes-5.5.apk`，versionCode 55，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.5.ipa`，版本 5.5（72），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.5.apk\nSHA-256: 7ba007ac84a5130c9a8cf8390336f04b3c9f201cb64f62132dcf13e5e9c32f35\n\nAntunes-5.5.ipa\nSHA-256: 0710b3d23df9a838d1a88d159a361ed4596b0179f53cfee790b05b802e2fe8e0",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-7df5f5d7.ipa",
+          "size": 14332089,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.4",
+          "date": "2026-12-27T16:25:25Z",
+          "localizedDescription": "# Antunes 5.4\n\nAntunes 5.4 聚焦播放真实性、跨平台体验与稳定性：双端上线实验性四平台官方听歌时长上报、音源媒体时长双层过滤、相似风格漫游与本地优先播放；同时改进长歌单与封面的加载效率、Safari 底栏歌词和 iOS 外接音频采样率适配，并集中修复旧版 iOS 的界面与交互问题。\n\n## 新增（双端）\n\n1. **四平台官方听歌时长上报（实验性）**：支持网易云音乐（NCBL）、QQ 音乐（imusic_tj + 最近播放）、汽水音乐（applog + played_media + 最近播放）与酷狗音乐（get_grade_info 基线增量）四平台自动上报。采用真实播放时钟分段结算，具备防误触过滤、每日上限和断网落盘补发；可在「设置 → 通用 → 听歌时长上报」中使用总开关与各平台独立开关。\n2. **音源媒体时长双层过滤**：在自定义音源解析阶段（FLAC STREAMINFO + 远程音频头探测）与播放器就绪阶段校验真实媒体时长。原曲不短于 60 秒时，自动拦截不足 25 秒或不足原曲 45% 的广告、语音及试听流并切换备用源，同时不会误拦短曲与官方自带试听。\n3. **相似风格漫游**：支持以单曲为种子发起相似风格漫游，结合本地音频节奏与能量采样持续推荐风格相近的曲目，并支持会话恢复。\n4. **本地优先播放**：「设置 → 通用」新增「本地优先」开关，开启后优先播放已下载的本地歌曲，不受当前音质档位限制。\n\n## 优化\n\n1. **歌单详情页工具栏吸顶（双端）**：歌单滚动时工具栏自动吸顶，长歌单中的常用操作更顺手。\n2. **iOS 26 Safari 底栏歌词**：Safari 风格迷你播放器支持逐句时间轴歌词显示，并可自适应紧凑宽度。\n3. **iOS 外接音频采样率适配**：FLACFilePlayer 与播放器服务新增源采样率感知，播放时可动态匹配外部音频输出采样率。\n4. **歌单列表与封面加载性能**：缓存多账号收藏菜单数据，避免歌曲行渲染时重复读取账号列表；本地歌单详情页引入版本号驱动的列表派生缓存，减少搜索与滚动时的重复计算。\n\n## 修复\n\n1. **iOS 16 设置页顶部闪烁**：修复从设置二级页返回时主页面大标题塌陷为居中标题、二级页推入期间透明顶栏与内容重叠，以及动画结束时闪白跳位的问题。\n2. **自定义音源探测与本地回退**：优化自定义音源候选校验与跨平台本地副本匹配逻辑。\n3. **QQ 音乐歌词来源缺少翻译**：修复部分 QQ 音乐歌词来源不显示翻译的问题。\n4. **iOS 16–18 播放页二级菜单**：修复播放页操作列表中的二级菜单无法展开的问题。\n\n## 安装包\n\n- **Android**：`Antunes-5.4.apk`，versionCode 54，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.4.ipa`，版本 5.4（71），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.4.apk\nSHA-256: b60b8ccdf3df9e5ed9c0f2c5b4a2347863c795e191ef68cfc195fd4dcf82ce02\n\nAntunes-5.4.ipa\nSHA-256: e2d51ee762a282ddcd14c7ebf002f64bb8274fcb0a72f1d0f015588ace20ab02",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-f6ff0f67.ipa",
+          "size": 14292989,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.3",
+          "date": "2026-12-26T16:28:51Z",
+          "localizedDescription": "# Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n## 双端新增与改进\n\n1. **本地歌词注音**：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. **副歌高潮标记扩展**：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. **指定次数单曲循环**：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. **播放队列来源歌单直达**：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\n## iOS 新增与修复\n\n1. **歌单排序页支持删除歌单**：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. **修复长句歌词显示不全**：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。\n3. **重新适配 iPhone 17 / ProMotion 120Hz**：修复无论是否开启「强制 120 帧」都会卡顿的问题，让高刷新率体验更稳定。\n4. **修复单曲循环音量变小**：解决单曲循环第二遍声音变小的问题，保持重复播放时的音量一致。\n5. **修复自定义音源偶发无声**：解决自定义音源偶发出现进度条仍在走、但切歌与播放均无声的问题。\n6. **修复 CarPlay 后台恢复播放**：解决后台久置后连接 CarPlay、点击播放无反应，需要杀进程重开的问题。\n7. **修复繁体中文界面语言混杂**：完善繁体中文资源，解决系统语言为繁体中文时界面简中与英文混杂的问题。\n8. **修复 iOS 26.x 竖式底栏偏高**：针对 iOS 26.x 调整竖式底栏布局，不影响 iOS 27.x。\n9. **修复 iOS 16 边缘返回手势**：解决歌单页边缘右滑返回失效的问题。\n\n## Android 修复\n\n1. **修复字体大小失控**：解决部分安卓设备字体巨大、不受应用内全局字体大小调控的问题。\n2. **修复后台返回偶发白屏**：解决部分安卓设备从后台回到前台时偶发全白屏、需要冷启动才能恢复的问题。\n\n## 安装包\n\n- **Android**：`Antunes-5.3.apk`，versionCode 53，支持 Android 9 及以上。\n- **iOS**：`Antunes-5.3.ipa`，版本 5.3（70），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.3.apk\nSHA-256: dbaffc8848573c6b24249d76d6cfb85e246a3963dd67f8756d3dba48685c80c5\n\nAntunes-5.3.ipa\nSHA-256: 8fcb270d010f6217f3d6cc78d1f0475615cc984b2dc1139e2e59649d8947e31f",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-20a18c67.ipa",
+          "size": 14012136,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.7",
+      "versionDate": "2026-12-30T09:07:49Z",
+      "versionDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」与「提前预加载」之间；\n   - 「提前预加载」与「仅 Wi-Fi」移至「播放与音效」内；\n   - 「自动续播」与「允许与其他应用同时播放」移至「自动混音」下方；\n   - 「播放来源」提示独立分组并紧随「播放来源」设置下方，与音质设置隔离；\n   - 「冷启动板块」移至「通用」内；\n   - 「底栏管理」更名为「底栏和播放控制条」，播放控制条三项开关迁入其中，并与底栏设置分组隔离标注；「底栏文字」与「底栏图标粗细」移至「底栏风格」下方；\n   - 「板块管理」下的五个折叠项拆分为独立卡片。\n2. **歌曲缓存合并（iOS）**：自定义音频缓存及其索引与官方音源缓存合并管理。\n3. **自建玻璃播放控制条防误触（iOS）**：为自建玻璃模式下的播放控制条本体及边缘增加安全保护区与间距，避免点击时同时进入播放页或误触控制条下方内容。\n4. **Safari 底栏颜色文字自适应（iOS）**：根据底栏背景自动调整文字与图标配色。\n\n## 修复\n\n1. **汽水音乐登录验证码乱码（双端）**：修复汽水音乐登录短信安全验证页文字出现乱码的问题。\n2. **实体底栏进度条圆角（iOS）**：修复实体底栏开启播放控制条进度条美化后，进度条圆角与实体底栏弧度不一致的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.7.apk](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.apk)（versionCode 57，v2 签名）\n  - SHA-256：`4f391c2c8c0ce796575e1a638abdbc181f86014fa68d00322f4cbe67add49fa0`\n- **iOS**：[Antunes-5.7.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa)（Build 74，arm64 侧载包）\n  - SHA-256：`9f60bf50fa3f2e14f39beae6e5b458524b73f57ca70949d6108f80f02e081618`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e359daf3.ipa",
+      "size": 14679683,
+      "minOSVersion": "17.0"
+    },
     {
       "name": "CarWithin",
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
@@ -173,23 +531,23 @@
       "minOSVersion": "17.4"
     },
     {
-      "name": "Regram",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "developerName": "RegramDev",
+      "name": "Apex-Drama",
+      "bundleIdentifier": "com.apex.apexduanju",
+      "developerName": "Sxuan-Coder",
       "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nRegram 是基于 Telegram iOS 源码的第三方 Telegram 客户端，支持消息过滤、AI 翻译和语音转文字等增强功能。\n\nRegram 来自 GitHub 开源项目 RegramDev/Regram-ios，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv13.5 (Build 34675) · 2026-12-29 23:14\n\n## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 `viewDidDisappear` 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 `SearchBarNode` 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n## 从旧版升级\n\n- `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34675.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34675.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM，构建源码 `0e0485d8d9`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（90/90）、`run-folder-tags-checks.py`（114/114）、`run-search-return-dismiss-checks.py`（39/39）、`check-reza-branding.py`、`ICUImportCheck.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34674` 逐项一致。\n- 源码提交：`4ce35ba31d`（PR #75，Closes #73, #74）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34675.ipa` | 133482049 | `563a6403351fea8ae9aeb77f2d775e84f85475659b1abd32fb2e857dfbb149e2` |",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png#noicon",
-      "tintColor": "#REGRAM",
+      "localizedDescription": "📖 应用介绍\n\nApex-Drama 是免登录、无广告的红果短剧第三方客户端，支持真人剧、漫剧、AI 短剧、弹幕与倍速播放，覆盖 Windows、macOS、Android 和 iOS。\n\nApex-Drama 来自 GitHub 开源项目 Sxuan-Coder/open-apex-drama，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.12.0 (Build 220) · 2026-12-29 19:47\n\n## 本次更新\n\n- **Windows 实时超分辨率** @jsjllymxbl：播放设置里可选超分模式，低清片源更锐利；切集、切清晰度与自动连播都会自动跟上，应用失败时自动回退原画质\n- **封面加载更快更稳** @jsjllymxbl：HEIC 封面改为后台解码缓存，不再阻塞界面合成，全屏切换与返回更顺；切后台回来封面缓存也不再被清空\n- **横屏亮度与音量手势**：手机横屏时左半屏上下滑调亮度、右半屏调音量，竖屏上下滑切集保持不变；习惯横屏上下滑切集的，可在播放设置里切回\n- **电视遥控修复**：遥控模式下输入框内方向键改为移动焦点，不再被输入框吞掉\n- **锁定播放更稳**：控制层锁定时暂停，不再顺带唤出控制层\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* docs(readme): 更新贡献者头像列表 by @github-actions[bot] in https://github.com/Sxuan-Coder/open-apex-drama/pull/172\n* feat(player): Windows 播放器支持可选实时超分辨率 (#141) by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/174\n* fix(player): 锁定时暂停不再唤出控制层 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/177\n* feat(player): 横屏竖滑默认调亮度与音量，上下切集保留为设置项 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/182\n* fix(tv): 电视遥控下输入框内方向键改为移动焦点 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/176\n* feat(android): HEIC 封面后台解码缓存，不再阻塞 UI 合成，修复全屏冻帧与返回卡顿 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/186\n* docs(design): 新增 UI 设计规范并归纳现行统一现状 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/183\n* fix(android): 忽略 TRIM_MEMORY_UI_HIDDEN 避免切后台清空封面缓存 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/185\n* chore(release): 准备 1.12.0 预发布清单 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/187\n* fix(ios): 修正亮度通道 registrar 可选与 messenger 方法调用 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/188\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Sxuan-Coder/open-apex-drama/pull/172\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.11.0...v1.12.0\n\n## 多平台下载\n\n[](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-v1.12.0-arm64-v8a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-v1.12.0-armeabi-v7a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-windows-x64-setup.exe) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-windows-x64.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-macos-universal.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0_ios_unsigned.ipa) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-linux-x64.tar.gz)",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Apex-Drama.png",
+      "tintColor": "#5B8DEF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "13.5",
-          "date": "2026-12-29T15:14:18Z",
-          "localizedDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 `viewDidDisappear` 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 `SearchBarNode` 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n## 从旧版升级\n\n- `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34675.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34675.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM，构建源码 `0e0485d8d9`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（90/90）、`run-folder-tags-checks.py`（114/114）、`run-search-return-dismiss-checks.py`（39/39）、`check-reza-branding.py`、`ICUImportCheck.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34674` 逐项一致。\n- 源码提交：`4ce35ba31d`（PR #75，Closes #73, #74）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34675.ipa` | 133482049 | `563a6403351fea8ae9aeb77f2d775e84f85475659b1abd32fb2e857dfbb149e2` |",
-          "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
-          "size": 133482049,
-          "buildVersion": "34675",
+          "version": "1.12.0",
+          "date": "2026-12-29T11:47:35Z",
+          "localizedDescription": "## 本次更新\n\n- **Windows 实时超分辨率** @jsjllymxbl：播放设置里可选超分模式，低清片源更锐利；切集、切清晰度与自动连播都会自动跟上，应用失败时自动回退原画质\n- **封面加载更快更稳** @jsjllymxbl：HEIC 封面改为后台解码缓存，不再阻塞界面合成，全屏切换与返回更顺；切后台回来封面缓存也不再被清空\n- **横屏亮度与音量手势**：手机横屏时左半屏上下滑调亮度、右半屏调音量，竖屏上下滑切集保持不变；习惯横屏上下滑切集的，可在播放设置里切回\n- **电视遥控修复**：遥控模式下输入框内方向键改为移动焦点，不再被输入框吞掉\n- **锁定播放更稳**：控制层锁定时暂停，不再顺带唤出控制层\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* docs(readme): 更新贡献者头像列表 by @github-actions[bot] in https://github.com/Sxuan-Coder/open-apex-drama/pull/172\n* feat(player): Windows 播放器支持可选实时超分辨率 (#141) by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/174\n* fix(player): 锁定时暂停不再唤出控制层 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/177\n* feat(player): 横屏竖滑默认调亮度与音量，上下切集保留为设置项 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/182\n* fix(tv): 电视遥控下输入框内方向键改为移动焦点 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/176\n* feat(android): HEIC 封面后台解码缓存，不再阻塞 UI 合成，修复全屏冻帧与返回卡顿 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/186\n* docs(design): 新增 UI 设计规范并归纳现行统一现状 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/183\n* fix(android): 忽略 TRIM_MEMORY_UI_HIDDEN 避免切后台清空封面缓存 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/185\n* chore(release): 准备 1.12.0 预发布清单 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/187\n* fix(ios): 修正亮度通道 registrar 可选与 messenger 方法调用 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/188\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Sxuan-Coder/open-apex-drama/pull/172\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.11.0...v1.12.0\n\n## 多平台下载\n\n[](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-v1.12.0-arm64-v8a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-v1.12.0-armeabi-v7a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-windows-x64-setup.exe) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-windows-x64.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-macos-universal.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0_ios_unsigned.ipa) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-linux-x64.tar.gz)",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-81a60534.ipa",
+          "size": 22034451,
+          "buildVersion": "220",
           "minOSVersion": "15.0"
         }
       ],
@@ -197,43 +555,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "13.5",
-      "versionDate": "2026-12-29T15:14:18Z",
-      "versionDescription": "## 更新内容\n\n### 问题修复与体验改进\n\n- **「全部对话」重排后点击跳回首个自定义分组（#74）**：\n  - 修复将「全部对话」分组拖动到非首位后，从其他分组点击「全部」标签被误判回退到首个自定义分组（而非切换至「全部对话」）的问题；抽取共享的 `rgResolvedSelectedChatListFilterId` 统一解析 ChatList v2（`ChatListV2ScreenFolders`）与传统聊天列表（`ChatListController`）的标签选择，在「全部对话」可见时始终保留显式 `.all` 切换，仅在隐藏「全部对话」或目标分组已被删除时回退至首个可见分组。\n- **从聊天列表搜索进入会话返回后自动退出搜索（#73）**：\n  - 修复在聊天列表搜索结果中点进任意会话、消息、话题、频道 / 小程序标签或搜索链接后，返回聊天列表仍停留在搜索界面且底栏保持隐藏的问题；统一在 ChatList v2 与传统聊天列表的 `viewDidDisappear` 中执行无动画即时退出（跳过并清空 0.6 秒切换防抖、同步移除无占位节点时的 `SearchBarNode` 并即时恢复底栏），同时保持搜索内切换标签、筛选条件、预览弹窗与相册 / 动态浮层不误关搜索。\n\n## 从旧版升级\n\n- `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34675.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34675.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（含 13 份匹配 dSYM，构建源码 `0e0485d8d9`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（90/90）、`run-folder-tags-checks.py`（114/114）、`run-search-return-dismiss-checks.py`（39/39）、`check-reza-branding.py`、`ICUImportCheck.py`、`build-system/ci/test_*.py`（25/25）及 `package.py` 全量校验通过，并已完成真机实测验收。\n- 主应用和 6 个扩展已重新解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34674` 逐项一致。\n- 源码提交：`4ce35ba31d`（PR #75，Closes #73, #74）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34675.ipa` | 133482049 | `563a6403351fea8ae9aeb77f2d775e84f85475659b1abd32fb2e857dfbb149e2` |",
-      "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34675/Reza-13.5-b34675.ipa",
-      "size": 133482049,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.38 (Build 39) · 2026-12-29 22:37\n\n## 更新亮点\n\n- **iOS 新增原生 Apple AirPlay 投屏**：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n- **iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA**：声明标准 `NSBonjourServices` 并通过原生 `NetServiceBrowser` 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n- **修复酒店 Wi-Fi 局域网发现盲区**：放行国内酒店常用的 `100.64.0.0/10` 物理 Wi-Fi 网卡，组播 `1.2s` 静默无响应自动触发单播兜底并在 `3.5s` 补扫规避首次权限弹窗竞态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.38",
-          "date": "2026-12-29T14:37:45Z",
-          "localizedDescription": "## 更新亮点\n\n- **iOS 新增原生 Apple AirPlay 投屏**：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n- **iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA**：声明标准 `NSBonjourServices` 并通过原生 `NetServiceBrowser` 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n- **修复酒店 Wi-Fi 局域网发现盲区**：放行国内酒店常用的 `100.64.0.0/10` 物理 Wi-Fi 网卡，组播 `1.2s` 静默无响应自动触发单播兜底并在 `3.5s` 补扫规避首次权限弹窗竞态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-0de4a18f.ipa",
-          "size": 17062134,
-          "buildVersion": "39",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.38",
-      "versionDate": "2026-12-29T14:37:45Z",
-      "versionDescription": "## 更新亮点\n\n- **iOS 新增原生 Apple AirPlay 投屏**：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n- **iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA**：声明标准 `NSBonjourServices` 并通过原生 `NetServiceBrowser` 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n- **修复酒店 Wi-Fi 局域网发现盲区**：放行国内酒店常用的 `100.64.0.0/10` 物理 Wi-Fi 网卡，组播 `1.2s` 静默无响应自动触发单播兜底并在 `3.5s` 补扫规避首次权限弹窗竞态。\n\n---\n**完整变更对比**：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-0de4a18f.ipa",
-      "size": 17062134,
+      "version": "1.12.0",
+      "versionDate": "2026-12-29T11:47:35Z",
+      "versionDescription": "## 本次更新\n\n- **Windows 实时超分辨率** @jsjllymxbl：播放设置里可选超分模式，低清片源更锐利；切集、切清晰度与自动连播都会自动跟上，应用失败时自动回退原画质\n- **封面加载更快更稳** @jsjllymxbl：HEIC 封面改为后台解码缓存，不再阻塞界面合成，全屏切换与返回更顺；切后台回来封面缓存也不再被清空\n- **横屏亮度与音量手势**：手机横屏时左半屏上下滑调亮度、右半屏调音量，竖屏上下滑切集保持不变；习惯横屏上下滑切集的，可在播放设置里切回\n- **电视遥控修复**：遥控模式下输入框内方向键改为移动焦点，不再被输入框吞掉\n- **锁定播放更稳**：控制层锁定时暂停，不再顺带唤出控制层\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* docs(readme): 更新贡献者头像列表 by @github-actions[bot] in https://github.com/Sxuan-Coder/open-apex-drama/pull/172\n* feat(player): Windows 播放器支持可选实时超分辨率 (#141) by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/174\n* fix(player): 锁定时暂停不再唤出控制层 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/177\n* feat(player): 横屏竖滑默认调亮度与音量，上下切集保留为设置项 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/182\n* fix(tv): 电视遥控下输入框内方向键改为移动焦点 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/176\n* feat(android): HEIC 封面后台解码缓存，不再阻塞 UI 合成，修复全屏冻帧与返回卡顿 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/186\n* docs(design): 新增 UI 设计规范并归纳现行统一现状 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/183\n* fix(android): 忽略 TRIM_MEMORY_UI_HIDDEN 避免切后台清空封面缓存 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/185\n* chore(release): 准备 1.12.0 预发布清单 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/187\n* fix(ios): 修正亮度通道 registrar 可选与 messenger 方法调用 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/188\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Sxuan-Coder/open-apex-drama/pull/172\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.11.0...v1.12.0\n\n## 多平台下载\n\n[](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-v1.12.0-arm64-v8a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-v1.12.0-armeabi-v7a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-windows-x64-setup.exe) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-windows-x64.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-macos-universal.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0_ios_unsigned.ipa) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.12.0/ApexDrama-1.12.0-linux-x64.tar.gz)",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-81a60534.ipa",
+      "size": 22034451,
       "minOSVersion": "15.0"
     },
     {
@@ -281,141 +607,6 @@
       "versionDescription": "## v0.2.5\n\n### iOS\n- 新增 5 个系统快捷指令（App Intents）：启动指定经纬度定位、启动收藏点定位、启动收藏路径定位、停止定位及刷新定位缓存\n- 快捷指令默认后台静默启动，支持通过可选「打开 App」开关按需拉起前台，并修复快捷指令启动定位时实时活动与灵动岛不显示的问题\n- 修复 iOS 16–17 上部分按钮因长按手势优先级过高导致点击无响应的问题\n\n### 桌面端（Windows / macOS）\n- 路径模拟仅在手机订阅定位期间推进，断订期间自动暂停并在恢复订阅后原地继续（支持多设备引用计数及暂停期间修改定时 GPX 参数不跳变）\n- 位置跳变帧不再固定上报 900 km/h，改为按实际间隔估算速度并限制在 1.5–55 m/s，避免 iOS 将定位精度圈异常拉大\n- 单次跳转超过 500 m 时自动静默 2.5 s 并以冷启动方式发送新位置，降低手机端轨迹污染概率并补充异常恢复日志提示\n\n### iOS\n- Added 5 system Shortcuts (App Intents): Start Coordinate Location, Start Favorite Point Location, Start Favorite Route Location, Stop Location, and Refresh Location Cache\n- Shortcuts now start silently in the background by default with an optional \"Open App\" toggle, and fixed Live Activities / Dynamic Island not appearing when starting location via Shortcuts\n- Fixed unresponsive button taps on iOS 16–17 caused by high-priority long-press gestures\n\n### Desktop (Windows / macOS)\n- Path simulation now advances only while the phone is subscribed, pausing automatically during subscription gaps and resuming from the same point (with refcounted multi-subscriber handling and no jump when rebasing timed GPX routes while paused)\n- Jump frames no longer report a fixed 900 km/h; speed is now derived from the measured gap and clamped to 1.5–55 m/s to prevent iOS from widening the accuracy circle\n- Teleports over 500 m now trigger a 2.5 s cold-start cooldown before sending the new position as a fresh fix, reducing track pollution and logging manual recovery guidance when needed\n\n---\n\nbundled 版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹，iOS 版可在应用内导入。\n\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder. On iOS, these files can be imported directly within the app.",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/iap2loc-493047ac.ipa",
       "size": 4534295,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "DieHao",
-      "bundleIdentifier": "com.ldjx.accountmanager",
-      "developerName": "ldjx7",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\n叠号（DieHao）是 Muse / Hark 多账号隔离切换工具，支持多账号同时登录与快速切换，可在 macOS、Windows、Android 和 iOS（需自签）上使用。\n\nDieHao 来自 GitHub 开源项目 ldjx7/multi-agent-account-manager，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.9.19 (Build 0.9.19) · 2026-12-29 18:03\n\n- release: v0.9.19 优化测速引擎与跨平台 TUN 绕过、支持订阅私有 DoH 解析、修复多账号切换串号与进度条显示异常、优化 Muse 实时视频额度自动切号及群聊/同步稳定性\n\n## 版本说明与可验证性\n- **源码提交**：`8cc6a7597cd1879fb704227c9c498d7ce2efa565`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.9.19-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.19-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/DieHao.png",
-      "tintColor": "#DIEHAO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.9.19",
-          "date": "2026-12-29T10:03:26Z",
-          "localizedDescription": "- release: v0.9.19 优化测速引擎与跨平台 TUN 绕过、支持订阅私有 DoH 解析、修复多账号切换串号与进度条显示异常、优化 Muse 实时视频额度自动切号及群聊/同步稳定性\n\n## 版本说明与可验证性\n- **源码提交**：`8cc6a7597cd1879fb704227c9c498d7ce2efa565`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.9.19-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.19-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-e010de6b.ipa",
-          "size": 24495735,
-          "buildVersion": "0.9.19",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.9.19",
-      "versionDate": "2026-12-29T10:03:26Z",
-      "versionDescription": "- release: v0.9.19 优化测速引擎与跨平台 TUN 绕过、支持订阅私有 DoH 解析、修复多账号切换串号与进度条显示异常、优化 Muse 实时视频额度自动切号及群聊/同步稳定性\n\n## 版本说明与可验证性\n- **源码提交**：`8cc6a7597cd1879fb704227c9c498d7ce2efa565`\n- **官方版（本页面 `account-manager-*`）**：包含官方私有扩展（Pro 功能）与官方服务地址配置；匿名使用统计默认开启（可在设置中随时关闭，使用每日轮换匿名 ID，不携带云账号 Token）。\n- **社区版（独立发布页）**：为避免客户端误更新覆盖，纯开源社区版安装包将单独发布至 [叠号社区版 v0.9.19-community](https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.19-community)。\n- **校验文件**：`SHA256SUMS.txt`；网络请求与隐私清单见仓库 `PRIVACY.md`。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DieHao-e010de6b.ipa",
-      "size": 24495735,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "PandaTv",
-      "bundleIdentifier": "app.panda.ios",
-      "developerName": "7788dev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.21 (Build 36) · 2026-12-29 15:12\n\n## 本次更新亮点（桌面 1.2.22 / Android 1.2.21 / iOS 1.2.21 / TV 1.2.15）\n\n### Linux 启动器与窗口图标\n\n- **安装后显示 Panda 图标**　修复部分 Linux 桌面安装 deb 后只显示通用图标的问题。deb 和 AppImage 现提供从 16 到 512 像素的 8 种标准尺寸，并修正启动器与运行中窗口的关联。[#81](https://github.com/7788dev/PandaTv/issues/81)\n\n### 片源查询与 Android TV\n\n- **查找片源超时**　电视端查找多条线路时，达到 25 秒查询时限后会保留已找到的剧集。没有结果时可以重试，后续查询失败也不会清空已显示的选集。\n- **爱看线路提示**　电脑、手机、平板和电视在没有可用线路时，会保留站点返回的 HTTP 403 等具体原因，方便更换线路后重试。康佳 V563（Android 9）直连爱看能否恢复播放，仍待原机验证。[#80](https://github.com/7788dev/PandaTv/issues/80)\n- **电视端续看**　修复刷新选集后可能播错集、影片卡片丢失总集数的问题。\n\n### 播放与直播\n\n- **切换画质**　电脑、手机和平板切换画质失败时，保留原视频的播放或暂停状态，可以重新选择。同一条 HLS 线路已有目标画质时可直接切换。\n- **换线续播**　修复 HLS 视频在同一位置反复解码失败、无法切换备用线路的问题。遇到损坏的分片时，播放器会先在原线路重试，仍然失败时尝试换线续播。对于片头长度不同的 MP4 视频，换线时会重新核对画面与进度。\n- **直播频道**　将内置频道中误标为「山西卫视」的条目更正为「陕西卫视」，保留原来的选台记录。自行导入的频道不受影响。\n\n### 搜索与离线浏览\n\n- **搜索和影人作品**　搜索结果缺页时保留已加载的影片，重试时补查缺失内容。修复打开影人主页后只看到部分作品的问题。手机和平板在搜索联想失败时仍可直接提交搜索。\n- **离线启动**　改善电脑、手机和平板在缓存更新中断后无法打开首页或频道的问题。修复部分旧版平板旋转屏幕后侧栏没有随布局更新的问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.22-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.22-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.22-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.22-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.22-linux-amd64.deb` | `sudo apt install ./Panda-1.2.22-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.21.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.21-unsigned.ipa` | 通用真机 IPA，构建号 36，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.15.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52465127541) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52465177394) 涵盖各端打包和校验。\n- 本地通过 678 项单元测试、78 项发布工具测试和 52 项桌面离线回归。Android TV 通过 409 项单元测试。\n- Linux deb 已通过 GTK 和 Qt 图标检查，AppImage 已通过 Qt 图标检查。两个安装包均已验证运行中窗口与启动器的关联。[移动端 Chromium 和 WebKit 回归](https://github.com/7788dev/PandaTv/actions/runs/52465127541/job/162303218656)通过 253 项，另有 31 项跳过。旧版 WebKit 启动与布局检查通过。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.22/docs/reports/2026-12-29-end-to-end-quality.md)\n\n**完整提交对比** [v1.2.21…v1.2.22](https://github.com/7788dev/PandaTv/compare/v1.2.21...v1.2.22)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.21",
-          "date": "2026-12-29T07:12:08Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.22 / Android 1.2.21 / iOS 1.2.21 / TV 1.2.15）\n\n### Linux 启动器与窗口图标\n\n- **安装后显示 Panda 图标**　修复部分 Linux 桌面安装 deb 后只显示通用图标的问题。deb 和 AppImage 现提供从 16 到 512 像素的 8 种标准尺寸，并修正启动器与运行中窗口的关联。[#81](https://github.com/7788dev/PandaTv/issues/81)\n\n### 片源查询与 Android TV\n\n- **查找片源超时**　电视端查找多条线路时，达到 25 秒查询时限后会保留已找到的剧集。没有结果时可以重试，后续查询失败也不会清空已显示的选集。\n- **爱看线路提示**　电脑、手机、平板和电视在没有可用线路时，会保留站点返回的 HTTP 403 等具体原因，方便更换线路后重试。康佳 V563（Android 9）直连爱看能否恢复播放，仍待原机验证。[#80](https://github.com/7788dev/PandaTv/issues/80)\n- **电视端续看**　修复刷新选集后可能播错集、影片卡片丢失总集数的问题。\n\n### 播放与直播\n\n- **切换画质**　电脑、手机和平板切换画质失败时，保留原视频的播放或暂停状态，可以重新选择。同一条 HLS 线路已有目标画质时可直接切换。\n- **换线续播**　修复 HLS 视频在同一位置反复解码失败、无法切换备用线路的问题。遇到损坏的分片时，播放器会先在原线路重试，仍然失败时尝试换线续播。对于片头长度不同的 MP4 视频，换线时会重新核对画面与进度。\n- **直播频道**　将内置频道中误标为「山西卫视」的条目更正为「陕西卫视」，保留原来的选台记录。自行导入的频道不受影响。\n\n### 搜索与离线浏览\n\n- **搜索和影人作品**　搜索结果缺页时保留已加载的影片，重试时补查缺失内容。修复打开影人主页后只看到部分作品的问题。手机和平板在搜索联想失败时仍可直接提交搜索。\n- **离线启动**　改善电脑、手机和平板在缓存更新中断后无法打开首页或频道的问题。修复部分旧版平板旋转屏幕后侧栏没有随布局更新的问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.22-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.22-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.22-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.22-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.22-linux-amd64.deb` | `sudo apt install ./Panda-1.2.22-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.21.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.21-unsigned.ipa` | 通用真机 IPA，构建号 36，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.15.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52465127541) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52465177394) 涵盖各端打包和校验。\n- 本地通过 678 项单元测试、78 项发布工具测试和 52 项桌面离线回归。Android TV 通过 409 项单元测试。\n- Linux deb 已通过 GTK 和 Qt 图标检查，AppImage 已通过 Qt 图标检查。两个安装包均已验证运行中窗口与启动器的关联。[移动端 Chromium 和 WebKit 回归](https://github.com/7788dev/PandaTv/actions/runs/52465127541/job/162303218656)通过 253 项，另有 31 项跳过。旧版 WebKit 启动与布局检查通过。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.22/docs/reports/2026-12-29-end-to-end-quality.md)\n\n**完整提交对比** [v1.2.21…v1.2.22](https://github.com/7788dev/PandaTv/compare/v1.2.21...v1.2.22)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-a4533803.ipa",
-          "size": 4117948,
-          "buildVersion": "36",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.21",
-      "versionDate": "2026-12-29T07:12:08Z",
-      "versionDescription": "## 本次更新亮点（桌面 1.2.22 / Android 1.2.21 / iOS 1.2.21 / TV 1.2.15）\n\n### Linux 启动器与窗口图标\n\n- **安装后显示 Panda 图标**　修复部分 Linux 桌面安装 deb 后只显示通用图标的问题。deb 和 AppImage 现提供从 16 到 512 像素的 8 种标准尺寸，并修正启动器与运行中窗口的关联。[#81](https://github.com/7788dev/PandaTv/issues/81)\n\n### 片源查询与 Android TV\n\n- **查找片源超时**　电视端查找多条线路时，达到 25 秒查询时限后会保留已找到的剧集。没有结果时可以重试，后续查询失败也不会清空已显示的选集。\n- **爱看线路提示**　电脑、手机、平板和电视在没有可用线路时，会保留站点返回的 HTTP 403 等具体原因，方便更换线路后重试。康佳 V563（Android 9）直连爱看能否恢复播放，仍待原机验证。[#80](https://github.com/7788dev/PandaTv/issues/80)\n- **电视端续看**　修复刷新选集后可能播错集、影片卡片丢失总集数的问题。\n\n### 播放与直播\n\n- **切换画质**　电脑、手机和平板切换画质失败时，保留原视频的播放或暂停状态，可以重新选择。同一条 HLS 线路已有目标画质时可直接切换。\n- **换线续播**　修复 HLS 视频在同一位置反复解码失败、无法切换备用线路的问题。遇到损坏的分片时，播放器会先在原线路重试，仍然失败时尝试换线续播。对于片头长度不同的 MP4 视频，换线时会重新核对画面与进度。\n- **直播频道**　将内置频道中误标为「山西卫视」的条目更正为「陕西卫视」，保留原来的选台记录。自行导入的频道不受影响。\n\n### 搜索与离线浏览\n\n- **搜索和影人作品**　搜索结果缺页时保留已加载的影片，重试时补查缺失内容。修复打开影人主页后只看到部分作品的问题。手机和平板在搜索联想失败时仍可直接提交搜索。\n- **离线启动**　改善电脑、手机和平板在缓存更新中断后无法打开首页或频道的问题。修复部分旧版平板旋转屏幕后侧栏没有随布局更新的问题。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.22-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.22-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.22-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.22-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.22-linux-amd64.deb` | `sudo apt install ./Panda-1.2.22-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.21.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.21-unsigned.ipa` | 通用真机 IPA，构建号 36，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.15.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52465127541) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52465177394) 涵盖各端打包和校验。\n- 本地通过 678 项单元测试、78 项发布工具测试和 52 项桌面离线回归。Android TV 通过 409 项单元测试。\n- Linux deb 已通过 GTK 和 Qt 图标检查，AppImage 已通过 Qt 图标检查。两个安装包均已验证运行中窗口与启动器的关联。[移动端 Chromium 和 WebKit 回归](https://github.com/7788dev/PandaTv/actions/runs/52465127541/job/162303218656)通过 253 项，另有 31 项跳过。旧版 WebKit 启动与布局检查通过。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.22/docs/reports/2026-12-29-end-to-end-quality.md)\n\n**完整提交对比** [v1.2.21…v1.2.22](https://github.com/7788dev/PandaTv/compare/v1.2.21...v1.2.22)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-a4533803.ipa",
-      "size": 4117948,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.3.7 · 2026-12-29 14:59\n\n1.改进：“玻璃”的效果",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.3.7",
-          "date": "2026-12-29T06:59:25Z",
-          "localizedDescription": "1.改进：“玻璃”的效果",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
-          "size": 69202904,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.6",
-          "date": "2026-12-28T14:56:58Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
-          "size": 69202119,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.5",
-          "date": "2026-12-28T07:43:01Z",
-          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
-          "size": 69128217,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:52:38Z",
-          "localizedDescription": "1.改进：TF页的ipa下载器，从 Swift 改成 Rust",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3872c8e7.ipa",
-          "size": 70370411,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.3",
-          "date": "2026-12-26T07:32:42Z",
-          "localizedDescription": "1.改进：下架应用 图标显示",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-760a5f0f.ipa",
-          "size": 70289665,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.2",
-          "date": "2026-12-25T17:37:06Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-e2e44d9f.ipa",
-          "size": 70257601,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.3.7",
-      "versionDate": "2026-12-29T06:59:25Z",
-      "versionDescription": "1.改进：“玻璃”的效果",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
-      "size": 69202904,
       "minOSVersion": "16.0"
     },
     {
@@ -606,69 +797,6 @@
       "minOSVersion": "16.4"
     },
     {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv5.6 · 2026-12-29 04:24\n\nAntunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n## 新增\n\n1. **实体底栏（双端）**：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. **大图主页（双端）**：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。\n3. **汽水音乐听歌时长上报（双端）**：补齐汽水音乐完整听歌时长同步，升级至 PC 4.0.0 协议与完整上报字段；接入自动拉取的外部签名流程，账号凭证不出本机，并补发切歌／播完结束事件与短阶梯失败自动补报。\n4. **CarPlay 车载滚动歌词（iOS）**：连接 CarPlay 时，按车机屏幕可用宽度实时分段滚动显示当前歌词；同时优化车机播放页收藏、循环、随机等控制按钮的状态同步。\n5. **Android Auto 播控图标补全（Android）**：补齐车载界面的收藏、单曲循环、列表循环与随机播放自定义图标，完善车机端播放状态联动。\n\n## 优化\n\n1. **板块管理默认配置调整（双端）**：「搜索」板块改为默认开启，推荐、精选／探索、漫游、搜索、我的五个主板块默认全开；旧安装配置执行一次性迁移，此后仍尊重用户的手动开关。\n2. **QQ 音乐逐字歌词补全（iOS）**：QQ 音乐曲目在保留原歌词文本与标点的前提下，自动匹配并借用逐字时间轴，提升逐字高亮覆盖率。\n3. **歌词翻译与注音切换防跳动（iOS）**：开启或关闭翻译、注音时，按原文所在的屏幕位置锚定视图，减少歌词列表上下跳动。\n4. **横屏歌单 Cover Flow 跟随播放（iOS）**：横屏歌单切换或自动播放到下一首时，Cover Flow 封面自动滚动并对齐当前播放曲目。\n\n## 安装包\n\n- **Android**：[Antunes-5.6.apk](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.apk)（versionCode 56，v2 签名）\n  - SHA-256：`56765abe1662cae024b2a3fd92cad535eb6c4d85699a566a60399fa7b663c8f9`\n- **iOS**：[Antunes-5.6.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa)（Build 73，arm64 侧载包）\n  - SHA-256：`bb73b133e372826a782103379023848ac72777ef06802f7878d8a57e1e6c6943`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "5.6",
-          "date": "2026-12-28T20:24:13Z",
-          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n## 新增\n\n1. **实体底栏（双端）**：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. **大图主页（双端）**：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。\n3. **汽水音乐听歌时长上报（双端）**：补齐汽水音乐完整听歌时长同步，升级至 PC 4.0.0 协议与完整上报字段；接入自动拉取的外部签名流程，账号凭证不出本机，并补发切歌／播完结束事件与短阶梯失败自动补报。\n4. **CarPlay 车载滚动歌词（iOS）**：连接 CarPlay 时，按车机屏幕可用宽度实时分段滚动显示当前歌词；同时优化车机播放页收藏、循环、随机等控制按钮的状态同步。\n5. **Android Auto 播控图标补全（Android）**：补齐车载界面的收藏、单曲循环、列表循环与随机播放自定义图标，完善车机端播放状态联动。\n\n## 优化\n\n1. **板块管理默认配置调整（双端）**：「搜索」板块改为默认开启，推荐、精选／探索、漫游、搜索、我的五个主板块默认全开；旧安装配置执行一次性迁移，此后仍尊重用户的手动开关。\n2. **QQ 音乐逐字歌词补全（iOS）**：QQ 音乐曲目在保留原歌词文本与标点的前提下，自动匹配并借用逐字时间轴，提升逐字高亮覆盖率。\n3. **歌词翻译与注音切换防跳动（iOS）**：开启或关闭翻译、注音时，按原文所在的屏幕位置锚定视图，减少歌词列表上下跳动。\n4. **横屏歌单 Cover Flow 跟随播放（iOS）**：横屏歌单切换或自动播放到下一首时，Cover Flow 封面自动滚动并对齐当前播放曲目。\n\n## 安装包\n\n- **Android**：[Antunes-5.6.apk](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.apk)（versionCode 56，v2 签名）\n  - SHA-256：`56765abe1662cae024b2a3fd92cad535eb6c4d85699a566a60399fa7b663c8f9`\n- **iOS**：[Antunes-5.6.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa)（Build 73，arm64 侧载包）\n  - SHA-256：`bb73b133e372826a782103379023848ac72777ef06802f7878d8a57e1e6c6943`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6054337a.ipa",
-          "size": 14490315,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.5",
-          "date": "2026-12-27T20:57:03Z",
-          "localizedDescription": "# Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n## 新增（双端）\n\n1. **播放控制条左右滑动切歌**：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. **播放控制条进度条美化**：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. **播放控制条切歌按钮**：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。\n4. **播放控制条歌词**：新增开关（默认关闭）。开启后在底部控制条中按当前可用宽度自动分段显示实时歌词（与 Safari 收缩样式一致），宽度随切歌按钮开关自适应。\n5. **专辑页动态封面**：专辑页的渐变封面与经典封面均支持动态封面，与播放页共用「动态封面」开关及同一份本地磁盘缓存。\n6. **非登录状态下载支持**：未登录状态下现可正常下载、查看、离线播放与删除歌曲；保存目录命名为「本地聚合」，与各登录账号的「平台-用户名」目录平级并独立保存。\n\n## 优化\n\n1. **本地聚合歌单对齐普通平台歌单（双端）**：歌单副标题改为 `by 本地聚合` 并接入「→ 编辑」入口，在编辑页内补齐「删除歌单」确认流程；工具栏替换为与普通平台歌单一致的圆形「选择歌曲」与「下载全部」按钮，并补齐「定位当前歌曲」及搜索栏标题。\n2. **「播放器与歌单风格」设置分区与默认值调整（双端）**：细分为「播放器页面」「播放控制条」「系统播放器（iOS）」「歌单封面风格」四个分区，并将「锁屏全屏封面」改名为「系统锁屏全屏封面」。默认值对齐为：动态封面开启、副歌定位默认「区域」、系统播放器歌词开启、播放控制条切歌按钮开启，系统锁屏全屏封面与播放控制条进度条美化/歌词默认关闭。\n3. **相似风格漫游播控左键（双端）**：相似风格漫游下的播控左键统一调整为与私人漫游一致的收藏按钮。\n\n## 修复\n\n1. **相似风格漫游与私人漫游隔离（双端）**：严格隔离两者的状态标志、冷启动恢复、队列推送、通知栏按钮与单曲循环/播放模式拦截；修复私人漫游启动死锁回归及 macOS 编译条件缺口，并清理旧方案的冗余字段。\n\n## 安装包\n\n- **Android**：`Antunes-5.5.apk`，versionCode 55，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.5.ipa`，版本 5.5（72），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.5.apk\nSHA-256: 7ba007ac84a5130c9a8cf8390336f04b3c9f201cb64f62132dcf13e5e9c32f35\n\nAntunes-5.5.ipa\nSHA-256: 0710b3d23df9a838d1a88d159a361ed4596b0179f53cfee790b05b802e2fe8e0",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-7df5f5d7.ipa",
-          "size": 14332089,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.4",
-          "date": "2026-12-27T16:25:25Z",
-          "localizedDescription": "# Antunes 5.4\n\nAntunes 5.4 聚焦播放真实性、跨平台体验与稳定性：双端上线实验性四平台官方听歌时长上报、音源媒体时长双层过滤、相似风格漫游与本地优先播放；同时改进长歌单与封面的加载效率、Safari 底栏歌词和 iOS 外接音频采样率适配，并集中修复旧版 iOS 的界面与交互问题。\n\n## 新增（双端）\n\n1. **四平台官方听歌时长上报（实验性）**：支持网易云音乐（NCBL）、QQ 音乐（imusic_tj + 最近播放）、汽水音乐（applog + played_media + 最近播放）与酷狗音乐（get_grade_info 基线增量）四平台自动上报。采用真实播放时钟分段结算，具备防误触过滤、每日上限和断网落盘补发；可在「设置 → 通用 → 听歌时长上报」中使用总开关与各平台独立开关。\n2. **音源媒体时长双层过滤**：在自定义音源解析阶段（FLAC STREAMINFO + 远程音频头探测）与播放器就绪阶段校验真实媒体时长。原曲不短于 60 秒时，自动拦截不足 25 秒或不足原曲 45% 的广告、语音及试听流并切换备用源，同时不会误拦短曲与官方自带试听。\n3. **相似风格漫游**：支持以单曲为种子发起相似风格漫游，结合本地音频节奏与能量采样持续推荐风格相近的曲目，并支持会话恢复。\n4. **本地优先播放**：「设置 → 通用」新增「本地优先」开关，开启后优先播放已下载的本地歌曲，不受当前音质档位限制。\n\n## 优化\n\n1. **歌单详情页工具栏吸顶（双端）**：歌单滚动时工具栏自动吸顶，长歌单中的常用操作更顺手。\n2. **iOS 26 Safari 底栏歌词**：Safari 风格迷你播放器支持逐句时间轴歌词显示，并可自适应紧凑宽度。\n3. **iOS 外接音频采样率适配**：FLACFilePlayer 与播放器服务新增源采样率感知，播放时可动态匹配外部音频输出采样率。\n4. **歌单列表与封面加载性能**：缓存多账号收藏菜单数据，避免歌曲行渲染时重复读取账号列表；本地歌单详情页引入版本号驱动的列表派生缓存，减少搜索与滚动时的重复计算。\n\n## 修复\n\n1. **iOS 16 设置页顶部闪烁**：修复从设置二级页返回时主页面大标题塌陷为居中标题、二级页推入期间透明顶栏与内容重叠，以及动画结束时闪白跳位的问题。\n2. **自定义音源探测与本地回退**：优化自定义音源候选校验与跨平台本地副本匹配逻辑。\n3. **QQ 音乐歌词来源缺少翻译**：修复部分 QQ 音乐歌词来源不显示翻译的问题。\n4. **iOS 16–18 播放页二级菜单**：修复播放页操作列表中的二级菜单无法展开的问题。\n\n## 安装包\n\n- **Android**：`Antunes-5.4.apk`，versionCode 54，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.4.ipa`，版本 5.4（71），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.4.apk\nSHA-256: b60b8ccdf3df9e5ed9c0f2c5b4a2347863c795e191ef68cfc195fd4dcf82ce02\n\nAntunes-5.4.ipa\nSHA-256: e2d51ee762a282ddcd14c7ebf002f64bb8274fcb0a72f1d0f015588ace20ab02",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-f6ff0f67.ipa",
-          "size": 14292989,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.3",
-          "date": "2026-12-26T16:28:51Z",
-          "localizedDescription": "# Antunes 5.3\n\nAntunes 5.3 聚焦歌词可读性、播放控制与跨系统稳定性。双端新增本地歌词注音、指定次数单曲循环与播放队列来源歌单直达，并扩展副歌高潮标记的匹配能力；iOS 集中修复歌词裁切、高刷新率卡顿、单曲循环音量衰减、CarPlay 恢复和系统适配问题，Android 修复字体缩放与后台返回白屏。\n\n## 双端新增与改进\n\n1. **本地歌词注音**：支持离线日语假名 / 罗马音注音；没有远端注音时，由本地自动生成。\n2. **副歌高潮标记扩展**：增强副歌识别与标记能力，新增酷狗高潮接口兜底匹配。\n3. **指定次数单曲循环**：单曲循环不再只有无限重复，可按指定次数播放当前歌曲。\n4. **播放队列来源歌单直达**：播放队列顶部新增来源歌单展示，并可一键跳转至对应歌单。\n\n## iOS 新增与修复\n\n1. **歌单排序页支持删除歌单**：新增删除按钮与左滑删除，并带有二次确认，避免误删。\n2. **修复长句歌词显示不全**：默认播放器中的长句歌词放大后右侧被裁切的问题已修复，改为自动折行，与 Apple Music 播放器风格保持一致。\n3. **重新适配 iPhone 17 / ProMotion 120Hz**：修复无论是否开启「强制 120 帧」都会卡顿的问题，让高刷新率体验更稳定。\n4. **修复单曲循环音量变小**：解决单曲循环第二遍声音变小的问题，保持重复播放时的音量一致。\n5. **修复自定义音源偶发无声**：解决自定义音源偶发出现进度条仍在走、但切歌与播放均无声的问题。\n6. **修复 CarPlay 后台恢复播放**：解决后台久置后连接 CarPlay、点击播放无反应，需要杀进程重开的问题。\n7. **修复繁体中文界面语言混杂**：完善繁体中文资源，解决系统语言为繁体中文时界面简中与英文混杂的问题。\n8. **修复 iOS 26.x 竖式底栏偏高**：针对 iOS 26.x 调整竖式底栏布局，不影响 iOS 27.x。\n9. **修复 iOS 16 边缘返回手势**：解决歌单页边缘右滑返回失效的问题。\n\n## Android 修复\n\n1. **修复字体大小失控**：解决部分安卓设备字体巨大、不受应用内全局字体大小调控的问题。\n2. **修复后台返回偶发白屏**：解决部分安卓设备从后台回到前台时偶发全白屏、需要冷启动才能恢复的问题。\n\n## 安装包\n\n- **Android**：`Antunes-5.3.apk`，versionCode 53，支持 Android 9 及以上。\n- **iOS**：`Antunes-5.3.ipa`，版本 5.3（70），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.3.apk\nSHA-256: dbaffc8848573c6b24249d76d6cfb85e246a3963dd67f8756d3dba48685c80c5\n\nAntunes-5.3.ipa\nSHA-256: 8fcb270d010f6217f3d6cc78d1f0475615cc984b2dc1139e2e59649d8947e31f",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-20a18c67.ipa",
-          "size": 14012136,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.2",
-          "date": "2026-12-25T15:50:16Z",
-          "localizedDescription": "# Antunes 5.2\n\nAntunes 5.2 是一次面向双端听感、续航与稳定性的累计升级。本版带来全新的副歌定位，补齐 1–10 首提前预加载、仅 Wi‑Fi 与 iOS 强制 120Hz，同时把多歌手跳转、电台收藏、锁屏续播、歌词来源隔离、Apple Music 风格细节和 Android 9 兼容打磨到位。\n\n以下更新内容按相对 5.0 的累计升级整理。\n\n## 新增功能\n\n### 双端（iOS & Android）\n\n1. **提前预加载与「仅 Wi‑Fi」**：「设置 → 通用」新增提前预加载（1–10 首，默认 1 首），2–10 首时自动缓存后续曲目并在 24 小时未播后清理；新增「仅 Wi‑Fi」（默认开启，移动流量下回落为 1 首）。\n2. **进度条副歌定位**：「设置 → 播放器与歌单风格」新增副歌定位（关 / 定位点 / 区域，默认定位点），全平台自动匹配，覆盖条形与环形进度条；点击吸附并震动反馈，拖动精确定位。\n\n### iOS 端\n\n1. **强制 120Hz**：「设置 → 通用」新增开关（默认关闭），前台锁定高刷新率，退后台与锁屏时自动暂停。\n\n## 优化与修复\n\n### 双端（iOS & Android）\n\n1. 长按「查看歌手」支持区分多歌手，与播放器内保持一致，可拆分并跳转到对应歌手。\n2. 电台左键改为「收藏」，替换原删除键，支持多账号收藏列表。\n3. 修复关闭「平台主题色」后的控件对比度问题：解决深色模式开关融底及按钮白底白字。\n4. 修复「点击搜索自动弹出键盘」的误触发：仅在主动搜索或切换至搜索页时弹出。\n5. 修复锁屏长时在线播放无法切歌：强化网络保活、断链重试与播放状态恢复。\n6. 修复单曲歌词来源隔离：默认保持自动，单曲切换按「平台 + 曲目」独立生效。\n7. 优化网易云手机验证码登录：改用加密通道，补全版本参数与回退机制。\n8. 优化 Apple Music 风格视觉与歌词按钮：更新双气泡翻译与三线正弦波音质图标；两套播放器的翻译 / 注音按钮移至进度条上方，随歌词对齐对称排布，操控栏收缩与横屏时自动隐藏。\n9. 优化开关翻译 / 注音时的歌词锚定：保持当前播放句位置不动，上下歌词自然让位。\n\n### iOS 端\n\n1. 优化 iOS 16.x 系统上的自建玻璃圆角：账号卡片、「我的音乐」与歌单整合为统一的 24pt 连续大圆角。\n2. 修复「播放来源」设置行异常换行：改用原生单行布局，避免空间充足时折行。\n\n### Android 端\n\n1. 适配 Android 9（含车机）安装与下载：最低支持降至 API 28，并启用 v1+v2 双签名，补充离线下载兼容方案。\n2. 修复 Android 9 启动白屏：替换高版本原生接口，补齐旧版 WebView 模块头与 JS 兼容垫片。\n3. 修复自建玻璃底栏切页闪烁：改用真实 DOM 退场动画替代 View Transition，消除切页模糊闪烁。\n\n## 安装包\n\n- **Android**：`Antunes-5.2.apk`，versionCode 52，支持 Android 9 及以上。\n- **iOS**：`Antunes-5.2.ipa`，版本 5.2（69），支持 iOS 16 及以上，arm64，ad-hoc 侧载签名。\n\nAntunes-5.2.apk\nSHA-256: e2faa3d14bf93c3cb3612d970dfbc2d8128e2e928d117a9dbf8f1e3bd81ad804\n\nAntunes-5.2.ipa\nSHA-256: 25b2bdbb25ca571cb7616d7d593987247d76d21b0b0bfee620ce04e78cce9c02",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-06727606.ipa",
-          "size": 13104387,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.6",
-      "versionDate": "2026-12-28T20:24:13Z",
-      "versionDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n## 新增\n\n1. **实体底栏（双端）**：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. **大图主页（双端）**：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。\n3. **汽水音乐听歌时长上报（双端）**：补齐汽水音乐完整听歌时长同步，升级至 PC 4.0.0 协议与完整上报字段；接入自动拉取的外部签名流程，账号凭证不出本机，并补发切歌／播完结束事件与短阶梯失败自动补报。\n4. **CarPlay 车载滚动歌词（iOS）**：连接 CarPlay 时，按车机屏幕可用宽度实时分段滚动显示当前歌词；同时优化车机播放页收藏、循环、随机等控制按钮的状态同步。\n5. **Android Auto 播控图标补全（Android）**：补齐车载界面的收藏、单曲循环、列表循环与随机播放自定义图标，完善车机端播放状态联动。\n\n## 优化\n\n1. **板块管理默认配置调整（双端）**：「搜索」板块改为默认开启，推荐、精选／探索、漫游、搜索、我的五个主板块默认全开；旧安装配置执行一次性迁移，此后仍尊重用户的手动开关。\n2. **QQ 音乐逐字歌词补全（iOS）**：QQ 音乐曲目在保留原歌词文本与标点的前提下，自动匹配并借用逐字时间轴，提升逐字高亮覆盖率。\n3. **歌词翻译与注音切换防跳动（iOS）**：开启或关闭翻译、注音时，按原文所在的屏幕位置锚定视图，减少歌词列表上下跳动。\n4. **横屏歌单 Cover Flow 跟随播放（iOS）**：横屏歌单切换或自动播放到下一首时，Cover Flow 封面自动滚动并对齐当前播放曲目。\n\n## 安装包\n\n- **Android**：[Antunes-5.6.apk](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.apk)（versionCode 56，v2 签名）\n  - SHA-256：`56765abe1662cae024b2a3fd92cad535eb6c4d85699a566a60399fa7b663c8f9`\n- **iOS**：[Antunes-5.6.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa)（Build 73，arm64 侧载包）\n  - SHA-256：`bb73b133e372826a782103379023848ac72777ef06802f7878d8a57e1e6c6943`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6054337a.ipa",
-      "size": 14490315,
-      "minOSVersion": "17.0"
-    },
-    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -707,38 +835,6 @@
       "versionDescription": "自动同步：WQ Files 0.9.95 (Build 164)\n\n> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\n\n## New\n\n- **Minimum Size in the Cache Cleaner (#155):** **Select → Minimum Size** hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\n\n## Improved\n\n- **Favorites follow their app (#154):** iOS gives an app a new folder when you install it again, and sometimes when it is updated. A Favorite in an app's data stopped opening then. It now remembers its app, finds the new folder when you tap it, and keeps its name and place.\n  - Open WQ Files once after updating, so that your existing Favorites can learn which app they belong to.\n  - A Favorite that is already broken is repaired only if iOS still knows whose folder it was. Otherwise, remove it and add the folder again.\n- **Change and Open (#152):** some apps take away the read permission of their own files or folders. The \"No access\" message now has a button that adds just the permission needed and opens the item. Items that belong to root still can't be opened. The app may have locked the item on purpose, and WQ Files doesn't change the permissions back afterwards.\n\n## Credit\n\n001-001haha reported the broken Favorites ([#154](https://github.com/kolbicz/WQFiles/issues/154)), eyyybroo suggested the minimum size ([#155](https://github.com/kolbicz/WQFiles/issues/155)), and free-as-bird reported the locked files ([#152](https://github.com/kolbicz/WQFiles/issues/152)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQ-Files-a5b4ec47.ipa",
       "size": 4448155,
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "Sshairy",
-      "bundleIdentifier": "dev.sshairy.sshairy",
-      "developerName": "Marchen-orz",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nSshairy 是轻量级 SSH 客户端，内置 AI 辅助，支持在 iPhone 上管理服务器与执行命令。\n\nSshairy 来自 GitHub 开源项目 Marchen-orz/Sshairy，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv0.5.4 (Build 43) · 2026-12-28 23:57\n\n# Sshairy 0.5.4\n\n<!-- zh -->\n文件面板可以直接预览图片、Markdown 和大文件，也支持拖动移动文件。命令片段可以分组管理，目录书签可以取别名。\n\n## 文件预览与编辑\n\n- 在文件列表选中文件后按空格预览，再按一次关闭。支持图片、Markdown、超过 2 MiB 的文本，以及带颜色的日志（`96bb9e2`、`62f6a97`、`3130324`）。\n- Markdown 打开时先显示排版效果，点编辑进入源码（`d98bc9f`）。\n- 内置编辑器的上限从 512 KiB 提高到 2 MiB，桌面端编辑长文件时输入不再卡顿（`96bb9e2`、`62f6a97`）。\n- 在传输面板双击已下载的文件即可打开，图片和文本优先用内置窗口（`03c04b1`、`57de9e6`）。\n\n## 文件管理\n\n- 可以把文件拖到子文件夹、路径栏或目录树中移动（`c5bd2ed`）。\n- 拖动移动或复制前会先确认，可勾选「不再显示」，也可在设置中重新打开（`2af25d1`、`b085b4e`）。\n- 拖动表头分界可调整列宽，双击恢复默认，重启后保留（`d98bc9f`）。\n- 目录书签可以设置别名，收藏目录时可直接填写（`f87a95d`、`5440cea`、`501bfad`）。\n\n## 命令片段\n\n- 片段按分组以树状显示，支持多级分组、全部展开或折叠，也可切回扁平列表（`6ef63ee`、`ffa8e12`）。\n- 可以新建子分组和解散分组，解散后其中的片段会上移一级（`3c75798`）。\n\n## 主机与手机端\n\n- 填写密钥文件的位置可以直接粘贴私钥内容，会自动识别是路径还是私钥（`217d420`、`eadbd10`）。\n- 手机端的编辑窗口改为居中显示，不再被键盘遮挡（`1215692`）。\n- 触屏上长按拖动时，终端文字按字符选择，不再按单词（`9edb31a`）。\n\n## 修复\n\n- 修复部分服务器上文件面板无法跟随终端目录的问题（`8dae892`，#22）。\n- 移动、删除、重命名等操作进行中切换目录，不会再误操作其他目录的同名文件（`2af25d1`、`b085b4e`）。\n- 点击主机列表空白处可清除选中（`aecbabd`）。\n- 使用私钥登录时，不再显示多余的主机密码输入框（`3a48b96`）。\n\n感谢 @devil233-ui 贡献片段分组、拖动移动、文件预览和书签别名（#23、#24、#25、#26、#27）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.5.1 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.5.1...v0.5.4)\n<!-- /zh -->\n\n<!-- en -->\nPreview images, Markdown and large files right in the file panel, and move files by dragging them. Snippets can be organized into groups, and folder bookmarks can have aliases.\n\n## File preview and editing\n\n- Select a file and press Space to preview it, then Space again to close. Works with images, Markdown, text over 2 MiB, and colored logs (`96bb9e2`, `62f6a97`, `3130324`).\n- Markdown opens rendered. Choose Edit for the source (`d98bc9f`).\n- The built-in editor now takes files up to 2 MiB instead of 512 KiB, and typing in long files no longer lags on desktop (`96bb9e2`, `62f6a97`).\n- Double-click a finished download in the transfers panel to open it. Images and text use the built-in windows first (`03c04b1`, `57de9e6`).\n\n## File management\n\n- Drag files onto a subfolder, the path bar or the directory tree to move them (`c5bd2ed`).\n- Dragging to move or copy asks first. Check \"Don't show again\" to skip it, or turn it back on in Settings (`2af25d1`, `b085b4e`).\n- Drag a header border to resize a column, or double-click it for the default width. Widths are kept across restarts (`d98bc9f`).\n- Folder bookmarks can have an alias, which you can enter when adding the bookmark (`f87a95d`, `5440cea`, `501bfad`).\n\n## Snippets\n\n- Snippets appear in a tree of groups with multiple levels. Expand or collapse them all, or switch back to a flat list (`6ef63ee`, `ffa8e12`).\n- Create subgroups or dissolve a group, which moves its snippets up one level (`3c75798`).\n\n## Hosts and phones\n\n- Paste a private key where a key file is asked for. The field tells a key from a path by itself (`217d420`, `eadbd10`).\n- Edit windows on phones are centered and stay above the keyboard (`1215692`).\n- Touch and hold, then drag, to select terminal text by character instead of by word (`9edb31a`).\n\n## Fixes\n\n- Fixed the file panel not following the terminal directory on some servers (`8dae892`, #22).\n- Changing folders while a move, delete or rename is in progress no longer affects files with the same name elsewhere (`2af25d1`, `b085b4e`).\n- Click blank space in the host list to clear the selection (`aecbabd`).\n- The host password field is hidden when signing in with a private key (`3a48b96`).\n\nThanks to @devil233-ui for snippet groups, drag to move, file previews and bookmark aliases (#23, #24, #25, #26, #27).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- L\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Sshairy.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "0.5.4",
-          "date": "2026-12-28T15:57:52Z",
-          "localizedDescription": "# Sshairy 0.5.4\n\n<!-- zh -->\n文件面板可以直接预览图片、Markdown 和大文件，也支持拖动移动文件。命令片段可以分组管理，目录书签可以取别名。\n\n## 文件预览与编辑\n\n- 在文件列表选中文件后按空格预览，再按一次关闭。支持图片、Markdown、超过 2 MiB 的文本，以及带颜色的日志（`96bb9e2`、`62f6a97`、`3130324`）。\n- Markdown 打开时先显示排版效果，点编辑进入源码（`d98bc9f`）。\n- 内置编辑器的上限从 512 KiB 提高到 2 MiB，桌面端编辑长文件时输入不再卡顿（`96bb9e2`、`62f6a97`）。\n- 在传输面板双击已下载的文件即可打开，图片和文本优先用内置窗口（`03c04b1`、`57de9e6`）。\n\n## 文件管理\n\n- 可以把文件拖到子文件夹、路径栏或目录树中移动（`c5bd2ed`）。\n- 拖动移动或复制前会先确认，可勾选「不再显示」，也可在设置中重新打开（`2af25d1`、`b085b4e`）。\n- 拖动表头分界可调整列宽，双击恢复默认，重启后保留（`d98bc9f`）。\n- 目录书签可以设置别名，收藏目录时可直接填写（`f87a95d`、`5440cea`、`501bfad`）。\n\n## 命令片段\n\n- 片段按分组以树状显示，支持多级分组、全部展开或折叠，也可切回扁平列表（`6ef63ee`、`ffa8e12`）。\n- 可以新建子分组和解散分组，解散后其中的片段会上移一级（`3c75798`）。\n\n## 主机与手机端\n\n- 填写密钥文件的位置可以直接粘贴私钥内容，会自动识别是路径还是私钥（`217d420`、`eadbd10`）。\n- 手机端的编辑窗口改为居中显示，不再被键盘遮挡（`1215692`）。\n- 触屏上长按拖动时，终端文字按字符选择，不再按单词（`9edb31a`）。\n\n## 修复\n\n- 修复部分服务器上文件面板无法跟随终端目录的问题（`8dae892`，#22）。\n- 移动、删除、重命名等操作进行中切换目录，不会再误操作其他目录的同名文件（`2af25d1`、`b085b4e`）。\n- 点击主机列表空白处可清除选中（`aecbabd`）。\n- 使用私钥登录时，不再显示多余的主机密码输入框（`3a48b96`）。\n\n感谢 @devil233-ui 贡献片段分组、拖动移动、文件预览和书签别名（#23、#24、#25、#26、#27）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.5.1 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.5.1...v0.5.4)\n<!-- /zh -->\n\n<!-- en -->\nPreview images, Markdown and large files right in the file panel, and move files by dragging them. Snippets can be organized into groups, and folder bookmarks can have aliases.\n\n## File preview and editing\n\n- Select a file and press Space to preview it, then Space again to close. Works with images, Markdown, text over 2 MiB, and colored logs (`96bb9e2`, `62f6a97`, `3130324`).\n- Markdown opens rendered. Choose Edit for the source (`d98bc9f`).\n- The built-in editor now takes files up to 2 MiB instead of 512 KiB, and typing in long files no longer lags on desktop (`96bb9e2`, `62f6a97`).\n- Double-click a finished download in the transfers panel to open it. Images and text use the built-in windows first (`03c04b1`, `57de9e6`).\n\n## File management\n\n- Drag files onto a subfolder, the path bar or the directory tree to move them (`c5bd2ed`).\n- Dragging to move or copy asks first. Check \"Don't show again\" to skip it, or turn it back on in Settings (`2af25d1`, `b085b4e`).\n- Drag a header border to resize a column, or double-click it for the default width. Widths are kept across restarts (`d98bc9f`).\n- Folder bookmarks can have an alias, which you can enter when adding the bookmark (`f87a95d`, `5440cea`, `501bfad`).\n\n## Snippets\n\n- Snippets appear in a tree of groups with multiple levels. Expand or collapse them all, or switch back to a flat list (`6ef63ee`, `ffa8e12`).\n- Create subgroups or dissolve a group, which moves its snippets up one level (`3c75798`).\n\n## Hosts and phones\n\n- Paste a private key where a key file is asked for. The field tells a key from a path by itself (`217d420`, `eadbd10`).\n- Edit windows on phones are centered and stay above the keyboard (`1215692`).\n- Touch and hold, then drag, to select terminal text by character instead of by word (`9edb31a`).\n\n## Fixes\n\n- Fixed the file panel not following the terminal directory on some servers (`8dae892`, #22).\n- Changing folders while a move, delete or rename is in progress no longer affects files with the same name elsewhere (`2af25d1`, `b085b4e`).\n- Click blank space in the host list to clear the selection (`aecbabd`).\n- The host password field is hidden when signing in with a private key (`3a48b96`).\n\nThanks to @devil233-ui for snippet groups, drag to move, file previews and bookmark aliases (#23, #24, #25, #26, #27).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- L\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-5ac89b8d.ipa",
-          "size": 25608472,
-          "buildVersion": "43",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "0.5.4",
-      "versionDate": "2026-12-28T15:57:52Z",
-      "versionDescription": "# Sshairy 0.5.4\n\n<!-- zh -->\n文件面板可以直接预览图片、Markdown 和大文件，也支持拖动移动文件。命令片段可以分组管理，目录书签可以取别名。\n\n## 文件预览与编辑\n\n- 在文件列表选中文件后按空格预览，再按一次关闭。支持图片、Markdown、超过 2 MiB 的文本，以及带颜色的日志（`96bb9e2`、`62f6a97`、`3130324`）。\n- Markdown 打开时先显示排版效果，点编辑进入源码（`d98bc9f`）。\n- 内置编辑器的上限从 512 KiB 提高到 2 MiB，桌面端编辑长文件时输入不再卡顿（`96bb9e2`、`62f6a97`）。\n- 在传输面板双击已下载的文件即可打开，图片和文本优先用内置窗口（`03c04b1`、`57de9e6`）。\n\n## 文件管理\n\n- 可以把文件拖到子文件夹、路径栏或目录树中移动（`c5bd2ed`）。\n- 拖动移动或复制前会先确认，可勾选「不再显示」，也可在设置中重新打开（`2af25d1`、`b085b4e`）。\n- 拖动表头分界可调整列宽，双击恢复默认，重启后保留（`d98bc9f`）。\n- 目录书签可以设置别名，收藏目录时可直接填写（`f87a95d`、`5440cea`、`501bfad`）。\n\n## 命令片段\n\n- 片段按分组以树状显示，支持多级分组、全部展开或折叠，也可切回扁平列表（`6ef63ee`、`ffa8e12`）。\n- 可以新建子分组和解散分组，解散后其中的片段会上移一级（`3c75798`）。\n\n## 主机与手机端\n\n- 填写密钥文件的位置可以直接粘贴私钥内容，会自动识别是路径还是私钥（`217d420`、`eadbd10`）。\n- 手机端的编辑窗口改为居中显示，不再被键盘遮挡（`1215692`）。\n- 触屏上长按拖动时，终端文字按字符选择，不再按单词（`9edb31a`）。\n\n## 修复\n\n- 修复部分服务器上文件面板无法跟随终端目录的问题（`8dae892`，#22）。\n- 移动、删除、重命名等操作进行中切换目录，不会再误操作其他目录的同名文件（`2af25d1`、`b085b4e`）。\n- 点击主机列表空白处可清除选中（`aecbabd`）。\n- 使用私钥登录时，不再显示多余的主机密码输入框（`3a48b96`）。\n\n感谢 @devil233-ui 贡献片段分组、拖动移动、文件预览和书签别名（#23、#24、#25、#26、#27）。\n\n## 下载\n\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\n- macOS 提供适用于 Apple 芯片和 Intel 的通用 DMG 与 ZIP，使用自签名证书签名\n- Linux x64 提供 AppImage 和 deb\n- Android 8.0 及以上可选择 `arm64-v8a`、`armeabi-v7a` 或 `x86_64` APK，沿用预览版签名，可直接覆盖安装\n- iOS 提供未签名 IPA，需要自行签名后安装\n- HarmonyOS 提供未签名 ARM64 HAP，需要自行签名后安装\n\n[查看自 v0.5.1 起的全部提交](https://github.com/Marchen-orz/sshairy/compare/v0.5.1...v0.5.4)\n<!-- /zh -->\n\n<!-- en -->\nPreview images, Markdown and large files right in the file panel, and move files by dragging them. Snippets can be organized into groups, and folder bookmarks can have aliases.\n\n## File preview and editing\n\n- Select a file and press Space to preview it, then Space again to close. Works with images, Markdown, text over 2 MiB, and colored logs (`96bb9e2`, `62f6a97`, `3130324`).\n- Markdown opens rendered. Choose Edit for the source (`d98bc9f`).\n- The built-in editor now takes files up to 2 MiB instead of 512 KiB, and typing in long files no longer lags on desktop (`96bb9e2`, `62f6a97`).\n- Double-click a finished download in the transfers panel to open it. Images and text use the built-in windows first (`03c04b1`, `57de9e6`).\n\n## File management\n\n- Drag files onto a subfolder, the path bar or the directory tree to move them (`c5bd2ed`).\n- Dragging to move or copy asks first. Check \"Don't show again\" to skip it, or turn it back on in Settings (`2af25d1`, `b085b4e`).\n- Drag a header border to resize a column, or double-click it for the default width. Widths are kept across restarts (`d98bc9f`).\n- Folder bookmarks can have an alias, which you can enter when adding the bookmark (`f87a95d`, `5440cea`, `501bfad`).\n\n## Snippets\n\n- Snippets appear in a tree of groups with multiple levels. Expand or collapse them all, or switch back to a flat list (`6ef63ee`, `ffa8e12`).\n- Create subgroups or dissolve a group, which moves its snippets up one level (`3c75798`).\n\n## Hosts and phones\n\n- Paste a private key where a key file is asked for. The field tells a key from a path by itself (`217d420`, `eadbd10`).\n- Edit windows on phones are centered and stay above the keyboard (`1215692`).\n- Touch and hold, then drag, to select terminal text by character instead of by word (`9edb31a`).\n\n## Fixes\n\n- Fixed the file panel not following the terminal directory on some servers (`8dae892`, #22).\n- Changing folders while a move, delete or rename is in progress no longer affects files with the same name elsewhere (`2af25d1`, `b085b4e`).\n- Click blank space in the host list to clear the selection (`aecbabd`).\n- The host password field is hidden when signing in with a private key (`3a48b96`).\n\nThanks to @devil233-ui for snippet groups, drag to move, file previews and bookmark aliases (#23, #24, #25, #26, #27).\n\n## Downloads\n\n- Windows x64 and ARM64 each have an installer, a versionless portable EXE, and a ZIP used by in-app updates\n- macOS has a universal DMG and ZIP for Apple silicon and Intel, signed with a self-signed certificate\n- L\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-5ac89b8d.ipa",
-      "size": 25608472,
       "minOSVersion": "15.0"
     },
     {
@@ -1066,38 +1162,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "OpenCode Mobile",
-      "bundleIdentifier": "app.getopencode.mobile",
-      "developerName": "alvarolorentedev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nOpenCode Mobile 是 opencode 服务的手机客户端，可在移动端连接并操作 opencode 会话。\n\nOpenCode Mobile 来自 GitHub 开源项目 alvarolorentedev/opencode-mobile，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.211 (Build 211) · 2026-12-28 08:20\n\n## What's Changed\n* chore(deps): upgrade Expo SDK 58 dependencies and security baseline by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/182\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.210...v1.0.211",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/OpenCode-Mobile.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.211",
-          "date": "2026-12-28T00:20:52Z",
-          "localizedDescription": "## What's Changed\n* chore(deps): upgrade Expo SDK 58 dependencies and security baseline by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/182\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.210...v1.0.211",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-8bc33d25.ipa",
-          "size": 66478843,
-          "buildVersion": "211",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.211",
-      "versionDate": "2026-12-28T00:20:52Z",
-      "versionDescription": "## What's Changed\n* chore(deps): upgrade Expo SDK 58 dependencies and security baseline by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/182\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.210...v1.0.211",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/OpenCode-Mobile-8bc33d25.ipa",
-      "size": 66478843,
-      "minOSVersion": "16.4"
-    },
-    {
       "name": "IPA Decrypt",
       "bundleIdentifier": "local.ipalab.app",
       "developerName": "Re13orn",
@@ -1259,38 +1323,6 @@
       "versionDescription": "## Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with `-20970` (\"Your account information was entered incorrectly\") or `-29004` (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tetherless-77c8549f.ipa",
       "size": 7288546,
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPixAP 是原生 Swift 编写的 Pixiv 第三方客户端，为 iPhone 与 iPad 重新设计，采用 Liquid Glass 界面，可浏览 Pixiv 插画与作品。\n\nPixAP 来自 GitHub 开源项目 Duke486/PixAP，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv3.0.3 (Build 580) · 2026-12-27 21:08\n\n## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PixAP.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.0.3",
-          "date": "2026-12-27T13:08:47Z",
-          "localizedDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-3804e02f.ipa",
-          "size": 31751580,
-          "buildVersion": "580",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.0.3",
-      "versionDate": "2026-12-27T13:08:47Z",
-      "versionDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-3804e02f.ipa",
-      "size": 31751580,
       "minOSVersion": "26.0"
     },
     {
@@ -1630,38 +1662,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/SideKite-b4cda66f.ipa",
       "size": 64589454,
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "Apex-Drama",
-      "bundleIdentifier": "com.apex.apexduanju",
-      "developerName": "Sxuan-Coder",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nApex-Drama 是免登录、无广告的红果短剧第三方客户端，支持真人剧、漫剧、AI 短剧、弹幕与倍速播放，覆盖 Windows、macOS、Android 和 iOS。\n\nApex-Drama 来自 GitHub 开源项目 Sxuan-Coder/open-apex-drama，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.11.0 (Build 210) · 2026-12-26 18:51\n\n## 本次更新\n\n- **小窗播放更贴合视频画面** @jsjllymxbl：小窗会按视频比例钳制尺寸并同步宽高比，不再被拉变形；Windows 小窗去掉了窗口边框，macOS 首次进小窗的尺寸和位置也修正了\n- **安卓点全屏不再卡住**：全屏改走「伪横屏」避开系统旋转时的画面停顿，安全区也跟着修正；物理横屏设备同样有进入路径\n- **新增老板键**：默认 Ctrl+Alt+B 一键隐藏窗口（小窗模式藏小窗），再按一次恢复并续播；组合键可在设置里自定义；这次还修复了热键注册失败、隐藏后拉不回的问题\n- **竖屏控制栏有三档可选**：新增竖屏锁屏，遮罩只压上下两段不挡画面；常显档右侧操作栏改贴右下角并缩小了图标\n- **安卓连播切集黑屏更少**：预加载改走硬解并加了运行时探针，黑帧判定改到呈现层，回退时沿用提升前的输出模式\n- **电视上填输入框更顺**：WebDAV 同步、手动添加电视、编辑昵称时系统键盘会强制调起；电视遥控模式下首页轮播自动隐藏\n- **折叠屏（iPhone Duo）适配跟进**：接入折痕桥接，半折时弹层避开折痕；展开/合上跨宽窄断点时七个页面状态不丢失；全屏与锁定改按窗口形状判据\n- **出问题时反馈更方便**：首页回退到演示数据时，可一键附上诊断日志与网络探针反馈；更新通道引导弹窗在矮窗口下不再溢出被裁\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(player): 小窗按视频比例钳制尺寸并消除 Windows 边框 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/157\n* fix(player): 安卓全屏改伪横屏避开系统旋转冻帧 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/162\n* feat(player): 新增老板键 Ctrl+Alt+B 一键隐藏与恢复续播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/163\n* feat(player): 新增竖屏控制栏三档并开放竖屏锁屏，遮罩只压上下两段 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/165\n* fix(tv): 电视遥控下输入框强制调起系统键盘 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/167\n* fix(update): 通道引导弹窗矮窗口下底部按钮溢出被裁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/168\n* fix(tv): 电视遥控模式隐藏首页轮播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/169\n* fix(player): 安卓预加载改硬解，根治切集黑屏闪烁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/170\n* feat(ios): 移植 iPhone Duo 适配（折痕桥接/窗口形状判据/折叠保状态） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/171\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.10.3...v1.11.0\n\n## 多平台下载\n\n[](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-arm64-v8a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-armeabi-v7a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64-setup.exe) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-macos-universal.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0_ios_unsigned.ipa) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-linux-x64.tar.gz)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Apex-Drama.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.11.0",
-          "date": "2026-12-26T10:51:12Z",
-          "localizedDescription": "## 本次更新\n\n- **小窗播放更贴合视频画面** @jsjllymxbl：小窗会按视频比例钳制尺寸并同步宽高比，不再被拉变形；Windows 小窗去掉了窗口边框，macOS 首次进小窗的尺寸和位置也修正了\n- **安卓点全屏不再卡住**：全屏改走「伪横屏」避开系统旋转时的画面停顿，安全区也跟着修正；物理横屏设备同样有进入路径\n- **新增老板键**：默认 Ctrl+Alt+B 一键隐藏窗口（小窗模式藏小窗），再按一次恢复并续播；组合键可在设置里自定义；这次还修复了热键注册失败、隐藏后拉不回的问题\n- **竖屏控制栏有三档可选**：新增竖屏锁屏，遮罩只压上下两段不挡画面；常显档右侧操作栏改贴右下角并缩小了图标\n- **安卓连播切集黑屏更少**：预加载改走硬解并加了运行时探针，黑帧判定改到呈现层，回退时沿用提升前的输出模式\n- **电视上填输入框更顺**：WebDAV 同步、手动添加电视、编辑昵称时系统键盘会强制调起；电视遥控模式下首页轮播自动隐藏\n- **折叠屏（iPhone Duo）适配跟进**：接入折痕桥接，半折时弹层避开折痕；展开/合上跨宽窄断点时七个页面状态不丢失；全屏与锁定改按窗口形状判据\n- **出问题时反馈更方便**：首页回退到演示数据时，可一键附上诊断日志与网络探针反馈；更新通道引导弹窗在矮窗口下不再溢出被裁\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(player): 小窗按视频比例钳制尺寸并消除 Windows 边框 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/157\n* fix(player): 安卓全屏改伪横屏避开系统旋转冻帧 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/162\n* feat(player): 新增老板键 Ctrl+Alt+B 一键隐藏与恢复续播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/163\n* feat(player): 新增竖屏控制栏三档并开放竖屏锁屏，遮罩只压上下两段 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/165\n* fix(tv): 电视遥控下输入框强制调起系统键盘 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/167\n* fix(update): 通道引导弹窗矮窗口下底部按钮溢出被裁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/168\n* fix(tv): 电视遥控模式隐藏首页轮播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/169\n* fix(player): 安卓预加载改硬解，根治切集黑屏闪烁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/170\n* feat(ios): 移植 iPhone Duo 适配（折痕桥接/窗口形状判据/折叠保状态） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/171\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.10.3...v1.11.0\n\n## 多平台下载\n\n[](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-arm64-v8a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-armeabi-v7a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64-setup.exe) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-macos-universal.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0_ios_unsigned.ipa) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-linux-x64.tar.gz)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-86fcf2d0.ipa",
-          "size": 21967878,
-          "buildVersion": "210",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.11.0",
-      "versionDate": "2026-12-26T10:51:12Z",
-      "versionDescription": "## 本次更新\n\n- **小窗播放更贴合视频画面** @jsjllymxbl：小窗会按视频比例钳制尺寸并同步宽高比，不再被拉变形；Windows 小窗去掉了窗口边框，macOS 首次进小窗的尺寸和位置也修正了\n- **安卓点全屏不再卡住**：全屏改走「伪横屏」避开系统旋转时的画面停顿，安全区也跟着修正；物理横屏设备同样有进入路径\n- **新增老板键**：默认 Ctrl+Alt+B 一键隐藏窗口（小窗模式藏小窗），再按一次恢复并续播；组合键可在设置里自定义；这次还修复了热键注册失败、隐藏后拉不回的问题\n- **竖屏控制栏有三档可选**：新增竖屏锁屏，遮罩只压上下两段不挡画面；常显档右侧操作栏改贴右下角并缩小了图标\n- **安卓连播切集黑屏更少**：预加载改走硬解并加了运行时探针，黑帧判定改到呈现层，回退时沿用提升前的输出模式\n- **电视上填输入框更顺**：WebDAV 同步、手动添加电视、编辑昵称时系统键盘会强制调起；电视遥控模式下首页轮播自动隐藏\n- **折叠屏（iPhone Duo）适配跟进**：接入折痕桥接，半折时弹层避开折痕；展开/合上跨宽窄断点时七个页面状态不丢失；全屏与锁定改按窗口形状判据\n- **出问题时反馈更方便**：首页回退到演示数据时，可一键附上诊断日志与网络探针反馈；更新通道引导弹窗在矮窗口下不再溢出被裁\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(player): 小窗按视频比例钳制尺寸并消除 Windows 边框 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/157\n* fix(player): 安卓全屏改伪横屏避开系统旋转冻帧 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/162\n* feat(player): 新增老板键 Ctrl+Alt+B 一键隐藏与恢复续播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/163\n* feat(player): 新增竖屏控制栏三档并开放竖屏锁屏，遮罩只压上下两段 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/165\n* fix(tv): 电视遥控下输入框强制调起系统键盘 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/167\n* fix(update): 通道引导弹窗矮窗口下底部按钮溢出被裁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/168\n* fix(tv): 电视遥控模式隐藏首页轮播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/169\n* fix(player): 安卓预加载改硬解，根治切集黑屏闪烁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/170\n* feat(ios): 移植 iPhone Duo 适配（折痕桥接/窗口形状判据/折叠保状态） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/171\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.10.3...v1.11.0\n\n## 多平台下载\n\n[](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-arm64-v8a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-armeabi-v7a.apk) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64-setup.exe) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-macos-universal.zip) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0_ios_unsigned.ipa) [](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-linux-x64.tar.gz)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Apex-Drama-86fcf2d0.ipa",
-      "size": 21967878,
-      "minOSVersion": "15.0"
     },
     {
       "name": "Dysprosium",
