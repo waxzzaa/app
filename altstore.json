@@ -7,11 +7,75 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "com.kdt.livecontainer",
-    "com.mirazbakis.altload",
-    "dev.infinityf4p.tiebapure"
+    "app.panda.ios",
+    "com.cupo.x",
+    "com.kdt.livecontainer"
   ],
   "apps": [
+    {
+      "name": "PandaTv",
+      "bundleIdentifier": "app.panda.ios",
+      "developerName": "7788dev",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.23 (Build 38) · 2027-01-02 06:54\n\n## 本次更新亮点（桌面 1.2.24 / Android 1.2.23 / iOS 1.2.23 / TV 1.2.17）\n\n### 搜索与筛选\n\n- **直接搜索片名**　输入片名后，联想列表首行就能发起完整搜索。联想还在加载或加载失败时也可以直接提交。清空最近搜索前会先请你确认。\n- **区分同名作品**　搜索结果标出年份和类型。选中「电影」或「剧集」再进入详情，返回时会保留原来的分类。\n- **频道与直播**　手机打开频道时，选中的地区和年份会自动移到可见位置。桌面小窗口为已选条件和展开按钮留出空间，清除筛选时保留排序。退出直播搜索后可以回到原分组。\n\n### 收藏与观看历史\n\n- **直接管理收藏**　在「我的」里进入「管理收藏」，可以连续取消收藏，误删后点「撤销」恢复原来的排列位置。部分影片信息加载失败时，可以单独重试或选择「全部重试」。\n- **保护观看记录**　本地数据文件丢失但仍有备份时，会提示恢复。手机和平板读取超时后可以重试。修复部分影片已经看完，返回首页后仍出现在「继续观看」里的问题。\n\n### 播放与 Android TV\n\n- **查找播放线路**　同名作品优先核对年份、类型和分部，支持「第二部」与「第2部」等写法。当前线路缺集时，会继续查找其他可用版本。\n- **静音与切集**　修复刚打开播放器时第一次按 M 可能无效、静音后立即切集时下一集可能短暂出声的问题。快速切换自动连播、跳过片头和默认弹幕时，界面会及时显示最后一次选择。\n- **电视遥控器**　在收藏卡片上长按确认键或按菜单键，可以确认取消收藏。较长的播放线路名称优先保留首尾，方便区分同一来源的不同线路。\n\n### 应用内更新\n\n- **按平台展示更新简要**　升级后，后续更新窗口最多显示三条当前平台的变化，每条一行。电视上可以直接查看，手机小屏横放时说明和下载操作并排显示。完整内容可通过「查看发布页」打开。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.24-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.24-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.24-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.24-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.24-linux-amd64.deb` | `sudo apt install ./Panda-1.2.24-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.23.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.23-unsigned.ipa` | 通用真机 IPA，构建号 38，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.17.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/53208235911) 已通过本次变更涉及的检查。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/53209401925) 涵盖桌面五种安装包、Android 与 TV 签名、通用 IPA 和签名更新清单。\n- 本地通过 733 项单元测试、86 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 425 项单元测试，两个工程均通过 Release Lint 和打包检查。\n- [合并前回归](https://github.com/7788dev/PandaTv/actions/runs/53205389026) 通过 64 项 Windows 桌面测试、294 项移动端 Chromium 与 WebKit 测试（另有 32 项按平台跳过）。旧版 WebKit 启动和布局检查通过，iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端操作与截图对照](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2026-12-31-client-walkthrough.md) · [搜索、频道与性能记录](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2027-01-01-panda-polish.md)\n\n**完整提交对比** [v1.2.23…v1.2.24](https://github.com/7788dev/PandaTv/compare/v1.2.23...v1.2.24)\n\n<!-- panda-summary:{\"desktop\":\"同名影片标出年份和类型\\n连续取消收藏后可原位撤销\\n频道筛选保留已选条件\",\"android\":\"搜索联想加载时也能直接搜索\\n切换剧集时保留静音设置\\n退出直播搜索后恢复原分组\",\"tv\":\"同名剧集优先匹配对应版本\\n播放线路名称更容易辨认\\n长按收藏条目可取消收藏\",\"ios\":\"同名影片标出年份和类型\\n返回搜索结果时保留分类\\n连续取消收藏后可原位撤销\"} -->",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.23",
+          "date": "2027-01-01T22:54:21Z",
+          "localizedDescription": "## 本次更新亮点（桌面 1.2.24 / Android 1.2.23 / iOS 1.2.23 / TV 1.2.17）\n\n### 搜索与筛选\n\n- **直接搜索片名**　输入片名后，联想列表首行就能发起完整搜索。联想还在加载或加载失败时也可以直接提交。清空最近搜索前会先请你确认。\n- **区分同名作品**　搜索结果标出年份和类型。选中「电影」或「剧集」再进入详情，返回时会保留原来的分类。\n- **频道与直播**　手机打开频道时，选中的地区和年份会自动移到可见位置。桌面小窗口为已选条件和展开按钮留出空间，清除筛选时保留排序。退出直播搜索后可以回到原分组。\n\n### 收藏与观看历史\n\n- **直接管理收藏**　在「我的」里进入「管理收藏」，可以连续取消收藏，误删后点「撤销」恢复原来的排列位置。部分影片信息加载失败时，可以单独重试或选择「全部重试」。\n- **保护观看记录**　本地数据文件丢失但仍有备份时，会提示恢复。手机和平板读取超时后可以重试。修复部分影片已经看完，返回首页后仍出现在「继续观看」里的问题。\n\n### 播放与 Android TV\n\n- **查找播放线路**　同名作品优先核对年份、类型和分部，支持「第二部」与「第2部」等写法。当前线路缺集时，会继续查找其他可用版本。\n- **静音与切集**　修复刚打开播放器时第一次按 M 可能无效、静音后立即切集时下一集可能短暂出声的问题。快速切换自动连播、跳过片头和默认弹幕时，界面会及时显示最后一次选择。\n- **电视遥控器**　在收藏卡片上长按确认键或按菜单键，可以确认取消收藏。较长的播放线路名称优先保留首尾，方便区分同一来源的不同线路。\n\n### 应用内更新\n\n- **按平台展示更新简要**　升级后，后续更新窗口最多显示三条当前平台的变化，每条一行。电视上可以直接查看，手机小屏横放时说明和下载操作并排显示。完整内容可通过「查看发布页」打开。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.24-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.24-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.24-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.24-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.24-linux-amd64.deb` | `sudo apt install ./Panda-1.2.24-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.23.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.23-unsigned.ipa` | 通用真机 IPA，构建号 38，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.17.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/53208235911) 已通过本次变更涉及的检查。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/53209401925) 涵盖桌面五种安装包、Android 与 TV 签名、通用 IPA 和签名更新清单。\n- 本地通过 733 项单元测试、86 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 425 项单元测试，两个工程均通过 Release Lint 和打包检查。\n- [合并前回归](https://github.com/7788dev/PandaTv/actions/runs/53205389026) 通过 64 项 Windows 桌面测试、294 项移动端 Chromium 与 WebKit 测试（另有 32 项按平台跳过）。旧版 WebKit 启动和布局检查通过，iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端操作与截图对照](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2026-12-31-client-walkthrough.md) · [搜索、频道与性能记录](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2027-01-01-panda-polish.md)\n\n**完整提交对比** [v1.2.23…v1.2.24](https://github.com/7788dev/PandaTv/compare/v1.2.23...v1.2.24)\n\n<!-- panda-summary:{\"desktop\":\"同名影片标出年份和类型\\n连续取消收藏后可原位撤销\\n频道筛选保留已选条件\",\"android\":\"搜索联想加载时也能直接搜索\\n切换剧集时保留静音设置\\n退出直播搜索后恢复原分组\",\"tv\":\"同名剧集优先匹配对应版本\\n播放线路名称更容易辨认\\n长按收藏条目可取消收藏\",\"ios\":\"同名影片标出年份和类型\\n返回搜索结果时保留分类\\n连续取消收藏后可原位撤销\"} -->",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-0ff2dd14.ipa",
+          "size": 4161290,
+          "buildVersion": "38",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.23",
+      "versionDate": "2027-01-01T22:54:21Z",
+      "versionDescription": "## 本次更新亮点（桌面 1.2.24 / Android 1.2.23 / iOS 1.2.23 / TV 1.2.17）\n\n### 搜索与筛选\n\n- **直接搜索片名**　输入片名后，联想列表首行就能发起完整搜索。联想还在加载或加载失败时也可以直接提交。清空最近搜索前会先请你确认。\n- **区分同名作品**　搜索结果标出年份和类型。选中「电影」或「剧集」再进入详情，返回时会保留原来的分类。\n- **频道与直播**　手机打开频道时，选中的地区和年份会自动移到可见位置。桌面小窗口为已选条件和展开按钮留出空间，清除筛选时保留排序。退出直播搜索后可以回到原分组。\n\n### 收藏与观看历史\n\n- **直接管理收藏**　在「我的」里进入「管理收藏」，可以连续取消收藏，误删后点「撤销」恢复原来的排列位置。部分影片信息加载失败时，可以单独重试或选择「全部重试」。\n- **保护观看记录**　本地数据文件丢失但仍有备份时，会提示恢复。手机和平板读取超时后可以重试。修复部分影片已经看完，返回首页后仍出现在「继续观看」里的问题。\n\n### 播放与 Android TV\n\n- **查找播放线路**　同名作品优先核对年份、类型和分部，支持「第二部」与「第2部」等写法。当前线路缺集时，会继续查找其他可用版本。\n- **静音与切集**　修复刚打开播放器时第一次按 M 可能无效、静音后立即切集时下一集可能短暂出声的问题。快速切换自动连播、跳过片头和默认弹幕时，界面会及时显示最后一次选择。\n- **电视遥控器**　在收藏卡片上长按确认键或按菜单键，可以确认取消收藏。较长的播放线路名称优先保留首尾，方便区分同一来源的不同线路。\n\n### 应用内更新\n\n- **按平台展示更新简要**　升级后，后续更新窗口最多显示三条当前平台的变化，每条一行。电视上可以直接查看，手机小屏横放时说明和下载操作并排显示。完整内容可通过「查看发布页」打开。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.24-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.24-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.24-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.24-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.24-linux-amd64.deb` | `sudo apt install ./Panda-1.2.24-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.23.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.23-unsigned.ipa` | 通用真机 IPA，构建号 38，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.17.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/53208235911) 已通过本次变更涉及的检查。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/53209401925) 涵盖桌面五种安装包、Android 与 TV 签名、通用 IPA 和签名更新清单。\n- 本地通过 733 项单元测试、86 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 425 项单元测试，两个工程均通过 Release Lint 和打包检查。\n- [合并前回归](https://github.com/7788dev/PandaTv/actions/runs/53205389026) 通过 64 项 Windows 桌面测试、294 项移动端 Chromium 与 WebKit 测试（另有 32 项按平台跳过）。旧版 WebKit 启动和布局检查通过，iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端操作与截图对照](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2026-12-31-client-walkthrough.md) · [搜索、频道与性能记录](https://github.com/7788dev/PandaTv/blob/v1.2.24/docs/reports/2027-01-01-panda-polish.md)\n\n**完整提交对比** [v1.2.23…v1.2.24](https://github.com/7788dev/PandaTv/compare/v1.2.23...v1.2.24)\n\n<!-- panda-summary:{\"desktop\":\"同名影片标出年份和类型\\n连续取消收藏后可原位撤销\\n频道筛选保留已选条件\",\"android\":\"搜索联想加载时也能直接搜索\\n切换剧集时保留静音设置\\n退出直播搜索后恢复原分组\",\"tv\":\"同名剧集优先匹配对应版本\\n播放线路名称更容易辨认\\n长按收藏条目可取消收藏\",\"ios\":\"同名影片标出年份和类型\\n返回搜索结果时保留分类\\n连续取消收藏后可原位撤销\"} -->",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-0ff2dd14.ipa",
+      "size": 4161290,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.42 (Build 43) · 2027-01-02 02:09\n\n## CupO-X v1.0.42\n\n### 本次更新\n- **五端跨平台 TVBox JAR 源智能兼容提取**：\n  - 导入含 `csp_*`（`type: 3`）的 TVBox 订阅时，自动从 `ext`（直接 URL、`$$$` 拼接、内联 JSON 及在线有界并发拉取的远程 `.json`/`.txt` 配置）提取有效网盘目录站与苹果 CMS 站，原地转为全平台原生站源，并过滤图片/脚本/网盘分享页/鉴权及私有地址、按域名与接口自动去重。\n  - 新增纯 Dart 原生 `AppYsV2`（`api.php/app`、`xgapp.php/v1~v3`、`v1.vod`）与 `XBPQ` 规则引擎，无需 Android 运行时即可在 macOS / Windows / iOS / Android / Android TV 五端直接浏览、搜索与播放。\n  - 导入/切仓/扫码推送命中 JAR 源完成兼容处理时，统一以短暂轻提示「检测到 JAR 源，已做兼容处理」反馈，不弹窗打断；全闭源不可提取线路继续安全兜底并保留原有片源列表。\n- **TV 遥控器切站与订阅显示优化**：\n  - 设置页「已导入站源」列表升级为整卡可聚焦交互，TV 遥控器方向键定位后按 OK 即可直接切换站源。\n  - 自动将 Punycode（`xn--`）中文域名还原为可读中文显示，并在「切换当前片源」弹窗展示当前订阅来源，方便快速辨识当前片源仓库。\n\n### 平台产物（SHA-256 见 `SHA256SUMS.txt`）\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.42-macos-arm64.dmg`\n- **Windows (x64 绿色便携版)**：`CupO-X-v1.0.42-windows-x64.zip`\n- **Android / Android TV**：`CupO-X-v1.0.42-android-arm64_v8a.apk`（64 位）、`CupO-X-v1.0.42-android-armeabi_v7a.apk`（32 位老旧电视/盒子），支持固定签名无缝覆盖升级\n- **iOS (未签名 IPA)**：`CupO-X-v1.0.42-ios-unsigned.ipa`",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
+      "tintColor": "#CUPO-X",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.42",
+          "date": "2027-01-01T18:09:18Z",
+          "localizedDescription": "## CupO-X v1.0.42\n\n### 本次更新\n- **五端跨平台 TVBox JAR 源智能兼容提取**：\n  - 导入含 `csp_*`（`type: 3`）的 TVBox 订阅时，自动从 `ext`（直接 URL、`$$$` 拼接、内联 JSON 及在线有界并发拉取的远程 `.json`/`.txt` 配置）提取有效网盘目录站与苹果 CMS 站，原地转为全平台原生站源，并过滤图片/脚本/网盘分享页/鉴权及私有地址、按域名与接口自动去重。\n  - 新增纯 Dart 原生 `AppYsV2`（`api.php/app`、`xgapp.php/v1~v3`、`v1.vod`）与 `XBPQ` 规则引擎，无需 Android 运行时即可在 macOS / Windows / iOS / Android / Android TV 五端直接浏览、搜索与播放。\n  - 导入/切仓/扫码推送命中 JAR 源完成兼容处理时，统一以短暂轻提示「检测到 JAR 源，已做兼容处理」反馈，不弹窗打断；全闭源不可提取线路继续安全兜底并保留原有片源列表。\n- **TV 遥控器切站与订阅显示优化**：\n  - 设置页「已导入站源」列表升级为整卡可聚焦交互，TV 遥控器方向键定位后按 OK 即可直接切换站源。\n  - 自动将 Punycode（`xn--`）中文域名还原为可读中文显示，并在「切换当前片源」弹窗展示当前订阅来源，方便快速辨识当前片源仓库。\n\n### 平台产物（SHA-256 见 `SHA256SUMS.txt`）\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.42-macos-arm64.dmg`\n- **Windows (x64 绿色便携版)**：`CupO-X-v1.0.42-windows-x64.zip`\n- **Android / Android TV**：`CupO-X-v1.0.42-android-arm64_v8a.apk`（64 位）、`CupO-X-v1.0.42-android-armeabi_v7a.apk`（32 位老旧电视/盒子），支持固定签名无缝覆盖升级\n- **iOS (未签名 IPA)**：`CupO-X-v1.0.42-ios-unsigned.ipa`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-581ba3f8.ipa",
+          "size": 17198680,
+          "buildVersion": "43",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.42",
+      "versionDate": "2027-01-01T18:09:18Z",
+      "versionDescription": "## CupO-X v1.0.42\n\n### 本次更新\n- **五端跨平台 TVBox JAR 源智能兼容提取**：\n  - 导入含 `csp_*`（`type: 3`）的 TVBox 订阅时，自动从 `ext`（直接 URL、`$$$` 拼接、内联 JSON 及在线有界并发拉取的远程 `.json`/`.txt` 配置）提取有效网盘目录站与苹果 CMS 站，原地转为全平台原生站源，并过滤图片/脚本/网盘分享页/鉴权及私有地址、按域名与接口自动去重。\n  - 新增纯 Dart 原生 `AppYsV2`（`api.php/app`、`xgapp.php/v1~v3`、`v1.vod`）与 `XBPQ` 规则引擎，无需 Android 运行时即可在 macOS / Windows / iOS / Android / Android TV 五端直接浏览、搜索与播放。\n  - 导入/切仓/扫码推送命中 JAR 源完成兼容处理时，统一以短暂轻提示「检测到 JAR 源，已做兼容处理」反馈，不弹窗打断；全闭源不可提取线路继续安全兜底并保留原有片源列表。\n- **TV 遥控器切站与订阅显示优化**：\n  - 设置页「已导入站源」列表升级为整卡可聚焦交互，TV 遥控器方向键定位后按 OK 即可直接切换站源。\n  - 自动将 Punycode（`xn--`）中文域名还原为可读中文显示，并在「切换当前片源」弹窗展示当前订阅来源，方便快速辨识当前片源仓库。\n\n### 平台产物（SHA-256 见 `SHA256SUMS.txt`）\n- **macOS (Apple Silicon)**：`CupO-X-v1.0.42-macos-arm64.dmg`\n- **Windows (x64 绿色便携版)**：`CupO-X-v1.0.42-windows-x64.zip`\n- **Android / Android TV**：`CupO-X-v1.0.42-android-arm64_v8a.apk`（64 位）、`CupO-X-v1.0.42-android-armeabi_v7a.apk`（32 位老旧电视/盒子），支持固定签名无缝覆盖升级\n- **iOS (未签名 IPA)**：`CupO-X-v1.0.42-ios-unsigned.ipa`",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-581ba3f8.ipa",
+      "size": 17198680,
+      "minOSVersion": "15.0"
+    },
     {
       "name": "Strata",
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -714,38 +778,6 @@
       "minOSVersion": "16.0"
     },
     {
-      "name": "CupO-X",
-      "bundleIdentifier": "com.cupo.x",
-      "developerName": "kbykb",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nCupO-X 是为 macOS、Windows、iOS、Android 与 Android TV 打造的极简影院客户端，可接入自定义影视源播放。\n\nCupO-X 来自 GitHub 开源项目 kbykb/CupO-X，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.41 (Build 42) · 2026-12-31 14:33\n\n## 本版更新（v1.0.41+42）\n\n- **TV 列表平滑滚动与醒目焦点**：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。\n- **播放页全键遥控器直达**：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\n- **选集面板自动定位当前集**：打开播放页「选集」面板时自动滚动至当前播放集数并直接获焦高亮，支持长剧集与长标题双模式。\n- **低内存 TV 代理保护与性能优化**：恢复低内存 Android TV 代理内存/并发上限保护，封堵 DoH 与定时器连接泄漏，优化高频存储路径缓存。\n- **架构全面瘦身（3 波重构）**：统一夸克/UC 云盘底座、网盘元数据与网络接口，拆分 `PlayerPage` / `LocalStreamProxy` / `SearchPage` / `SettingsPage` / `CatVodJsEngine` 核心子模块，大幅降低单文件复杂度。\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.40...v1.0.41",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/CupO-X.png",
-      "tintColor": "#CUPO-X",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.41",
-          "date": "2026-12-31T06:33:10Z",
-          "localizedDescription": "## 本版更新（v1.0.41+42）\n\n- **TV 列表平滑滚动与醒目焦点**：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。\n- **播放页全键遥控器直达**：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\n- **选集面板自动定位当前集**：打开播放页「选集」面板时自动滚动至当前播放集数并直接获焦高亮，支持长剧集与长标题双模式。\n- **低内存 TV 代理保护与性能优化**：恢复低内存 Android TV 代理内存/并发上限保护，封堵 DoH 与定时器连接泄漏，优化高频存储路径缓存。\n- **架构全面瘦身（3 波重构）**：统一夸克/UC 云盘底座、网盘元数据与网络接口，拆分 `PlayerPage` / `LocalStreamProxy` / `SearchPage` / `SettingsPage` / `CatVodJsEngine` 核心子模块，大幅降低单文件复杂度。\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.40...v1.0.41",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-5958e482.ipa",
-          "size": 17157326,
-          "buildVersion": "42",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.41",
-      "versionDate": "2026-12-31T06:33:10Z",
-      "versionDescription": "## 本版更新（v1.0.41+42）\n\n- **TV 列表平滑滚动与醒目焦点**：统一焦点遍历平滑滚动策略，首页、片库与详情页方向键逐行顺滑移动不跳页、不漏行，海报卡焦点外发光高亮框一眼清晰可见。\n- **播放页全键遥控器直达**：点播播控栏支持方向键从左下角顺畅走遍右下角全部按钮（线路、倍速、杜比校色、音轨/字幕、自适应、选集），按上键直达顶栏返回与右上角画质/线路按钮（不再误关播控栏）且按 OK 直接弹出切换面板。\n- **选集面板自动定位当前集**：打开播放页「选集」面板时自动滚动至当前播放集数并直接获焦高亮，支持长剧集与长标题双模式。\n- **低内存 TV 代理保护与性能优化**：恢复低内存 Android TV 代理内存/并发上限保护，封堵 DoH 与定时器连接泄漏，优化高频存储路径缓存。\n- **架构全面瘦身（3 波重构）**：统一夸克/UC 云盘底座、网盘元数据与网络接口，拆分 `PlayerPage` / `LocalStreamProxy` / `SearchPage` / `SettingsPage` / `CatVodJsEngine` 核心子模块，大幅降低单文件复杂度。\n\n**Full Changelog**: https://github.com/kbykb/CupO-X/compare/v1.0.40...v1.0.41",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/CupO-X-5958e482.ipa",
-      "size": 17157326,
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "DieHao",
       "bundleIdentifier": "com.ldjx.accountmanager",
       "developerName": "ldjx7",
@@ -904,38 +936,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PixAP-d178b23c.ipa",
       "size": 31854532,
       "minOSVersion": "26.0"
-    },
-    {
-      "name": "PandaTv",
-      "bundleIdentifier": "app.panda.ios",
-      "developerName": "7788dev",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nPandaTv 是免费开源的全平台影视客户端，覆盖 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad，支持实时弹幕和自定义 TVBox 线路。\n\nPandaTv 来自 GitHub 开源项目 7788dev/PandaTv，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.22 (Build 37) · 2026-12-30 20:13\n\n## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/PandaTv.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.22",
-          "date": "2026-12-30T12:13:12Z",
-          "localizedDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-5333af78.ipa",
-          "size": 4151205,
-          "buildVersion": "37",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.22",
-      "versionDate": "2026-12-30T12:13:12Z",
-      "versionDescription": "## 本次更新亮点（桌面 1.2.23 / Android 1.2.22 / iOS 1.2.22 / TV 1.2.16）\n\n### 应用内更新\n\n- **自动选择下载线路**　更新时会在 5 条加速线路和 GitHub 直连之间测速。下载变慢时，先确认新线路能从当前位置继续传输，再切换。也可以在更新窗口手动换线或复制下载链接。\n- **暂停与续传**　下载时可以查看进度、速度和预计剩余时间。暂停后继续下载会保留已完成的部分。遇到所有线路都拒绝续传时，应用会自动尝试一轮完整下载。\n- **版本与安装包校验**　检查更新时会比较多条线路返回的签名清单，减少旧缓存造成的漏报。下载完成后核对文件大小和 SHA-256。iPhone 和 iPad 可以在应用内下载，再点「保存 IPA」导出并自行签名安装。\n\n### 播放与画质\n\n- **选线与起播**　自动选线优先尝试爱看官方线路。已有可用的 1080P 线路时可以直接起播。连播遇到原线路失效时，播放器会继续尝试本集的备用线路。\n- **按片源切换画质**　移除设置里的「默认画质」。当前线路有多档画质时，可以在播放器内切换。只有一档时直接播放，包括设备支持解码的 4K 片源。\n- **换线与拖动**　修复暂停后拖动进度再换线可能卡住的问题。拖动时切出窗口或旋转屏幕会取消本次预览，避免回到播放器后误跳进度。\n\n### 电影弹幕\n\n- **区分动画电影与同名剧集**　改进《蜡笔小新》等系列的电影弹幕匹配。手动输入「我的妖怪假期」这类短片名时，仍用完整片名和别名核对结果，避免误配到经典剧集或同系列的其他电影。\n- **识别正片**　部分平台把预告和花絮也计入视频数量。现在会继续查找电影正片，排除预告、花絮和连续剧集。\n\n### 直播与电视端\n\n- **直播回放**　暂停时切换线路会保留暂停状态。手机和平板重新打开回放面板时，会定位到上次选择的日期和节目。\n- **Android TV**　改进音频焦点、耳机断开和待机处理。过滤遥控器媒体键的重复触发，减少误暂停和误播放。\n\n> 桌面端可在 **设置 → 关于 → 检查更新** 中升级。手机、平板和 TV 请按下表选择对应安装包。\n\n## 安装包说明\n\n| 平台 | 文件 | 说明 |\n| --- | --- | --- |\n| Windows x64 | `Panda-1.2.23-Setup.exe` | 运行安装或在应用内更新 |\n| macOS (Apple Silicon) | `Panda-1.2.23-mac-arm64.dmg` | 拖入「应用程序」。安装包采用 ad-hoc 签名，未公证 |\n| macOS (Intel) | `Panda-1.2.23-mac-x64.dmg` | 安装方式同 Apple Silicon 版 |\n| Linux x64 (通用) | `Panda-1.2.23-linux-x86_64.AppImage` | `chmod +x` 后直接运行，支持应用内更新 |\n| Linux x64 (Debian/Ubuntu) | `Panda-1.2.23-linux-amd64.deb` | `sudo apt install ./Panda-1.2.23-linux-amd64.deb` |\n| Android 手机与平板 (API 24+) | `Panda-Android-1.2.22.apk` | 已签名，可直接安装或覆盖升级 |\n| iPhone 与 iPad (iOS/iPadOS 15.0+) | `Panda-iOS-1.2.22-unsigned.ipa` | 通用真机 IPA，构建号 37，需自签后安装 |\n| Android TV (API 21+) | `Panda-TV-1.2.16.apk` | 已签名，支持覆盖升级 |\n| 校验清单 | `SHA256SUMS.txt` | 8 个安装包的 SHA-256 校验值 |\n| 签名更新清单 | `latest.json` | 供应用内检查版本和校验安装包使用 |\n\n## 验证\n\n- [主分支 CI](https://github.com/7788dev/PandaTv/actions/runs/52737698032) 的 10 项检查全部通过。[正式构建](https://github.com/7788dev/PandaTv/actions/runs/52739491862) 涵盖各端打包、签名清单和校验。\n- 本地通过 712 项单元测试、79 项发布工具测试。Android 手机与平板通过 38 项单元测试，Android TV 通过 420 项单元测试。两套 Android 工程均通过 Release Lint 和打包检查。\n- 桌面端验证了安装包下载、暂停续传和弹幕显示。手机与平板在 Chromium 和 WebKit 上验证了下载、暂停与续传。[合并前回归](https://github.com/7788dev/PandaTv/actions/runs/52732411357) 通过 61 项 Windows 桌面测试、260 项移动端测试（另有 32 项按平台跳过）。iPhone 和 iPad 模拟器各通过 42 项原生测试。[跨端验证记录](https://github.com/7788dev/PandaTv/blob/v1.2.23/docs/reports/2026-12-30-cross-client-playback.md)\n\n**完整提交对比** [v1.2.22…v1.2.23](https://github.com/7788dev/PandaTv/compare/v1.2.22...v1.2.23)",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/PandaTv-5333af78.ipa",
-      "size": 4151205,
-      "minOSVersion": "15.0"
     },
     {
       "name": "Regram",
