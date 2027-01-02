@@ -7,11 +7,429 @@
   "website": "https://github.com/waxzzaa/app",
   "tintColor": "#5B8DEF",
   "featuredApps": [
-    "app.panda.ios",
-    "com.cupo.x",
-    "com.kdt.livecontainer"
+    "com.ipaside.tetherless",
+    "com.openssai.app",
+    "app.antunes.ios"
   ],
   "apps": [
+    {
+      "name": "Tetherless",
+      "bundleIdentifier": "com.ipaside.tetherless",
+      "developerName": "pwnapplehat",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nTetherless 来自 GitHub 开源项目 pwnapplehat/TetherlessiOS，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.11 (Build 101) · 2027-01-02 20:07\n\n## Apple ID sign-in fixed (again)\n\n- Apple started rejecting Tetherless's sign-in on **January 1, 2027** with \"account information entered incorrectly\" (-20970), before your password was even checked. This was an Apple-side change to what it accepts, not a wrong password. Tetherless now sends what Apple expects again. Your sign-in identity is renewed automatically on the next sign-in (you may be asked for a verification code once).\n\n## New: Hide mobileprovision\n\n- A new per-app option in the Sign screen (and an app-wide default in Settings → Default Signing Config). When on, the signed app can't see its own `embedded.mobileprovision` — the file some apps check to tell they were sideloaded and then refuse to run. For apps you own that block sideloading. It hides only that one file from the app and changes nothing else.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Tetherless.png",
+      "tintColor": "#5B8DEF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.11",
+          "date": "2027-01-02T12:07:14Z",
+          "localizedDescription": "## Apple ID sign-in fixed (again)\n\n- Apple started rejecting Tetherless's sign-in on **January 1, 2027** with \"account information entered incorrectly\" (-20970), before your password was even checked. This was an Apple-side change to what it accepts, not a wrong password. Tetherless now sends what Apple expects again. Your sign-in identity is renewed automatically on the next sign-in (you may be asked for a verification code once).\n\n## New: Hide mobileprovision\n\n- A new per-app option in the Sign screen (and an app-wide default in Settings → Default Signing Config). When on, the signed app can't see its own `embedded.mobileprovision` — the file some apps check to tell they were sideloaded and then refuse to run. For apps you own that block sideloading. It hides only that one file from the app and changes nothing else.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tetherless-5b448518.ipa",
+          "size": 7323316,
+          "buildVersion": "101",
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.11",
+      "versionDate": "2027-01-02T12:07:14Z",
+      "versionDescription": "## Apple ID sign-in fixed (again)\n\n- Apple started rejecting Tetherless's sign-in on **January 1, 2027** with \"account information entered incorrectly\" (-20970), before your password was even checked. This was an Apple-side change to what it accepts, not a wrong password. Tetherless now sends what Apple expects again. Your sign-in identity is renewed automatically on the next sign-in (you may be asked for a verification code once).\n\n## New: Hide mobileprovision\n\n- A new per-app option in the Sign screen (and an app-wide default in Settings → Default Signing Config). When on, the signed app can't see its own `embedded.mobileprovision` — the file some apps check to tell they were sideloaded and then refuse to run. For apps you own that block sideloading. It hides only that one file from the app and changes nothing else.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tetherless-5b448518.ipa",
+      "size": 7323316,
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "TreeNB",
+      "bundleIdentifier": "com.openssai.app",
+      "developerName": "SheldonJoO",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nTreeNB 来自 GitHub 开源项目 SheldonJoO/TreeNB，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.270102 (Build 202701021609) · 2027-01-02 17:37\n\n## TreeNB v1.4.10（稳定版）\nbuild 202701021609 · 版本 1.0.270102 · iOS 15.0+ · unsigned IPA\n\n### 更新日志（稳定版议题清仓）\n- **#7 登录 -20970**：GrandSlam 登录 / 2FA 请求补齐客户端身份声明（X-Apple-Client-App-Name / X-Apple-I-Client-Bundle-Id），X-MMe-Client-Info 规范化；序列号改用 12 位 C020 前缀并自动迁移被封旧号，错误提示按 503 / -20970 / -29004 / -22410 分层。\n- **#3 证书到期死锁**：续签（手动 + 后台）临期 48 小时内强制重签证书；修复续签后重启剩余天数回退。\n- **#5 iLoader 配对文件**：支持导入含 lockdown + RPPairing 的复合配对文件，拆分两份保存并标注类型；缺键报错说明缺哪部分。\n- **#4 重签本体后已安装列表丢失**：换容器安装前快照已安装列表到 App Group，新容器空库时恢复。\n- **#6 App ID 名额**：Apple ID 页面只读显示已注册数量 / 上限 / 剩余、每个 App ID 的到期日与绑定应用。\n\n### 升级方式（不依赖登录）\n- 在线下载：https://treenb.idoer.help/downloads/TreeNB-202701021609-unsigned.ipa\n- 电脑：iloader 导入该 IPA 覆盖安装。\n- 已能打开 App：我的 → 关于 TreeNB → 更新树 App（检查更新不需要登录）。\n- 旧版登录卡在 -20970 无法进入主界面时，直接用网页下载或电脑导入覆盖安装，不需要先登录；覆盖安装不丢数据。\n\n### 校验\n- SHA256：`91ab25b7697f80b36e5ecb3c550b296726683d3576c32b454b20fdc046eb402e`\n- 大小：20141449 字节\n\n### 已知边界\n- 本版 5 项尚未完成全量真机回归，验证结论会回帖到对应 issue。\n- iLoader 仍按显示名白名单检测 App，TreeNB 显示名「树应用」不在其列表内，需 iLoader 侧适配。\n- 临期自动重签失败后的独立警告提示未包含在本版。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/TreeNB.png",
+      "tintColor": "#TREENB",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.270102",
+          "date": "2027-01-02T09:37:13Z",
+          "localizedDescription": "## TreeNB v1.4.10（稳定版）\nbuild 202701021609 · 版本 1.0.270102 · iOS 15.0+ · unsigned IPA\n\n### 更新日志（稳定版议题清仓）\n- **#7 登录 -20970**：GrandSlam 登录 / 2FA 请求补齐客户端身份声明（X-Apple-Client-App-Name / X-Apple-I-Client-Bundle-Id），X-MMe-Client-Info 规范化；序列号改用 12 位 C020 前缀并自动迁移被封旧号，错误提示按 503 / -20970 / -29004 / -22410 分层。\n- **#3 证书到期死锁**：续签（手动 + 后台）临期 48 小时内强制重签证书；修复续签后重启剩余天数回退。\n- **#5 iLoader 配对文件**：支持导入含 lockdown + RPPairing 的复合配对文件，拆分两份保存并标注类型；缺键报错说明缺哪部分。\n- **#4 重签本体后已安装列表丢失**：换容器安装前快照已安装列表到 App Group，新容器空库时恢复。\n- **#6 App ID 名额**：Apple ID 页面只读显示已注册数量 / 上限 / 剩余、每个 App ID 的到期日与绑定应用。\n\n### 升级方式（不依赖登录）\n- 在线下载：https://treenb.idoer.help/downloads/TreeNB-202701021609-unsigned.ipa\n- 电脑：iloader 导入该 IPA 覆盖安装。\n- 已能打开 App：我的 → 关于 TreeNB → 更新树 App（检查更新不需要登录）。\n- 旧版登录卡在 -20970 无法进入主界面时，直接用网页下载或电脑导入覆盖安装，不需要先登录；覆盖安装不丢数据。\n\n### 校验\n- SHA256：`91ab25b7697f80b36e5ecb3c550b296726683d3576c32b454b20fdc046eb402e`\n- 大小：20141449 字节\n\n### 已知边界\n- 本版 5 项尚未完成全量真机回归，验证结论会回帖到对应 issue。\n- iLoader 仍按显示名白名单检测 App，TreeNB 显示名「树应用」不在其列表内，需 iLoader 侧适配。\n- 临期自动重签失败后的独立警告提示未包含在本版。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-dba9a75c.ipa",
+          "size": 20141449,
+          "buildVersion": "202701021609",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.270102",
+      "versionDate": "2027-01-02T09:37:13Z",
+      "versionDescription": "## TreeNB v1.4.10（稳定版）\nbuild 202701021609 · 版本 1.0.270102 · iOS 15.0+ · unsigned IPA\n\n### 更新日志（稳定版议题清仓）\n- **#7 登录 -20970**：GrandSlam 登录 / 2FA 请求补齐客户端身份声明（X-Apple-Client-App-Name / X-Apple-I-Client-Bundle-Id），X-MMe-Client-Info 规范化；序列号改用 12 位 C020 前缀并自动迁移被封旧号，错误提示按 503 / -20970 / -29004 / -22410 分层。\n- **#3 证书到期死锁**：续签（手动 + 后台）临期 48 小时内强制重签证书；修复续签后重启剩余天数回退。\n- **#5 iLoader 配对文件**：支持导入含 lockdown + RPPairing 的复合配对文件，拆分两份保存并标注类型；缺键报错说明缺哪部分。\n- **#4 重签本体后已安装列表丢失**：换容器安装前快照已安装列表到 App Group，新容器空库时恢复。\n- **#6 App ID 名额**：Apple ID 页面只读显示已注册数量 / 上限 / 剩余、每个 App ID 的到期日与绑定应用。\n\n### 升级方式（不依赖登录）\n- 在线下载：https://treenb.idoer.help/downloads/TreeNB-202701021609-unsigned.ipa\n- 电脑：iloader 导入该 IPA 覆盖安装。\n- 已能打开 App：我的 → 关于 TreeNB → 更新树 App（检查更新不需要登录）。\n- 旧版登录卡在 -20970 无法进入主界面时，直接用网页下载或电脑导入覆盖安装，不需要先登录；覆盖安装不丢数据。\n\n### 校验\n- SHA256：`91ab25b7697f80b36e5ecb3c550b296726683d3576c32b454b20fdc046eb402e`\n- 大小：20141449 字节\n\n### 已知边界\n- 本版 5 项尚未完成全量真机回归，验证结论会回帖到对应 issue。\n- iLoader 仍按显示名白名单检测 App，TreeNB 显示名「树应用」不在其列表内，需 iLoader 侧适配。\n- 临期自动重签失败后的独立警告提示未包含在本版。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-dba9a75c.ipa",
+      "size": 20141449,
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "app.antunes.ios",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合音乐客户端 · 一处听五家",
+      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv5.9 · 2027-01-02 17:29\n\nAntunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n## 新增\n\n1. **原生接入 Spotify 与 Apple Music（双端）**：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. **歌词来源新增 Spotify 与 Apple Music（双端）**。\n3. **全面多语言与通用语言切换（双端）**：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. **配置导入与导出（双端）**：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。\n5. **Android Auto 车机增强与「车机设置」（Android）**：车机端新增 7 平台快捷切换与在线 / 收藏 / 全平台搜索；设置新增「车机设置」，支持三种 AA 歌词布局、延迟微调、长间奏回切歌名与断网自动重连播放。\n\n## 优化\n\n1. **跨平台借源两轮匹配升级（双端）**：引入繁简转换、歌手别名表与两轮匹配；首轮全平台严格匹配原唱，避免翻唱截胡；次轮针对 Spotify / Apple Music 启用跨语种歌手兜底，提升外区与英文艺人名歌曲的借源成功率。\n2. **私人漫游推荐准确度提升（双端）**：QQ 音乐双端升级为官方个性化雷达漫游与猜你喜欢电台；酷狗 Android 补齐官方私人漫游接口；Apple Music 双端改为优先从个性化推荐歌单与资料库抽曲。\n3. **推荐页与探索页区分优化（双端）**：Spotify / Apple Music 推荐页聚焦个性化推荐与热歌，探索页新增分类胶囊，按编辑精选、榜单与曲风分行 / 网格展示。\n4. **细节与视觉优化（双端 / iOS）**：优化 iOS 锁屏全屏封面上下渐变过渡；调整睡眠定时与「音乐触感（实验性功能）」排布；拓宽登录页 7 平台切换栏；听歌时长上报补充提示 Spotify / Apple Music 暂不支持官方上报。\n\n## 修复\n\n1. **播放与借源异常（双端）**：修复音质优先逻辑漏洞、借源 `http://` 链接被拦截，以及无官方音源平台误提示的问题。\n2. **跨平台探索页异常（双端）**：修复其他平台下无法加载 Spotify / Apple Music 探索页及歌单详情的问题。\n3. **界面与交互问题（双端）**：修复 iOS 账号切换列表滚动穿透主页、Apple Music 风格歌词误跟随默认字体；移除 Android 非网易云平台误显示的「心动模式」，并修复首次进入私人漫游崩溃。\n\n## 安装包\n\n- **Android**：[Antunes-5.9.apk](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.apk)（versionCode 60，v2 签名，约 6.1 MB）\n  - SHA-256：`1288edb503b44570afacc68bafd8e5dffbd713c3c0df8a0db6afe34a086aeccc`\n- **iOS**：[Antunes-5.9.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa)（Build 76，arm64 侧载包，约 15 MB）\n  - SHA-256：`25b54c61064bd86efa7477a63095fb97a5b53d8abc15ef86a8cedef6f008489d`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
+      "tintColor": "#E8524F",
+      "category": "music",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "5.9",
+          "date": "2027-01-02T09:29:42Z",
+          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n## 新增\n\n1. **原生接入 Spotify 与 Apple Music（双端）**：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. **歌词来源新增 Spotify 与 Apple Music（双端）**。\n3. **全面多语言与通用语言切换（双端）**：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. **配置导入与导出（双端）**：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。\n5. **Android Auto 车机增强与「车机设置」（Android）**：车机端新增 7 平台快捷切换与在线 / 收藏 / 全平台搜索；设置新增「车机设置」，支持三种 AA 歌词布局、延迟微调、长间奏回切歌名与断网自动重连播放。\n\n## 优化\n\n1. **跨平台借源两轮匹配升级（双端）**：引入繁简转换、歌手别名表与两轮匹配；首轮全平台严格匹配原唱，避免翻唱截胡；次轮针对 Spotify / Apple Music 启用跨语种歌手兜底，提升外区与英文艺人名歌曲的借源成功率。\n2. **私人漫游推荐准确度提升（双端）**：QQ 音乐双端升级为官方个性化雷达漫游与猜你喜欢电台；酷狗 Android 补齐官方私人漫游接口；Apple Music 双端改为优先从个性化推荐歌单与资料库抽曲。\n3. **推荐页与探索页区分优化（双端）**：Spotify / Apple Music 推荐页聚焦个性化推荐与热歌，探索页新增分类胶囊，按编辑精选、榜单与曲风分行 / 网格展示。\n4. **细节与视觉优化（双端 / iOS）**：优化 iOS 锁屏全屏封面上下渐变过渡；调整睡眠定时与「音乐触感（实验性功能）」排布；拓宽登录页 7 平台切换栏；听歌时长上报补充提示 Spotify / Apple Music 暂不支持官方上报。\n\n## 修复\n\n1. **播放与借源异常（双端）**：修复音质优先逻辑漏洞、借源 `http://` 链接被拦截，以及无官方音源平台误提示的问题。\n2. **跨平台探索页异常（双端）**：修复其他平台下无法加载 Spotify / Apple Music 探索页及歌单详情的问题。\n3. **界面与交互问题（双端）**：修复 iOS 账号切换列表滚动穿透主页、Apple Music 风格歌词误跟随默认字体；移除 Android 非网易云平台误显示的「心动模式」，并修复首次进入私人漫游崩溃。\n\n## 安装包\n\n- **Android**：[Antunes-5.9.apk](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.apk)（versionCode 60，v2 签名，约 6.1 MB）\n  - SHA-256：`1288edb503b44570afacc68bafd8e5dffbd713c3c0df8a0db6afe34a086aeccc`\n- **iOS**：[Antunes-5.9.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa)（Build 76，arm64 侧载包，约 15 MB）\n  - SHA-256：`25b54c61064bd86efa7477a63095fb97a5b53d8abc15ef86a8cedef6f008489d`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-147a58bd.ipa",
+          "size": 15339526,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.8",
+          "date": "2026-12-31T19:58:17Z",
+          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n\n1. **逐字擦亮效果（双端）**：Apple Music 与默认播放器统一接入柔边逐字擦亮、上浮发光与长音放大。\n2. **默认播放器操作栏隐藏（双端）**：对齐 Apple Music，隐藏时不移动上方歌词、底部露出更多歌词；点击隐藏区直接唤起而不误触歌词。\n3. **迷你播放条滑动切歌（双端）**：预缓存相邻曲目并优化松手归位动画，减少卡顿与掉帧。\n4. **账号上限扩展（双端）**：已保存登录账号上限由 5 个扩展至 10 个。\n5. **歌词/评论缓存合并（双端）**：评论接入本地缓存，与歌词合并为「歌词/评论缓存」统一管理。\n6. **车机图标与切源细节（iOS）**：放大 CarPlay 底部操作图标；切源保留进度与歌词、快速跳过异常 Ogg、优化跨平台匹配与启动清理临时文件。\n7. **登录过期提示与底栏细节（双端）**：收藏或加歌单失败时补充登录态检查提示。\n8. **移除 iOS 26 尾项底栏 `.search` 角色。**\n\n## 修复\n\n1. **车机收藏与黑屏（CarPlay）**：修复收藏按钮无效，以及切账号或从外部音乐 App 切回黑屏的问题。\n2. **本地聚合竖屏定位（双端）**：修复竖屏模式定位当前歌曲按钮无效。\n3. **流光歌词颜色（iOS）**：修复首次修改流光颜色误改单色的问题。\n4. **播放控制条点击失效（双端）**：修复偶发无法点击进入播放页的问题。\n5. **听歌时长上报与括号歌词（双端）**：修复上报时间不匹配，以及逐字歌词丢失括号内容的问题。\n6. **网易云扫码登录与封面取色兼容性（Android）**：修复 Android 12 及以下或 HarmonyOS 4.x 因调用 `InputStream.readNBytes` 导致网易云扫码登录与封面取色报错的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.8.apk](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.apk)（versionCode 59，v2 签名）\n  - SHA-256：`806b6adf17e99e2836574ad5f840f65fee50e8224f25ab05caf2d65f13a0263a`\n- **iOS**：[Antunes-5.8.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa)（Build 75，arm64 侧载包）\n  - SHA-256：`6b11e9c796458fe2b41586998f4ec837d51a6e4ab00782c9472ae4762f6a10a1`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-a32b8a0c.ipa",
+          "size": 14838689,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.7",
+          "date": "2026-12-30T09:07:49Z",
+          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」与「提前预加载」之间；\n   - 「提前预加载」与「仅 Wi-Fi」移至「播放与音效」内；\n   - 「自动续播」与「允许与其他应用同时播放」移至「自动混音」下方；\n   - 「播放来源」提示独立分组并紧随「播放来源」设置下方，与音质设置隔离；\n   - 「冷启动板块」移至「通用」内；\n   - 「底栏管理」更名为「底栏和播放控制条」，播放控制条三项开关迁入其中，并与底栏设置分组隔离标注；「底栏文字」与「底栏图标粗细」移至「底栏风格」下方；\n   - 「板块管理」下的五个折叠项拆分为独立卡片。\n2. **歌曲缓存合并（iOS）**：自定义音频缓存及其索引与官方音源缓存合并管理。\n3. **自建玻璃播放控制条防误触（iOS）**：为自建玻璃模式下的播放控制条本体及边缘增加安全保护区与间距，避免点击时同时进入播放页或误触控制条下方内容。\n4. **Safari 底栏颜色文字自适应（iOS）**：根据底栏背景自动调整文字与图标配色。\n\n## 修复\n\n1. **汽水音乐登录验证码乱码（双端）**：修复汽水音乐登录短信安全验证页文字出现乱码的问题。\n2. **实体底栏进度条圆角（iOS）**：修复实体底栏开启播放控制条进度条美化后，进度条圆角与实体底栏弧度不一致的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.7.apk](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.apk)（versionCode 57，v2 签名）\n  - SHA-256：`4f391c2c8c0ce796575e1a638abdbc181f86014fa68d00322f4cbe67add49fa0`\n- **iOS**：[Antunes-5.7.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa)（Build 74，arm64 侧载包）\n  - SHA-256：`9f60bf50fa3f2e14f39beae6e5b458524b73f57ca70949d6108f80f02e081618`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e359daf3.ipa",
+          "size": 14679683,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.6",
+          "date": "2026-12-28T20:24:13Z",
+          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n## 新增\n\n1. **实体底栏（双端）**：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. **大图主页（双端）**：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。\n3. **汽水音乐听歌时长上报（双端）**：补齐汽水音乐完整听歌时长同步，升级至 PC 4.0.0 协议与完整上报字段；接入自动拉取的外部签名流程，账号凭证不出本机，并补发切歌／播完结束事件与短阶梯失败自动补报。\n4. **CarPlay 车载滚动歌词（iOS）**：连接 CarPlay 时，按车机屏幕可用宽度实时分段滚动显示当前歌词；同时优化车机播放页收藏、循环、随机等控制按钮的状态同步。\n5. **Android Auto 播控图标补全（Android）**：补齐车载界面的收藏、单曲循环、列表循环与随机播放自定义图标，完善车机端播放状态联动。\n\n## 优化\n\n1. **板块管理默认配置调整（双端）**：「搜索」板块改为默认开启，推荐、精选／探索、漫游、搜索、我的五个主板块默认全开；旧安装配置执行一次性迁移，此后仍尊重用户的手动开关。\n2. **QQ 音乐逐字歌词补全（iOS）**：QQ 音乐曲目在保留原歌词文本与标点的前提下，自动匹配并借用逐字时间轴，提升逐字高亮覆盖率。\n3. **歌词翻译与注音切换防跳动（iOS）**：开启或关闭翻译、注音时，按原文所在的屏幕位置锚定视图，减少歌词列表上下跳动。\n4. **横屏歌单 Cover Flow 跟随播放（iOS）**：横屏歌单切换或自动播放到下一首时，Cover Flow 封面自动滚动并对齐当前播放曲目。\n\n## 安装包\n\n- **Android**：[Antunes-5.6.apk](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.apk)（versionCode 56，v2 签名）\n  - SHA-256：`56765abe1662cae024b2a3fd92cad535eb6c4d85699a566a60399fa7b663c8f9`\n- **iOS**：[Antunes-5.6.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa)（Build 73，arm64 侧载包）\n  - SHA-256：`bb73b133e372826a782103379023848ac72777ef06802f7878d8a57e1e6c6943`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6054337a.ipa",
+          "size": 14490315,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "5.5",
+          "date": "2026-12-27T20:57:03Z",
+          "localizedDescription": "# Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n## 新增（双端）\n\n1. **播放控制条左右滑动切歌**：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. **播放控制条进度条美化**：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. **播放控制条切歌按钮**：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。\n4. **播放控制条歌词**：新增开关（默认关闭）。开启后在底部控制条中按当前可用宽度自动分段显示实时歌词（与 Safari 收缩样式一致），宽度随切歌按钮开关自适应。\n5. **专辑页动态封面**：专辑页的渐变封面与经典封面均支持动态封面，与播放页共用「动态封面」开关及同一份本地磁盘缓存。\n6. **非登录状态下载支持**：未登录状态下现可正常下载、查看、离线播放与删除歌曲；保存目录命名为「本地聚合」，与各登录账号的「平台-用户名」目录平级并独立保存。\n\n## 优化\n\n1. **本地聚合歌单对齐普通平台歌单（双端）**：歌单副标题改为 `by 本地聚合` 并接入「→ 编辑」入口，在编辑页内补齐「删除歌单」确认流程；工具栏替换为与普通平台歌单一致的圆形「选择歌曲」与「下载全部」按钮，并补齐「定位当前歌曲」及搜索栏标题。\n2. **「播放器与歌单风格」设置分区与默认值调整（双端）**：细分为「播放器页面」「播放控制条」「系统播放器（iOS）」「歌单封面风格」四个分区，并将「锁屏全屏封面」改名为「系统锁屏全屏封面」。默认值对齐为：动态封面开启、副歌定位默认「区域」、系统播放器歌词开启、播放控制条切歌按钮开启，系统锁屏全屏封面与播放控制条进度条美化/歌词默认关闭。\n3. **相似风格漫游播控左键（双端）**：相似风格漫游下的播控左键统一调整为与私人漫游一致的收藏按钮。\n\n## 修复\n\n1. **相似风格漫游与私人漫游隔离（双端）**：严格隔离两者的状态标志、冷启动恢复、队列推送、通知栏按钮与单曲循环/播放模式拦截；修复私人漫游启动死锁回归及 macOS 编译条件缺口，并清理旧方案的冗余字段。\n\n## 安装包\n\n- **Android**：`Antunes-5.5.apk`，versionCode 55，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.5.ipa`，版本 5.5（72），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.5.apk\nSHA-256: 7ba007ac84a5130c9a8cf8390336f04b3c9f201cb64f62132dcf13e5e9c32f35\n\nAntunes-5.5.ipa\nSHA-256: 0710b3d23df9a838d1a88d159a361ed4596b0179f53cfee790b05b802e2fe8e0",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-7df5f5d7.ipa",
+          "size": 14332089,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "5.9",
+      "versionDate": "2027-01-02T09:29:42Z",
+      "versionDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n## 新增\n\n1. **原生接入 Spotify 与 Apple Music（双端）**：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. **歌词来源新增 Spotify 与 Apple Music（双端）**。\n3. **全面多语言与通用语言切换（双端）**：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. **配置导入与导出（双端）**：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。\n5. **Android Auto 车机增强与「车机设置」（Android）**：车机端新增 7 平台快捷切换与在线 / 收藏 / 全平台搜索；设置新增「车机设置」，支持三种 AA 歌词布局、延迟微调、长间奏回切歌名与断网自动重连播放。\n\n## 优化\n\n1. **跨平台借源两轮匹配升级（双端）**：引入繁简转换、歌手别名表与两轮匹配；首轮全平台严格匹配原唱，避免翻唱截胡；次轮针对 Spotify / Apple Music 启用跨语种歌手兜底，提升外区与英文艺人名歌曲的借源成功率。\n2. **私人漫游推荐准确度提升（双端）**：QQ 音乐双端升级为官方个性化雷达漫游与猜你喜欢电台；酷狗 Android 补齐官方私人漫游接口；Apple Music 双端改为优先从个性化推荐歌单与资料库抽曲。\n3. **推荐页与探索页区分优化（双端）**：Spotify / Apple Music 推荐页聚焦个性化推荐与热歌，探索页新增分类胶囊，按编辑精选、榜单与曲风分行 / 网格展示。\n4. **细节与视觉优化（双端 / iOS）**：优化 iOS 锁屏全屏封面上下渐变过渡；调整睡眠定时与「音乐触感（实验性功能）」排布；拓宽登录页 7 平台切换栏；听歌时长上报补充提示 Spotify / Apple Music 暂不支持官方上报。\n\n## 修复\n\n1. **播放与借源异常（双端）**：修复音质优先逻辑漏洞、借源 `http://` 链接被拦截，以及无官方音源平台误提示的问题。\n2. **跨平台探索页异常（双端）**：修复其他平台下无法加载 Spotify / Apple Music 探索页及歌单详情的问题。\n3. **界面与交互问题（双端）**：修复 iOS 账号切换列表滚动穿透主页、Apple Music 风格歌词误跟随默认字体；移除 Android 非网易云平台误显示的「心动模式」，并修复首次进入私人漫游崩溃。\n\n## 安装包\n\n- **Android**：[Antunes-5.9.apk](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.apk)（versionCode 60，v2 签名，约 6.1 MB）\n  - SHA-256：`1288edb503b44570afacc68bafd8e5dffbd713c3c0df8a0db6afe34a086aeccc`\n- **iOS**：[Antunes-5.9.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa)（Build 76，arm64 侧载包，约 15 MB）\n  - SHA-256：`25b54c61064bd86efa7477a63095fb97a5b53d8abc15ef86a8cedef6f008489d`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-147a58bd.ipa",
+      "size": 15339526,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Regitela",
+      "bundleIdentifier": "com.ichitaso.regitela",
+      "developerName": "ichitaso",
+      "subtitle": "收录自「iOS科研实验室」公众号文档",
+      "localizedDescription": "📖 应用介绍\n\nRegitela 来自 GitHub 开源项目 ichitaso/Regitela，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.1 (Build 1) · 2027-01-02 15:32\n\n- **iOS 27.3 and later**: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- **Containers**: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Regitela.png",
+      "tintColor": "#REGITELA",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2027-01-02T07:32:15Z",
+          "localizedDescription": "- **iOS 27.3 and later**: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- **Containers**: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-f7860dd7.ipa",
+          "size": 4160966,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.2.1",
+      "versionDate": "2027-01-02T07:32:15Z",
+      "versionDescription": "- **iOS 27.3 and later**: Region, Charge Limit, Always On Display and Tap to Wake are more reliable and no longer freeze the app while they work\n- **Containers**: most Data/Application containers now show their bundle ID and app name instead of only the UUID\n\nInstall the IPA with iLoader or AltStore Classic.",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-f7860dd7.ipa",
+      "size": 4160966,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "APP · 自签工具",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
+      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.4.1 · 2027-01-02 15:18\n\n## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970\n\n1.修复：Apple ID 登录\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/AppIcons/AppIcon1024x1024.png",
+      "tintColor": "#4F7CFF",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.4.1",
+          "date": "2027-01-02T07:18:48Z",
+          "localizedDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970\n\n1.修复：Apple ID 登录\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0aac8b58.ipa",
+          "size": 69492440,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.4.0",
+          "date": "2027-01-01T07:39:37Z",
+          "localizedDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3bcab33d.ipa",
+          "size": 69461021,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.9",
+          "date": "2026-12-31T14:49:41Z",
+          "localizedDescription": "1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-7dce1907.ipa",
+          "size": 69424428,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.8",
+          "date": "2026-12-30T12:08:14Z",
+          "localizedDescription": "1.修改：修改已知问题",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-01ea623b.ipa",
+          "size": 69218408,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.7",
+          "date": "2026-12-29T06:59:25Z",
+          "localizedDescription": "1.改进：“玻璃”的效果",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
+          "size": 69202904,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "3.3.6",
+          "date": "2026-12-28T14:56:58Z",
+          "localizedDescription": "1.修改：修改一些内容",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
+          "size": 69202119,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "3.4.1",
+      "versionDate": "2027-01-02T07:18:48Z",
+      "versionDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970\n\n1.修复：Apple ID 登录\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-0aac8b58.ipa",
+      "size": 69492440,
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.5.4 · 2027-01-02 14:40\n\n特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
+      "tintColor": "#FE2C55",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.5.4",
+          "date": "2027-01-02T06:40:00Z",
+          "localizedDescription": "特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-98e22d08.ipa",
+          "size": 680338
+        },
+        {
+          "version": "1.5.3",
+          "date": "2027-01-02T06:25:00Z",
+          "localizedDescription": "特多 1.5.3（build 22）\n\n修复\n- 修复「扫描附近车辆」点下去界面卡死：扫描调度改到后台线程，不再阻塞主线程；共享会话 + 并发 96，跨网段（含 192.168.1/10/20/30）整轮约 5～10 秒，带进度百分比",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-a1b7f9ca.ipa",
+          "size": 676881
+        },
+        {
+          "version": "2.5",
+          "date": "2027-01-01T00:00:00Z",
+          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-d66b8f61.ipa",
+          "size": 69647924
+        },
+        {
+          "version": "3.4.0",
+          "date": "2026-12-31T16:13:28Z",
+          "localizedDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-422d27b0.ipa",
+          "size": 25406829
+        },
+        {
+          "version": "2.4",
+          "date": "2026-12-31T11:20:09Z",
+          "localizedDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6e8bebb1.ipa",
+          "size": 17924762
+        },
+        {
+          "version": "2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-ec41b46f.ipa",
+          "size": 16661124
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25T12:07:02Z",
+          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-850c7a5d.ipa",
+          "size": 25364557
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-be1c499b.ipa",
+          "size": 534724
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.4",
+      "versionDate": "2027-01-02T06:40:00Z",
+      "versionDescription": "特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-98e22d08.ipa",
+      "size": 680338
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
+      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.5.4 · 2027-01-02 14:40\n\n特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
+      "tintColor": "#EE3B45",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.5.4",
+          "date": "2027-01-02T06:40:00Z",
+          "localizedDescription": "特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-98e22d08.ipa",
+          "size": 680338
+        },
+        {
+          "version": "1.5.3",
+          "date": "2027-01-02T06:25:00Z",
+          "localizedDescription": "特多 1.5.3（build 22）\n\n修复\n- 修复「扫描附近车辆」点下去界面卡死：扫描调度改到后台线程，不再阻塞主线程；共享会话 + 并发 96，跨网段（含 192.168.1/10/20/30）整轮约 5～10 秒，带进度百分比",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-a1b7f9ca.ipa",
+          "size": 676881
+        },
+        {
+          "version": "2.5",
+          "date": "2027-01-01T00:00:00Z",
+          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-d66b8f61.ipa",
+          "size": 69647924
+        },
+        {
+          "version": "3.4.0",
+          "date": "2026-12-31T16:13:28Z",
+          "localizedDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-422d27b0.ipa",
+          "size": 25406829
+        },
+        {
+          "version": "2.4",
+          "date": "2026-12-31T11:20:09Z",
+          "localizedDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6e8bebb1.ipa",
+          "size": 17924762
+        },
+        {
+          "version": "2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-ec41b46f.ipa",
+          "size": 16661124
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25T12:07:02Z",
+          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-850c7a5d.ipa",
+          "size": 25364557
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-be1c499b.ipa",
+          "size": 534724
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.4",
+      "versionDate": "2027-01-02T06:40:00Z",
+      "versionDescription": "特多 1.5.4（build 23）\n\n改进\n- 扫描附近车辆：改成全量扫 192.168.0.0/16 全部 65534 个地址 + 手机当前网卡网段（WiFi / 手机热点 172.20.10.x）\n- 多线程原生 TCP 探测（160 线程，非阻塞 connect + poll 180ms，不走 URLSession），命中端口后再用 HTTP 确认为特多车机；约 30–60 秒，带进度（已探测 x/65534）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-98e22d08.ipa",
+      "size": 680338
+    },
+    {
+      "name": "NextTodo",
+      "bundleIdentifier": "cn.juniexd.nexttodo",
+      "developerName": "JunieXD",
+      "subtitle": "收录自 linux.do「开源推广」标签",
+      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.11.1643 (Build 1643) · 2027-01-02 13:54\n\n### 新功能\n\n#### 事项\n\n- 搜索结果中标出关键词；关键词在描述中时，标题下方显示所在的一行，标题中没有的，打开详情直接定位到该处。\n- 详情顶部可放置最多 3 个常用按钮，如“AI 修改”“复制标题”，在“设置 → 列表和添加”中选择；“更多”中新增“复制标题和描述”。\n- 重复可设为每几小时或几分钟，从完成的那一刻起算，如游戏里每 8 小时收一次、每 90 分钟起来走走：在“自定义”中选择单位，或在标题中直接写“每 4 小时”。\n\n#### 日历\n\n- iPhone 支持将带截止时间的事项写入系统日历，在“设置 → 插件”中开启；从日历的日程中可直接打开对应事项。\n\n#### 文件夹和标签\n\n- 支持将文件夹或选中的几项导出成一个文件，发给他人：对方双击或在手机上用 NextTodo 打开即可导入，得到独立的一份，附件和先后关系都在，各自勾选，互不影响。无须在同一台服务器上，在本机使用时也可以。\n\n#### 提醒\n\n- 电脑上的弹窗提醒可更换提醒声音：系统提示音、6 种内置声音或关闭，内置声音可调节响度。\n\n#### 小组件和小窗\n\n- Android 和鸿蒙的“接下来”小组件可列出插件自己的清单，如今天要打卡的习惯：点圆圈直接打卡，点其他位置打开对应的习惯。需插件支持；鸿蒙上点圆圈会打开插件。\n\n#### 插件\n\n- 手机上，插件可让自己的页面也支持向右滑动打开左栏。\n\n#### 外观\n\n- 手机的底部栏可只显示图标，插件的页面可重命名，均在“设置 → 页面”中设置。\n\n#### AI 和 agent\n\n- 命令行支持导出和导入文件夹：nexttodo export --folder 导出，nexttodo import 导入。\n- 命令行和 agent 支持按小时和分钟重复，如 --repeat 4h、--repeat 90min。\n\n#### 账号和同步\n\n- 借网盘同步新增“自动同步”开关：关闭后改动保存在这台设备上，点按“立即同步”时才同步。\n\n### 改进\n\n#### 事项\n\n- 搜索结果支持批量操作，未完成和已完成的事项分组列出，可一次选中一组。\n- 标题中的“四点开会”等汉字整点也识别为截止时间；“3点建议”这类不再误认。\n- 添加框中写到一半的内容切换页面后仍在，可接着写，已选择的文件夹、截止时间和附件一并保留。\n- 编辑描述时直接显示格式：粗体、高亮、删除线、下划线、标题、链接和勾掉的清单项当场可见，“**”等标记变淡。\n\n#### 日历\n\n- 时间轴中，仅有截止时间、彼此相隔不到半小时的事项分开显示，不再合并成一块。\n\n#### 小组件和小窗\n\n- 手机小组件中优先显示事项的标题：旁边的截止时间放不下时改写短的，或移到标题下面。\n- Android 的“接下来”小组件到了截止时间和零点随即更新，断网时也不例外。\n- 桌面小组件也可在“设置 → 小组件”中置顶，开启“点击穿透”的同样适用。\n- Android 和鸿蒙的“一周”“时间轴”“月历”小组件中，翻页箭头并排放在标题后方，并放大了可点区域。\n\n#### 插件\n\n- 每个插件可保存的数据上限由 1 MB 提高到 5 MB。\n\n#### 外观\n\n- 手机左栏打开时，后方的页面虚化；在左栏右侧向左滑动也可收起。\n- “玻璃”主题底部栏的图标和名称更紧凑。\n\n#### 账号和同步\n\n- 连接服务器时，同步传输的内容更少：一次同步较多改动时约为原来的六分之一；插件更新一大份记录时，只传有改动的部分。\n- 借网盘同步更省流量：定时查看新改动时，不再每次都重新连接网盘。\n- 停止借网盘同步后，网盘的账号和密码保存在这台设备上，再次开启时无须重新填写；修改网盘设置时，未变更的密码可留空。服务器的“上传到网盘”也是如此。\n- 加密网盘中的数据时，密码须输入两次；多台设备先后开启加密时，写明哪台设备的密码和恢复码有效。\n- 连接其他设备的配对码改为 6 位数字。\n- 借网盘同步的设备版本可以不同：未升级的（1.10 起）照常同步，遇到用了新功能的改动时才提示更新；新加入的和许久未同步的设备仍须先更新。\n\n#### App\n\n- iPhone 上从屏幕左边缘向右滑动即可返回：先关闭弹窗和详情，再退出文件夹和设置的子页。\n\n### 修复\n\n#### 事项\n\n- 修复手机上搜索时按返回键直接退出 App 的问题，现在先退出搜索。\n- 修复在小窗和较窄的窗口中编辑较长的描述时，正在写的一行被下方按钮遮住的问题。\n- 修复正在编辑标题或描述时，事项在其他设备上被删除，写到一半的内容随之丢失的问题，现在显示全文，可复制。断网时写的内容，联网后因事项或文件夹已被删除而无法保存的，同样如此。\n- 修复“回顾”复制为文字时，代码中的星号等也被去掉的问题；其中的链接改为“文字 网址”的写法。\n\n#### 日历\n\n- 修复月历中较长的节日名称超出选中框的问题。\n\n#### 小组件和小窗\n\n- 修复 Android 小组件较小或系统字号较大时，文字被切断、互相遮挡的问题。\n- 修复 iPhone 的“月历”小组件中，跨天的事项占满格子时，不显示当天其余事项的问题。\n- 修复桌面小组件收起快速添加栏后，顶部的“+”与筛选按钮重叠的问题。\n- 修复桌面小组件和小窗中“今天已完成”紧贴上方卡片的问题。\n- 修复用证书签名安装的 iPhone 版小组件一直显示灰条的问题，现在显示全部事项，可直接勾选。\n\n#### 插件\n\n- 修复经 HTTP 打开网页版时番茄钟等插件显示“插件出错”的问题，包括在电脑的浏览器中连接作为主机的手机时。\n- 修复页面顶部有插件的内容时，每次打开该页面列表都会跳动的问题。\n\n#### AI 和 agent\n\n- 修复撤销 AI 让插件做的事时，如涉及仅供查看的共享事项，提示不能修改、无法撤销的问题。\n\n#### 账号和同步\n\n- 修复通过飞牛的远程访问地址借网盘同步时，误报“网盘身份验证失败（HTTP 401）”、无法同步的问题。\n- 修复对方共享了仅供查看的文件夹时，无法导入对方导出的账号数据的问题。\n- 修复其他设备重新加密网盘中的数据后，在尚未同步的设备上修改的密码不生效的问题，现在提示稍后重试。\n\n#### App\n\n- 修复部分手机上输入文字时误报“页面出错”的问题。\n- 修复 Android 和鸿蒙手机上滑动后立刻点按没有反应的问题，如滑出左栏后点旁边的暗处、日历翻页后点某一天。\n\n---\n\n### New features\n\n#### Tasks\n\n- Search results highlight what you look for; when it is in a description, that line shows under the title, and when the title doesn't have it, the details open right at it.\n- Up to three buttons of your choice, such as \"Edit with AI\" or \"Copy title\", can go at the top of a task's details: pick them in \"Settings → Lists and adding\". \"More\" has a new \"Copy title and description\".\n- Tasks can repeat every few hours or minutes, counted from the moment they are done, such as collecting something in a game every 8 hours: pick the unit under \"Custom\", or write \"every 4 hours\" in the title.\n\n#### Calendar\n\n- On iPhones, tasks with due dates can be written to the system calendar, turned on in \"Settings → Plugins\"; an event there opens its task.\n\n#### Folders and tags\n\n- Export a folder, or a few tasks you pick, as a file to send to someone: they double-click it, or open it with NextTodo on a phone, and import a separate copy to tick off, attachments and dependencies included. You don't need to be on the same server, and it works in local mode too.\n\n#### Reminders\n\n- Reminder cards on computers can use another sound: the system's, one of six built in, or none; the built-in ones have a volume.\n\n#### Widgets and quick windows\n\n- The Next widget on Android and HarmonyOS can l\n\n…（完整说明见上游 Release 页面）",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
+      "tintColor": "#NEXTTODO",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.11.1643",
+          "date": "2027-01-02T05:54:18Z",
+          "localizedDescription": "### 新功能\n\n#### 事项\n\n- 搜索结果中标出关键词；关键词在描述中时，标题下方显示所在的一行，标题中没有的，打开详情直接定位到该处。\n- 详情顶部可放置最多 3 个常用按钮，如“AI 修改”“复制标题”，在“设置 → 列表和添加”中选择；“更多”中新增“复制标题和描述”。\n- 重复可设为每几小时或几分钟，从完成的那一刻起算，如游戏里每 8 小时收一次、每 90 分钟起来走走：在“自定义”中选择单位，或在标题中直接写“每 4 小时”。\n\n#### 日历\n\n- iPhone 支持将带截止时间的事项写入系统日历，在“设置 → 插件”中开启；从日历的日程中可直接打开对应事项。\n\n#### 文件夹和标签\n\n- 支持将文件夹或选中的几项导出成一个文件，发给他人：对方双击或在手机上用 NextTodo 打开即可导入，得到独立的一份，附件和先后关系都在，各自勾选，互不影响。无须在同一台服务器上，在本机使用时也可以。\n\n#### 提醒\n\n- 电脑上的弹窗提醒可更换提醒声音：系统提示音、6 种内置声音或关闭，内置声音可调节响度。\n\n#### 小组件和小窗\n\n- Android 和鸿蒙的“接下来”小组件可列出插件自己的清单，如今天要打卡的习惯：点圆圈直接打卡，点其他位置打开对应的习惯。需插件支持；鸿蒙上点圆圈会打开插件。\n\n#### 插件\n\n- 手机上，插件可让自己的页面也支持向右滑动打开左栏。\n\n#### 外观\n\n- 手机的底部栏可只显示图标，插件的页面可重命名，均在“设置 → 页面”中设置。\n\n#### AI 和 agent\n\n- 命令行支持导出和导入文件夹：nexttodo export --folder 导出，nexttodo import 导入。\n- 命令行和 agent 支持按小时和分钟重复，如 --repeat 4h、--repeat 90min。\n\n#### 账号和同步\n\n- 借网盘同步新增“自动同步”开关：关闭后改动保存在这台设备上，点按“立即同步”时才同步。\n\n### 改进\n\n#### 事项\n\n- 搜索结果支持批量操作，未完成和已完成的事项分组列出，可一次选中一组。\n- 标题中的“四点开会”等汉字整点也识别为截止时间；“3点建议”这类不再误认。\n- 添加框中写到一半的内容切换页面后仍在，可接着写，已选择的文件夹、截止时间和附件一并保留。\n- 编辑描述时直接显示格式：粗体、高亮、删除线、下划线、标题、链接和勾掉的清单项当场可见，“**”等标记变淡。\n\n#### 日历\n\n- 时间轴中，仅有截止时间、彼此相隔不到半小时的事项分开显示，不再合并成一块。\n\n#### 小组件和小窗\n\n- 手机小组件中优先显示事项的标题：旁边的截止时间放不下时改写短的，或移到标题下面。\n- Android 的“接下来”小组件到了截止时间和零点随即更新，断网时也不例外。\n- 桌面小组件也可在“设置 → 小组件”中置顶，开启“点击穿透”的同样适用。\n- Android 和鸿蒙的“一周”“时间轴”“月历”小组件中，翻页箭头并排放在标题后方，并放大了可点区域。\n\n#### 插件\n\n- 每个插件可保存的数据上限由 1 MB 提高到 5 MB。\n\n#### 外观\n\n- 手机左栏打开时，后方的页面虚化；在左栏右侧向左滑动也可收起。\n- “玻璃”主题底部栏的图标和名称更紧凑。\n\n#### 账号和同步\n\n- 连接服务器时，同步传输的内容更少：一次同步较多改动时约为原来的六分之一；插件更新一大份记录时，只传有改动的部分。\n- 借网盘同步更省流量：定时查看新改动时，不再每次都重新连接网盘。\n- 停止借网盘同步后，网盘的账号和密码保存在这台设备上，再次开启时无须重新填写；修改网盘设置时，未变更的密码可留空。服务器的“上传到网盘”也是如此。\n- 加密网盘中的数据时，密码须输入两次；多台设备先后开启加密时，写明哪台设备的密码和恢复码有效。\n- 连接其他设备的配对码改为 6 位数字。\n- 借网盘同步的设备版本可以不同：未升级的（1.10 起）照常同步，遇到用了新功能的改动时才提示更新；新加入的和许久未同步的设备仍须先更新。\n\n#### App\n\n- iPhone 上从屏幕左边缘向右滑动即可返回：先关闭弹窗和详情，再退出文件夹和设置的子页。\n\n### 修复\n\n#### 事项\n\n- 修复手机上搜索时按返回键直接退出 App 的问题，现在先退出搜索。\n- 修复在小窗和较窄的窗口中编辑较长的描述时，正在写的一行被下方按钮遮住的问题。\n- 修复正在编辑标题或描述时，事项在其他设备上被删除，写到一半的内容随之丢失的问题，现在显示全文，可复制。断网时写的内容，联网后因事项或文件夹已被删除而无法保存的，同样如此。\n- 修复“回顾”复制为文字时，代码中的星号等也被去掉的问题；其中的链接改为“文字 网址”的写法。\n\n#### 日历\n\n- 修复月历中较长的节日名称超出选中框的问题。\n\n#### 小组件和小窗\n\n- 修复 Android 小组件较小或系统字号较大时，文字被切断、互相遮挡的问题。\n- 修复 iPhone 的“月历”小组件中，跨天的事项占满格子时，不显示当天其余事项的问题。\n- 修复桌面小组件收起快速添加栏后，顶部的“+”与筛选按钮重叠的问题。\n- 修复桌面小组件和小窗中“今天已完成”紧贴上方卡片的问题。\n- 修复用证书签名安装的 iPhone 版小组件一直显示灰条的问题，现在显示全部事项，可直接勾选。\n\n#### 插件\n\n- 修复经 HTTP 打开网页版时番茄钟等插件显示“插件出错”的问题，包括在电脑的浏览器中连接作为主机的手机时。\n- 修复页面顶部有插件的内容时，每次打开该页面列表都会跳动的问题。\n\n#### AI 和 agent\n\n- 修复撤销 AI 让插件做的事时，如涉及仅供查看的共享事项，提示不能修改、无法撤销的问题。\n\n#### 账号和同步\n\n- 修复通过飞牛的远程访问地址借网盘同步时，误报“网盘身份验证失败（HTTP 401）”、无法同步的问题。\n- 修复对方共享了仅供查看的文件夹时，无法导入对方导出的账号数据的问题。\n- 修复其他设备重新加密网盘中的数据后，在尚未同步的设备上修改的密码不生效的问题，现在提示稍后重试。\n\n#### App\n\n- 修复部分手机上输入文字时误报“页面出错”的问题。\n- 修复 Android 和鸿蒙手机上滑动后立刻点按没有反应的问题，如滑出左栏后点旁边的暗处、日历翻页后点某一天。\n\n---\n\n### New features\n\n#### Tasks\n\n- Search results highlight what you look for; when it is in a description, that line shows under the title, and when the title doesn't have it, the details open right at it.\n- Up to three buttons of your choice, such as \"Edit with AI\" or \"Copy title\", can go at the top of a task's details: pick them in \"Settings → Lists and adding\". \"More\" has a new \"Copy title and description\".\n- Tasks can repeat every few hours or minutes, counted from the moment they are done, such as collecting something in a game every 8 hours: pick the unit under \"Custom\", or write \"every 4 hours\" in the title.\n\n#### Calendar\n\n- On iPhones, tasks with due dates can be written to the system calendar, turned on in \"Settings → Plugins\"; an event there opens its task.\n\n#### Folders and tags\n\n- Export a folder, or a few tasks you pick, as a file to send to someone: they double-click it, or open it with NextTodo on a phone, and import a separate copy to tick off, attachments and dependencies included. You don't need to be on the same server, and it works in local mode too.\n\n#### Reminders\n\n- Reminder cards on computers can use another sound: the system's, one of six built in, or none; the built-in ones have a volume.\n\n#### Widgets and quick windows\n\n- The Next widget on Android and HarmonyOS can l\n\n…（完整说明见上游 Release 页面）",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-0540ac6c.ipa",
+          "size": 15115924,
+          "buildVersion": "1643",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.11.1643",
+      "versionDate": "2027-01-02T05:54:18Z",
+      "versionDescription": "### 新功能\n\n#### 事项\n\n- 搜索结果中标出关键词；关键词在描述中时，标题下方显示所在的一行，标题中没有的，打开详情直接定位到该处。\n- 详情顶部可放置最多 3 个常用按钮，如“AI 修改”“复制标题”，在“设置 → 列表和添加”中选择；“更多”中新增“复制标题和描述”。\n- 重复可设为每几小时或几分钟，从完成的那一刻起算，如游戏里每 8 小时收一次、每 90 分钟起来走走：在“自定义”中选择单位，或在标题中直接写“每 4 小时”。\n\n#### 日历\n\n- iPhone 支持将带截止时间的事项写入系统日历，在“设置 → 插件”中开启；从日历的日程中可直接打开对应事项。\n\n#### 文件夹和标签\n\n- 支持将文件夹或选中的几项导出成一个文件，发给他人：对方双击或在手机上用 NextTodo 打开即可导入，得到独立的一份，附件和先后关系都在，各自勾选，互不影响。无须在同一台服务器上，在本机使用时也可以。\n\n#### 提醒\n\n- 电脑上的弹窗提醒可更换提醒声音：系统提示音、6 种内置声音或关闭，内置声音可调节响度。\n\n#### 小组件和小窗\n\n- Android 和鸿蒙的“接下来”小组件可列出插件自己的清单，如今天要打卡的习惯：点圆圈直接打卡，点其他位置打开对应的习惯。需插件支持；鸿蒙上点圆圈会打开插件。\n\n#### 插件\n\n- 手机上，插件可让自己的页面也支持向右滑动打开左栏。\n\n#### 外观\n\n- 手机的底部栏可只显示图标，插件的页面可重命名，均在“设置 → 页面”中设置。\n\n#### AI 和 agent\n\n- 命令行支持导出和导入文件夹：nexttodo export --folder 导出，nexttodo import 导入。\n- 命令行和 agent 支持按小时和分钟重复，如 --repeat 4h、--repeat 90min。\n\n#### 账号和同步\n\n- 借网盘同步新增“自动同步”开关：关闭后改动保存在这台设备上，点按“立即同步”时才同步。\n\n### 改进\n\n#### 事项\n\n- 搜索结果支持批量操作，未完成和已完成的事项分组列出，可一次选中一组。\n- 标题中的“四点开会”等汉字整点也识别为截止时间；“3点建议”这类不再误认。\n- 添加框中写到一半的内容切换页面后仍在，可接着写，已选择的文件夹、截止时间和附件一并保留。\n- 编辑描述时直接显示格式：粗体、高亮、删除线、下划线、标题、链接和勾掉的清单项当场可见，“**”等标记变淡。\n\n#### 日历\n\n- 时间轴中，仅有截止时间、彼此相隔不到半小时的事项分开显示，不再合并成一块。\n\n#### 小组件和小窗\n\n- 手机小组件中优先显示事项的标题：旁边的截止时间放不下时改写短的，或移到标题下面。\n- Android 的“接下来”小组件到了截止时间和零点随即更新，断网时也不例外。\n- 桌面小组件也可在“设置 → 小组件”中置顶，开启“点击穿透”的同样适用。\n- Android 和鸿蒙的“一周”“时间轴”“月历”小组件中，翻页箭头并排放在标题后方，并放大了可点区域。\n\n#### 插件\n\n- 每个插件可保存的数据上限由 1 MB 提高到 5 MB。\n\n#### 外观\n\n- 手机左栏打开时，后方的页面虚化；在左栏右侧向左滑动也可收起。\n- “玻璃”主题底部栏的图标和名称更紧凑。\n\n#### 账号和同步\n\n- 连接服务器时，同步传输的内容更少：一次同步较多改动时约为原来的六分之一；插件更新一大份记录时，只传有改动的部分。\n- 借网盘同步更省流量：定时查看新改动时，不再每次都重新连接网盘。\n- 停止借网盘同步后，网盘的账号和密码保存在这台设备上，再次开启时无须重新填写；修改网盘设置时，未变更的密码可留空。服务器的“上传到网盘”也是如此。\n- 加密网盘中的数据时，密码须输入两次；多台设备先后开启加密时，写明哪台设备的密码和恢复码有效。\n- 连接其他设备的配对码改为 6 位数字。\n- 借网盘同步的设备版本可以不同：未升级的（1.10 起）照常同步，遇到用了新功能的改动时才提示更新；新加入的和许久未同步的设备仍须先更新。\n\n#### App\n\n- iPhone 上从屏幕左边缘向右滑动即可返回：先关闭弹窗和详情，再退出文件夹和设置的子页。\n\n### 修复\n\n#### 事项\n\n- 修复手机上搜索时按返回键直接退出 App 的问题，现在先退出搜索。\n- 修复在小窗和较窄的窗口中编辑较长的描述时，正在写的一行被下方按钮遮住的问题。\n- 修复正在编辑标题或描述时，事项在其他设备上被删除，写到一半的内容随之丢失的问题，现在显示全文，可复制。断网时写的内容，联网后因事项或文件夹已被删除而无法保存的，同样如此。\n- 修复“回顾”复制为文字时，代码中的星号等也被去掉的问题；其中的链接改为“文字 网址”的写法。\n\n#### 日历\n\n- 修复月历中较长的节日名称超出选中框的问题。\n\n#### 小组件和小窗\n\n- 修复 Android 小组件较小或系统字号较大时，文字被切断、互相遮挡的问题。\n- 修复 iPhone 的“月历”小组件中，跨天的事项占满格子时，不显示当天其余事项的问题。\n- 修复桌面小组件收起快速添加栏后，顶部的“+”与筛选按钮重叠的问题。\n- 修复桌面小组件和小窗中“今天已完成”紧贴上方卡片的问题。\n- 修复用证书签名安装的 iPhone 版小组件一直显示灰条的问题，现在显示全部事项，可直接勾选。\n\n#### 插件\n\n- 修复经 HTTP 打开网页版时番茄钟等插件显示“插件出错”的问题，包括在电脑的浏览器中连接作为主机的手机时。\n- 修复页面顶部有插件的内容时，每次打开该页面列表都会跳动的问题。\n\n#### AI 和 agent\n\n- 修复撤销 AI 让插件做的事时，如涉及仅供查看的共享事项，提示不能修改、无法撤销的问题。\n\n#### 账号和同步\n\n- 修复通过飞牛的远程访问地址借网盘同步时，误报“网盘身份验证失败（HTTP 401）”、无法同步的问题。\n- 修复对方共享了仅供查看的文件夹时，无法导入对方导出的账号数据的问题。\n- 修复其他设备重新加密网盘中的数据后，在尚未同步的设备上修改的密码不生效的问题，现在提示稍后重试。\n\n#### App\n\n- 修复部分手机上输入文字时误报“页面出错”的问题。\n- 修复 Android 和鸿蒙手机上滑动后立刻点按没有反应的问题，如滑出左栏后点旁边的暗处、日历翻页后点某一天。\n\n---\n\n### New features\n\n#### Tasks\n\n- Search results highlight what you look for; when it is in a description, that line shows under the title, and when the title doesn't have it, the details open right at it.\n- Up to three buttons of your choice, such as \"Edit with AI\" or \"Copy title\", can go at the top of a task's details: pick them in \"Settings → Lists and adding\". \"More\" has a new \"Copy title and description\".\n- Tasks can repeat every few hours or minutes, counted from the moment they are done, such as collecting something in a game every 8 hours: pick the unit under \"Custom\", or write \"every 4 hours\" in the title.\n\n#### Calendar\n\n- On iPhones, tasks with due dates can be written to the system calendar, turned on in \"Settings → Plugins\"; an event there opens its task.\n\n#### Folders and tags\n\n- Export a folder, or a few tasks you pick, as a file to send to someone: they double-click it, or open it with NextTodo on a phone, and import a separate copy to tick off, attachments and dependencies included. You don't need to be on the same server, and it works in local mode too.\n\n#### Reminders\n\n- Reminder cards on computers can use another sound: the system's, one of six built in, or none; the built-in ones have a volume.\n\n#### Widgets and quick windows\n\n- The Next widget on Android and HarmonyOS can l\n\n…（完整说明见上游 Release 页面）",
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-0540ac6c.ipa",
+      "size": 15115924,
+      "minOSVersion": "16.0"
+    },
     {
       "name": "PandaTv",
       "bundleIdentifier": "app.panda.ios",
@@ -214,148 +632,6 @@
       "minOSVersion": "16.4"
     },
     {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n抖多：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.4.3 · 2027-01-01 22:45\n\n特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-      "iconURL": "https://gitee.com/remon8/douduo/raw/main/docs/brand/app-icon.png",
-      "tintColor": "#FE2C55",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.4.3",
-          "date": "2027-01-01T14:45:02Z",
-          "localizedDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-685e467e.ipa",
-          "size": 440943
-        },
-        {
-          "version": "2.5",
-          "date": "2027-01-01T00:00:00Z",
-          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-d66b8f61.ipa",
-          "size": 69647924
-        },
-        {
-          "version": "3.4.0",
-          "date": "2026-12-31T16:13:28Z",
-          "localizedDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-422d27b0.ipa",
-          "size": 25406829
-        },
-        {
-          "version": "2.4",
-          "date": "2026-12-31T11:20:09Z",
-          "localizedDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-6e8bebb1.ipa",
-          "size": 17924762
-        },
-        {
-          "version": "2.3",
-          "date": "2026-12-27T08:36:23Z",
-          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-ec41b46f.ipa",
-          "size": 16661124
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-850c7a5d.ipa",
-          "size": 25364557
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-13T17:56:08Z",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-be1c499b.ipa",
-          "size": 534724
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.4.3",
-      "versionDate": "2027-01-01T14:45:02Z",
-      "versionDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/DouDuo-685e467e.ipa",
-      "size": 440943
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad",
-      "localizedDescription": "📖 应用介绍\n\n果多：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。\n\n────────────────────\n📦 更新记录\n\nv1.4.3 · 2027-01-01 22:45\n\n特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png",
-      "tintColor": "#EE3B45",
-      "category": "entertainment",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.4.3",
-          "date": "2027-01-01T14:45:02Z",
-          "localizedDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-685e467e.ipa",
-          "size": 440943
-        },
-        {
-          "version": "2.5",
-          "date": "2027-01-01T00:00:00Z",
-          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-d66b8f61.ipa",
-          "size": 69647924
-        },
-        {
-          "version": "3.4.0",
-          "date": "2026-12-31T16:13:28Z",
-          "localizedDescription": "DouDuo 3.4.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-422d27b0.ipa",
-          "size": 25406829
-        },
-        {
-          "version": "2.4",
-          "date": "2026-12-31T11:20:09Z",
-          "localizedDescription": "果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-6e8bebb1.ipa",
-          "size": 17924762
-        },
-        {
-          "version": "2.3",
-          "date": "2026-12-27T08:36:23Z",
-          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-ec41b46f.ipa",
-          "size": 16661124
-        },
-        {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-850c7a5d.ipa",
-          "size": 25364557
-        },
-        {
-          "version": "2.1",
-          "date": "2026-12-13T17:56:08Z",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-be1c499b.ipa",
-          "size": 534724
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.4.3",
-      "versionDate": "2027-01-01T14:45:02Z",
-      "versionDescription": "特多 1.4.3（build 9）\n\n包为未签名 IPA，需要自行签名安装（一键签会用你自己的 Apple ID 重签）。\n\n特多是特斯拉车机（Intel Atom / AMD Ryzen，root 后）的远程控制 App：\n- 扫码添加车机（teduo://connect），自动带入名称、Token\n- 车机功能开关：FSD 控制、一键召唤、驾驶模式、摄像头、剧院视频、禁止 OTA 更新等\n- 车机应用管理：查看 / 安装 / 卸载车机上的 App\n- 多车切换：同一 Wi-Fi 或隧道 / Tailscale 均可连接",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/GuoDuo-685e467e.ipa",
-      "size": 440943
-    },
-    {
       "name": "SideInstaller",
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
@@ -418,109 +694,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Sshairy-9093720a.ipa",
       "size": 25720918,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "NextTodo",
-      "bundleIdentifier": "cn.juniexd.nexttodo",
-      "developerName": "JunieXD",
-      "subtitle": "收录自 linux.do「开源推广」标签",
-      "localizedDescription": "📖 应用介绍\n\nNextTodo 是以先后关系为核心的开源待办应用，支持自部署、多端同步、Agent 操作与 LLM 整理。\n\nNextTodo 来自 GitHub 开源项目 JunieXD/NextTodo，收录自 linux.do 社区「开源推广」标签下的分享帖。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.10.1596 (Build 1596) · 2027-01-01 17:07\n\n### 新功能\n\n#### 小组件和小窗\n\n- iPhone 有了小组件：主屏幕上的“接下来”“日程”“月历”，和锁屏上的“接下来”。iOS 17 及以上点圆圈即可完成；长按小组件，可以换成某个文件夹或自己做的页面。\n\n#### 账号和同步\n\n- 借网盘同步可以加密网盘中的数据：在“借网盘同步 → 加密”中设一个密码，此后网盘服务商也无法查看其中的内容，其他设备输入一次密码即可继续同步。请保存好同时给出的恢复码：设备全部丢失，且密码和恢复码都没有时，任何人都无法找回网盘中的数据。\n- 手机可以扫码加入借网盘同步：在已同步的设备上打开“借网盘同步 → 添加设备”，用手机扫描二维码，无需填写网盘的设置。\n- Android 手机也能让其他设备连接：在“设置 → 本机模式”中打开后，用电脑的浏览器打开手机的地址、输入配对码，即可使用完整的网页版，数据就在手机上，无需服务器和网盘；其他手机和电脑的 App 也可以连接。\n\n#### 服务器\n\n- 上传到网盘的备份可以加密：开启上传时打开“加密网盘中的备份”，设一个密码并保存恢复码，网盘服务商无法查看其中的内容。已在上传的，加密须另用一个文件夹。恢复时用 nexttodo-server decrypt 解密。\n\n### 改进\n\n#### 事项\n\n- 新建事项时，点“展开”后可在右上角标星。\n- 系统字号很大时，事项标题下面的截止时间、前置、标签等分几行写全，不再切断。\n- 选每月、每年重复时，默认按截止那天，只占一行“哪天”，要改成别的日子、按农历或第几个周几时点开。\n- 重复事项的“完成记录”先列最近 20 次，更早的点开再看。\n\n#### 接下来\n\n- 筛选里的标签、文件夹等各组默认收起，标题后面写选了几项，点开再选。\n- 手机上“接下来”标题右边只留搜索、筛选和“…”，分组、批量操作和“已完成”在“…”里。\n\n#### 日历\n\n- 时间轴中的事项按准确的几点几分画出，写有开始和截止的时刻，点标题前的圆圈即可完成。\n- 时间轴中，周末和放假的日子底色略深，日子之间有分隔线。\n- 时间轴可以只显示一天中的一段，如 8:00–22:00：在“设置 → 外观”中选择，其余的钟点收成一行，其中有事项时写明几项。\n\n#### 文件夹和标签\n\n- 添加、移动事项时，可在选择文件夹的弹窗底部新建文件夹，建好即选中。\n- 有上千项待办的文件夹打开更快，勾掉其中的事项时不再卡顿。\n\n#### 提醒\n\n- 手机上不打开 App，也能收到在其他设备上新设、修改的提醒，在别处完成的不再响：Android 约 15 分钟取一次，iPhone 和鸿蒙由系统安排。iPhone 须允许“后台 App 刷新”，未允许时“设置 → 提醒”中会列出。\n- 同时到点的提醒合成一张卡片：每项一行，点开单独处理，也可以“全部知道了”“全部稍后提醒”。Android 和电脑的提醒卡片都是如此，“叠放卡片”设置不再需要，已去掉。\n- 选提醒的菜单更短：按开始时间、按可做时间算的各收成一行，点开再选。\n- “设置 → 提醒”更短：系统还没允许的排在最前面，都允许了就不再列出；Android 上的闹钟模式、日历补发、持续响铃和常驻通知收进“更多通知方式”，App 里的邮件和推送也先收起，标题写着开了哪几种。\n\n#### 小组件和小窗\n\n- 电脑上贴边收起的小组件，可以露出写有名称和剩余项数的标签：在“设置 → 小组件”中，将“收起时显示”改为“标签”。\n- ColorOS 17 上从桌面快捷方式打开快速添加小窗时，换了一种打开方式，以免背后先变白、再变黑。\n- “设置 → 小组件”中，标题栏、文件夹、截止时间等收进“更多选项”；电脑上，“锁定位置”和“点击穿透”改为点开小组件后的开关，附有说明。\n- Android 小组件右上角的刷新和 + 与下面列表的右边对齐。\n\n#### 插件\n\n- 插件接口升到 1.12：经用户允许后，插件可读取 Android 和 iPhone 系统日历中的日程。\n- “设置 → 插件”中，已安装的插件和“添加插件”排在前面；装了插件的，内置插件默认收起。\n- 插件详情中，更新、反馈和删除排在前面，来源、日期、大小、许可证收进“关于”。\n\n#### 外观\n\n- 手机上在页面上向右滑动，即可打开左栏。\n- 主题色可以跟随系统：Android 12 及以上取自壁纸，Windows 和 Mac 上是系统的强调色，系统的变了随即跟着变。\n- 列表和设置里，行尾的开关、箭头和按钮对齐在同一条线上，标题右边的按钮对齐下面的卡片，行间的分隔线从文字开始。\n- 菜单放不下、需要滚动时，末尾渐渐淡出，看得出下面还有。\n- 设置中的说明只在用得上时显示，如没有上传到网盘时才提醒备份和服务器在同一块磁盘上。\n\n#### AI 和 agent\n\n- agent 读取数据前，App 已有一会儿没查看网盘的，先取回其他设备的改动。\n- 添加模型配置时只列要填的几栏，如服务商、API 密钥和模型，其余收进“更多选项”。\n- 尚未添加模型配置时，“设置 → AI 整理”只显示说明和“添加配置”，其余选项在添加后出现。\n\n#### 账号和同步\n\n- 借网盘同步时，改动先存进这台设备，马上生效：连不上网盘时照常添加和修改，小组件、提醒和 agent 也不再等待或失败，恢复后自动写入网盘。离线时一般可新建几十项，再多的恢复后才生效。\n- 借网盘同步更快：改动写进网盘、打开 App 时取回其他设备的改动，用时都明显缩短；正在使用时，更快看到其他设备的改动。\n- 借网盘同步时，附件在后台上传：添加附件的事项和其他改动马上同步到其他设备，不必等文件传完。\n- 借网盘同步更省流量：没有窗口显示时，减少查看网盘的次数；附件传不上去时，重试的间隔逐渐拉长。\n- 借网盘同步时，几台设备的改动互相冲突、有一项未能保留的，会提示一次，并在“改动记录”中写明原因。\n- 借网盘同步受阻时，写明有几项改动待同步；停止同步前，先把这台设备的改动写入网盘。\n- 借网盘同步的设备定期与网盘核对数据，发现不一致时自动修正，原来的数据留作备份。\n- 开启借网盘同步更快、更稳：先同步事项，附件随后在后台上传，中途断网也无需重新开始。附件较多时放慢上传，减少坚果云因请求过多而暂停同步的情况。\n- 修改网盘账号时，填了其他数据所在的文件夹，提示怎样换用其中的数据。\n- 借网盘同步的 S3 和 WebDAV 设置中，地址风格和文件夹收进“更多选项”。\n- 阿里云 OSS 因账号开通较晚、不允许访问内地的存储桶时，提示中写明原因和办法。\n- 可以选择改动记录保留多久，从 7 天到 1 年，也可以随时清空：点“设置 → 改动记录”标题右边的“…”。\n- 改动记录占用的空间减少一半以上，插件更新后，再早的安装包当天清理。\n\n#### App\n\n- iPhone App 的最低要求从 iOS 16.4 放宽到 iOS 16.0。\n\n#### 服务器\n\n- 注册页写明：账号中的内容存在服务器上，服务器的管理员能看到。\n- 账号中事项很多时，服务器占用的内存更少，agent 查询“接下来”和日程更快。\n- 发信邮箱的加密方式、发件地址和发件人名称收进“更多选项”。\n\n### 修复\n\n#### 事项\n\n- 修复在手机上写较长的标题时，写到屏幕外面看不见，整个页面还会往上移、不再回来的问题；现在开始写标题时，详情展开到全屏。\n- 修复描述里的长网址显示不全的问题，现在会折行。\n- 修复 Android 上系统字号调到最大时，详情底部按钮的文字被切掉一截，确认框和逐项处理逾期时的按钮超出屏幕的问题。\n- 修复“接下来”和搜索结果很长时，拖着事项往下滚，拖动中断或放不下的问题。\n- 修复详情的标题是一长串网址或较长的英文单词时，超出屏幕的问题，现在会折行。\n\n#### 日历\n\n- 修复 Android 上系统字号调到最大时，日历的月份标题过大、时间轴日期行的星期显示不全的问题。\n\n#### 文件夹和标签\n\n- 修复关系图里放不下的截止时间和文件夹名直接切断的问题，现在末尾显示省略号。\n- 修复事项下面放不下的标签被切掉一半，或只剩一块底色、没有文字的问题，现在放不下的整块不显示。\n\n#### 小组件和小窗\n\n- 修复 Windows 上放了桌面小组件时，NextTodo 一卡住，整个桌面也点不动的问题。\n- 修复 Android 上在小组件的标题处来回切换文件夹后，勾不见了或画错位置、有的行空白的问题。\n\n#### 插件\n\n- 修复撤销 AI 用插件做的事时，插件自己记下的数据没有一起撤回的问题。\n- 修复订阅的日历更新时，提示插件“删除了几项”，点“撤销”又不起作用的问题，现在不再提示。\n- 修复读屏软件念不出插件截图、插件权限中很长的网址显示不全的问题。\n\n#### 外观\n\n- 修复系统字号调到最大，或英文界面在较窄的手机上时，提示条里的按钮文字超出提示条的问题。\n\n#### AI 和 agent\n\n- 修复用命令行或 agent 查看已过期的改动批次时，显示“暂无改动记录”的问题，现在写明已过期。\n\n#### 账号和同步\n\n- 修复网盘中有一处改动损坏后，其他设备一直无法继续同步的问题。\n- 修复备份中的数据库超过 20 MB 时无法导入的问题。\n\n#### App\n\n- 修复 Windows 上关闭窗口、再从托盘打开后，任务栏图标上的数字不见的问题。\n\n#### 服务器\n\n- 修复部署在多人共用的机器上时，其他用户能读取服务器数据的问题；已有的服务器运行一次 sudo chmod 700 data 即可。\n\n---\n\n#\n\n…（完整说明见上游 Release 页面）",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/NextTodo.png",
-      "tintColor": "#NEXTTODO",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.10.1596",
-          "date": "2027-01-01T09:07:14Z",
-          "localizedDescription": "### 新功能\n\n#### 小组件和小窗\n\n- iPhone 有了小组件：主屏幕上的“接下来”“日程”“月历”，和锁屏上的“接下来”。iOS 17 及以上点圆圈即可完成；长按小组件，可以换成某个文件夹或自己做的页面。\n\n#### 账号和同步\n\n- 借网盘同步可以加密网盘中的数据：在“借网盘同步 → 加密”中设一个密码，此后网盘服务商也无法查看其中的内容，其他设备输入一次密码即可继续同步。请保存好同时给出的恢复码：设备全部丢失，且密码和恢复码都没有时，任何人都无法找回网盘中的数据。\n- 手机可以扫码加入借网盘同步：在已同步的设备上打开“借网盘同步 → 添加设备”，用手机扫描二维码，无需填写网盘的设置。\n- Android 手机也能让其他设备连接：在“设置 → 本机模式”中打开后，用电脑的浏览器打开手机的地址、输入配对码，即可使用完整的网页版，数据就在手机上，无需服务器和网盘；其他手机和电脑的 App 也可以连接。\n\n#### 服务器\n\n- 上传到网盘的备份可以加密：开启上传时打开“加密网盘中的备份”，设一个密码并保存恢复码，网盘服务商无法查看其中的内容。已在上传的，加密须另用一个文件夹。恢复时用 nexttodo-server decrypt 解密。\n\n### 改进\n\n#### 事项\n\n- 新建事项时，点“展开”后可在右上角标星。\n- 系统字号很大时，事项标题下面的截止时间、前置、标签等分几行写全，不再切断。\n- 选每月、每年重复时，默认按截止那天，只占一行“哪天”，要改成别的日子、按农历或第几个周几时点开。\n- 重复事项的“完成记录”先列最近 20 次，更早的点开再看。\n\n#### 接下来\n\n- 筛选里的标签、文件夹等各组默认收起，标题后面写选了几项，点开再选。\n- 手机上“接下来”标题右边只留搜索、筛选和“…”，分组、批量操作和“已完成”在“…”里。\n\n#### 日历\n\n- 时间轴中的事项按准确的几点几分画出，写有开始和截止的时刻，点标题前的圆圈即可完成。\n- 时间轴中，周末和放假的日子底色略深，日子之间有分隔线。\n- 时间轴可以只显示一天中的一段，如 8:00–22:00：在“设置 → 外观”中选择，其余的钟点收成一行，其中有事项时写明几项。\n\n#### 文件夹和标签\n\n- 添加、移动事项时，可在选择文件夹的弹窗底部新建文件夹，建好即选中。\n- 有上千项待办的文件夹打开更快，勾掉其中的事项时不再卡顿。\n\n#### 提醒\n\n- 手机上不打开 App，也能收到在其他设备上新设、修改的提醒，在别处完成的不再响：Android 约 15 分钟取一次，iPhone 和鸿蒙由系统安排。iPhone 须允许“后台 App 刷新”，未允许时“设置 → 提醒”中会列出。\n- 同时到点的提醒合成一张卡片：每项一行，点开单独处理，也可以“全部知道了”“全部稍后提醒”。Android 和电脑的提醒卡片都是如此，“叠放卡片”设置不再需要，已去掉。\n- 选提醒的菜单更短：按开始时间、按可做时间算的各收成一行，点开再选。\n- “设置 → 提醒”更短：系统还没允许的排在最前面，都允许了就不再列出；Android 上的闹钟模式、日历补发、持续响铃和常驻通知收进“更多通知方式”，App 里的邮件和推送也先收起，标题写着开了哪几种。\n\n#### 小组件和小窗\n\n- 电脑上贴边收起的小组件，可以露出写有名称和剩余项数的标签：在“设置 → 小组件”中，将“收起时显示”改为“标签”。\n- ColorOS 17 上从桌面快捷方式打开快速添加小窗时，换了一种打开方式，以免背后先变白、再变黑。\n- “设置 → 小组件”中，标题栏、文件夹、截止时间等收进“更多选项”；电脑上，“锁定位置”和“点击穿透”改为点开小组件后的开关，附有说明。\n- Android 小组件右上角的刷新和 + 与下面列表的右边对齐。\n\n#### 插件\n\n- 插件接口升到 1.12：经用户允许后，插件可读取 Android 和 iPhone 系统日历中的日程。\n- “设置 → 插件”中，已安装的插件和“添加插件”排在前面；装了插件的，内置插件默认收起。\n- 插件详情中，更新、反馈和删除排在前面，来源、日期、大小、许可证收进“关于”。\n\n#### 外观\n\n- 手机上在页面上向右滑动，即可打开左栏。\n- 主题色可以跟随系统：Android 12 及以上取自壁纸，Windows 和 Mac 上是系统的强调色，系统的变了随即跟着变。\n- 列表和设置里，行尾的开关、箭头和按钮对齐在同一条线上，标题右边的按钮对齐下面的卡片，行间的分隔线从文字开始。\n- 菜单放不下、需要滚动时，末尾渐渐淡出，看得出下面还有。\n- 设置中的说明只在用得上时显示，如没有上传到网盘时才提醒备份和服务器在同一块磁盘上。\n\n#### AI 和 agent\n\n- agent 读取数据前，App 已有一会儿没查看网盘的，先取回其他设备的改动。\n- 添加模型配置时只列要填的几栏，如服务商、API 密钥和模型，其余收进“更多选项”。\n- 尚未添加模型配置时，“设置 → AI 整理”只显示说明和“添加配置”，其余选项在添加后出现。\n\n#### 账号和同步\n\n- 借网盘同步时，改动先存进这台设备，马上生效：连不上网盘时照常添加和修改，小组件、提醒和 agent 也不再等待或失败，恢复后自动写入网盘。离线时一般可新建几十项，再多的恢复后才生效。\n- 借网盘同步更快：改动写进网盘、打开 App 时取回其他设备的改动，用时都明显缩短；正在使用时，更快看到其他设备的改动。\n- 借网盘同步时，附件在后台上传：添加附件的事项和其他改动马上同步到其他设备，不必等文件传完。\n- 借网盘同步更省流量：没有窗口显示时，减少查看网盘的次数；附件传不上去时，重试的间隔逐渐拉长。\n- 借网盘同步时，几台设备的改动互相冲突、有一项未能保留的，会提示一次，并在“改动记录”中写明原因。\n- 借网盘同步受阻时，写明有几项改动待同步；停止同步前，先把这台设备的改动写入网盘。\n- 借网盘同步的设备定期与网盘核对数据，发现不一致时自动修正，原来的数据留作备份。\n- 开启借网盘同步更快、更稳：先同步事项，附件随后在后台上传，中途断网也无需重新开始。附件较多时放慢上传，减少坚果云因请求过多而暂停同步的情况。\n- 修改网盘账号时，填了其他数据所在的文件夹，提示怎样换用其中的数据。\n- 借网盘同步的 S3 和 WebDAV 设置中，地址风格和文件夹收进“更多选项”。\n- 阿里云 OSS 因账号开通较晚、不允许访问内地的存储桶时，提示中写明原因和办法。\n- 可以选择改动记录保留多久，从 7 天到 1 年，也可以随时清空：点“设置 → 改动记录”标题右边的“…”。\n- 改动记录占用的空间减少一半以上，插件更新后，再早的安装包当天清理。\n\n#### App\n\n- iPhone App 的最低要求从 iOS 16.4 放宽到 iOS 16.0。\n\n#### 服务器\n\n- 注册页写明：账号中的内容存在服务器上，服务器的管理员能看到。\n- 账号中事项很多时，服务器占用的内存更少，agent 查询“接下来”和日程更快。\n- 发信邮箱的加密方式、发件地址和发件人名称收进“更多选项”。\n\n### 修复\n\n#### 事项\n\n- 修复在手机上写较长的标题时，写到屏幕外面看不见，整个页面还会往上移、不再回来的问题；现在开始写标题时，详情展开到全屏。\n- 修复描述里的长网址显示不全的问题，现在会折行。\n- 修复 Android 上系统字号调到最大时，详情底部按钮的文字被切掉一截，确认框和逐项处理逾期时的按钮超出屏幕的问题。\n- 修复“接下来”和搜索结果很长时，拖着事项往下滚，拖动中断或放不下的问题。\n- 修复详情的标题是一长串网址或较长的英文单词时，超出屏幕的问题，现在会折行。\n\n#### 日历\n\n- 修复 Android 上系统字号调到最大时，日历的月份标题过大、时间轴日期行的星期显示不全的问题。\n\n#### 文件夹和标签\n\n- 修复关系图里放不下的截止时间和文件夹名直接切断的问题，现在末尾显示省略号。\n- 修复事项下面放不下的标签被切掉一半，或只剩一块底色、没有文字的问题，现在放不下的整块不显示。\n\n#### 小组件和小窗\n\n- 修复 Windows 上放了桌面小组件时，NextTodo 一卡住，整个桌面也点不动的问题。\n- 修复 Android 上在小组件的标题处来回切换文件夹后，勾不见了或画错位置、有的行空白的问题。\n\n#### 插件\n\n- 修复撤销 AI 用插件做的事时，插件自己记下的数据没有一起撤回的问题。\n- 修复订阅的日历更新时，提示插件“删除了几项”，点“撤销”又不起作用的问题，现在不再提示。\n- 修复读屏软件念不出插件截图、插件权限中很长的网址显示不全的问题。\n\n#### 外观\n\n- 修复系统字号调到最大，或英文界面在较窄的手机上时，提示条里的按钮文字超出提示条的问题。\n\n#### AI 和 agent\n\n- 修复用命令行或 agent 查看已过期的改动批次时，显示“暂无改动记录”的问题，现在写明已过期。\n\n#### 账号和同步\n\n- 修复网盘中有一处改动损坏后，其他设备一直无法继续同步的问题。\n- 修复备份中的数据库超过 20 MB 时无法导入的问题。\n\n#### App\n\n- 修复 Windows 上关闭窗口、再从托盘打开后，任务栏图标上的数字不见的问题。\n\n#### 服务器\n\n- 修复部署在多人共用的机器上时，其他用户能读取服务器数据的问题；已有的服务器运行一次 sudo chmod 700 data 即可。\n\n---\n\n#\n\n…（完整说明见上游 Release 页面）",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-88d823ba.ipa",
-          "size": 14262516,
-          "buildVersion": "1596",
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.10.1596",
-      "versionDate": "2027-01-01T09:07:14Z",
-      "versionDescription": "### 新功能\n\n#### 小组件和小窗\n\n- iPhone 有了小组件：主屏幕上的“接下来”“日程”“月历”，和锁屏上的“接下来”。iOS 17 及以上点圆圈即可完成；长按小组件，可以换成某个文件夹或自己做的页面。\n\n#### 账号和同步\n\n- 借网盘同步可以加密网盘中的数据：在“借网盘同步 → 加密”中设一个密码，此后网盘服务商也无法查看其中的内容，其他设备输入一次密码即可继续同步。请保存好同时给出的恢复码：设备全部丢失，且密码和恢复码都没有时，任何人都无法找回网盘中的数据。\n- 手机可以扫码加入借网盘同步：在已同步的设备上打开“借网盘同步 → 添加设备”，用手机扫描二维码，无需填写网盘的设置。\n- Android 手机也能让其他设备连接：在“设置 → 本机模式”中打开后，用电脑的浏览器打开手机的地址、输入配对码，即可使用完整的网页版，数据就在手机上，无需服务器和网盘；其他手机和电脑的 App 也可以连接。\n\n#### 服务器\n\n- 上传到网盘的备份可以加密：开启上传时打开“加密网盘中的备份”，设一个密码并保存恢复码，网盘服务商无法查看其中的内容。已在上传的，加密须另用一个文件夹。恢复时用 nexttodo-server decrypt 解密。\n\n### 改进\n\n#### 事项\n\n- 新建事项时，点“展开”后可在右上角标星。\n- 系统字号很大时，事项标题下面的截止时间、前置、标签等分几行写全，不再切断。\n- 选每月、每年重复时，默认按截止那天，只占一行“哪天”，要改成别的日子、按农历或第几个周几时点开。\n- 重复事项的“完成记录”先列最近 20 次，更早的点开再看。\n\n#### 接下来\n\n- 筛选里的标签、文件夹等各组默认收起，标题后面写选了几项，点开再选。\n- 手机上“接下来”标题右边只留搜索、筛选和“…”，分组、批量操作和“已完成”在“…”里。\n\n#### 日历\n\n- 时间轴中的事项按准确的几点几分画出，写有开始和截止的时刻，点标题前的圆圈即可完成。\n- 时间轴中，周末和放假的日子底色略深，日子之间有分隔线。\n- 时间轴可以只显示一天中的一段，如 8:00–22:00：在“设置 → 外观”中选择，其余的钟点收成一行，其中有事项时写明几项。\n\n#### 文件夹和标签\n\n- 添加、移动事项时，可在选择文件夹的弹窗底部新建文件夹，建好即选中。\n- 有上千项待办的文件夹打开更快，勾掉其中的事项时不再卡顿。\n\n#### 提醒\n\n- 手机上不打开 App，也能收到在其他设备上新设、修改的提醒，在别处完成的不再响：Android 约 15 分钟取一次，iPhone 和鸿蒙由系统安排。iPhone 须允许“后台 App 刷新”，未允许时“设置 → 提醒”中会列出。\n- 同时到点的提醒合成一张卡片：每项一行，点开单独处理，也可以“全部知道了”“全部稍后提醒”。Android 和电脑的提醒卡片都是如此，“叠放卡片”设置不再需要，已去掉。\n- 选提醒的菜单更短：按开始时间、按可做时间算的各收成一行，点开再选。\n- “设置 → 提醒”更短：系统还没允许的排在最前面，都允许了就不再列出；Android 上的闹钟模式、日历补发、持续响铃和常驻通知收进“更多通知方式”，App 里的邮件和推送也先收起，标题写着开了哪几种。\n\n#### 小组件和小窗\n\n- 电脑上贴边收起的小组件，可以露出写有名称和剩余项数的标签：在“设置 → 小组件”中，将“收起时显示”改为“标签”。\n- ColorOS 17 上从桌面快捷方式打开快速添加小窗时，换了一种打开方式，以免背后先变白、再变黑。\n- “设置 → 小组件”中，标题栏、文件夹、截止时间等收进“更多选项”；电脑上，“锁定位置”和“点击穿透”改为点开小组件后的开关，附有说明。\n- Android 小组件右上角的刷新和 + 与下面列表的右边对齐。\n\n#### 插件\n\n- 插件接口升到 1.12：经用户允许后，插件可读取 Android 和 iPhone 系统日历中的日程。\n- “设置 → 插件”中，已安装的插件和“添加插件”排在前面；装了插件的，内置插件默认收起。\n- 插件详情中，更新、反馈和删除排在前面，来源、日期、大小、许可证收进“关于”。\n\n#### 外观\n\n- 手机上在页面上向右滑动，即可打开左栏。\n- 主题色可以跟随系统：Android 12 及以上取自壁纸，Windows 和 Mac 上是系统的强调色，系统的变了随即跟着变。\n- 列表和设置里，行尾的开关、箭头和按钮对齐在同一条线上，标题右边的按钮对齐下面的卡片，行间的分隔线从文字开始。\n- 菜单放不下、需要滚动时，末尾渐渐淡出，看得出下面还有。\n- 设置中的说明只在用得上时显示，如没有上传到网盘时才提醒备份和服务器在同一块磁盘上。\n\n#### AI 和 agent\n\n- agent 读取数据前，App 已有一会儿没查看网盘的，先取回其他设备的改动。\n- 添加模型配置时只列要填的几栏，如服务商、API 密钥和模型，其余收进“更多选项”。\n- 尚未添加模型配置时，“设置 → AI 整理”只显示说明和“添加配置”，其余选项在添加后出现。\n\n#### 账号和同步\n\n- 借网盘同步时，改动先存进这台设备，马上生效：连不上网盘时照常添加和修改，小组件、提醒和 agent 也不再等待或失败，恢复后自动写入网盘。离线时一般可新建几十项，再多的恢复后才生效。\n- 借网盘同步更快：改动写进网盘、打开 App 时取回其他设备的改动，用时都明显缩短；正在使用时，更快看到其他设备的改动。\n- 借网盘同步时，附件在后台上传：添加附件的事项和其他改动马上同步到其他设备，不必等文件传完。\n- 借网盘同步更省流量：没有窗口显示时，减少查看网盘的次数；附件传不上去时，重试的间隔逐渐拉长。\n- 借网盘同步时，几台设备的改动互相冲突、有一项未能保留的，会提示一次，并在“改动记录”中写明原因。\n- 借网盘同步受阻时，写明有几项改动待同步；停止同步前，先把这台设备的改动写入网盘。\n- 借网盘同步的设备定期与网盘核对数据，发现不一致时自动修正，原来的数据留作备份。\n- 开启借网盘同步更快、更稳：先同步事项，附件随后在后台上传，中途断网也无需重新开始。附件较多时放慢上传，减少坚果云因请求过多而暂停同步的情况。\n- 修改网盘账号时，填了其他数据所在的文件夹，提示怎样换用其中的数据。\n- 借网盘同步的 S3 和 WebDAV 设置中，地址风格和文件夹收进“更多选项”。\n- 阿里云 OSS 因账号开通较晚、不允许访问内地的存储桶时，提示中写明原因和办法。\n- 可以选择改动记录保留多久，从 7 天到 1 年，也可以随时清空：点“设置 → 改动记录”标题右边的“…”。\n- 改动记录占用的空间减少一半以上，插件更新后，再早的安装包当天清理。\n\n#### App\n\n- iPhone App 的最低要求从 iOS 16.4 放宽到 iOS 16.0。\n\n#### 服务器\n\n- 注册页写明：账号中的内容存在服务器上，服务器的管理员能看到。\n- 账号中事项很多时，服务器占用的内存更少，agent 查询“接下来”和日程更快。\n- 发信邮箱的加密方式、发件地址和发件人名称收进“更多选项”。\n\n### 修复\n\n#### 事项\n\n- 修复在手机上写较长的标题时，写到屏幕外面看不见，整个页面还会往上移、不再回来的问题；现在开始写标题时，详情展开到全屏。\n- 修复描述里的长网址显示不全的问题，现在会折行。\n- 修复 Android 上系统字号调到最大时，详情底部按钮的文字被切掉一截，确认框和逐项处理逾期时的按钮超出屏幕的问题。\n- 修复“接下来”和搜索结果很长时，拖着事项往下滚，拖动中断或放不下的问题。\n- 修复详情的标题是一长串网址或较长的英文单词时，超出屏幕的问题，现在会折行。\n\n#### 日历\n\n- 修复 Android 上系统字号调到最大时，日历的月份标题过大、时间轴日期行的星期显示不全的问题。\n\n#### 文件夹和标签\n\n- 修复关系图里放不下的截止时间和文件夹名直接切断的问题，现在末尾显示省略号。\n- 修复事项下面放不下的标签被切掉一半，或只剩一块底色、没有文字的问题，现在放不下的整块不显示。\n\n#### 小组件和小窗\n\n- 修复 Windows 上放了桌面小组件时，NextTodo 一卡住，整个桌面也点不动的问题。\n- 修复 Android 上在小组件的标题处来回切换文件夹后，勾不见了或画错位置、有的行空白的问题。\n\n#### 插件\n\n- 修复撤销 AI 用插件做的事时，插件自己记下的数据没有一起撤回的问题。\n- 修复订阅的日历更新时，提示插件“删除了几项”，点“撤销”又不起作用的问题，现在不再提示。\n- 修复读屏软件念不出插件截图、插件权限中很长的网址显示不全的问题。\n\n#### 外观\n\n- 修复系统字号调到最大，或英文界面在较窄的手机上时，提示条里的按钮文字超出提示条的问题。\n\n#### AI 和 agent\n\n- 修复用命令行或 agent 查看已过期的改动批次时，显示“暂无改动记录”的问题，现在写明已过期。\n\n#### 账号和同步\n\n- 修复网盘中有一处改动损坏后，其他设备一直无法继续同步的问题。\n- 修复备份中的数据库超过 20 MB 时无法导入的问题。\n\n#### App\n\n- 修复 Windows 上关闭窗口、再从托盘打开后，任务栏图标上的数字不见的问题。\n\n#### 服务器\n\n- 修复部署在多人共用的机器上时，其他用户能读取服务器数据的问题；已有的服务器运行一次 sudo chmod 700 data 即可。\n\n---\n\n#\n\n…（完整说明见上游 Release 页面）",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/NextTodo-88d823ba.ipa",
-      "size": 14262516,
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "APP · 自签工具",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "iOS 自签 / IPA 签名与脱壳工具",
-      "localizedDescription": "📖 应用介绍\n\nAPP 是一款 iOS 自签与 IPA 管理工具：支持导入证书和描述文件、签名安装 IPA、脱壳、下载任务管理以及 TestFlight 页面等功能。\n\n安装包为未签名 IPA，需要自备证书签名后使用。\n\n────────────────────\n📦 更新记录\n\nv3.4.0 · 2027-01-01 15:39\n\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/APP.png",
-      "tintColor": "#4F7CFF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "3.4.0",
-          "date": "2027-01-01T07:39:37Z",
-          "localizedDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3bcab33d.ipa",
-          "size": 69461021,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.9",
-          "date": "2026-12-31T14:49:41Z",
-          "localizedDescription": "1.修改：找了找 bug\n2.改进：Rust下载器，修改了lib.rs文件",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-7dce1907.ipa",
-          "size": 69424428,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.8",
-          "date": "2026-12-30T12:08:14Z",
-          "localizedDescription": "1.修改：修改已知问题",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-01ea623b.ipa",
-          "size": 69218408,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.7",
-          "date": "2026-12-29T06:59:25Z",
-          "localizedDescription": "1.改进：“玻璃”的效果",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-108adc5c.ipa",
-          "size": 69202904,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.6",
-          "date": "2026-12-28T14:56:58Z",
-          "localizedDescription": "1.修改：修改一些内容",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-a0d78053.ipa",
-          "size": 69202119,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "3.3.5",
-          "date": "2026-12-28T07:43:01Z",
-          "localizedDescription": "1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\n2.TF页：下载ipa，提升加载速度",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-62f95b2e.ipa",
-          "size": 69128217,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "3.4.0",
-      "versionDate": "2027-01-01T07:39:37Z",
-      "versionDescription": "1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/APP-3bcab33d.ipa",
-      "size": 69461021,
-      "minOSVersion": "16.0"
     },
     {
       "name": "iRAM-Plus",
@@ -648,69 +821,6 @@
       "versionDescription": "## English\n\n### 📌 Highlights\n\n- **Bot Category Tabs & Mobile Linked Bots**: Switch between `All`, `Bots`, `Groups`, `Cloud`, and `Linked` right at the top of the Bot sidebar on Desktop and Mobile, and discover and chat directly with linked Bots on Mobile.\n- **Richer Reply Cards**: Inline AI cards now render bold, italics, code, and clickable links across Desktop, Mobile, and TUI, with drag-to-select and a right-click menu on Desktop.\n- **Cleaner Glass & Smoother Motion**: Crisper frosted menus and popovers, better wallpaper contrast in light and dark modes, smoother mouse-wheel scrolling, and seamless panel animations.\n- **Faster & Lighter Overall**: Quicker, more responsive startup, lower idle resource usage, smaller Windows installers, and Chinese search support in the MCP Marketplace.\n\n---\n\n### 🚀 What's New & Fixed\n\n- **Bot Space & Mobile:**\n  - Added a top category pill bar (`All`, `Bots`, `Groups`, `Cloud`, `Linked`) to the Bot sidebar on Desktop and Mobile, hidden automatically when fewer than two categories are present.\n  - Mobile now discovers online linked peer Bots with live avatars and supports direct 1-on-1 chat.\n  - Preserved full peer Bot replies with Markdown formatting inside **Needs you** review cards.\n  - Kept the Bot sidebar active when opening Config Center, Usage, Repo Hub, or Workflows, and improved Bot loading and compatibility when connecting to existing or older runtimes.\n- **Reply Cards & Reading:**\n  - Rendered inline formatting (bold, italics, code, strikethrough, and clickable links) inside AI reply cards across Desktop, Mobile, and TUI.\n  - Added drag-to-select and a right-click menu (copy, quote, find, open link, enlarge) on Desktop reply cards, and fixed a CJK line-wrapping spacing issue in TUI.\n- **Visual Polish & Usability:**\n  - Made frosted menus, popovers, and title-bar window controls cleaner and easier to read over underlying text and wallpapers.\n  - Added smoother mouse-wheel timeline scrolling and eliminated text jumping when opening or closing side panels.\n  - Prevented text overlap in narrow runtime switcher popovers, standardized Repo Hub tab order, and added **Allow** / **Deny** approval actions with thumbnails to iOS notifications.\n- **Search, Performance & Packaging:**\n  - MCP Marketplace now supports searching in Simplified and Traditional Chinese, with clear notices when a query needs refinement.\n  - Faster, more responsive app startup, lower background resource usage, smoother scrolling in Settings and Management views, and smaller Windows installers.\n\n---\n\n### ⬆️ Upgrading\n\nInstall **0.2.3** directly over your existing version. Desktop, Android, and iOS upgrade in place and preserve all sessions, workspaces, settings, Bots, and paired devices.\n\n- **Recommended:** Upgrade Desktop, Server, and Mobile together so Mobile linked Bot chat and Chinese MCP search work end to end.\n- **AUR / Nix:** Update via `vibex-bin` (AUR) or `github:vibex-ai/vibex` (Nix flake).\n- **macOS first launch:** If macOS blocks the unsigned build, run `xattr -dr com.apple.quarantine /Applications/Vibex.app` once or allow it in **System Settings → Privacy & Security → Open Anyway**.\n\n---\n\n## 中文\n\n### 📌 核心亮点\n\n- **Bot 顶部分类切换与移动端互联私聊**：桌面端与移动端 Bot 侧边栏顶部均新增 `全部 / Bot / 群聊 / 云端 / 互联` 分类切换，移动端现可直接发现互联 Bot 并发起私聊。\n- **更丰富的 AI 回复卡片**：桌面端、移动端与 TUI 的内嵌回复卡片现已统一支持粗体、斜体、行内代码与可点击链接，桌面端还支持划词选中与右键菜单。\n- **更通透的磨砂视觉与丝滑动效**：提升磨砂菜单和弹层的清晰度，优化深浅壁纸层次与透明窗口按钮，新增更顺滑的鼠标滚轮滚动与侧栏收展动画。\n- **整体更快更轻**：启动更迅速且不卡顿、后台更省资源、Windows 安装包进一步瘦身，MCP 市场新增中文搜索支持。\n\n---\n\n### 🚀 主要更新与修复\n\n- **Bot Space 与移动端：**\n  - 桌面端与移动端 Bot 侧边栏顶部新增横向分类胶囊栏（`全部 / Bot / 群聊 / 云端 / 互联`），分类少于两项时自动隐藏。\n  - 移动端支持发现已连接的对端 Bot、查看动态头像，并新增专属私聊页面。\n  - 完整保留对端 Bot 回复，并在 **Needs you** 审批卡片中以 Markdown 清晰呈现。\n  - 从 Bot Space 打开配置中心、用量统计、Repo Hub 或工作流时保持 Bot 侧边栏不变，并优化连接已有或旧版运行环境时的加载稳定性与兼容性。\n- **回复卡片与阅读体验：**\n  - 桌面端、移动端与 TUI 的 AI 回复卡片统一支持粗体、斜体、代码、删除线与可点击链接。\n  - 桌面端回复卡片支持划词选中及右键菜单（复制、引用、查找、打开链接、放大预览）；修复 TUI 中英文混排换行时多余空格的问题。\n- **视觉打磨与交互体验：**\n  - 优化磨砂菜单、弹层与悬浮纸片下标题栏窗口按钮的融合度与可读性，避免底层文字透字干扰，并调优深浅壁纸对比度。\n\n…（完整说明见上游 Release 页面）",
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Vibex-799b795b.ipa",
       "size": 33317969,
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "app.antunes.ios",
-      "developerName": "Anyu1014",
-      "subtitle": "聚合音乐客户端 · 一处听五家",
-      "localizedDescription": "📖 应用介绍\n\nAntunes 是一个聚合音乐客户端：网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐五个平台的曲库收进同一个界面，一套源码同时产出 Android 与 iOS 两端。\n\n五个平台各自登录、多账号随时切换；任意列表可多选批量下载 / 收藏 / 加入歌单；无损及以上音质整曲落盘后按帧播放，拖动进度不错位。\n\n安装包为未签名 IPA，iOS 17+，需要自行签名安装。本项目基于 missuo/kumone 的 iOS 客户端改造。\n\n────────────────────\n📦 更新记录\n\nv5.8 · 2027-01-01 03:58\n\nAntunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n\n1. **逐字擦亮效果（双端）**：Apple Music 与默认播放器统一接入柔边逐字擦亮、上浮发光与长音放大。\n2. **默认播放器操作栏隐藏（双端）**：对齐 Apple Music，隐藏时不移动上方歌词、底部露出更多歌词；点击隐藏区直接唤起而不误触歌词。\n3. **迷你播放条滑动切歌（双端）**：预缓存相邻曲目并优化松手归位动画，减少卡顿与掉帧。\n4. **账号上限扩展（双端）**：已保存登录账号上限由 5 个扩展至 10 个。\n5. **歌词/评论缓存合并（双端）**：评论接入本地缓存，与歌词合并为「歌词/评论缓存」统一管理。\n6. **车机图标与切源细节（iOS）**：放大 CarPlay 底部操作图标；切源保留进度与歌词、快速跳过异常 Ogg、优化跨平台匹配与启动清理临时文件。\n7. **登录过期提示与底栏细节（双端）**：收藏或加歌单失败时补充登录态检查提示。\n8. **移除 iOS 26 尾项底栏 `.search` 角色。**\n\n## 修复\n\n1. **车机收藏与黑屏（CarPlay）**：修复收藏按钮无效，以及切账号或从外部音乐 App 切回黑屏的问题。\n2. **本地聚合竖屏定位（双端）**：修复竖屏模式定位当前歌曲按钮无效。\n3. **流光歌词颜色（iOS）**：修复首次修改流光颜色误改单色的问题。\n4. **播放控制条点击失效（双端）**：修复偶发无法点击进入播放页的问题。\n5. **听歌时长上报与括号歌词（双端）**：修复上报时间不匹配，以及逐字歌词丢失括号内容的问题。\n6. **网易云扫码登录与封面取色兼容性（Android）**：修复 Android 12 及以下或 HarmonyOS 4.x 因调用 `InputStream.readNBytes` 导致网易云扫码登录与封面取色报错的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.8.apk](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.apk)（versionCode 59，v2 签名）\n  - SHA-256：`806b6adf17e99e2836574ad5f840f65fee50e8224f25ab05caf2d65f13a0263a`\n- **iOS**：[Antunes-5.8.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa)（Build 75，arm64 侧载包）\n  - SHA-256：`6b11e9c796458fe2b41586998f4ec837d51a6e4ab00782c9472ae4762f6a10a1`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/Anyu1014/Antunes/2.7/docs/app-icon.png",
-      "tintColor": "#E8524F",
-      "category": "music",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "5.8",
-          "date": "2026-12-31T19:58:17Z",
-          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n\n1. **逐字擦亮效果（双端）**：Apple Music 与默认播放器统一接入柔边逐字擦亮、上浮发光与长音放大。\n2. **默认播放器操作栏隐藏（双端）**：对齐 Apple Music，隐藏时不移动上方歌词、底部露出更多歌词；点击隐藏区直接唤起而不误触歌词。\n3. **迷你播放条滑动切歌（双端）**：预缓存相邻曲目并优化松手归位动画，减少卡顿与掉帧。\n4. **账号上限扩展（双端）**：已保存登录账号上限由 5 个扩展至 10 个。\n5. **歌词/评论缓存合并（双端）**：评论接入本地缓存，与歌词合并为「歌词/评论缓存」统一管理。\n6. **车机图标与切源细节（iOS）**：放大 CarPlay 底部操作图标；切源保留进度与歌词、快速跳过异常 Ogg、优化跨平台匹配与启动清理临时文件。\n7. **登录过期提示与底栏细节（双端）**：收藏或加歌单失败时补充登录态检查提示。\n8. **移除 iOS 26 尾项底栏 `.search` 角色。**\n\n## 修复\n\n1. **车机收藏与黑屏（CarPlay）**：修复收藏按钮无效，以及切账号或从外部音乐 App 切回黑屏的问题。\n2. **本地聚合竖屏定位（双端）**：修复竖屏模式定位当前歌曲按钮无效。\n3. **流光歌词颜色（iOS）**：修复首次修改流光颜色误改单色的问题。\n4. **播放控制条点击失效（双端）**：修复偶发无法点击进入播放页的问题。\n5. **听歌时长上报与括号歌词（双端）**：修复上报时间不匹配，以及逐字歌词丢失括号内容的问题。\n6. **网易云扫码登录与封面取色兼容性（Android）**：修复 Android 12 及以下或 HarmonyOS 4.x 因调用 `InputStream.readNBytes` 导致网易云扫码登录与封面取色报错的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.8.apk](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.apk)（versionCode 59，v2 签名）\n  - SHA-256：`806b6adf17e99e2836574ad5f840f65fee50e8224f25ab05caf2d65f13a0263a`\n- **iOS**：[Antunes-5.8.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa)（Build 75，arm64 侧载包）\n  - SHA-256：`6b11e9c796458fe2b41586998f4ec837d51a6e4ab00782c9472ae4762f6a10a1`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-a32b8a0c.ipa",
-          "size": 14838689,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.7",
-          "date": "2026-12-30T09:07:49Z",
-          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」与「提前预加载」之间；\n   - 「提前预加载」与「仅 Wi-Fi」移至「播放与音效」内；\n   - 「自动续播」与「允许与其他应用同时播放」移至「自动混音」下方；\n   - 「播放来源」提示独立分组并紧随「播放来源」设置下方，与音质设置隔离；\n   - 「冷启动板块」移至「通用」内；\n   - 「底栏管理」更名为「底栏和播放控制条」，播放控制条三项开关迁入其中，并与底栏设置分组隔离标注；「底栏文字」与「底栏图标粗细」移至「底栏风格」下方；\n   - 「板块管理」下的五个折叠项拆分为独立卡片。\n2. **歌曲缓存合并（iOS）**：自定义音频缓存及其索引与官方音源缓存合并管理。\n3. **自建玻璃播放控制条防误触（iOS）**：为自建玻璃模式下的播放控制条本体及边缘增加安全保护区与间距，避免点击时同时进入播放页或误触控制条下方内容。\n4. **Safari 底栏颜色文字自适应（iOS）**：根据底栏背景自动调整文字与图标配色。\n\n## 修复\n\n1. **汽水音乐登录验证码乱码（双端）**：修复汽水音乐登录短信安全验证页文字出现乱码的问题。\n2. **实体底栏进度条圆角（iOS）**：修复实体底栏开启播放控制条进度条美化后，进度条圆角与实体底栏弧度不一致的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.7.apk](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.apk)（versionCode 57，v2 签名）\n  - SHA-256：`4f391c2c8c0ce796575e1a638abdbc181f86014fa68d00322f4cbe67add49fa0`\n- **iOS**：[Antunes-5.7.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa)（Build 74，arm64 侧载包）\n  - SHA-256：`9f60bf50fa3f2e14f39beae6e5b458524b73f57ca70949d6108f80f02e081618`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-e359daf3.ipa",
-          "size": 14679683,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.6",
-          "date": "2026-12-28T20:24:13Z",
-          "localizedDescription": "Antunes 5.6 为双端带来更贴近原生体验的实体底栏与大图主页，补齐汽水音乐听歌时长同步，并围绕车载播放、歌词与歌单浏览完成一轮体验优化。\n\n## 新增\n\n1. **实体底栏（双端）**：在「设置 → 底栏与板块 → 底栏管理 → 底栏风格」中新增「实体底栏」。采用贴底全宽实体材质与顶部细分隔线，去除悬浮胶囊和模糊背景；迷你播放条改为实体圆角卡片搭配方形封面，竖屏叠放于导航栏上方，横屏自动并排展示。\n2. **大图主页（双端）**：在「设置 → 主页外观与壁纸 → 主页风格」中新增「大图主页」切换，默认仍为「列表主页」。顶部个人信息卡保持原有材质跟随；下方为仅展示图标的圆形快捷入口，材质跟随，并按开启数量自适应大小与间距。「最近播放」横滑栏固定以「已播歌曲」四格封面拼图居首并平滑过渡切换，其后按顺序展示歌单卡片及曲目数；「自建歌单 · 平台」「收藏歌单 · 平台」（含本地聚合）按平台分节向下排列，每节可横向滑动浏览两张半封面，大图模式下还可通过「歌单排序」按平台调整上下顺序。\n3. **汽水音乐听歌时长上报（双端）**：补齐汽水音乐完整听歌时长同步，升级至 PC 4.0.0 协议与完整上报字段；接入自动拉取的外部签名流程，账号凭证不出本机，并补发切歌／播完结束事件与短阶梯失败自动补报。\n4. **CarPlay 车载滚动歌词（iOS）**：连接 CarPlay 时，按车机屏幕可用宽度实时分段滚动显示当前歌词；同时优化车机播放页收藏、循环、随机等控制按钮的状态同步。\n5. **Android Auto 播控图标补全（Android）**：补齐车载界面的收藏、单曲循环、列表循环与随机播放自定义图标，完善车机端播放状态联动。\n\n## 优化\n\n1. **板块管理默认配置调整（双端）**：「搜索」板块改为默认开启，推荐、精选／探索、漫游、搜索、我的五个主板块默认全开；旧安装配置执行一次性迁移，此后仍尊重用户的手动开关。\n2. **QQ 音乐逐字歌词补全（iOS）**：QQ 音乐曲目在保留原歌词文本与标点的前提下，自动匹配并借用逐字时间轴，提升逐字高亮覆盖率。\n3. **歌词翻译与注音切换防跳动（iOS）**：开启或关闭翻译、注音时，按原文所在的屏幕位置锚定视图，减少歌词列表上下跳动。\n4. **横屏歌单 Cover Flow 跟随播放（iOS）**：横屏歌单切换或自动播放到下一首时，Cover Flow 封面自动滚动并对齐当前播放曲目。\n\n## 安装包\n\n- **Android**：[Antunes-5.6.apk](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.apk)（versionCode 56，v2 签名）\n  - SHA-256：`56765abe1662cae024b2a3fd92cad535eb6c4d85699a566a60399fa7b663c8f9`\n- **iOS**：[Antunes-5.6.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa)（Build 73，arm64 侧载包）\n  - SHA-256：`bb73b133e372826a782103379023848ac72777ef06802f7878d8a57e1e6c6943`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-6054337a.ipa",
-          "size": 14490315,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.5",
-          "date": "2026-12-27T20:57:03Z",
-          "localizedDescription": "# Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n## 新增（双端）\n\n1. **播放控制条左右滑动切歌**：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. **播放控制条进度条美化**：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. **播放控制条切歌按钮**：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。\n4. **播放控制条歌词**：新增开关（默认关闭）。开启后在底部控制条中按当前可用宽度自动分段显示实时歌词（与 Safari 收缩样式一致），宽度随切歌按钮开关自适应。\n5. **专辑页动态封面**：专辑页的渐变封面与经典封面均支持动态封面，与播放页共用「动态封面」开关及同一份本地磁盘缓存。\n6. **非登录状态下载支持**：未登录状态下现可正常下载、查看、离线播放与删除歌曲；保存目录命名为「本地聚合」，与各登录账号的「平台-用户名」目录平级并独立保存。\n\n## 优化\n\n1. **本地聚合歌单对齐普通平台歌单（双端）**：歌单副标题改为 `by 本地聚合` 并接入「→ 编辑」入口，在编辑页内补齐「删除歌单」确认流程；工具栏替换为与普通平台歌单一致的圆形「选择歌曲」与「下载全部」按钮，并补齐「定位当前歌曲」及搜索栏标题。\n2. **「播放器与歌单风格」设置分区与默认值调整（双端）**：细分为「播放器页面」「播放控制条」「系统播放器（iOS）」「歌单封面风格」四个分区，并将「锁屏全屏封面」改名为「系统锁屏全屏封面」。默认值对齐为：动态封面开启、副歌定位默认「区域」、系统播放器歌词开启、播放控制条切歌按钮开启，系统锁屏全屏封面与播放控制条进度条美化/歌词默认关闭。\n3. **相似风格漫游播控左键（双端）**：相似风格漫游下的播控左键统一调整为与私人漫游一致的收藏按钮。\n\n## 修复\n\n1. **相似风格漫游与私人漫游隔离（双端）**：严格隔离两者的状态标志、冷启动恢复、队列推送、通知栏按钮与单曲循环/播放模式拦截；修复私人漫游启动死锁回归及 macOS 编译条件缺口，并清理旧方案的冗余字段。\n\n## 安装包\n\n- **Android**：`Antunes-5.5.apk`，versionCode 55，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.5.ipa`，版本 5.5（72），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.5.apk\nSHA-256: 7ba007ac84a5130c9a8cf8390336f04b3c9f201cb64f62132dcf13e5e9c32f35\n\nAntunes-5.5.ipa\nSHA-256: 0710b3d23df9a838d1a88d159a361ed4596b0179f53cfee790b05b802e2fe8e0",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-7df5f5d7.ipa",
-          "size": 14332089,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "5.4",
-          "date": "2026-12-27T16:25:25Z",
-          "localizedDescription": "# Antunes 5.4\n\nAntunes 5.4 聚焦播放真实性、跨平台体验与稳定性：双端上线实验性四平台官方听歌时长上报、音源媒体时长双层过滤、相似风格漫游与本地优先播放；同时改进长歌单与封面的加载效率、Safari 底栏歌词和 iOS 外接音频采样率适配，并集中修复旧版 iOS 的界面与交互问题。\n\n## 新增（双端）\n\n1. **四平台官方听歌时长上报（实验性）**：支持网易云音乐（NCBL）、QQ 音乐（imusic_tj + 最近播放）、汽水音乐（applog + played_media + 最近播放）与酷狗音乐（get_grade_info 基线增量）四平台自动上报。采用真实播放时钟分段结算，具备防误触过滤、每日上限和断网落盘补发；可在「设置 → 通用 → 听歌时长上报」中使用总开关与各平台独立开关。\n2. **音源媒体时长双层过滤**：在自定义音源解析阶段（FLAC STREAMINFO + 远程音频头探测）与播放器就绪阶段校验真实媒体时长。原曲不短于 60 秒时，自动拦截不足 25 秒或不足原曲 45% 的广告、语音及试听流并切换备用源，同时不会误拦短曲与官方自带试听。\n3. **相似风格漫游**：支持以单曲为种子发起相似风格漫游，结合本地音频节奏与能量采样持续推荐风格相近的曲目，并支持会话恢复。\n4. **本地优先播放**：「设置 → 通用」新增「本地优先」开关，开启后优先播放已下载的本地歌曲，不受当前音质档位限制。\n\n## 优化\n\n1. **歌单详情页工具栏吸顶（双端）**：歌单滚动时工具栏自动吸顶，长歌单中的常用操作更顺手。\n2. **iOS 26 Safari 底栏歌词**：Safari 风格迷你播放器支持逐句时间轴歌词显示，并可自适应紧凑宽度。\n3. **iOS 外接音频采样率适配**：FLACFilePlayer 与播放器服务新增源采样率感知，播放时可动态匹配外部音频输出采样率。\n4. **歌单列表与封面加载性能**：缓存多账号收藏菜单数据，避免歌曲行渲染时重复读取账号列表；本地歌单详情页引入版本号驱动的列表派生缓存，减少搜索与滚动时的重复计算。\n\n## 修复\n\n1. **iOS 16 设置页顶部闪烁**：修复从设置二级页返回时主页面大标题塌陷为居中标题、二级页推入期间透明顶栏与内容重叠，以及动画结束时闪白跳位的问题。\n2. **自定义音源探测与本地回退**：优化自定义音源候选校验与跨平台本地副本匹配逻辑。\n3. **QQ 音乐歌词来源缺少翻译**：修复部分 QQ 音乐歌词来源不显示翻译的问题。\n4. **iOS 16–18 播放页二级菜单**：修复播放页操作列表中的二级菜单无法展开的问题。\n\n## 安装包\n\n- **Android**：`Antunes-5.4.apk`，versionCode 54，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.4.ipa`，版本 5.4（71），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\nAntunes-5.4.apk\nSHA-256: b60b8ccdf3df9e5ed9c0f2c5b4a2347863c795e191ef68cfc195fd4dcf82ce02\n\nAntunes-5.4.ipa\nSHA-256: e2d51ee762a282ddcd14c7ebf002f64bb8274fcb0a72f1d0f015588ace20ab02",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-f6ff0f67.ipa",
-          "size": 14292989,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "5.8",
-      "versionDate": "2026-12-31T19:58:17Z",
-      "versionDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n\n1. **逐字擦亮效果（双端）**：Apple Music 与默认播放器统一接入柔边逐字擦亮、上浮发光与长音放大。\n2. **默认播放器操作栏隐藏（双端）**：对齐 Apple Music，隐藏时不移动上方歌词、底部露出更多歌词；点击隐藏区直接唤起而不误触歌词。\n3. **迷你播放条滑动切歌（双端）**：预缓存相邻曲目并优化松手归位动画，减少卡顿与掉帧。\n4. **账号上限扩展（双端）**：已保存登录账号上限由 5 个扩展至 10 个。\n5. **歌词/评论缓存合并（双端）**：评论接入本地缓存，与歌词合并为「歌词/评论缓存」统一管理。\n6. **车机图标与切源细节（iOS）**：放大 CarPlay 底部操作图标；切源保留进度与歌词、快速跳过异常 Ogg、优化跨平台匹配与启动清理临时文件。\n7. **登录过期提示与底栏细节（双端）**：收藏或加歌单失败时补充登录态检查提示。\n8. **移除 iOS 26 尾项底栏 `.search` 角色。**\n\n## 修复\n\n1. **车机收藏与黑屏（CarPlay）**：修复收藏按钮无效，以及切账号或从外部音乐 App 切回黑屏的问题。\n2. **本地聚合竖屏定位（双端）**：修复竖屏模式定位当前歌曲按钮无效。\n3. **流光歌词颜色（iOS）**：修复首次修改流光颜色误改单色的问题。\n4. **播放控制条点击失效（双端）**：修复偶发无法点击进入播放页的问题。\n5. **听歌时长上报与括号歌词（双端）**：修复上报时间不匹配，以及逐字歌词丢失括号内容的问题。\n6. **网易云扫码登录与封面取色兼容性（Android）**：修复 Android 12 及以下或 HarmonyOS 4.x 因调用 `InputStream.readNBytes` 导致网易云扫码登录与封面取色报错的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.8.apk](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.apk)（versionCode 59，v2 签名）\n  - SHA-256：`806b6adf17e99e2836574ad5f840f65fee50e8224f25ab05caf2d65f13a0263a`\n- **iOS**：[Antunes-5.8.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa)（Build 75，arm64 侧载包）\n  - SHA-256：`6b11e9c796458fe2b41586998f4ec837d51a6e4ab00782c9472ae4762f6a10a1`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Antunes-a32b8a0c.ipa",
-      "size": 14838689,
       "minOSVersion": "17.0"
     },
     {
@@ -968,38 +1078,6 @@
       "downloadURL": "https://gh-proxy.com/https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
       "size": 133481943,
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "Regitela",
-      "bundleIdentifier": "com.ichitaso.regitela",
-      "developerName": "ichitaso",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nRegitela 来自 GitHub 开源项目 ichitaso/Regitela，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.0 (Build 1) · 2026-12-30 09:15\n\n- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\n- How to Use and the README are updated for the new support range\n\nInstall the IPA with iLoader or AltStore Classic.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Regitela.png",
-      "tintColor": "#REGITELA",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-30T01:15:29Z",
-          "localizedDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\n- How to Use and the README are updated for the new support range\n\nInstall the IPA with iLoader or AltStore Classic.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-baa8f5ae.ipa",
-          "size": 4153776,
-          "buildVersion": "1",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.0",
-      "versionDate": "2026-12-30T01:15:29Z",
-      "versionDescription": "- **Supervised Mode without the Unlock**: now works on iOS 17 - 27.4 beta 1 v2 (24D5036l) without the kernel Unlock, through the hotd0g sandbox escape\n- **iOS 27.3 - 27.4 beta 1**: Region, Charge Limit, Always On Display and Tap to Wake work again without worse_query. The System container browse, Restore and Advanced still need worse_query (iOS 27.0 - 27.3 beta 1)\n- **Call Recording Tone**: now also on iOS 27.4 beta 1\n- Only the tweaks and browse folders your device can use are shown. Without the Unlock, iOS 17 and 18 get Supervised Mode and the Media and Containers browse; iOS 26 adds Library and Call Recording Tone\n- How to Use and the README are updated for the new support range\n\nInstall the IPA with iLoader or AltStore Classic.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Regitela-baa8f5ae.ipa",
-      "size": 4153776,
-      "minOSVersion": "17.0"
     },
     {
       "name": "iap2loc",
@@ -1628,38 +1706,6 @@
       "minOSVersion": "15.0"
     },
     {
-      "name": "Tetherless",
-      "bundleIdentifier": "com.ipaside.tetherless",
-      "developerName": "pwnapplehat",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nTetherless 来自 GitHub 开源项目 pwnapplehat/TetherlessiOS，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.2.10 (Build 100) · 2026-12-27 21:50\n\n## Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with `-20970` (\"Your account information was entered incorrectly\") or `-29004` (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/Tetherless.png",
-      "tintColor": "#5B8DEF",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.2.10",
-          "date": "2026-12-27T13:50:01Z",
-          "localizedDescription": "## Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with `-20970` (\"Your account information was entered incorrectly\") or `-29004` (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tetherless-77c8549f.ipa",
-          "size": 7288546,
-          "buildVersion": "100",
-          "minOSVersion": "26.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.2.10",
-      "versionDate": "2026-12-27T13:50:01Z",
-      "versionDescription": "## Apple ID sign-in works again\n\n- Fixed Apple ID sign-in failing with `-20970` (\"Your account information was entered incorrectly\") or `-29004` (\"possible environment mismatch\") even for correct accounts. Apple changed what its sign-in service requires on 2026-12-26; Tetherless now presents the device identity Apple expects and provisions it the way Apple now requires. Existing installs re-set up their sign-in identity automatically on the next sign-in, so you may be asked for a verification code once.\n- More reliable under flaky connections: the app now sticks to the sign-in helper server it set up with, retries once on a brief network hiccup, and only starts over when Apple explicitly asks. This stops the \"session has expired (1100)\" error that could appear partway through installing an app.\n- If sign-in still fails, the message now explains what the error means (it happens before your password is checked) and what to try, and Apple's error code is recorded in the Diagnostics log.\n\n---\n\n**Which build?** iOS 26 and later → **Modern**. iOS 17.4–18 → **Legacy**.",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/Tetherless-77c8549f.ipa",
-      "size": 7288546,
-      "minOSVersion": "26.0"
-    },
-    {
       "name": "Yuyue",
       "bundleIdentifier": "app.yuyue.Yuyue",
       "developerName": "inokoru",
@@ -2236,38 +2282,6 @@
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/WQManager-d7956f1a.ipa",
       "size": 1885247,
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "TreeNB",
-      "bundleIdentifier": "com.openssai.app",
-      "developerName": "SheldonJoO",
-      "subtitle": "收录自「iOS科研实验室」公众号文档",
-      "localizedDescription": "📖 应用介绍\n\nTreeNB 来自 GitHub 开源项目 SheldonJoO/TreeNB，收录自微信公众号「iOS科研实验室」的在线文档。安装包由上游发布，通常为未签名 IPA，需要自备证书签名后安装；若为 tvOS 应用，需在 Apple TV 上安装。功能与兼容的系统版本以作者说明为准。\n\n────────────────────\n📦 更新记录\n\nv1.0.261221 (Build 202612211205) · 2026-12-23 01:34\n\n小组件两套透明（跟随系统 + 全透）、添加页预览显示真实图标、清理 SideStore 残留 widget、锁屏签名天数、待安装残留剔除。\n\n- build 202612211205\n- SHA256 577de03165818d3608fa5f3de01f6984661a88c0712f8fd2cbaf301409bb6771\n- size 20110110\n- 私有 descriptor hook 仅用于侧载，不可上架 App Store",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/icons/TreeNB.png",
-      "tintColor": "#TREENB",
-      "category": "utilities",
-      "screenshots": [],
-      "versions": [
-        {
-          "version": "1.0.261221",
-          "date": "2026-12-22T17:34:26Z",
-          "localizedDescription": "小组件两套透明（跟随系统 + 全透）、添加页预览显示真实图标、清理 SideStore 残留 widget、锁屏签名天数、待安装残留剔除。\n\n- build 202612211205\n- SHA256 577de03165818d3608fa5f3de01f6984661a88c0712f8fd2cbaf301409bb6771\n- size 20110110\n- 私有 descriptor hook 仅用于侧载，不可上架 App Store",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-ffd45a64.ipa",
-          "size": 20110110,
-          "buildVersion": "202612211205",
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      },
-      "version": "1.0.261221",
-      "versionDate": "2026-12-22T17:34:26Z",
-      "versionDescription": "小组件两套透明（跟随系统 + 全透）、添加页预览显示真实图标、清理 SideStore 残留 widget、锁屏签名天数、待安装残留剔除。\n\n- build 202612211205\n- SHA256 577de03165818d3608fa5f3de01f6984661a88c0712f8fd2cbaf301409bb6771\n- size 20110110\n- 私有 descriptor hook 仅用于侧载，不可上架 App Store",
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/waxzzaa/app/assets/TreeNB-ffd45a64.ipa",
-      "size": 20110110,
-      "minOSVersion": "15.0"
     },
     {
       "name": "GestaltX",
